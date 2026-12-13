@@ -542,149 +542,121 @@
         {
           "id": "2026-12-12-history",
           "category": "History",
-          "prompt": "List as many of the 15 republics of the Soviet Union at its dissolution as you can.",
+          "prompt": "List as many of the original 13 colonies of the United States as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Russia",
+              "canonical": "New Hampshire",
               "aliases": [
-                "rsfsr",
-                "russian sfsr",
-                "russian soviet federative socialist republic",
-                "russian federation",
-                "russa"
+                "nh",
+                "new hampsire",
+                "province of new hampshire"
               ]
             },
             {
-              "canonical": "Ukraine",
+              "canonical": "Massachusetts",
               "aliases": [
-                "ukrainian ssr",
-                "ukrainian soviet socialist republic",
-                "the ukraine",
-                "ukrane"
+                "ma",
+                "mass",
+                "massachussetts",
+                "massachusets",
+                "massachusetts bay",
+                "massachusetts bay colony",
+                "province of massachusetts bay"
               ]
             },
             {
-              "canonical": "Belarus",
+              "canonical": "Rhode Island",
               "aliases": [
-                "byelorussia",
-                "belorussia",
-                "byelorussian ssr",
-                "belorussian ssr",
-                "belarusian ssr",
-                "byelorussian soviet socialist republic",
-                "belorussian soviet socialist republic",
-                "belarusian soviet socialist republic"
+                "ri",
+                "road island",
+                "rhode island and providence plantations"
               ]
             },
             {
-              "canonical": "Uzbekistan",
+              "canonical": "Connecticut",
               "aliases": [
-                "uzbek ssr",
-                "uzbek soviet socialist republic",
-                "uzbekstan"
+                "ct",
+                "conn",
+                "conneticut",
+                "connecticut colony"
               ]
             },
             {
-              "canonical": "Kazakhstan",
+              "canonical": "New York",
               "aliases": [
-                "kazakh ssr",
-                "kazakh soviet socialist republic",
-                "kazakstan",
-                "khazakhstan"
+                "ny",
+                "new yourk",
+                "province of new york"
+              ]
+            },
+            {
+              "canonical": "New Jersey",
+              "aliases": [
+                "nj",
+                "new jersy",
+                "province of new jersey"
+              ]
+            },
+            {
+              "canonical": "Pennsylvania",
+              "aliases": [
+                "pa",
+                "penn",
+                "penna",
+                "pensylvania",
+                "province of pennsylvania"
+              ]
+            },
+            {
+              "canonical": "Delaware",
+              "aliases": [
+                "de",
+                "del",
+                "delware",
+                "delaware colony"
+              ]
+            },
+            {
+              "canonical": "Maryland",
+              "aliases": [
+                "md",
+                "mary land",
+                "province of maryland"
+              ]
+            },
+            {
+              "canonical": "Virginia",
+              "aliases": [
+                "va",
+                "virgina",
+                "colony of virginia"
+              ]
+            },
+            {
+              "canonical": "North Carolina",
+              "aliases": [
+                "nc",
+                "n carolina",
+                "north carolia",
+                "province of north carolina"
+              ]
+            },
+            {
+              "canonical": "South Carolina",
+              "aliases": [
+                "sc",
+                "s carolina",
+                "south carolia",
+                "province of south carolina"
               ]
             },
             {
               "canonical": "Georgia",
               "aliases": [
-                "georgian ssr",
-                "georgian soviet socialist republic",
-                "sakartvelo"
-              ]
-            },
-            {
-              "canonical": "Azerbaijan",
-              "aliases": [
-                "azerbaijan ssr",
-                "azerbaijan soviet socialist republic",
-                "azerbaidzhan",
-                "azerbaycan",
-                "azerbaizan"
-              ]
-            },
-            {
-              "canonical": "Lithuania",
-              "aliases": [
-                "lithuanian ssr",
-                "lithuanian soviet socialist republic",
-                "lietuva"
-              ]
-            },
-            {
-              "canonical": "Moldova",
-              "aliases": [
-                "moldavian ssr",
-                "moldavian soviet socialist republic",
-                "moldovan soviet socialist republic",
-                "moldavia",
-                "republic of moldova"
-              ]
-            },
-            {
-              "canonical": "Latvia",
-              "aliases": [
-                "latvian ssr",
-                "latvian soviet socialist republic",
-                "latvija"
-              ]
-            },
-            {
-              "canonical": "Kyrgyzstan",
-              "aliases": [
-                "kirghizia",
-                "kirgizia",
-                "kirghiz ssr",
-                "kyrgyz republic",
-                "kirghizstan",
-                "kyrgystan",
-                "kirghiz soviet socialist republic",
-                "kyrgyz soviet socialist republic"
-              ]
-            },
-            {
-              "canonical": "Tajikistan",
-              "aliases": [
-                "tajik ssr",
-                "tajik soviet socialist republic",
-                "tadzhik soviet socialist republic",
-                "tadzhikistan",
-                "tadjikistan",
-                "tajikstan"
-              ]
-            },
-            {
-              "canonical": "Armenia",
-              "aliases": [
-                "armenian ssr",
-                "armenian soviet socialist republic",
-                "hayastan"
-              ]
-            },
-            {
-              "canonical": "Turkmenistan",
-              "aliases": [
-                "turkmen ssr",
-                "turkmen soviet socialist republic",
-                "turkmenia",
-                "turkmenstan"
-              ]
-            },
-            {
-              "canonical": "Estonia",
-              "aliases": [
-                "estonian ssr",
-                "estonian soviet socialist republic",
-                "eesti"
+                "ga",
+                "gerogia",
+                "province of georgia"
               ]
             }
           ]
@@ -692,81 +664,98 @@
         {
           "id": "2026-12-12-geography",
           "category": "Geography",
-          "prompt": "List as many of the 10 largest islands in the world, excluding continents, as you can.",
+          "prompt": "List as many sovereign countries in South America as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Greenland",
+              "canonical": "Argentina",
               "aliases": [
-                "kalaallit nunaat",
-                "gronland",
-                "grenland"
+                "argentine republic",
+                "republic of argentina",
+                "argintina"
               ]
             },
             {
-              "canonical": "New Guinea",
+              "canonical": "Bolivia",
               "aliases": [
-                "new guinnea",
-                "new guinie"
+                "plurinational state of bolivia",
+                "boliva"
               ]
             },
             {
-              "canonical": "Borneo",
+              "canonical": "Brazil",
               "aliases": [
-                "bornoe",
-                "borneao"
+                "brasil",
+                "federative republic of brazil"
               ]
             },
             {
-              "canonical": "Madagascar",
+              "canonical": "Chile",
               "aliases": [
-                "madigascar",
-                "madagaskar",
-                "madagasgar"
+                "republic of chile",
+                "chili",
+                "chille"
               ]
             },
             {
-              "canonical": "Baffin Island",
+              "canonical": "Colombia",
               "aliases": [
-                "baffin",
-                "baffinland"
+                "columbia",
+                "republic of colombia"
               ]
             },
             {
-              "canonical": "Sumatra",
+              "canonical": "Ecuador",
               "aliases": [
-                "sumatera",
-                "sumarta"
+                "equador",
+                "republic of ecuador"
               ]
             },
             {
-              "canonical": "Honshu",
+              "canonical": "Guyana",
               "aliases": [
-                "honshu island",
-                "honsu",
-                "honshuu"
+                "co-operative republic of guyana",
+                "british guiana",
+                "guyanna"
               ]
             },
             {
-              "canonical": "Victoria Island",
+              "canonical": "Paraguay",
               "aliases": [
-                "victoria island canada"
+                "republic of paraguay",
+                "paraguai",
+                "paraguy"
               ]
             },
             {
-              "canonical": "Great Britain",
+              "canonical": "Peru",
               "aliases": [
-                "britain",
-                "great britian",
-                "great britan",
-                "island of great britain"
+                "republic of peru",
+                "perru"
               ]
             },
             {
-              "canonical": "Ellesmere Island",
+              "canonical": "Suriname",
               "aliases": [
-                "ellesmere",
-                "ellesmer"
+                "surinam",
+                "republic of suriname",
+                "dutch guiana"
+              ]
+            },
+            {
+              "canonical": "Uruguay",
+              "aliases": [
+                "oriental republic of uruguay",
+                "eastern republic of uruguay",
+                "uraguay"
+              ]
+            },
+            {
+              "canonical": "Venezuela",
+              "aliases": [
+                "bolivarian republic of venezuela",
+                "venezuala",
+                "venesuela"
               ]
             }
           ]
@@ -774,76 +763,95 @@
         {
           "id": "2026-12-12-science",
           "category": "Science & Nature",
-          "prompt": "List as many of the 10 minerals on the Mohs hardness scale as you can.",
+          "prompt": "List as many of the 11 major organ systems of the human body as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Talc",
+              "canonical": "Integumentary System",
               "aliases": [
-                "talcum",
-                "talcum powder"
+                "integumentary",
+                "integument",
+                "skin system",
+                "skin"
               ]
             },
             {
-              "canonical": "Gypsum",
+              "canonical": "Skeletal System",
               "aliases": [
-                "gypum",
-                "gypsom"
+                "skeletal",
+                "skeleton"
               ]
             },
             {
-              "canonical": "Calcite",
+              "canonical": "Muscular System",
               "aliases": [
-                "calsite",
-                "kalcite"
+                "muscular",
+                "muscles",
+                "muscle system"
               ]
             },
             {
-              "canonical": "Fluorite",
+              "canonical": "Nervous System",
               "aliases": [
-                "fluorspar",
-                "flourite"
+                "nervous",
+                "neurological system"
               ]
             },
             {
-              "canonical": "Apatite",
+              "canonical": "Endocrine System",
               "aliases": [
-                "apatit",
-                "appetite"
+                "endocrine",
+                "hormonal system",
+                "hormone system"
               ]
             },
             {
-              "canonical": "Orthoclase",
+              "canonical": "Cardiovascular System",
               "aliases": [
-                "feldspar",
-                "felspar",
-                "orthoclase feldspar",
-                "potassium feldspar"
+                "cardiovascular",
+                "circulatory system",
+                "circulatory"
               ]
             },
             {
-              "canonical": "Quartz",
+              "canonical": "Lymphatic System",
               "aliases": [
-                "qwartz"
+                "lymphatic",
+                "lymph system",
+                "immune system",
+                "lymphatic and immune system"
               ]
             },
             {
-              "canonical": "Topaz",
+              "canonical": "Respiratory System",
               "aliases": [
-                "topas"
+                "respiratory",
+                "pulmonary system"
               ]
             },
             {
-              "canonical": "Corundum",
+              "canonical": "Digestive System",
               "aliases": [
-                "corundom",
-                "carundum"
+                "digestive",
+                "gastrointestinal system",
+                "gi system"
               ]
             },
             {
-              "canonical": "Diamond",
+              "canonical": "Urinary System",
               "aliases": [
-                "diamonds"
+                "urinary",
+                "excretory system",
+                "excretory",
+                "renal system"
+              ]
+            },
+            {
+              "canonical": "Reproductive System",
+              "aliases": [
+                "reproductive",
+                "male reproductive system",
+                "female reproductive system"
               ]
             }
           ]
@@ -851,106 +859,85 @@
         {
           "id": "2026-12-12-sports",
           "category": "Sports",
-          "prompt": "List as many players on the 1992 United States men's Olympic basketball Dream Team as you can.",
+          "prompt": "List as many of the 9 standard defensive fielding positions in baseball as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Charles Barkley",
+              "canonical": "Pitcher",
               "aliases": [
-                "barkley",
-                "sir charles",
-                "chuck barkley",
-                "barkely"
+                "p",
+                "pitchers"
               ]
             },
             {
-              "canonical": "Larry Bird",
+              "canonical": "Catcher",
               "aliases": [
-                "bird",
-                "larry joe bird"
+                "c",
+                "catchers"
               ]
             },
             {
-              "canonical": "Clyde Drexler",
+              "canonical": "First Baseman",
               "aliases": [
-                "drexler",
-                "clyde the glide"
+                "first base",
+                "1b",
+                "1st base",
+                "1st baseman",
+                "firstbase"
               ]
             },
             {
-              "canonical": "Patrick Ewing",
+              "canonical": "Second Baseman",
               "aliases": [
-                "ewing",
-                "patrick aloysius ewing"
+                "second base",
+                "2b",
+                "2nd base",
+                "2nd baseman",
+                "secondbase"
               ]
             },
             {
-              "canonical": "Magic Johnson",
+              "canonical": "Third Baseman",
               "aliases": [
-                "magic",
-                "earvin johnson",
-                "earvin magic johnson"
+                "third base",
+                "3b",
+                "3rd base",
+                "3rd baseman",
+                "thirdbase"
               ]
             },
             {
-              "canonical": "Michael Jordan",
+              "canonical": "Shortstop",
               "aliases": [
-                "jordan",
-                "mj",
-                "air jordan",
-                "mike jordan",
-                "micheal jordan"
+                "ss",
+                "short stop",
+                "shortstops"
               ]
             },
             {
-              "canonical": "Christian Laettner",
+              "canonical": "Left Fielder",
               "aliases": [
-                "laettner",
-                "christian latner",
-                "christian laetner"
+                "lf",
+                "left field",
+                "leftfield"
               ]
             },
             {
-              "canonical": "Karl Malone",
+              "canonical": "Center Fielder",
               "aliases": [
-                "malone",
-                "the mailman",
-                "mailman"
+                "cf",
+                "center field",
+                "centre field",
+                "centre fielder",
+                "centerfield"
               ]
             },
             {
-              "canonical": "Chris Mullin",
+              "canonical": "Right Fielder",
               "aliases": [
-                "mullin",
-                "mullen",
-                "mullins",
-                "christopher mullin",
-                "chris mullen"
-              ]
-            },
-            {
-              "canonical": "Scottie Pippen",
-              "aliases": [
-                "pippen",
-                "pippin",
-                "scotty pippen",
-                "scottie pippin",
-                "scott pippen"
-              ]
-            },
-            {
-              "canonical": "David Robinson",
-              "aliases": [
-                "robinson",
-                "the admiral",
-                "admiral"
-              ]
-            },
-            {
-              "canonical": "John Stockton",
-              "aliases": [
-                "stockton",
-                "stokton"
+                "rf",
+                "right field",
+                "rightfield"
               ]
             }
           ]
@@ -958,103 +945,74 @@
         {
           "id": "2026-12-12-entertainment",
           "category": "Entertainment",
-          "prompt": "List as many feature films directed by Hayao Miyazaki as you can.",
+          "prompt": "List as many Walt Disney Animation Studios films released 1989-1999 (the Disney Renaissance) as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "The Castle of Cagliostro",
+              "canonical": "The Little Mermaid",
               "aliases": [
-                "castle of cagliostro",
-                "cagliostro",
-                "lupin iii the castle of cagliostro",
-                "lupin the third the castle of cagliostro"
+                "little mermaid"
               ]
             },
             {
-              "canonical": "Nausicaä of the Valley of the Wind",
+              "canonical": "The Rescuers Down Under",
               "aliases": [
-                "nausicaa",
-                "valley of the wind",
-                "kaze no tani no naushika"
+                "rescuers down under",
+                "rescuers downunder"
               ]
             },
             {
-              "canonical": "Castle in the Sky",
+              "canonical": "Beauty and the Beast",
               "aliases": [
-                "laputa",
-                "laputa castle in the sky",
-                "tenku no shiro laputa"
+                "beauty and beast"
               ]
             },
             {
-              "canonical": "My Neighbor Totoro",
+              "canonical": "Aladdin",
               "aliases": [
-                "totoro",
-                "my neighbour totoro",
-                "tonari no totoro"
+                "aladin",
+                "alladin"
               ]
             },
             {
-              "canonical": "Kiki's Delivery Service",
+              "canonical": "The Lion King",
               "aliases": [
-                "kiki",
-                "kikis delivery service",
-                "kiki delivery service",
-                "majo no takkyubin"
+                "lion king"
               ]
             },
             {
-              "canonical": "Porco Rosso",
+              "canonical": "Pocahontas",
               "aliases": [
-                "porco",
-                "kurenai no buta"
+                "pocahontus",
+                "pocahantas",
+                "pocohontas"
               ]
             },
             {
-              "canonical": "Princess Mononoke",
+              "canonical": "The Hunchback of Notre Dame",
               "aliases": [
-                "mononoke",
-                "mononoke hime",
-                "mononokehime"
+                "hunchback of notre dame",
+                "hunchback"
               ]
             },
             {
-              "canonical": "Spirited Away",
+              "canonical": "Hercules",
               "aliases": [
-                "sen to chihiro no kamikakushi",
-                "sen to chihiro",
-                "the spiriting away of sen and chihiro"
+                "herculese",
+                "herkules"
               ]
             },
             {
-              "canonical": "Howl's Moving Castle",
+              "canonical": "Mulan",
               "aliases": [
-                "howls moving castle",
-                "howl moving castle",
-                "hauru no ugoku shiro"
+                "mullan",
+                "fa mulan"
               ]
             },
             {
-              "canonical": "Ponyo",
+              "canonical": "Tarzan",
               "aliases": [
-                "ponyo on the cliff by the sea",
-                "gake no ue no ponyo"
-              ]
-            },
-            {
-              "canonical": "The Wind Rises",
-              "aliases": [
-                "wind rises",
-                "kaze tachinu",
-                "the winds rises"
-              ]
-            },
-            {
-              "canonical": "The Boy and the Heron",
-              "aliases": [
-                "boy and the heron",
-                "how do you live",
-                "kimitachi wa do ikiru ka"
+                "tarzen"
               ]
             }
           ]
@@ -1062,114 +1020,69 @@
         {
           "id": "2026-12-12-arts",
           "category": "Arts & Literature",
-          "prompt": "List as many of Charles Dickens's 15 novels as you can.",
+          "prompt": "List as many of the 7 Harry Potter books by J. K. Rowling as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "The Pickwick Papers",
+              "canonical": "Harry Potter and the Sorcerer's Stone",
               "aliases": [
-                "pickwick papers",
-                "pickwick",
-                "the posthumous papers of the pickwick club",
-                "posthumous papers of the pickwick club"
+                "sorcerer's stone",
+                "sorcerers stone",
+                "the sorcerer's stone",
+                "the sorcerers stone",
+                "philosopher's stone",
+                "philosophers stone",
+                "the philosopher's stone",
+                "the philosophers stone",
+                "harry potter and the philosopher's stone",
+                "harry potter and the philosophers stone",
+                "harry potter and the sorcerers stone"
               ]
             },
             {
-              "canonical": "Oliver Twist",
+              "canonical": "Harry Potter and the Chamber of Secrets",
               "aliases": [
-                "oliver",
-                "oliver twist or the parish boys progress"
+                "chamber of secrets",
+                "the chamber of secrets"
               ]
             },
             {
-              "canonical": "Nicholas Nickleby",
+              "canonical": "Harry Potter and the Prisoner of Azkaban",
               "aliases": [
-                "nickleby",
-                "the life and adventures of nicholas nickleby",
-                "nicholas nickelby"
+                "prisoner of azkaban",
+                "the prisoner of azkaban",
+                "azkaban"
               ]
             },
             {
-              "canonical": "The Old Curiosity Shop",
+              "canonical": "Harry Potter and the Goblet of Fire",
               "aliases": [
-                "old curiosity shop",
-                "curiosity shop"
+                "goblet of fire",
+                "the goblet of fire"
               ]
             },
             {
-              "canonical": "Barnaby Rudge",
+              "canonical": "Harry Potter and the Order of the Phoenix",
               "aliases": [
-                "barnaby",
-                "rudge"
+                "order of the phoenix",
+                "the order of the phoenix",
+                "order of the pheonix"
               ]
             },
             {
-              "canonical": "Martin Chuzzlewit",
+              "canonical": "Harry Potter and the Half-Blood Prince",
               "aliases": [
-                "chuzzlewit",
-                "the life and adventures of martin chuzzlewit",
-                "chuzzelwit"
+                "half-blood prince",
+                "the half-blood prince",
+                "halfblood prince"
               ]
             },
             {
-              "canonical": "Dombey and Son",
+              "canonical": "Harry Potter and the Deathly Hallows",
               "aliases": [
-                "dombey",
-                "dealings with the firm of dombey and son"
-              ]
-            },
-            {
-              "canonical": "David Copperfield",
-              "aliases": [
-                "copperfield",
-                "the personal history of david copperfield",
-                "david copperfeild"
-              ]
-            },
-            {
-              "canonical": "Bleak House",
-              "aliases": [
-                "bleek house"
-              ]
-            },
-            {
-              "canonical": "Hard Times",
-              "aliases": [
-                "hard times for these times"
-              ]
-            },
-            {
-              "canonical": "Little Dorrit",
-              "aliases": [
-                "dorrit",
-                "little dorit"
-              ]
-            },
-            {
-              "canonical": "A Tale of Two Cities",
-              "aliases": [
-                "tale of two cities",
-                "two cities"
-              ]
-            },
-            {
-              "canonical": "Great Expectations",
-              "aliases": [
-                "great expectation"
-              ]
-            },
-            {
-              "canonical": "Our Mutual Friend",
-              "aliases": [
-                "mutual friend"
-              ]
-            },
-            {
-              "canonical": "The Mystery of Edwin Drood",
-              "aliases": [
-                "edwin drood",
-                "mystery of edwin drood",
-                "drood"
+                "deathly hallows",
+                "the deathly hallows",
+                "deathly hollows"
               ]
             }
           ]
@@ -1177,112 +1090,92 @@
         {
           "id": "2026-12-12-general",
           "category": "General Knowledge",
-          "prompt": "List as many of the 12 labors of Hercules as you can.",
+          "prompt": "List as many of the 12 traditional monthly birthstones (one primary stone for each month) as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Nemean Lion",
+              "canonical": "Garnet",
               "aliases": [
-                "lion of nemea",
-                "nemea lion",
-                "lion"
+                "garnets",
+                "garnett"
               ]
             },
             {
-              "canonical": "Lernaean Hydra",
+              "canonical": "Amethyst",
               "aliases": [
-                "hydra",
-                "lernean hydra",
-                "hydra of lerna"
+                "amethysts",
+                "amethist"
               ]
             },
             {
-              "canonical": "Ceryneian Hind",
+              "canonical": "Aquamarine",
               "aliases": [
-                "golden hind",
-                "cerynitian hind",
-                "keryneian hind",
-                "cerynean hind",
-                "hind of ceryneia"
+                "aquamarines",
+                "aqua marine",
+                "aquamarin"
               ]
             },
             {
-              "canonical": "Erymanthian Boar",
+              "canonical": "Diamond",
               "aliases": [
-                "boar of erymanthus",
-                "erymantherian boar",
-                "boar"
+                "diamonds",
+                "diamand"
               ]
             },
             {
-              "canonical": "Augean Stables",
+              "canonical": "Emerald",
               "aliases": [
-                "augeian stables",
-                "stables of augeas",
-                "augeas stables",
-                "augean stable",
-                "stables"
+                "emeralds",
+                "emrald"
               ]
             },
             {
-              "canonical": "Stymphalian Birds",
+              "canonical": "Pearl",
               "aliases": [
-                "stymphalian bird",
-                "birds of stymphalus",
-                "stymphalus birds",
-                "birds"
+                "pearls",
+                "peral"
               ]
             },
             {
-              "canonical": "Cretan Bull",
+              "canonical": "Ruby",
               "aliases": [
-                "bull of crete",
-                "crete bull",
-                "bull"
+                "rubies",
+                "rubie"
               ]
             },
             {
-              "canonical": "Mares of Diomedes",
+              "canonical": "Peridot",
               "aliases": [
-                "horses of diomedes",
-                "diomedes",
-                "mares of diomedes the thracian"
+                "peridots",
+                "peridote"
               ]
             },
             {
-              "canonical": "Belt of Hippolyta",
+              "canonical": "Sapphire",
               "aliases": [
-                "girdle of hippolyta",
-                "girdle of hippolyte",
-                "belt of hippolyte",
-                "hippolyta",
-                "hippolyte",
-                "hippolyta's belt"
+                "sapphires",
+                "saphire"
               ]
             },
             {
-              "canonical": "Cattle of Geryon",
+              "canonical": "Opal",
               "aliases": [
-                "oxen of geryon",
-                "cattle of geryones",
-                "geryon",
-                "geryones"
+                "opals"
               ]
             },
             {
-              "canonical": "Apples of the Hesperides",
+              "canonical": "Topaz",
               "aliases": [
-                "golden apples of the hesperides",
-                "golden apples",
-                "hesperides",
-                "apples of hesperides"
+                "topazes",
+                "topas"
               ]
             },
             {
-              "canonical": "Cerberus",
+              "canonical": "Turquoise",
               "aliases": [
-                "kerberos",
-                "capture of cerberus"
+                "turqoise",
+                "turquiose",
+                "turkoise"
               ]
             }
           ]
