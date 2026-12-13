@@ -6,7 +6,7 @@
  * See docs/firebase-setup.md for step-by-step instructions.
  *
  * Until these are filled in, the game hides email/password sign-in and keeps
- * using localStorage only — the live site stays playable after merging this PR.
+ * using localStorage only; the live site stays playable after merging this PR.
  */
 window.DAILY_TRIVIA_FIREBASE_CONFIG = {
   apiKey: "AIzaSyA4-9ObMb8ZJIOLsSFHR7ra31mCYlxHmmw",

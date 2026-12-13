@@ -23,7 +23,7 @@ Accounts use Firebase Authentication’s **Email/Password** provider with the pl
 | Username | Firestore `usernames/…` and `profiles/…` | Yes (username only) |
 | Daily scores | `profiles/{id}/scores/{date}` | Yes (scores + username linkage) |
 | Daily leaderboard rows | `leaderboards/{date}/entries/{profileId}` | Yes (username + score only) |
-| Auth uid → internal profile id | `users/{uid}` | **No** — only that signed-in user |
+| Auth uid → internal profile id | `users/{uid}` | **No**: only that signed-in user |
 
 **Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, or Auth uid.
 
@@ -75,7 +75,7 @@ Password-reset and verification emails link back through Firebase; keeping this 
 
 The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
-### Option A — Console paste (rules) + CLI (indexes)
+### Option A: Console paste (rules) + CLI (indexes)
 
 1. In Firestore, open the **Rules** tab.
 2. Open `firestore.rules` from this repository.
@@ -83,7 +83,7 @@ The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be 
 4. Click **Publish**.
 5. Deploy indexes with the CLI (below), or create the composite index when the console link appears after the first leaderboard query.
 
-### Option B — Firebase CLI (rules + indexes)
+### Option B: Firebase CLI (rules + indexes)
 
 ```bash
 # from the repo root (once), after npm i -g firebase-tools and firebase login
@@ -120,7 +120,7 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 ## 7. Verify
 
 1. Open https://tyler5934.github.io/Daily-Trivia/
-2. Open **Main Menu** — you should see **Sign In** and **Create Account** (not the “isn’t set up” note).
+2. Open **Main Menu**: you should see **Sign In** and **Create Account** (not the “isn’t set up” note).
 3. **Create Account** with a real email + password (8+ characters) → choose a unique username on **Choose a Username**.
 4. Check that email for a verification message (optional to complete; play still works).
 5. Finish a day’s run → open **Score History** and confirm the score appears.

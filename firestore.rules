@@ -2,7 +2,7 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // ——— helpers ———
+    // --- helpers ---
 
     function signedIn() {
       return request.auth != null;
@@ -180,7 +180,7 @@ service cloud.firestore {
           == profileId;
     }
 
-    // ——— private Auth-uid → internal profile mapping ———
+    // --- private Auth-uid → internal profile mapping ---
     // Readable/writable only by that signed-in user.
     // Must NOT contain email or other Firebase Auth profile fields.
     // Email lives only in Firebase Authentication, never in Firestore.
@@ -192,7 +192,7 @@ service cloud.firestore {
       allow delete: if false;
     }
 
-    // ——— public username directory (create-only; not stealable) ———
+    // --- public username directory (create-only; not stealable) ---
 
     match /usernames/{nameKey} {
       allow read: if true;
@@ -202,7 +202,7 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
-    // ——— public profiles keyed by random internal id (not Auth uid) ———
+    // --- public profiles keyed by random internal id (not Auth uid) ---
 
     match /profiles/{profileId} {
       allow read: if true;
@@ -214,7 +214,7 @@ service cloud.firestore {
           == request.resource.data.username;
       allow update, delete: if false;
 
-      // First completed play per date only — create-only, no update/delete.
+      // First completed play per date only: create-only, no update/delete.
       match /scores/{dateId} {
         allow read: if true;
         allow create: if ownsProfile(profileId)
@@ -224,7 +224,7 @@ service cloud.firestore {
       }
     }
 
-    // ——— public daily leaderboards (username + score only) ———
+    // --- public daily leaderboards (username + score only) ---
     // Path: leaderboards/{date}/entries/{profileId}
     // Readable by anyone (including signed out). Create-once by the profile owner.
 

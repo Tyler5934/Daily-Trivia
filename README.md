@@ -11,7 +11,7 @@ Seven categories. Thirty seconds. Type as many correct answers as you can. A new
 - On **Score History**, tap a day in the week bars or the month calendar under the leaderboard to view that date’s Monday–Sunday week and global top scores. **Play Previous Days** is calendar-only for picking an earlier set.
 - You’ll get one question each for History, Geography, Science & Nature, Sports, Entertainment, Arts & Literature, and General Knowledge.
 - Type an answer and press Enter (or Submit). Each unique correct answer is worth 1 point; duplicates don’t count.
-- Close spellings still count — near-misses are autocorrected to the real answer.
+- Close spellings still count: near-misses are autocorrected to the real answer.
 - You have 30 seconds per question. The timer keeps running when you get answers right.
 - Skip anytime with no penalty if you’re stuck (Skip Question button, **Escape**, or **Tab**).
 - At the end, you’ll see your Daily Score and a share line of category emojis with counts (e.g. `📜2 | 🌍1 | 🔬0`). Use **Copy** to share it.

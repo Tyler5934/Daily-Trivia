@@ -2,7 +2,7 @@
  * Optional Firebase Auth + Firestore account layer for Daily Trivia.
  * Email/password auth via the official CDN (dynamic import only when configured).
  *
- * The player's email lives only in Firebase Authentication — it is never written
+ * The player's email lives only in Firebase Authentication; it is never written
  * to Firestore. Public data is username + scores under a random profileId.
  *
  * Exposes window.DailyTriviaAccount for the classic game.js script.
@@ -526,7 +526,7 @@ async function createEnabledApi(config) {
 
   /**
    * Create missing public leaderboard rows for scores that already exist
-   * (e.g. played before leaderboards shipped). Create-only — never overwrites.
+   * (e.g. played before leaderboards shipped). Create-only: never overwrites.
    */
   async function backfillLeaderboardEntries(profileId) {
     if (!state.username || !profileId) return;
@@ -540,7 +540,7 @@ async function createEnabledApi(config) {
           leaderboardEntryPayload(normalized)
         );
       } catch (err) {
-        /* already exists or denied — leave as-is */
+        /* already exists or denied; leave as-is */
       }
     }
   }
@@ -690,7 +690,7 @@ async function createEnabledApi(config) {
         throw new Error("That username is taken. Try another.");
       }
 
-      // Private mapping: profileId + username only — never email.
+      // Private mapping: profileId + username only; never email.
       transaction.set(userRef, {
         profileId: profileId,
         username: username,
