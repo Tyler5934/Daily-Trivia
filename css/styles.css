@@ -1465,14 +1465,6 @@ body::before {
     gap: 0.2rem;
   }
 
-  .screen-top-nav {
-    justify-content: stretch;
-  }
-
-  .screen-top-nav .btn {
-    width: 100%;
-  }
-
   .cal-day {
     min-height: 2.85rem;
     font-size: 0.78rem;
