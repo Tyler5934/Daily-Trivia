@@ -2248,6 +2248,383 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "questions": [
+        {
+          "id": "2026-12-11-history",
+          "category": "History",
+          "prompt": "List as many Apollo missions that landed astronauts on the Moon as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Apollo 11",
+              "aliases": [
+                "apollo xi",
+                "apollo eleven",
+                "apollo11",
+                "11"
+              ]
+            },
+            {
+              "canonical": "Apollo 12",
+              "aliases": [
+                "apollo xii",
+                "apollo twelve",
+                "apollo12",
+                "12"
+              ]
+            },
+            {
+              "canonical": "Apollo 14",
+              "aliases": [
+                "apollo xiv",
+                "apollo fourteen",
+                "apollo14",
+                "14"
+              ]
+            },
+            {
+              "canonical": "Apollo 15",
+              "aliases": [
+                "apollo xv",
+                "apollo fifteen",
+                "apollo15",
+                "15"
+              ]
+            },
+            {
+              "canonical": "Apollo 16",
+              "aliases": [
+                "apollo xvi",
+                "apollo sixteen",
+                "apollo16",
+                "16"
+              ]
+            },
+            {
+              "canonical": "Apollo 17",
+              "aliases": [
+                "apollo xvii",
+                "apollo seventeen",
+                "apollo17",
+                "17"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-geography",
+          "category": "Geography",
+          "prompt": "List as many states of Australia as you can (not territories).",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "New South Wales",
+              "aliases": [
+                "nsw",
+                "n s w"
+              ]
+            },
+            {
+              "canonical": "Victoria",
+              "aliases": [
+                "vic"
+              ]
+            },
+            {
+              "canonical": "Queensland",
+              "aliases": [
+                "qld"
+              ]
+            },
+            {
+              "canonical": "South Australia",
+              "aliases": [
+                "sa"
+              ]
+            },
+            {
+              "canonical": "Western Australia",
+              "aliases": [
+                "wa"
+              ]
+            },
+            {
+              "canonical": "Tasmania",
+              "aliases": [
+                "tas",
+                "tassie",
+                "tazmania"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-science",
+          "category": "Science & Nature",
+          "prompt": "List as many of the six classical simple machines as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Lever",
+              "aliases": [
+                "levers"
+              ]
+            },
+            {
+              "canonical": "Wheel and Axle",
+              "aliases": [
+                "wheel and axel"
+              ]
+            },
+            {
+              "canonical": "Pulley",
+              "aliases": [
+                "pulleys"
+              ]
+            },
+            {
+              "canonical": "Inclined Plane",
+              "aliases": [
+                "ramp",
+                "incline"
+              ]
+            },
+            {
+              "canonical": "Wedge",
+              "aliases": [
+                "wedges"
+              ]
+            },
+            {
+              "canonical": "Screw",
+              "aliases": [
+                "screws"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-sports",
+          "category": "Sports",
+          "prompt": "List as many apparatus used in Olympic artistic gymnastics as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Floor Exercise",
+              "aliases": [
+                "floor",
+                "floor routine"
+              ]
+            },
+            {
+              "canonical": "Pommel Horse",
+              "aliases": [
+                "pommel"
+              ]
+            },
+            {
+              "canonical": "Still Rings",
+              "aliases": [
+                "rings"
+              ]
+            },
+            {
+              "canonical": "Vault",
+              "aliases": [
+                "vaulting",
+                "vaulting table"
+              ]
+            },
+            {
+              "canonical": "Parallel Bars",
+              "aliases": [
+                "parallel bar"
+              ]
+            },
+            {
+              "canonical": "Horizontal Bar",
+              "aliases": [
+                "high bar"
+              ]
+            },
+            {
+              "canonical": "Uneven Bars",
+              "aliases": [
+                "uneven bar",
+                "asymmetric bars",
+                "asymmetrical bars"
+              ]
+            },
+            {
+              "canonical": "Balance Beam",
+              "aliases": [
+                "beam"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-entertainment",
+          "category": "Entertainment",
+          "prompt": "List as many films in Peter Jackson's Middle-earth trilogies (The Lord of the Rings and The Hobbit) as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "The Fellowship of the Ring",
+              "aliases": [
+                "fellowship of the ring",
+                "fellowship",
+                "the lord of the rings the fellowship of the ring"
+              ]
+            },
+            {
+              "canonical": "The Two Towers",
+              "aliases": [
+                "two towers",
+                "the lord of the rings the two towers"
+              ]
+            },
+            {
+              "canonical": "The Return of the King",
+              "aliases": [
+                "return of the king",
+                "the lord of the rings the return of the king"
+              ]
+            },
+            {
+              "canonical": "An Unexpected Journey",
+              "aliases": [
+                "unexpected journey",
+                "the hobbit an unexpected journey"
+              ]
+            },
+            {
+              "canonical": "The Desolation of Smaug",
+              "aliases": [
+                "desolation of smaug",
+                "the hobbit the desolation of smaug"
+              ]
+            },
+            {
+              "canonical": "The Battle of the Five Armies",
+              "aliases": [
+                "battle of the five armies",
+                "battle of five armies",
+                "the hobbit the battle of the five armies"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-arts",
+          "category": "Arts & Literature",
+          "prompt": "List as many novels written by George Orwell as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Burmese Days",
+              "aliases": []
+            },
+            {
+              "canonical": "A Clergyman's Daughter",
+              "aliases": [
+                "clergymans daughter",
+                "clergyman s daughter"
+              ]
+            },
+            {
+              "canonical": "Keep the Aspidistra Flying",
+              "aliases": [
+                "aspidistra"
+              ]
+            },
+            {
+              "canonical": "Coming Up for Air",
+              "aliases": []
+            },
+            {
+              "canonical": "Animal Farm",
+              "aliases": [
+                "animal farm a fairy story"
+              ]
+            },
+            {
+              "canonical": "Nineteen Eighty-Four",
+              "aliases": [
+                "1984",
+                "nineteen eightyfour"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-general",
+          "category": "General Knowledge",
+          "prompt": "List as many of the eight phases of the Moon as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "New Moon",
+              "aliases": [
+                "newmoon"
+              ]
+            },
+            {
+              "canonical": "Waxing Crescent",
+              "aliases": [
+                "waxing crescent moon",
+                "waxing cresent"
+              ]
+            },
+            {
+              "canonical": "First Quarter",
+              "aliases": [
+                "first quarter moon",
+                "1st quarter"
+              ]
+            },
+            {
+              "canonical": "Waxing Gibbous",
+              "aliases": [
+                "waxing gibbous moon",
+                "waxing gibous"
+              ]
+            },
+            {
+              "canonical": "Full Moon",
+              "aliases": [
+                "fullmoon"
+              ]
+            },
+            {
+              "canonical": "Waning Gibbous",
+              "aliases": [
+                "waning gibbous moon",
+                "waning gibous"
+              ]
+            },
+            {
+              "canonical": "Last Quarter",
+              "aliases": [
+                "third quarter",
+                "third quarter moon",
+                "last quarter moon",
+                "3rd quarter"
+              ]
+            },
+            {
+              "canonical": "Waning Crescent",
+              "aliases": [
+                "waning crescent moon",
+                "waning cresent"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
