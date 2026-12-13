@@ -75,6 +75,39 @@
         >
           <h2 id="menu-heading" class="screen-title">Main menu</h2>
           <p class="lead">Browse your scores or play an earlier day’s set.</p>
+
+          <div
+            class="account-panel"
+            id="account-panel"
+            hidden
+            aria-live="polite"
+          >
+            <div class="account-panel__signed-out" id="account-signed-out" hidden>
+              <p class="account-panel__text">
+                Sign in to sync scores across devices. Play still works without an account.
+              </p>
+              <button type="button" class="btn btn--primary btn--block" id="sign-in-btn">
+                Sign In With Google
+              </button>
+              <p class="account-panel__note" id="account-status-note" hidden></p>
+            </div>
+            <div class="account-panel__signed-in" id="account-signed-in" hidden>
+              <p class="account-panel__label">Signed In As</p>
+              <p class="account-panel__username" id="account-username"></p>
+              <button type="button" class="btn btn--ghost btn--block" id="sign-out-btn">
+                Sign Out
+              </button>
+            </div>
+            <div class="account-panel__loading" id="account-loading" hidden>
+              <p class="account-panel__text">Checking account…</p>
+            </div>
+            <div class="account-panel__unconfigured" id="account-unconfigured" hidden>
+              <p class="account-panel__text">
+                Cloud save isn’t set up on this site yet. Scores stay in this browser only.
+              </p>
+            </div>
+          </div>
+
           <div class="menu-list" role="list">
             <button type="button" class="menu-item" id="history-btn" role="listitem">
               <span class="menu-item__label">Score history</span>
@@ -90,6 +123,45 @@
               Back to start
             </button>
           </div>
+        </section>
+
+        <section
+          id="username-screen"
+          class="screen"
+          hidden
+          aria-labelledby="username-heading"
+        >
+          <h2 id="username-heading" class="screen-title">Choose a Username</h2>
+          <p class="lead">
+            Pick a unique public username. This is the only information other players could ever see — not your Google name or email.
+          </p>
+          <form class="username-form" id="username-form" autocomplete="off">
+            <label class="field-label" for="username-input">Username</label>
+            <input
+              class="answer-input"
+              id="username-input"
+              type="text"
+              name="username"
+              maxlength="20"
+              minlength="3"
+              pattern="[A-Za-z0-9_]{3,20}"
+              placeholder="e.g. trivia_fan"
+              autocapitalize="off"
+              autocomplete="username"
+              spellcheck="false"
+              required
+            />
+            <p class="field-hint">3–20 characters: letters, numbers, underscore.</p>
+            <p class="load-error" id="username-error" hidden role="alert"></p>
+            <div class="btn-row">
+              <button type="submit" class="btn btn--primary" id="username-submit-btn">
+                Save Username
+              </button>
+              <button type="button" class="btn btn--ghost" id="username-cancel-btn">
+                Cancel / Sign Out
+              </button>
+            </div>
+          </form>
         </section>
 
         <section
@@ -279,6 +351,8 @@
 
     <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
 
-    <script src="js/game.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script type="module" src="js/firebase-account.js"></script>
+    <script defer src="js/game.js"></script>
   </body>
 </html>
