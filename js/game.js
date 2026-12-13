@@ -113,6 +113,19 @@
     }).format(utc);
   }
 
+  /** Readable question date for share text, e.g. "December 13, 2026". */
+  function formatShareDate(isoDate) {
+    const [y, m, d] = String(isoDate || "").split("-").map(Number);
+    if (!y || !m || !d) return String(isoDate || "");
+    const utc = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+    return new Intl.DateTimeFormat("en-US", {
+      timeZone: "UTC",
+      month: "long",
+      day: "numeric",
+      year: "numeric",
+    }).format(utc);
+  }
+
   /** Normalize for case / punctuation / accent-insensitive matching. */
   function normalizeAnswer(value) {
     return String(value || "")
@@ -307,6 +320,7 @@
     cloudSaveStatus: document.getElementById("cloud-save-status"),
     finalSub: document.getElementById("final-sub"),
     scoreSummary: document.getElementById("score-summary"),
+    summaryTitleLine: document.getElementById("summary-title-line"),
     summaryScoreLine: document.getElementById("summary-score-line"),
     summaryEmojiLine: document.getElementById("summary-emoji-line"),
     summaryLinkLine: document.getElementById("summary-link-line"),
@@ -476,7 +490,9 @@
       date: ACTIVE_DATE,
       totalScore: state.totalScore,
       categories: categories,
-      shareText: state.shareText || buildShareText(),
+      shareText:
+        state.shareText ||
+        buildShareText(ACTIVE_DATE, state.totalScore, state.results),
     };
   }
 
@@ -2100,9 +2116,18 @@
     parent.appendChild(section);
   }
 
-  function buildShareText() {
+  /**
+   * Shared copy/share summary for a completed run.
+   * dateIso is the question date of that run (YYYY-MM-DD), never "today",
+   * so past-day result views keep the correct date in the template:
+   * Daily Trivia DATE / Daily Score: NUMBER / EMOJIS / LINK
+   */
+  function buildShareText(dateIso, totalScore, categoryResults) {
+    const date = dateIso || ACTIVE_DATE;
+    const score = totalScore != null ? totalScore : state.totalScore;
+    const results = categoryResults || state.results;
     // Category emoji + count in question order, including zeros: 📜2 | 🌍0 | …
-    const emojiLine = state.results
+    const emojiLine = (results || [])
       .map((result) => {
         const emoji = CATEGORY_EMOJI[result.category] || "⭐";
         return emoji + result.score;
@@ -2110,13 +2135,38 @@
       .join(" | ");
 
     return (
+      "Daily Trivia " +
+      formatShareDate(date) +
+      "\n" +
       "Daily Score: " +
-      state.totalScore +
+      score +
       "\n" +
       emojiLine +
       "\n" +
       SHARE_SITE_URL
     );
+  }
+
+  /** Paint the four-line share preview from a built summary string. */
+  function paintShareSummary(shareText) {
+    const lines = String(shareText || "").split("\n");
+    if (els.summaryTitleLine) {
+      els.summaryTitleLine.textContent = lines[0] || "";
+    }
+    if (els.summaryScoreLine) {
+      els.summaryScoreLine.textContent = lines[1] || "";
+    }
+    if (els.summaryEmojiLine) {
+      els.summaryEmojiLine.textContent = lines[2] || "";
+    }
+    if (els.summaryLinkLine) {
+      els.summaryLinkLine.textContent = lines[3] || "";
+    }
+    if (els.copySummaryBtn) {
+      els.copySummaryBtn.textContent = "Copy";
+      els.copySummaryBtn.classList.remove("btn--copied");
+      els.copySummaryBtn.setAttribute("aria-label", "Copy Score Summary");
+    }
   }
 
   function showResults() {
@@ -2132,14 +2182,8 @@
     els.finalSub.textContent =
       "out of " + maxPossible + " possible across " + QUESTIONS.length + " categories";
 
-    state.shareText = buildShareText();
-    const lines = state.shareText.split("\n");
-    els.summaryScoreLine.textContent = lines[0] || "";
-    els.summaryEmojiLine.textContent = lines[1] || "";
-    els.summaryLinkLine.textContent = lines[2] || "";
-    els.copySummaryBtn.textContent = "Copy";
-    els.copySummaryBtn.classList.remove("btn--copied");
-    els.copySummaryBtn.setAttribute("aria-label", "Copy Score Summary");
+    state.shareText = buildShareText(ACTIVE_DATE, state.totalScore, state.results);
+    paintShareSummary(state.shareText);
 
     // First completed play for this date becomes the official stored score.
     // Place refreshes after a successful cloud/leaderboard save (or already-exists).
@@ -2408,6 +2452,9 @@
     nyCalendarDate: nyCalendarDate,
     pickDaySet: pickDaySet,
     formatDisplayDate: formatDisplayDate,
+    formatShareDate: formatShareDate,
+    buildShareText: buildShareText,
+    paintShareSummary: paintShareSummary,
     readHistory: readHistory,
     readLocalHistory: readLocalHistory,
     getEffectiveHistory: getEffectiveHistory,
