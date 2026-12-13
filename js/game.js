@@ -148,6 +148,8 @@
     liveScore: document.getElementById("live-score"),
     foundList: document.getElementById("found-list"),
     foundEmpty: document.getElementById("found-empty"),
+    wrong: document.getElementById("wrong"),
+    wrongList: document.getElementById("wrong-list"),
     finalScore: document.getElementById("final-score"),
     finalSub: document.getElementById("final-sub"),
     scoreSummary: document.getElementById("score-summary"),
@@ -162,6 +164,8 @@
     totalScore: 0,
     results: [],
     found: new Set(),
+    /** Normalized wrong guesses → first typed display text (current question). */
+    wrongAnswers: new Map(),
     matchIndex: null,
     question: null,
     remaining: 30,
@@ -222,6 +226,28 @@
     });
   }
 
+  function renderWrong() {
+    els.wrongList.innerHTML = "";
+    if (state.wrongAnswers.size === 0) {
+      els.wrong.hidden = true;
+      return;
+    }
+    els.wrong.hidden = false;
+    state.wrongAnswers.forEach((display) => {
+      const li = document.createElement("li");
+      li.className = "wrong__item";
+      li.textContent = display;
+      els.wrongList.appendChild(li);
+    });
+  }
+
+  function clearAnswerInput() {
+    els.answerInput.value = "";
+    window.requestAnimationFrame(() => {
+      els.answerInput.focus();
+    });
+  }
+
   function setFeedback(message, kind) {
     els.feedback.textContent = message;
     els.feedback.className = "feedback";
@@ -249,6 +275,7 @@
   function loadQuestion() {
     state.question = QUESTIONS[state.index];
     state.found = new Set();
+    state.wrongAnswers = new Map();
     state.matchIndex = buildMatchIndex(state.question.answers);
     state.locked = false;
 
@@ -262,6 +289,7 @@
     els.skipBtn.disabled = false;
     setFeedback("", null);
     renderFound();
+    renderWrong();
     updateLiveScore();
     startTimer();
 
@@ -282,7 +310,8 @@
   function submitAnswer(raw) {
     if (state.locked) return;
 
-    const normalized = normalizeAnswer(raw);
+    const trimmed = String(raw || "").trim();
+    const normalized = normalizeAnswer(trimmed);
     if (!normalized) {
       setFeedback("Type an answer first.", "bad");
       return;
@@ -291,8 +320,13 @@
     const answerIndex = resolveAnswer(normalized, state.matchIndex);
     if (answerIndex === undefined) {
       els.answerInput.setAttribute("aria-invalid", "true");
+      if (!state.wrongAnswers.has(normalized)) {
+        state.wrongAnswers.set(normalized, trimmed);
+        renderWrong();
+      }
       setFeedback("Not on the list — try another!", "bad");
       announce("Incorrect.");
+      clearAnswerInput();
       window.setTimeout(() => {
         els.answerInput.removeAttribute("aria-invalid");
       }, 350);
@@ -302,7 +336,7 @@
     if (state.found.has(answerIndex)) {
       setFeedback("Already found — keep going!", "bad");
       announce("Already found.");
-      els.answerInput.value = "";
+      clearAnswerInput();
       return;
     }
 
@@ -310,8 +344,8 @@
     const canonical = state.question.answers[answerIndex].canonical;
     state.found.add(answerIndex);
     state.totalScore += 1;
-    els.answerInput.value = "";
     els.answerInput.removeAttribute("aria-invalid");
+    clearAnswerInput();
     setFeedback("Nice! +" + 1, "ok");
     renderFound();
     updateLiveScore();
@@ -325,19 +359,24 @@
     els.answerInput.disabled = true;
     els.skipBtn.disabled = true;
 
-    const found = Array.from(state.found);
+    const foundIndexes = Array.from(state.found).sort((a, b) => a - b);
+    const found = foundIndexes.map(
+      (i) => state.question.answers[i].canonical
+    );
     const missed = state.question.answers
       .map((answer, index) => ({ answer, index }))
       .filter(({ index }) => !state.found.has(index))
       .map(({ answer }) => answer.canonical);
+    const wrong = Array.from(state.wrongAnswers.values());
 
     state.results.push({
       category: state.question.category,
       prompt: state.question.prompt,
       score: found.length,
       total: state.question.answers.length,
-      found: found.map((i) => state.question.answers[i].canonical),
+      found,
       missed,
+      wrong,
       reason,
     });
 
@@ -352,13 +391,43 @@
     }, delay);
   }
 
+  function appendAnswerSection(parent, options) {
+    const section = document.createElement("div");
+    section.className = "answer-section answer-section--" + options.kind;
+
+    const label = document.createElement("p");
+    label.className = "answer-section__label";
+    label.textContent = options.label;
+    section.appendChild(label);
+
+    if (!options.items || options.items.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "answer-section__empty";
+      empty.textContent = options.emptyText;
+      section.appendChild(empty);
+    } else {
+      const list = document.createElement("ul");
+      list.className = "answer-section__list";
+      options.items.forEach((item) => {
+        const li = document.createElement("li");
+        li.className = "answer-section__item answer-section__item--" + options.kind;
+        li.textContent = item;
+        list.appendChild(li);
+      });
+      section.appendChild(list);
+    }
+
+    parent.appendChild(section);
+  }
+
   function buildShareText() {
+    // Category emoji + count in question order, including zeros: 📜2 | 🌍0 | …
     const emojiLine = state.results
       .map((result) => {
         const emoji = CATEGORY_EMOJI[result.category] || "⭐";
-        return emoji.repeat(result.score);
+        return emoji + result.score;
       })
-      .join("");
+      .join(" | ");
 
     return "Daily Score: " + state.totalScore + "\n" + emojiLine;
   }
@@ -405,33 +474,34 @@
       head.appendChild(score);
       card.appendChild(head);
 
-      const missedWrap = document.createElement("div");
-      missedWrap.className = "missed";
+      const breakdown = document.createElement("div");
+      breakdown.className = "answer-breakdown";
 
-      const label = document.createElement("p");
-      label.className = "missed__label";
-      label.textContent = "Missed";
+      appendAnswerSection(breakdown, {
+        kind: "correct",
+        label: "Correct",
+        items: result.found,
+        emptyText: "None found this round.",
+      });
 
-      missedWrap.appendChild(label);
+      appendAnswerSection(breakdown, {
+        kind: "missed",
+        label: "Missed",
+        items: result.missed,
+        emptyText:
+          result.found.length === result.total
+            ? "You found every answer!"
+            : "None missed.",
+      });
 
-      if (result.missed.length === 0) {
-        const none = document.createElement("p");
-        none.className = "missed__none";
-        none.textContent = "You found every answer!";
-        missedWrap.appendChild(none);
-      } else {
-        const list = document.createElement("ul");
-        list.className = "missed__list";
-        result.missed.forEach((item) => {
-          const li = document.createElement("li");
-          li.className = "missed__item";
-          li.textContent = item;
-          list.appendChild(li);
-        });
-        missedWrap.appendChild(list);
-      }
+      appendAnswerSection(breakdown, {
+        kind: "wrong",
+        label: "Wrong guesses",
+        items: result.wrong || [],
+        emptyText: "No wrong guesses.",
+      });
 
-      card.appendChild(missedWrap);
+      card.appendChild(breakdown);
       els.categoryResults.appendChild(card);
     });
 

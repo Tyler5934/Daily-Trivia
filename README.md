@@ -12,4 +12,4 @@ Seven categories. Thirty seconds each. Type as many correct answers as you can.
 - Close spellings still count — near-misses are autocorrected to the real answer.
 - You have 30 seconds per question. The timer keeps running when you get answers right.
 - Skip anytime with no penalty if you’re stuck.
-- At the end, you’ll see your Daily Score and a row of category emojis (one per correct answer). Use **Copy** to share it.
+- At the end, you’ll see your Daily Score and a share line of category emojis with counts (e.g. `📜2 | 🌍1 | 🔬0`). Use **Copy** to share it.

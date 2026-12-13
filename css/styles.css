@@ -342,6 +342,39 @@ body::before {
   animation: shake 0.35s ease;
 }
 
+.wrong {
+  margin-top: 0.55rem;
+}
+
+.wrong__title {
+  margin: 0 0 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.wrong__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.wrong__item {
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(240, 113, 103, 0.28);
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-weight: 600;
+  font-size: 0.88rem;
+  animation: chip-in 0.28s ease both;
+}
+
 .feedback {
   min-height: 1.35rem;
   margin: 0;
@@ -491,7 +524,13 @@ body::before {
   white-space: nowrap;
 }
 
-.missed__label {
+.answer-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.answer-section__label {
   margin: 0 0 0.35rem;
   font-size: 0.8rem;
   font-weight: 700;
@@ -500,7 +539,7 @@ body::before {
   color: var(--ink-muted);
 }
 
-.missed__list {
+.answer-section__list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -509,20 +548,40 @@ body::before {
   gap: 0.35rem;
 }
 
-.missed__item {
+.answer-section__item {
   padding: 0.28rem 0.55rem;
   border-radius: 0.45rem;
-  background: var(--danger-soft);
-  color: var(--danger);
   font-size: 0.85rem;
   font-weight: 600;
 }
 
-.missed__none {
-  margin: 0;
+.answer-section__item--correct {
+  background: var(--success-soft);
   color: var(--success);
+  border: 1px solid rgba(61, 186, 126, 0.28);
+}
+
+.answer-section__item--missed {
+  background: rgba(240, 113, 103, 0.1);
+  color: #c98b86;
+  border: 1px solid rgba(240, 113, 103, 0.18);
+}
+
+.answer-section__item--wrong {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid rgba(240, 113, 103, 0.28);
+}
+
+.answer-section__empty {
+  margin: 0;
+  color: var(--ink-muted);
   font-weight: 600;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
+}
+
+.answer-section--missed .answer-section__empty {
+  color: var(--success);
 }
 
 .footer-note {
