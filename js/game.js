@@ -2274,6 +2274,24 @@
     );
   }
 
+  /** Paint emoji/score tokens so pairs wrap as units, not mid-token. */
+  function paintEmojiLine(emojiLine) {
+    if (!els.summaryEmojiLine) return;
+    els.summaryEmojiLine.replaceChildren();
+    const raw = String(emojiLine || "").trim();
+    if (!raw) return;
+    const parts = raw.split(" | ");
+    parts.forEach(function (part, index) {
+      if (index > 0) {
+        els.summaryEmojiLine.appendChild(document.createTextNode(" | "));
+      }
+      const token = document.createElement("span");
+      token.className = "score-summary__token";
+      token.textContent = part;
+      els.summaryEmojiLine.appendChild(token);
+    });
+  }
+
   /** Paint the four-line share preview from a built summary string. */
   function paintShareSummary(shareText) {
     const lines = String(shareText || "").split("\n");
@@ -2283,11 +2301,10 @@
     if (els.summaryScoreLine) {
       els.summaryScoreLine.textContent = lines[1] || "";
     }
-    if (els.summaryEmojiLine) {
-      els.summaryEmojiLine.textContent = lines[2] || "";
-    }
+    paintEmojiLine(lines[2] || "");
     if (els.summaryLinkLine) {
       els.summaryLinkLine.textContent = lines[3] || "";
+      els.summaryLinkLine.classList.add("score-summary__link");
     }
     if (els.copySummaryBtn) {
       els.copySummaryBtn.textContent = "Copy";

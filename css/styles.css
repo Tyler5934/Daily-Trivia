@@ -1254,18 +1254,32 @@ body::before {
   border: 1px solid var(--border);
   border-radius: 0.95rem;
   background: var(--surface-elevated);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .score-summary__text {
   margin: 0;
-  flex: 1;
-  min-width: 12rem;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
   font-family: var(--font-body);
   font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.45;
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   color: var(--ink);
+}
+
+.score-summary__token {
+  white-space: nowrap;
+}
+
+.score-summary__link {
+  overflow-wrap: anywhere;
+  word-break: break-all;
 }
 
 .category-results {
