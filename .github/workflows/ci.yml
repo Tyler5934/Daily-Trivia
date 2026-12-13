@@ -2,6 +2,9 @@ name: CI
 
 on:
   pull_request:
+    # ready_for_review is not a default type. Without it, a draft trivia PR
+    # that is later marked ready would never reach the auto-merge job.
+    types: [opened, synchronize, reopened, ready_for_review]
   push:
     branches: [main]
 
@@ -42,3 +45,136 @@ jobs:
       - name: Run Firestore rules tests
         working-directory: rules-test
         run: npm test
+
+  # Squash-merge daily question PRs only. The job is skipped for pushes,
+  # forks, drafts, and every other head ref, so those PRs keep the read-only
+  # token. Write scopes exist only on this job.
+  auto-merge-trivia:
+    name: auto-merge-trivia
+    needs: validate
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'cursor/trivia-questions-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Squash-merge question-bank pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+
+          allowed_file="data/question-bank.json"
+          ref_prefix="cursor/trivia-questions-"
+
+          refuse() {
+            echo "Refusing to auto-merge: $*" >&2
+            exit 1
+          }
+
+          if [[ ! "${HEAD_SHA}" =~ ^[0-9a-f]{40}$ ]]; then
+            refuse "HEAD_SHA is not a full 40-character commit SHA."
+          fi
+          if [[ ! "${PR_NUMBER}" =~ ^[0-9]+$ ]]; then
+            refuse "PR_NUMBER is not numeric."
+          fi
+          if [[ -z "${REPO}" || "${REPO}" != */* ]]; then
+            refuse "REPO is missing."
+          fi
+
+          pr_json="$(gh api "repos/${REPO}/pulls/${PR_NUMBER}")"
+          state="$(jq -r '.state' <<<"${pr_json}")"
+          draft="$(jq -r '.draft' <<<"${pr_json}")"
+          base_ref="$(jq -r '.base.ref' <<<"${pr_json}")"
+          head_ref="$(jq -r '.head.ref' <<<"${pr_json}")"
+          head_repo="$(jq -r '.head.repo.full_name // empty' <<<"${pr_json}")"
+          head_sha="$(jq -r '.head.sha' <<<"${pr_json}")"
+          changed_files="$(jq -r '.changed_files' <<<"${pr_json}")"
+
+          [[ "${state}" == "open" ]] || refuse "pull request is ${state}, not open."
+          [[ "${draft}" == "false" ]] || refuse "pull request is a draft."
+          [[ "${base_ref}" == "main" ]] || refuse "base branch is '${base_ref}', not main."
+          [[ "${head_repo}" == "${REPO}" ]] || refuse "head repository is '${head_repo:-unknown}', not ${REPO}."
+          [[ "${head_ref}" == "${ref_prefix}"* ]] || refuse "head ref '${head_ref}' does not start with ${ref_prefix}."
+          [[ "${head_sha}" == "${HEAD_SHA}" ]] || refuse "head SHA is ${head_sha}, not the validated ${HEAD_SHA}."
+          [[ "${changed_files}" =~ ^[0-9]+$ ]] || refuse "changed_files is '${changed_files}'."
+
+          # Walk every page of the files API. A single page, or changed_files
+          # alone, would let a file past the first page through.
+          per_page=100
+          page=1
+          files_json='[]'
+          while true; do
+            raw="$(gh api "repos/${REPO}/pulls/${PR_NUMBER}/files?per_page=${per_page}&page=${page}")"
+            jq -e 'type == "array"' >/dev/null <<<"${raw}" || refuse "files page ${page} was not a JSON array."
+            batch="$(jq -c '[.[] | {filename, status, previous_filename}]' <<<"${raw}")"
+            count="$(jq 'length' <<<"${batch}")"
+            files_json="$(jq -s '.[0] + .[1]' <<<"${files_json}"$'\n'"${batch}")"
+            if [[ "${count}" -lt "${per_page}" ]]; then
+              break
+            fi
+            page=$((page + 1))
+            if [[ "${page}" -gt 30 ]]; then
+              refuse "stopped after 3000 files; the files list is too large to prove it is question-bank-only."
+            fi
+          done
+
+          collected="$(jq 'length' <<<"${files_json}")"
+          if [[ "${collected}" -ne "${changed_files}" ]]; then
+            echo "Changed files (${collected}; pull request reports ${changed_files}):" >&2
+            jq -r '.[] | "\(.status)\t\(.filename)\t\(.previous_filename // "")"' <<<"${files_json}" >&2
+            refuse "GitHub reports ${changed_files} changed file(s) but the paginated files list contains ${collected}."
+          fi
+          if [[ "${collected}" -ne 1 ]]; then
+            echo "Changed files (${collected}):" >&2
+            jq -r '.[] | "\(.status)\t\(.filename)\t\(.previous_filename // "")"' <<<"${files_json}" >&2
+            refuse "expected exactly ${allowed_file} and no other files."
+          fi
+
+          filename="$(jq -r '.[0].filename' <<<"${files_json}")"
+          status="$(jq -r '.[0].status' <<<"${files_json}")"
+          previous="$(jq -r '.[0].previous_filename // empty' <<<"${files_json}")"
+          if [[ -n "${previous}" ]]; then
+            refuse "${filename} is a rename from ${previous}."
+          fi
+          if [[ "${filename}" != "${allowed_file}" ]]; then
+            refuse "the only changed file is ${filename}, not ${allowed_file}."
+          fi
+          if [[ "${status}" != "modified" && "${status}" != "added" ]]; then
+            refuse "${allowed_file} has status '${status}'; only an addition or modification can be merged."
+          fi
+
+          echo "Only ${allowed_file} changed (${status}). Squash-merging #${PR_NUMBER} at ${head_sha}."
+          # --auto covers the ruleset race: gh squash-merges immediately when
+          # validate is already recorded, and otherwise arms auto-merge until
+          # that required check is green. --match-head-commit refuses a head
+          # that moved after this run validated it. --repo skips a local
+          # branch delete on the runner; the remote head branch is still deleted.
+          gh pr merge "${PR_NUMBER}" \
+            --repo "${REPO}" \
+            --squash \
+            --delete-branch \
+            --auto \
+            --match-head-commit "${head_sha}"
+
+          after="$(gh api "repos/${REPO}/pulls/${PR_NUMBER}")"
+          merged="$(jq -r '.merged' <<<"${after}")"
+          auto_method="$(jq -r '.auto_merge.merge_method // empty' <<<"${after}")"
+          if [[ "${merged}" == "true" ]]; then
+            echo "Squash-merged #${PR_NUMBER} and deleted the head branch."
+            exit 0
+          fi
+          if [[ "${auto_method}" == "squash" || "${auto_method}" == "SQUASH" ]]; then
+            echo "Armed squash auto-merge for #${PR_NUMBER}. GitHub will merge once the required validate check is recorded and will delete the head branch."
+            exit 0
+          fi
+          refuse "merge command finished but the pull request was not merged (merged=${merged}, auto_merge=${auto_method:-unset})."
