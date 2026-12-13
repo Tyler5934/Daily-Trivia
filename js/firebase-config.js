@@ -9,12 +9,12 @@
  * using localStorage only — the live site stays playable after merging this PR.
  */
 window.DAILY_TRIVIA_FIREBASE_CONFIG = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyA4-9ObMb8ZJIOLsSFHR7ra31mCYlxHmmw",
+  authDomain: "daily-trivia-544e2.firebaseapp.com",
+  projectId: "daily-trivia-544e2",
+  storageBucket: "daily-trivia-544e2.firebasestorage.app",
+  messagingSenderId: "722151142518",
+  appId: "1:722151142518:web:113d573dc110c5da331b57",
 };
 
 /**
