@@ -278,7 +278,6 @@
     replayBtn: document.getElementById("replay-btn"),
     resultsMenuBtn: document.getElementById("results-menu-btn"),
     resultsMenuTopBtn: document.getElementById("results-menu-top-btn"),
-    startMenuTopBtn: document.getElementById("start-menu-top-btn"),
     historyMenuTopBtn: document.getElementById("history-menu-top-btn"),
     calendarMenuTopBtn: document.getElementById("calendar-menu-top-btn"),
     signInMenuTopBtn: document.getElementById("sign-in-menu-top-btn"),
@@ -2334,7 +2333,6 @@
   els.resultsMenuBtn.addEventListener("click", openMenu);
   [
     els.resultsMenuTopBtn,
-    els.startMenuTopBtn,
     els.historyMenuTopBtn,
     els.calendarMenuTopBtn,
     els.signInMenuTopBtn,
