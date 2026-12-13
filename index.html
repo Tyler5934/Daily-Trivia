@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <meta
       name="description"
-      content="Daily Trivia — seven categories, thirty seconds each. How many can you name?"
+      content="Daily Trivia — seven categories, thirty seconds. How many can you name?"
     />
     <title>Daily Trivia</title>
     <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32" />
@@ -32,7 +32,7 @@
           aria-hidden="true"
         />
         <h1 class="brand__title">Daily Trivia</h1>
-        <p class="brand__tag">Seven categories. Thirty seconds. Type what you know.</p>
+        <p class="brand__tag">Seven categories. Thirty seconds.</p>
       </header>
 
       <main class="panel" id="main">
@@ -41,7 +41,7 @@
           class="screen"
           aria-labelledby="start-heading"
         >
-          <h2 id="start-heading" class="sr-only">How to play</h2>
+          <h2 id="start-heading" class="sr-only">How to Play</h2>
           <p class="daily-date" id="daily-date" aria-live="polite">
             Loading today’s questions…
           </p>
@@ -59,10 +59,10 @@
           <p class="load-error" id="load-error" hidden role="alert"></p>
           <div class="btn-row">
             <button type="button" class="btn btn--primary" id="start-btn" disabled>
-              Start today’s run
+              Start Today’s Run
             </button>
             <button type="button" class="btn btn--ghost" id="menu-btn">
-              Main menu
+              Main Menu
             </button>
           </div>
         </section>
@@ -73,21 +73,21 @@
           hidden
           aria-labelledby="menu-heading"
         >
-          <h2 id="menu-heading" class="screen-title">Main menu</h2>
+          <h2 id="menu-heading" class="screen-title">Main Menu</h2>
           <p class="lead">Browse your scores or play an earlier day’s set.</p>
           <div class="menu-list" role="list">
             <button type="button" class="menu-item" id="history-btn" role="listitem">
-              <span class="menu-item__label">Score history</span>
+              <span class="menu-item__label">Score History</span>
               <span class="menu-item__hint">Past daily scores and stats</span>
             </button>
             <button type="button" class="menu-item" id="calendar-btn" role="listitem">
-              <span class="menu-item__label">Play previous days</span>
+              <span class="menu-item__label">Play Previous Days</span>
               <span class="menu-item__hint">Pick a date from the calendar</span>
             </button>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="menu-back-btn">
-              Back to start
+              Back to Start
             </button>
           </div>
         </section>
@@ -98,8 +98,39 @@
           hidden
           aria-labelledby="history-heading"
         >
-          <h2 id="history-heading" class="screen-title">Score history</h2>
-          <div class="history-stats" id="history-stats" aria-label="History stats"></div>
+          <h2 id="history-heading" class="screen-title">Score History</h2>
+          <div
+            class="history-range"
+            id="history-range"
+            role="group"
+            aria-label="Stats Time Range"
+          >
+            <button
+              type="button"
+              class="history-range__btn is-active"
+              data-range="7"
+              aria-pressed="true"
+            >
+              Past 7 Days
+            </button>
+            <button
+              type="button"
+              class="history-range__btn"
+              data-range="30"
+              aria-pressed="false"
+            >
+              Past 30 Days
+            </button>
+            <button
+              type="button"
+              class="history-range__btn"
+              data-range="365"
+              aria-pressed="false"
+            >
+              Past Year
+            </button>
+          </div>
+          <div class="history-stats" id="history-stats" aria-label="History Stats"></div>
           <div
             class="history-empty"
             id="history-empty"
@@ -107,10 +138,66 @@
           >
             <p class="lead">No scores yet. Finish a day’s run to save your official score here.</p>
           </div>
-          <ul class="history-list" id="history-list" aria-label="Past results"></ul>
+          <div class="history-week" id="history-week" hidden>
+            <div class="history-week__head">
+              <h3 class="history-week__title" id="history-week-title">This Week</h3>
+              <p class="history-week__hint" id="history-week-hint">
+                Mon–Sun week
+              </p>
+            </div>
+            <ul
+              class="history-bars"
+              id="history-bars"
+              aria-label="Scores for Selected Week"
+            ></ul>
+            <p class="history-week-empty" id="history-week-empty" hidden>
+              No scores in this week.
+            </p>
+          </div>
+          <div class="history-picker" id="history-picker" hidden>
+            <h3 class="history-picker__title">Pick Another Week</h3>
+            <p class="lead history-picker__lead">
+              Tap a date to show that Monday–Sunday week above. Played days are marked.
+            </p>
+            <div
+              class="calendar history-calendar"
+              id="history-calendar"
+              aria-label="Week Picker Calendar"
+            >
+              <div class="calendar__nav">
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--icon"
+                  id="hist-cal-prev"
+                  aria-label="Previous Month"
+                >
+                  ‹
+                </button>
+                <p class="calendar__month" id="hist-cal-month" aria-live="polite"></p>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--icon"
+                  id="hist-cal-next"
+                  aria-label="Next Month"
+                >
+                  ›
+                </button>
+              </div>
+              <div class="calendar__weekdays" aria-hidden="true">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span
+                ><span>Thu</span><span>Fri</span><span>Sat</span>
+              </div>
+              <div class="calendar__grid" id="hist-cal-grid" role="grid"></div>
+              <ul class="calendar__legend" aria-label="Legend">
+                <li><span class="cal-swatch cal-swatch--played"></span> Played</li>
+                <li><span class="cal-swatch cal-swatch--week"></span> Selected Week</li>
+                <li><span class="cal-swatch cal-swatch--today"></span> Today</li>
+              </ul>
+            </div>
+          </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="history-back-btn">
-              Back to menu
+              Back to Menu
             </button>
           </div>
         </section>
@@ -121,17 +208,17 @@
           hidden
           aria-labelledby="calendar-heading"
         >
-          <h2 id="calendar-heading" class="screen-title">Play previous days</h2>
+          <h2 id="calendar-heading" class="screen-title">Play Previous Days</h2>
           <p class="lead">
             Choose a date that has a question set. Future dates and empty days stay locked.
           </p>
-          <div class="calendar" id="calendar" aria-label="Question calendar">
+          <div class="calendar" id="calendar" aria-label="Question Calendar">
             <div class="calendar__nav">
               <button
                 type="button"
                 class="btn btn--ghost btn--icon"
                 id="cal-prev"
-                aria-label="Previous month"
+                aria-label="Previous Month"
               >
                 ‹
               </button>
@@ -140,7 +227,7 @@
                 type="button"
                 class="btn btn--ghost btn--icon"
                 id="cal-next"
-                aria-label="Next month"
+                aria-label="Next Month"
               >
                 ›
               </button>
@@ -159,7 +246,7 @@
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="calendar-back-btn">
-              Back to menu
+              Back to Menu
             </button>
           </div>
         </section>
@@ -194,10 +281,10 @@
           </div>
 
           <p class="category" id="category">History</p>
-          <h2 class="prompt" id="prompt">Question prompt</h2>
+          <h2 class="prompt" id="prompt">Question Prompt</h2>
 
           <form class="answer-form" id="answer-form" autocomplete="off">
-            <label class="sr-only" for="answer-input">Your answer</label>
+            <label class="sr-only" for="answer-input">Your Answer</label>
             <input
               class="answer-input"
               id="answer-input"
@@ -214,22 +301,22 @@
           </form>
 
           <div class="wrong" id="wrong" hidden>
-            <h3 class="wrong__title">Wrong answers</h3>
+            <h3 class="wrong__title">Wrong Answers</h3>
             <ul class="wrong__list" id="wrong-list" aria-live="polite"></ul>
           </div>
 
           <p class="feedback" id="feedback" aria-live="polite"></p>
 
           <div class="found">
-            <h3 class="found__title">Found answers</h3>
+            <h3 class="found__title">Found Answers</h3>
             <p class="found__empty" id="found-empty">None yet — keep naming!</p>
             <ul class="found__list" id="found-list" aria-live="polite"></ul>
           </div>
 
           <div class="game-actions">
             <button type="button" class="btn btn--ghost" id="skip-btn">
-              Skip question
-              <kbd class="hotkey-hint" aria-hidden="true">Esc</kbd>
+              Skip Question
+              <kbd class="hotkey-hint" aria-hidden="true">Esc / Tab</kbd>
             </button>
           </div>
         </section>
@@ -240,20 +327,26 @@
           hidden
           aria-labelledby="results-heading"
         >
+          <div class="results-top-nav">
+            <button type="button" class="btn btn--ghost" id="results-menu-top-btn">
+              Menu
+            </button>
+          </div>
+
           <div class="results-hero">
-            <p class="results-hero__label" id="results-heading">Daily score</p>
+            <p class="results-hero__label" id="results-heading">Daily Score</p>
             <p class="results-hero__score" id="final-score">0</p>
             <p class="results-hero__sub" id="final-sub">points</p>
           </div>
 
-          <div class="score-summary" id="score-summary" aria-label="Shareable score summary">
+          <div class="score-summary" id="score-summary" aria-label="Shareable Score Summary">
             <pre class="score-summary__text" id="summary-text" aria-live="polite"><span id="summary-score-line">Daily Score: 0</span>
 <span id="summary-emoji-line"></span></pre>
             <button
               type="button"
               class="btn btn--ghost"
               id="copy-summary-btn"
-              aria-label="Copy score summary"
+              aria-label="Copy Score Summary"
             >
               Copy
             </button>
@@ -262,7 +355,7 @@
           <div
             class="category-results"
             id="category-results"
-            aria-label="Per-category results"
+            aria-label="Per-Category Results"
           ></div>
 
           <div class="btn-row">
