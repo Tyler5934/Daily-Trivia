@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Daily Trivia — seven categories, thirty seconds each. How many can you name?"
+    />
+    <title>Daily Trivia</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c45c26'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='14' fill='white'%3EDT%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Syne:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="brand">
+        <div class="brand__mark" aria-hidden="true">DT</div>
+        <h1 class="brand__title">Daily Trivia</h1>
+        <p class="brand__tag">Seven categories. Thirty seconds. Type what you know.</p>
+      </header>
+
+      <main class="panel" id="main">
+        <section
+          id="start-screen"
+          class="screen"
+          aria-labelledby="start-heading"
+        >
+          <h2 id="start-heading" class="sr-only">How to play</h2>
+          <p class="lead">
+            One question each for History, Geography, Science &amp; Nature,
+            Sports, Entertainment, Arts &amp; Literature, and General Knowledge.
+          </p>
+          <ul class="rules">
+            <li>Type answers into the text field and press Enter to submit.</li>
+            <li>Each unique correct answer scores 1 point; duplicates don’t count.</li>
+            <li>You have 30 seconds per question — beat the clock.</li>
+            <li>Skip anytime with no penalty if you’re stuck.</li>
+          </ul>
+          <div class="btn-row">
+            <button type="button" class="btn btn--primary" id="start-btn">
+              Start today’s run
+            </button>
+          </div>
+        </section>
+
+        <section
+          id="game-screen"
+          class="screen"
+          hidden
+          aria-labelledby="prompt"
+        >
+          <div class="meta-bar">
+            <div class="meta-bar__left">
+              <span class="pill" id="progress">Question 1 of 7</span>
+            </div>
+            <div class="meta-bar__center">
+              <p class="score-live" id="live-score">
+                Score: <strong id="live-score-value">0</strong>
+              </p>
+            </div>
+            <div class="meta-bar__right">
+              <div
+                class="timer"
+                id="timer"
+                role="timer"
+                aria-live="off"
+                aria-atomic="true"
+              >
+                <span id="timer-value">30</span
+                ><span class="timer__unit">s</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="category" id="category">History</p>
+          <h2 class="prompt" id="prompt">Question prompt</h2>
+
+          <form class="answer-form" id="answer-form" autocomplete="off">
+            <label class="sr-only" for="answer-input">Your answer</label>
+            <input
+              class="answer-input"
+              id="answer-input"
+              type="text"
+              name="answer"
+              placeholder="Type an answer…"
+              enterkeyhint="done"
+              autocapitalize="words"
+              spellcheck="true"
+            />
+            <button type="submit" class="btn btn--primary btn--submit">
+              Submit
+            </button>
+          </form>
+
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+
+          <div class="found">
+            <h3 class="found__title">Found answers</h3>
+            <p class="found__empty" id="found-empty">None yet — keep naming!</p>
+            <ul class="found__list" id="found-list" aria-live="polite"></ul>
+          </div>
+
+          <div class="game-actions">
+            <button type="button" class="btn btn--ghost" id="skip-btn">
+              Skip question
+            </button>
+          </div>
+        </section>
+
+        <section
+          id="results-screen"
+          class="screen"
+          hidden
+          aria-labelledby="results-heading"
+        >
+          <div class="results-hero">
+            <p class="results-hero__label" id="results-heading">Daily score</p>
+            <p class="results-hero__score" id="final-score">0</p>
+            <p class="results-hero__sub" id="final-sub">points</p>
+          </div>
+
+          <div
+            class="category-results"
+            id="category-results"
+            aria-label="Per-category results"
+          ></div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn--primary btn--block" id="replay-btn">
+              Replay
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <p class="footer-note">Static HTML · ready for GitHub Pages</p>
+    </div>
+
+    <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/questions.js"></script>
+    <script src="js/game.js"></script>
+  </body>
+</html>
