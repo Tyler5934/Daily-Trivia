@@ -92,7 +92,7 @@
       return { day: earlier, fallback: true };
     }
 
-    // Target is before every entry — use the earliest (latest available for that case
+    // Target is before every entry; use the earliest (latest available for that case
     // is still "something playable"; prefer latest overall when nothing is earlier).
     const latest = sorted[sorted.length - 1];
     return { day: latest, fallback: latest.date !== targetDate };
@@ -1060,8 +1060,8 @@
     els.historyStats.hidden = false;
 
     const daysPlayed = entriesInWindow.length;
-    let averageLabel = "—";
-    let bestLabel = "—";
+    let averageLabel = "-";
+    let bestLabel = "-";
 
     if (daysPlayed > 0) {
       const scores = entriesInWindow.map(function (entry) {
@@ -1329,7 +1329,7 @@
       dateEl.textContent = formatShortDate(iso);
       const scoreEl = document.createElement("span");
       scoreEl.className = "history-bar__score";
-      scoreEl.textContent = score === null ? "—" : String(score) + " pts";
+      scoreEl.textContent = score === null ? "-" : String(score) + " pts";
       label.appendChild(dateEl);
       label.appendChild(scoreEl);
 
@@ -1862,7 +1862,7 @@
 
   function startTimer() {
     clearTimer();
-    // 30s total per question — do not restart on correct answers.
+    // 30s total per question; do not restart on correct answers.
     state.remaining = state.question.timeLimit || 30;
     updateTimerDisplay();
     state.timerId = window.setInterval(() => {
@@ -1928,7 +1928,7 @@
         state.wrongAnswers.set(normalized, trimmed);
         renderWrong();
       }
-      setFeedback("Not on the list — try another!", "bad");
+      setFeedback("Not on the list. Try another!", "bad");
       announce("Incorrect.");
       clearAnswerInput();
       window.setTimeout(() => {
@@ -1938,13 +1938,13 @@
     }
 
     if (state.found.has(answerIndex)) {
-      setFeedback("Already found — keep going!", "bad");
+      setFeedback("Already found. Keep going!", "bad");
       announce("Already found.");
       clearAnswerInput();
       return;
     }
 
-    // Timer keeps running — correct answers never reset it.
+    // Timer keeps running; correct answers never reset it.
     const canonical = state.question.answers[answerIndex].canonical;
     state.found.add(answerIndex);
     state.totalScore += 1;
@@ -2308,7 +2308,7 @@
           "Couldn’t load today’s questions. Check your connection and refresh the page.";
         if (isFileProtocol) {
           message =
-            "Couldn’t load the question bank. Opening this page as a file (file://) can’t fetch data/question-bank.json — serve the folder over HTTP (for example: python3 -m http.server) or use the GitHub Pages link.";
+            "Couldn’t load the question bank. Opening this page as a file (file://) can’t fetch data/question-bank.json; serve the folder over HTTP (for example: python3 -m http.server) or use the GitHub Pages link.";
         }
         showLoadError(message);
       });
