@@ -228,6 +228,8 @@ function createDisabledApi(reason) {
         date: dateId || null,
         top: [],
         you: null,
+        total: 0,
+        place: null,
         message:
           "Cloud leaderboards aren’t set up yet. The game still works with local scores.",
       };
@@ -287,6 +289,8 @@ function buildMockLeaderboard(dateId, options) {
   const inTop = top.some(function (row) {
     return row.isYou;
   });
+  const mockTotal = seed.length;
+  const mockRank = 11;
   return {
     ok: true,
     reason: "mock",
@@ -295,12 +299,17 @@ function buildMockLeaderboard(dateId, options) {
     you: inTop
       ? null
       : {
-          rank: 11,
+          rank: mockRank,
           username: youName,
           score: 6,
           profileId: youProfile,
           isYou: true,
         },
+    total: mockTotal,
+    place: {
+      rank: mockRank,
+      total: mockTotal,
+    },
     message: null,
   };
 }
@@ -785,7 +794,9 @@ async function createEnabledApi(config) {
   /**
    * Public daily leaderboard for a calendar date.
    * Returns top N (username + score) plus the signed-in player's own row when
-   * they have a score outside the top list. Readable while signed out.
+   * they have a score outside the top list. Also returns total entry count and
+   * place ({ rank, total }) for the signed-in player when they have an entry
+   * (rank = higher scores + 1). Readable while signed out.
    */
   async function getDailyLeaderboard(dateId, options) {
     const date =
@@ -799,6 +810,8 @@ async function createEnabledApi(config) {
         date: null,
         top: [],
         you: null,
+        total: 0,
+        place: null,
         message: "Pick a valid date to view the leaderboard.",
       };
     }
@@ -810,12 +823,23 @@ async function createEnabledApi(config) {
 
     try {
       const entriesRef = collection(db, "leaderboards", date, "entries");
+
+      let total = 0;
+      try {
+        const totalSnap = await getCountFromServer(entriesRef);
+        total = totalSnap.data().count || 0;
+      } catch (totalErr) {
+        console.warn("Could not count leaderboard entries:", totalErr);
+      }
+
       const topSnap = await getDocs(
         query(entriesRef, orderBy("score", "desc"), orderBy("username"), limit(topLimit))
       );
 
       const top = [];
       let youInTop = false;
+      let myScore = null;
+      let myUsername = null;
       topSnap.forEach(function (entryDoc) {
         const data = entryDoc.data() || {};
         const username =
@@ -825,7 +849,11 @@ async function createEnabledApi(config) {
           state.status === "signed_in" &&
           state.profileId &&
           entryDoc.id === state.profileId;
-        if (isYou) youInTop = true;
+        if (isYou) {
+          youInTop = true;
+          myScore = score;
+          myUsername = username;
+        }
         top.push({
           rank: top.length + 1,
           username: username,
@@ -846,28 +874,46 @@ async function createEnabledApi(config) {
         );
         if (mineSnap.exists()) {
           const mine = mineSnap.data() || {};
-          const myScore = typeof mine.score === "number" ? mine.score : 0;
-          const myUsername =
+          myScore = typeof mine.score === "number" ? mine.score : 0;
+          myUsername =
             typeof mine.username === "string"
               ? mine.username
               : state.username || "You";
-          let rank = top.length + 1;
-          try {
-            const higherSnap = await getCountFromServer(
-              query(entriesRef, where("score", ">", myScore))
-            );
-            rank = (higherSnap.data().count || 0) + 1;
-          } catch (countErr) {
-            console.warn("Could not compute leaderboard rank:", countErr);
-          }
-          you = {
-            rank: rank,
-            username: myUsername,
-            score: myScore,
-            profileId: state.profileId,
-            isYou: true,
-          };
         }
+      }
+
+      let place = null;
+      let placeRank = null;
+      if (
+        state.status === "signed_in" &&
+        state.profileId &&
+        myScore !== null &&
+        total > 0
+      ) {
+        try {
+          const higherSnap = await getCountFromServer(
+            query(entriesRef, where("score", ">", myScore))
+          );
+          placeRank = (higherSnap.data().count || 0) + 1;
+          place = { rank: placeRank, total: total };
+        } catch (countErr) {
+          console.warn("Could not compute leaderboard rank:", countErr);
+        }
+      }
+
+      if (
+        state.status === "signed_in" &&
+        state.profileId &&
+        !youInTop &&
+        myScore !== null
+      ) {
+        you = {
+          rank: placeRank != null ? placeRank : top.length + 1,
+          username: myUsername || state.username || "You",
+          score: myScore,
+          profileId: state.profileId,
+          isYou: true,
+        };
       }
 
       return {
@@ -876,6 +922,8 @@ async function createEnabledApi(config) {
         date: date,
         top: top,
         you: you,
+        total: total,
+        place: place,
         message: top.length === 0 ? "No scores on the board for this day yet." : null,
       };
     } catch (err) {
@@ -886,6 +934,8 @@ async function createEnabledApi(config) {
         date: date,
         top: [],
         you: null,
+        total: 0,
+        place: null,
         message: "Couldn’t load the leaderboard. Try again in a moment.",
       };
     }

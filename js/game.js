@@ -32,6 +32,7 @@
   /** Monotonic token so stale leaderboard fetches don’t paint over newer ones. */
   let historyLeaderboardRequestId = 0;
   let todayScoresLeaderboardRequestId = 0;
+  let resultsPlaceRequestId = 0;
 
   const CATEGORY_EMOJI = {
     History: "📜",
@@ -300,6 +301,7 @@
     wrong: document.getElementById("wrong"),
     wrongList: document.getElementById("wrong-list"),
     finalScore: document.getElementById("final-score"),
+    finalPlace: document.getElementById("final-place"),
     cloudSaveStatus: document.getElementById("cloud-save-status"),
     finalSub: document.getElementById("final-sub"),
     scoreSummary: document.getElementById("score-summary"),
@@ -489,6 +491,75 @@
       "cloud-save-status" + (kind ? " cloud-save-status--" + kind : "");
   }
 
+  function formatOrdinal(n) {
+    const num = Math.trunc(Number(n));
+    if (!Number.isFinite(num) || num < 1) return String(n);
+    const abs = Math.abs(num) % 100;
+    const rem = abs % 10;
+    let suffix = "th";
+    if (abs < 11 || abs > 13) {
+      if (rem === 1) suffix = "st";
+      else if (rem === 2) suffix = "nd";
+      else if (rem === 3) suffix = "rd";
+    }
+    return String(num) + suffix;
+  }
+
+  function hideResultsPlace() {
+    if (!els.finalPlace) return;
+    els.finalPlace.hidden = true;
+    els.finalPlace.textContent = "";
+  }
+
+  function setResultsPlace(rank, total) {
+    if (!els.finalPlace) return;
+    const safeRank = Math.trunc(Number(rank));
+    const safeTotal = Math.trunc(Number(total));
+    if (
+      !Number.isFinite(safeRank) ||
+      !Number.isFinite(safeTotal) ||
+      safeRank < 1 ||
+      safeTotal < 1
+    ) {
+      hideResultsPlace();
+      return;
+    }
+    const playersLabel = safeTotal === 1 ? "Player" : "Players";
+    els.finalPlace.textContent =
+      "Place: " +
+      formatOrdinal(safeRank) +
+      " of " +
+      safeTotal +
+      " " +
+      playersLabel +
+      " So Far";
+    els.finalPlace.hidden = false;
+  }
+
+  /**
+   * Signed-in place among that day's public leaderboard so far.
+   * Quiet on failure or when unsigned / unavailable: leave the line hidden.
+   */
+  async function refreshResultsPlace() {
+    hideResultsPlace();
+    if (!ACTIVE_DATE || !isSignedInWithProfile()) return;
+
+    const requestId = ++resultsPlaceRequestId;
+    const account = getAccount();
+    if (!account || typeof account.getDailyLeaderboard !== "function") return;
+
+    let result;
+    try {
+      result = await account.getDailyLeaderboard(ACTIVE_DATE);
+    } catch (err) {
+      console.warn("Results place fetch failed:", err);
+      return;
+    }
+    if (requestId !== resultsPlaceRequestId) return;
+    if (!result || !result.ok || !result.place) return;
+    setResultsPlace(result.place.rank, result.place.total);
+  }
+
   /**
    * Persist the first completed play for ACTIVE_DATE only.
    * Replays and later runs leave the official score untouched.
@@ -529,6 +600,7 @@
               }
             } else {
               setCloudSaveStatus("Score saved to your account.", "ok");
+              refreshResultsPlace();
             }
             return;
           }
@@ -537,6 +609,7 @@
               "Your official score for this day was already saved.",
               "ok"
             );
+            refreshResultsPlace();
             return;
           }
           if (result.reason === "error") {
@@ -2041,6 +2114,7 @@
     showScreen("results");
 
     els.finalScore.textContent = String(state.totalScore);
+    hideResultsPlace();
     const maxPossible = QUESTIONS.reduce(
       (sum, q) => sum + q.answers.length,
       0
@@ -2057,7 +2131,11 @@
     els.copySummaryBtn.setAttribute("aria-label", "Copy Score Summary");
 
     // First completed play for this date becomes the official stored score.
+    // Place refreshes after a successful cloud/leaderboard save (or already-exists).
     saveOfficialScoreIfFirst();
+    if (isSignedInWithProfile()) {
+      refreshResultsPlace();
+    }
 
     els.categoryResults.innerHTML = "";
     state.results.forEach((result, i) => {
