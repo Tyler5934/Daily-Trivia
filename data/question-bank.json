@@ -3,776 +3,40 @@
   "timezone": "America/New_York",
   "days": [
     {
-      "date": "2026-12-12",
-      "questions": [
-        {
-          "id": "2026-12-12-history",
-          "category": "History",
-          "prompt": "Name as many of the original 13 colonies of the United States as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Delaware",
-              "aliases": [
-                "de"
-              ]
-            },
-            {
-              "canonical": "Pennsylvania",
-              "aliases": [
-                "pa",
-                "penn"
-              ]
-            },
-            {
-              "canonical": "New Jersey",
-              "aliases": [
-                "nj",
-                "jersey"
-              ]
-            },
-            {
-              "canonical": "Georgia",
-              "aliases": [
-                "ga"
-              ]
-            },
-            {
-              "canonical": "Connecticut",
-              "aliases": [
-                "ct",
-                "conn"
-              ]
-            },
-            {
-              "canonical": "Massachusetts",
-              "aliases": [
-                "ma",
-                "mass",
-                "massachusetts bay",
-                "massachusetts bay colony"
-              ]
-            },
-            {
-              "canonical": "Maryland",
-              "aliases": [
-                "md"
-              ]
-            },
-            {
-              "canonical": "South Carolina",
-              "aliases": [
-                "sc",
-                "s carolina",
-                "s. carolina"
-              ]
-            },
-            {
-              "canonical": "New Hampshire",
-              "aliases": [
-                "nh"
-              ]
-            },
-            {
-              "canonical": "Virginia",
-              "aliases": [
-                "va"
-              ]
-            },
-            {
-              "canonical": "New York",
-              "aliases": [
-                "ny"
-              ]
-            },
-            {
-              "canonical": "North Carolina",
-              "aliases": [
-                "nc",
-                "n carolina",
-                "n. carolina"
-              ]
-            },
-            {
-              "canonical": "Rhode Island",
-              "aliases": [
-                "ri",
-                "rhode island and providence plantations"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-12-geography",
-          "category": "Geography",
-          "prompt": "Name as many countries that share a land border with Brazil as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Argentina",
-              "aliases": [
-                "argentine republic"
-              ]
-            },
-            {
-              "canonical": "Bolivia",
-              "aliases": [
-                "plurinational state of bolivia"
-              ]
-            },
-            {
-              "canonical": "Colombia",
-              "aliases": [
-                "columbia",
-                "republic of colombia"
-              ]
-            },
-            {
-              "canonical": "French Guiana",
-              "aliases": [
-                "guyane",
-                "guyane francaise",
-                "france"
-              ]
-            },
-            {
-              "canonical": "Guyana",
-              "aliases": [
-                "co-operative republic of guyana"
-              ]
-            },
-            {
-              "canonical": "Paraguay",
-              "aliases": [
-                "republic of paraguay"
-              ]
-            },
-            {
-              "canonical": "Peru",
-              "aliases": [
-                "republic of peru"
-              ]
-            },
-            {
-              "canonical": "Suriname",
-              "aliases": [
-                "surinam",
-                "republic of suriname"
-              ]
-            },
-            {
-              "canonical": "Uruguay",
-              "aliases": [
-                "oriental republic of uruguay"
-              ]
-            },
-            {
-              "canonical": "Venezuela",
-              "aliases": [
-                "bolivarian republic of venezuela"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-12-science",
-          "category": "Science & Nature",
-          "prompt": "Name as many common cloud types (cloud genera) as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Cirrus",
-              "aliases": [
-                "ci"
-              ]
-            },
-            {
-              "canonical": "Cirrocumulus",
-              "aliases": [
-                "cc"
-              ]
-            },
-            {
-              "canonical": "Cirrostratus",
-              "aliases": [
-                "cs"
-              ]
-            },
-            {
-              "canonical": "Altocumulus",
-              "aliases": [
-                "ac"
-              ]
-            },
-            {
-              "canonical": "Altostratus",
-              "aliases": [
-                "as"
-              ]
-            },
-            {
-              "canonical": "Nimbostratus",
-              "aliases": [
-                "ns",
-                "nimbus"
-              ]
-            },
-            {
-              "canonical": "Stratocumulus",
-              "aliases": [
-                "sc"
-              ]
-            },
-            {
-              "canonical": "Stratus",
-              "aliases": [
-                "st"
-              ]
-            },
-            {
-              "canonical": "Cumulus",
-              "aliases": [
-                "cu"
-              ]
-            },
-            {
-              "canonical": "Cumulonimbus",
-              "aliases": [
-                "cb",
-                "thunderhead",
-                "thundercloud"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-12-sports",
-          "category": "Sports",
-          "prompt": "Name as many common player positions in American football as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Quarterback",
-              "aliases": [
-                "qb",
-                "signal caller"
-              ]
-            },
-            {
-              "canonical": "Running Back",
-              "aliases": [
-                "rb",
-                "halfback",
-                "hb",
-                "tailback",
-                "tb",
-                "fullback",
-                "fb"
-              ]
-            },
-            {
-              "canonical": "Wide Receiver",
-              "aliases": [
-                "wr",
-                "receiver",
-                "wideout"
-              ]
-            },
-            {
-              "canonical": "Tight End",
-              "aliases": [
-                "te"
-              ]
-            },
-            {
-              "canonical": "Offensive Lineman",
-              "aliases": [
-                "ol",
-                "offensive line",
-                "center",
-                "c",
-                "guard",
-                "g",
-                "offensive guard",
-                "og",
-                "tackle",
-                "offensive tackle",
-                "ot",
-                "left tackle",
-                "right tackle",
-                "left guard",
-                "right guard"
-              ]
-            },
-            {
-              "canonical": "Defensive Lineman",
-              "aliases": [
-                "dl",
-                "defensive line",
-                "defensive end",
-                "de",
-                "defensive tackle",
-                "dt",
-                "nose tackle",
-                "nt"
-              ]
-            },
-            {
-              "canonical": "Linebacker",
-              "aliases": [
-                "lb",
-                "middle linebacker",
-                "mlb",
-                "outside linebacker",
-                "olb"
-              ]
-            },
-            {
-              "canonical": "Cornerback",
-              "aliases": [
-                "cb",
-                "corner"
-              ]
-            },
-            {
-              "canonical": "Safety",
-              "aliases": [
-                "s",
-                "free safety",
-                "fs",
-                "strong safety",
-                "ss"
-              ]
-            },
-            {
-              "canonical": "Kicker",
-              "aliases": [
-                "k",
-                "placekicker",
-                "pk"
-              ]
-            },
-            {
-              "canonical": "Punter",
-              "aliases": [
-                "p"
-              ]
-            },
-            {
-              "canonical": "Long Snapper",
-              "aliases": [
-                "ls",
-                "snapper"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-12-entertainment",
-          "category": "Entertainment",
-          "prompt": "Name as many Pixar theatrical feature films as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Toy Story",
-              "aliases": [
-                "toystory"
-              ]
-            },
-            {
-              "canonical": "A Bug's Life",
-              "aliases": [
-                "bugs life",
-                "a bugs life"
-              ]
-            },
-            {
-              "canonical": "Toy Story 2",
-              "aliases": [
-                "toystory 2",
-                "toystory2"
-              ]
-            },
-            {
-              "canonical": "Monsters, Inc.",
-              "aliases": [
-                "monsters inc",
-                "monsters incorporated",
-                "monster's inc"
-              ]
-            },
-            {
-              "canonical": "Finding Nemo",
-              "aliases": [
-                "nemo"
-              ]
-            },
-            {
-              "canonical": "The Incredibles",
-              "aliases": [
-                "incredibles"
-              ]
-            },
-            {
-              "canonical": "Cars",
-              "aliases": []
-            },
-            {
-              "canonical": "Ratatouille",
-              "aliases": [
-                "ratatouille"
-              ]
-            },
-            {
-              "canonical": "WALL-E",
-              "aliases": [
-                "walle",
-                "wall e"
-              ]
-            },
-            {
-              "canonical": "Up",
-              "aliases": []
-            },
-            {
-              "canonical": "Toy Story 3",
-              "aliases": [
-                "toystory 3",
-                "toystory3"
-              ]
-            },
-            {
-              "canonical": "Cars 2",
-              "aliases": [
-                "cars2"
-              ]
-            },
-            {
-              "canonical": "Brave",
-              "aliases": []
-            },
-            {
-              "canonical": "Monsters University",
-              "aliases": [
-                "monster university"
-              ]
-            },
-            {
-              "canonical": "Inside Out",
-              "aliases": [
-                "insideout"
-              ]
-            },
-            {
-              "canonical": "The Good Dinosaur",
-              "aliases": [
-                "good dinosaur"
-              ]
-            },
-            {
-              "canonical": "Finding Dory",
-              "aliases": [
-                "dory"
-              ]
-            },
-            {
-              "canonical": "Cars 3",
-              "aliases": [
-                "cars3"
-              ]
-            },
-            {
-              "canonical": "Coco",
-              "aliases": []
-            },
-            {
-              "canonical": "Incredibles 2",
-              "aliases": [
-                "the incredibles 2"
-              ]
-            },
-            {
-              "canonical": "Toy Story 4",
-              "aliases": [
-                "toystory 4",
-                "toystory4"
-              ]
-            },
-            {
-              "canonical": "Onward",
-              "aliases": []
-            },
-            {
-              "canonical": "Soul",
-              "aliases": []
-            },
-            {
-              "canonical": "Luca",
-              "aliases": []
-            },
-            {
-              "canonical": "Turning Red",
-              "aliases": [
-                "turningred"
-              ]
-            },
-            {
-              "canonical": "Lightyear",
-              "aliases": []
-            },
-            {
-              "canonical": "Elemental",
-              "aliases": []
-            },
-            {
-              "canonical": "Inside Out 2",
-              "aliases": [
-                "insideout 2",
-                "insideout2"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-12-arts",
-          "category": "Arts & Literature",
-          "prompt": "Name as many plays written by William Shakespeare as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Romeo and Juliet",
-              "aliases": [
-                "romeo & juliet",
-                "romeo + juliet"
-              ]
-            },
-            {
-              "canonical": "Hamlet",
-              "aliases": [
-                "the tragedy of hamlet"
-              ]
-            },
-            {
-              "canonical": "Macbeth",
-              "aliases": [
-                "the scottish play",
-                "mac beth"
-              ]
-            },
-            {
-              "canonical": "Othello",
-              "aliases": [
-                "the tragedy of othello",
-                "othello the moor of venice"
-              ]
-            },
-            {
-              "canonical": "King Lear",
-              "aliases": [
-                "lear"
-              ]
-            },
-            {
-              "canonical": "A Midsummer Night's Dream",
-              "aliases": [
-                "midsummer nights dream",
-                "midsummer night's dream"
-              ]
-            },
-            {
-              "canonical": "Julius Caesar",
-              "aliases": [
-                "caesar"
-              ]
-            },
-            {
-              "canonical": "The Tempest",
-              "aliases": [
-                "tempest"
-              ]
-            },
-            {
-              "canonical": "Twelfth Night",
-              "aliases": [
-                "12th night"
-              ]
-            },
-            {
-              "canonical": "Much Ado About Nothing",
-              "aliases": [
-                "much ado"
-              ]
-            },
-            {
-              "canonical": "The Merchant of Venice",
-              "aliases": [
-                "merchant of venice"
-              ]
-            },
-            {
-              "canonical": "As You Like It",
-              "aliases": []
-            },
-            {
-              "canonical": "The Taming of the Shrew",
-              "aliases": [
-                "taming of the shrew"
-              ]
-            },
-            {
-              "canonical": "Richard III",
-              "aliases": [
-                "richard the third",
-                "richard 3",
-                "richard iii"
-              ]
-            },
-            {
-              "canonical": "Henry V",
-              "aliases": [
-                "henry the fifth",
-                "henry 5",
-                "henry v"
-              ]
-            },
-            {
-              "canonical": "A Comedy of Errors",
-              "aliases": [
-                "comedy of errors",
-                "the comedy of errors"
-              ]
-            },
-            {
-              "canonical": "Antony and Cleopatra",
-              "aliases": [
-                "anthony and cleopatra",
-                "antony & cleopatra"
-              ]
-            },
-            {
-              "canonical": "The Winter's Tale",
-              "aliases": [
-                "winters tale",
-                "winter's tale"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-12-general",
-          "category": "General Knowledge",
-          "prompt": "Name as many signs of the zodiac as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Aries",
-              "aliases": [
-                "ram"
-              ]
-            },
-            {
-              "canonical": "Taurus",
-              "aliases": [
-                "bull"
-              ]
-            },
-            {
-              "canonical": "Gemini",
-              "aliases": [
-                "twins"
-              ]
-            },
-            {
-              "canonical": "Cancer",
-              "aliases": [
-                "crab"
-              ]
-            },
-            {
-              "canonical": "Leo",
-              "aliases": [
-                "lion"
-              ]
-            },
-            {
-              "canonical": "Virgo",
-              "aliases": [
-                "maiden"
-              ]
-            },
-            {
-              "canonical": "Libra",
-              "aliases": [
-                "scales",
-                "balance"
-              ]
-            },
-            {
-              "canonical": "Scorpio",
-              "aliases": [
-                "scorpius",
-                "scorpion"
-              ]
-            },
-            {
-              "canonical": "Sagittarius",
-              "aliases": [
-                "archer",
-                "sagitarius"
-              ]
-            },
-            {
-              "canonical": "Capricorn",
-              "aliases": [
-                "goat",
-                "capricornus"
-              ]
-            },
-            {
-              "canonical": "Aquarius",
-              "aliases": [
-                "water bearer",
-                "waterbearer"
-              ]
-            },
-            {
-              "canonical": "Pisces",
-              "aliases": [
-                "fish",
-                "fishes"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-12-13",
       "questions": [
         {
           "id": "2026-12-13-history",
           "category": "History",
-          "prompt": "Name as many of the original 13 colonies of the United States as you can.",
+          "prompt": "List as many states that seceded from the United States and joined the Confederacy as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Delaware",
+              "canonical": "South Carolina",
               "aliases": [
-                "de"
+                "sc",
+                "s carolina"
               ]
             },
             {
-              "canonical": "Pennsylvania",
+              "canonical": "Mississippi",
               "aliases": [
-                "pa",
-                "penn"
+                "ms",
+                "miss",
+                "missisippi"
               ]
             },
             {
-              "canonical": "New Jersey",
+              "canonical": "Florida",
               "aliases": [
-                "nj",
-                "jersey"
+                "fl",
+                "fla"
+              ]
+            },
+            {
+              "canonical": "Alabama",
+              "aliases": [
+                "al"
               ]
             },
             {
@@ -782,39 +46,15 @@
               ]
             },
             {
-              "canonical": "Connecticut",
+              "canonical": "Louisiana",
               "aliases": [
-                "ct",
-                "conn"
+                "la"
               ]
             },
             {
-              "canonical": "Massachusetts",
+              "canonical": "Texas",
               "aliases": [
-                "ma",
-                "mass",
-                "massachusetts bay",
-                "massachusetts bay colony"
-              ]
-            },
-            {
-              "canonical": "Maryland",
-              "aliases": [
-                "md"
-              ]
-            },
-            {
-              "canonical": "South Carolina",
-              "aliases": [
-                "sc",
-                "s carolina",
-                "s. carolina"
-              ]
-            },
-            {
-              "canonical": "New Hampshire",
-              "aliases": [
-                "nh"
+                "tx"
               ]
             },
             {
@@ -824,24 +64,26 @@
               ]
             },
             {
-              "canonical": "New York",
+              "canonical": "Arkansas",
               "aliases": [
-                "ny"
+                "ar",
+                "ark",
+                "arkansaw"
               ]
             },
             {
               "canonical": "North Carolina",
               "aliases": [
                 "nc",
-                "n carolina",
-                "n. carolina"
+                "n carolina"
               ]
             },
             {
-              "canonical": "Rhode Island",
+              "canonical": "Tennessee",
               "aliases": [
-                "ri",
-                "rhode island and providence plantations"
+                "tn",
+                "tenn",
+                "tennesse"
               ]
             }
           ]
@@ -849,19 +91,14 @@
         {
           "id": "2026-12-13-geography",
           "category": "Geography",
-          "prompt": "Name as many countries that share a land border with Brazil as you can.",
+          "prompt": "List as many countries the equator crosses on land as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Argentina",
+              "canonical": "Ecuador",
               "aliases": [
-                "argentine republic"
-              ]
-            },
-            {
-              "canonical": "Bolivia",
-              "aliases": [
-                "plurinational state of bolivia"
+                "equador",
+                "republic of ecuador"
               ]
             },
             {
@@ -872,48 +109,67 @@
               ]
             },
             {
-              "canonical": "French Guiana",
+              "canonical": "Brazil",
               "aliases": [
-                "guyane",
-                "guyane francaise",
-                "france"
+                "brasil",
+                "federative republic of brazil"
               ]
             },
             {
-              "canonical": "Guyana",
+              "canonical": "São Tomé and Príncipe",
               "aliases": [
-                "co-operative republic of guyana"
+                "sao tome",
+                "democratic republic of sao tome and principe"
               ]
             },
             {
-              "canonical": "Paraguay",
+              "canonical": "Gabon",
               "aliases": [
-                "republic of paraguay"
+                "gabonese republic"
               ]
             },
             {
-              "canonical": "Peru",
+              "canonical": "Republic of the Congo",
               "aliases": [
-                "republic of peru"
+                "congo brazzaville",
+                "republic of congo"
               ]
             },
             {
-              "canonical": "Suriname",
+              "canonical": "Democratic Republic of the Congo",
               "aliases": [
-                "surinam",
-                "republic of suriname"
+                "drc",
+                "dr congo",
+                "d.r.c.",
+                "congo kinshasa",
+                "democratic republic of congo",
+                "zaire"
               ]
             },
             {
-              "canonical": "Uruguay",
+              "canonical": "Uganda",
               "aliases": [
-                "oriental republic of uruguay"
+                "republic of uganda"
               ]
             },
             {
-              "canonical": "Venezuela",
+              "canonical": "Kenya",
               "aliases": [
-                "bolivarian republic of venezuela"
+                "republic of kenya"
+              ]
+            },
+            {
+              "canonical": "Somalia",
+              "aliases": [
+                "somaila",
+                "federal republic of somalia"
+              ]
+            },
+            {
+              "canonical": "Indonesia",
+              "aliases": [
+                "indoneisa",
+                "republic of indonesia"
               ]
             }
           ]
@@ -921,70 +177,104 @@
         {
           "id": "2026-12-13-science",
           "category": "Science & Nature",
-          "prompt": "Name as many common cloud types (cloud genera) as you can.",
+          "prompt": "List as many of the 13 essential vitamins as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Cirrus",
+              "canonical": "Vitamin A",
               "aliases": [
-                "ci"
+                "retinol"
               ]
             },
             {
-              "canonical": "Cirrocumulus",
+              "canonical": "Vitamin B1",
               "aliases": [
-                "cc"
+                "b1",
+                "thiamine",
+                "thiamin"
               ]
             },
             {
-              "canonical": "Cirrostratus",
+              "canonical": "Vitamin B2",
               "aliases": [
-                "cs"
+                "b2",
+                "riboflavin"
               ]
             },
             {
-              "canonical": "Altocumulus",
+              "canonical": "Vitamin B3",
               "aliases": [
-                "ac"
+                "b3",
+                "niacin",
+                "nicotinic acid",
+                "niacinamide"
               ]
             },
             {
-              "canonical": "Altostratus",
+              "canonical": "Vitamin B5",
               "aliases": [
-                "as"
+                "b5",
+                "pantothenic acid"
               ]
             },
             {
-              "canonical": "Nimbostratus",
+              "canonical": "Vitamin B6",
               "aliases": [
-                "ns",
-                "nimbus"
+                "b6",
+                "pyridoxine"
               ]
             },
             {
-              "canonical": "Stratocumulus",
+              "canonical": "Vitamin B7",
               "aliases": [
-                "sc"
+                "b7",
+                "biotin",
+                "vitamin h"
               ]
             },
             {
-              "canonical": "Stratus",
+              "canonical": "Vitamin B9",
               "aliases": [
-                "st"
+                "b9",
+                "folate",
+                "folic acid"
               ]
             },
             {
-              "canonical": "Cumulus",
+              "canonical": "Vitamin B12",
               "aliases": [
-                "cu"
+                "b12",
+                "cobalamin",
+                "cyanocobalamin"
               ]
             },
             {
-              "canonical": "Cumulonimbus",
+              "canonical": "Vitamin C",
               "aliases": [
-                "cb",
-                "thunderhead",
-                "thundercloud"
+                "ascorbic acid",
+                "ascorbate"
+              ]
+            },
+            {
+              "canonical": "Vitamin D",
+              "aliases": [
+                "calciferol",
+                "cholecalciferol",
+                "ergocalciferol"
+              ]
+            },
+            {
+              "canonical": "Vitamin E",
+              "aliases": [
+                "tocopherol",
+                "alpha tocopherol"
+              ]
+            },
+            {
+              "canonical": "Vitamin K",
+              "aliases": [
+                "phylloquinone",
+                "menaquinone"
               ]
             }
           ]
@@ -992,121 +282,60 @@
         {
           "id": "2026-12-13-sports",
           "category": "Sports",
-          "prompt": "Name as many common player positions in American football as you can.",
+          "prompt": "List as many of the NHL's Original Six teams as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Quarterback",
+              "canonical": "Boston Bruins",
               "aliases": [
-                "qb",
-                "signal caller"
+                "bruins",
+                "boston"
               ]
             },
             {
-              "canonical": "Running Back",
+              "canonical": "Chicago Blackhawks",
               "aliases": [
-                "rb",
-                "halfback",
-                "hb",
-                "tailback",
-                "tb",
-                "fullback",
-                "fb"
+                "blackhawks",
+                "black hawks",
+                "chicago black hawks",
+                "chicago"
               ]
             },
             {
-              "canonical": "Wide Receiver",
+              "canonical": "Detroit Red Wings",
               "aliases": [
-                "wr",
-                "receiver",
-                "wideout"
+                "red wings",
+                "redwings",
+                "the wings",
+                "detroit"
               ]
             },
             {
-              "canonical": "Tight End",
+              "canonical": "Montreal Canadiens",
               "aliases": [
-                "te"
+                "canadiens",
+                "habs",
+                "montreal canadians",
+                "canadiens de montreal",
+                "montreal"
               ]
             },
             {
-              "canonical": "Offensive Lineman",
+              "canonical": "New York Rangers",
               "aliases": [
-                "ol",
-                "offensive line",
-                "center",
-                "c",
-                "guard",
-                "g",
-                "offensive guard",
-                "og",
-                "tackle",
-                "offensive tackle",
-                "ot",
-                "left tackle",
-                "right tackle",
-                "left guard",
-                "right guard"
+                "rangers",
+                "ny rangers",
+                "new york"
               ]
             },
             {
-              "canonical": "Defensive Lineman",
+              "canonical": "Toronto Maple Leafs",
               "aliases": [
-                "dl",
-                "defensive line",
-                "defensive end",
-                "de",
-                "defensive tackle",
-                "dt",
-                "nose tackle",
-                "nt"
-              ]
-            },
-            {
-              "canonical": "Linebacker",
-              "aliases": [
-                "lb",
-                "middle linebacker",
-                "mlb",
-                "outside linebacker",
-                "olb"
-              ]
-            },
-            {
-              "canonical": "Cornerback",
-              "aliases": [
-                "cb",
-                "corner"
-              ]
-            },
-            {
-              "canonical": "Safety",
-              "aliases": [
-                "s",
-                "free safety",
-                "fs",
-                "strong safety",
-                "ss"
-              ]
-            },
-            {
-              "canonical": "Kicker",
-              "aliases": [
-                "k",
-                "placekicker",
-                "pk"
-              ]
-            },
-            {
-              "canonical": "Punter",
-              "aliases": [
-                "p"
-              ]
-            },
-            {
-              "canonical": "Long Snapper",
-              "aliases": [
-                "ls",
-                "snapper"
+                "maple leafs",
+                "maple leaves",
+                "leafs",
+                "toronto maple leaves",
+                "toronto"
               ]
             }
           ]
@@ -1114,290 +343,131 @@
         {
           "id": "2026-12-13-entertainment",
           "category": "Entertainment",
-          "prompt": "Name as many Pixar theatrical feature films as you can.",
+          "prompt": "List as many Best Picture Oscar winners released from 1990 through 1999 as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Toy Story",
+              "canonical": "Dances with Wolves",
               "aliases": [
-                "toystory"
+                "dance with wolves"
               ]
             },
             {
-              "canonical": "A Bug's Life",
+              "canonical": "The Silence of the Lambs",
               "aliases": [
-                "bugs life",
-                "a bugs life"
+                "silence of the lambs",
+                "silence of the lamb"
               ]
             },
             {
-              "canonical": "Toy Story 2",
-              "aliases": [
-                "toystory 2",
-                "toystory2"
-              ]
-            },
-            {
-              "canonical": "Monsters, Inc.",
-              "aliases": [
-                "monsters inc",
-                "monsters incorporated",
-                "monster's inc"
-              ]
-            },
-            {
-              "canonical": "Finding Nemo",
-              "aliases": [
-                "nemo"
-              ]
-            },
-            {
-              "canonical": "The Incredibles",
-              "aliases": [
-                "incredibles"
-              ]
-            },
-            {
-              "canonical": "Cars",
+              "canonical": "Unforgiven",
               "aliases": []
             },
             {
-              "canonical": "Ratatouille",
+              "canonical": "Schindler's List",
               "aliases": [
-                "ratatouille"
+                "schindlers list",
+                "schindler list",
+                "shindlers list"
               ]
             },
             {
-              "canonical": "WALL-E",
+              "canonical": "Forrest Gump",
               "aliases": [
-                "walle",
-                "wall e"
+                "forest gump"
               ]
             },
             {
-              "canonical": "Up",
+              "canonical": "Braveheart",
+              "aliases": [
+                "brave heart"
+              ]
+            },
+            {
+              "canonical": "The English Patient",
+              "aliases": [
+                "english patient"
+              ]
+            },
+            {
+              "canonical": "Titanic",
+              "aliases": [
+                "the titanic"
+              ]
+            },
+            {
+              "canonical": "Shakespeare in Love",
               "aliases": []
             },
             {
-              "canonical": "Toy Story 3",
-              "aliases": [
-                "toystory 3",
-                "toystory3"
-              ]
-            },
-            {
-              "canonical": "Cars 2",
-              "aliases": [
-                "cars2"
-              ]
-            },
-            {
-              "canonical": "Brave",
+              "canonical": "American Beauty",
               "aliases": []
-            },
-            {
-              "canonical": "Monsters University",
-              "aliases": [
-                "monster university"
-              ]
-            },
-            {
-              "canonical": "Inside Out",
-              "aliases": [
-                "insideout"
-              ]
-            },
-            {
-              "canonical": "The Good Dinosaur",
-              "aliases": [
-                "good dinosaur"
-              ]
-            },
-            {
-              "canonical": "Finding Dory",
-              "aliases": [
-                "dory"
-              ]
-            },
-            {
-              "canonical": "Cars 3",
-              "aliases": [
-                "cars3"
-              ]
-            },
-            {
-              "canonical": "Coco",
-              "aliases": []
-            },
-            {
-              "canonical": "Incredibles 2",
-              "aliases": [
-                "the incredibles 2"
-              ]
-            },
-            {
-              "canonical": "Toy Story 4",
-              "aliases": [
-                "toystory 4",
-                "toystory4"
-              ]
-            },
-            {
-              "canonical": "Onward",
-              "aliases": []
-            },
-            {
-              "canonical": "Soul",
-              "aliases": []
-            },
-            {
-              "canonical": "Luca",
-              "aliases": []
-            },
-            {
-              "canonical": "Turning Red",
-              "aliases": [
-                "turningred"
-              ]
-            },
-            {
-              "canonical": "Lightyear",
-              "aliases": []
-            },
-            {
-              "canonical": "Elemental",
-              "aliases": []
-            },
-            {
-              "canonical": "Inside Out 2",
-              "aliases": [
-                "insideout 2",
-                "insideout2"
-              ]
             }
           ]
         },
         {
           "id": "2026-12-13-arts",
           "category": "Arts & Literature",
-          "prompt": "Name as many plays written by William Shakespeare as you can.",
+          "prompt": "List as many Sherlock Holmes novels and short-story collections written by Arthur Conan Doyle as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Romeo and Juliet",
+              "canonical": "A Study in Scarlet",
               "aliases": [
-                "romeo & juliet",
-                "romeo + juliet"
+                "study in scarlet"
               ]
             },
             {
-              "canonical": "Hamlet",
+              "canonical": "The Sign of the Four",
               "aliases": [
-                "the tragedy of hamlet"
+                "sign of the four",
+                "the sign of four",
+                "sign of four"
               ]
             },
             {
-              "canonical": "Macbeth",
+              "canonical": "The Adventures of Sherlock Holmes",
               "aliases": [
-                "the scottish play",
-                "mac beth"
+                "adventures of sherlock holmes"
               ]
             },
             {
-              "canonical": "Othello",
+              "canonical": "The Memoirs of Sherlock Holmes",
               "aliases": [
-                "the tragedy of othello",
-                "othello the moor of venice"
+                "memoirs of sherlock holmes"
               ]
             },
             {
-              "canonical": "King Lear",
+              "canonical": "The Hound of the Baskervilles",
               "aliases": [
-                "lear"
+                "hound of the baskervilles",
+                "hound of the baskerville"
               ]
             },
             {
-              "canonical": "A Midsummer Night's Dream",
+              "canonical": "The Return of Sherlock Holmes",
               "aliases": [
-                "midsummer nights dream",
-                "midsummer night's dream"
+                "return of sherlock holmes"
               ]
             },
             {
-              "canonical": "Julius Caesar",
+              "canonical": "The Valley of Fear",
               "aliases": [
-                "caesar"
+                "valley of fear"
               ]
             },
             {
-              "canonical": "The Tempest",
+              "canonical": "His Last Bow",
               "aliases": [
-                "tempest"
+                "last bow"
               ]
             },
             {
-              "canonical": "Twelfth Night",
+              "canonical": "The Case-Book of Sherlock Holmes",
               "aliases": [
-                "12th night"
-              ]
-            },
-            {
-              "canonical": "Much Ado About Nothing",
-              "aliases": [
-                "much ado"
-              ]
-            },
-            {
-              "canonical": "The Merchant of Venice",
-              "aliases": [
-                "merchant of venice"
-              ]
-            },
-            {
-              "canonical": "As You Like It",
-              "aliases": []
-            },
-            {
-              "canonical": "The Taming of the Shrew",
-              "aliases": [
-                "taming of the shrew"
-              ]
-            },
-            {
-              "canonical": "Richard III",
-              "aliases": [
-                "richard the third",
-                "richard 3",
-                "richard iii"
-              ]
-            },
-            {
-              "canonical": "Henry V",
-              "aliases": [
-                "henry the fifth",
-                "henry 5",
-                "henry v"
-              ]
-            },
-            {
-              "canonical": "A Comedy of Errors",
-              "aliases": [
-                "comedy of errors",
-                "the comedy of errors"
-              ]
-            },
-            {
-              "canonical": "Antony and Cleopatra",
-              "aliases": [
-                "anthony and cleopatra",
-                "antony & cleopatra"
-              ]
-            },
-            {
-              "canonical": "The Winter's Tale",
-              "aliases": [
-                "winters tale",
-                "winter's tale"
+                "case book of sherlock holmes",
+                "the casebook of sherlock holmes",
+                "casebook of sherlock holmes"
               ]
             }
           ]
@@ -1405,1221 +475,61 @@
         {
           "id": "2026-12-13-general",
           "category": "General Knowledge",
-          "prompt": "Name as many signs of the zodiac as you can.",
+          "prompt": "List as many of the eight traditional parts of speech in English as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Aries",
+              "canonical": "Noun",
               "aliases": [
-                "ram"
+                "nouns"
               ]
             },
             {
-              "canonical": "Taurus",
+              "canonical": "Pronoun",
               "aliases": [
-                "bull"
+                "pronouns",
+                "pron"
               ]
             },
             {
-              "canonical": "Gemini",
+              "canonical": "Verb",
               "aliases": [
-                "twins"
+                "verbs"
               ]
             },
             {
-              "canonical": "Cancer",
+              "canonical": "Adjective",
               "aliases": [
-                "crab"
+                "adjectives",
+                "adj"
               ]
             },
             {
-              "canonical": "Leo",
+              "canonical": "Adverb",
               "aliases": [
-                "lion"
+                "adverbs",
+                "adv"
               ]
             },
             {
-              "canonical": "Virgo",
+              "canonical": "Preposition",
               "aliases": [
-                "maiden"
+                "prepositions",
+                "prep"
               ]
             },
             {
-              "canonical": "Libra",
+              "canonical": "Conjunction",
               "aliases": [
-                "scales",
-                "balance"
+                "conjunctions",
+                "conj"
               ]
             },
             {
-              "canonical": "Scorpio",
+              "canonical": "Interjection",
               "aliases": [
-                "scorpius",
-                "scorpion"
-              ]
-            },
-            {
-              "canonical": "Sagittarius",
-              "aliases": [
-                "archer",
-                "sagitarius"
-              ]
-            },
-            {
-              "canonical": "Capricorn",
-              "aliases": [
-                "goat",
-                "capricornus"
-              ]
-            },
-            {
-              "canonical": "Aquarius",
-              "aliases": [
-                "water bearer",
-                "waterbearer"
-              ]
-            },
-            {
-              "canonical": "Pisces",
-              "aliases": [
-                "fish",
-                "fishes"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "questions": [
-        {
-          "id": "2026-12-14-history",
-          "category": "History",
-          "prompt": "List as many of the Seven Wonders of the Ancient World as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Great Pyramid of Giza",
-              "aliases": [
-                "pyramid of giza",
-                "the great pyramid",
-                "great pyramid",
-                "pyramid at giza",
-                "giza pyramid",
-                "khufu pyramid",
-                "pyramid of khufu"
-              ]
-            },
-            {
-              "canonical": "Hanging Gardens of Babylon",
-              "aliases": [
-                "hanging gardens",
-                "gardens of babylon"
-              ]
-            },
-            {
-              "canonical": "Statue of Zeus at Olympia",
-              "aliases": [
-                "statue of zeus",
-                "zeus at olympia",
-                "zeus of olympia",
-                "olympian zeus"
-              ]
-            },
-            {
-              "canonical": "Temple of Artemis at Ephesus",
-              "aliases": [
-                "temple of artemis",
-                "artemis at ephesus",
-                "temple of diana",
-                "temple of diana at ephesus"
-              ]
-            },
-            {
-              "canonical": "Mausoleum at Halicarnassus",
-              "aliases": [
-                "mausoleum of halicarnassus",
-                "mausoleum of mausolus",
-                "halicarnassus mausoleum"
-              ]
-            },
-            {
-              "canonical": "Colossus of Rhodes",
-              "aliases": [
-                "the colossus",
-                "colossus",
-                "rhodes colossus"
-              ]
-            },
-            {
-              "canonical": "Lighthouse of Alexandria",
-              "aliases": [
-                "pharos of alexandria",
-                "the pharos",
-                "pharos",
-                "alexandria lighthouse"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-14-geography",
-          "category": "Geography",
-          "prompt": "List as many countries that share a land border with metropolitan France as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Belgium",
-              "aliases": [
-                "kingdom of belgium"
-              ]
-            },
-            {
-              "canonical": "Luxembourg",
-              "aliases": [
-                "grand duchy of luxembourg"
-              ]
-            },
-            {
-              "canonical": "Germany",
-              "aliases": [
-                "federal republic of germany",
-                "deutschland"
-              ]
-            },
-            {
-              "canonical": "Switzerland",
-              "aliases": [
-                "swiss confederation",
-                "swiss"
-              ]
-            },
-            {
-              "canonical": "Italy",
-              "aliases": [
-                "italian republic",
-                "italia"
-              ]
-            },
-            {
-              "canonical": "Monaco",
-              "aliases": [
-                "principality of monaco"
-              ]
-            },
-            {
-              "canonical": "Spain",
-              "aliases": [
-                "kingdom of spain",
-                "espana"
-              ]
-            },
-            {
-              "canonical": "Andorra",
-              "aliases": [
-                "principality of andorra"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-14-science",
-          "category": "Science & Nature",
-          "prompt": "List as many of the eight recognized planets in our solar system as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Mercury",
-              "aliases": []
-            },
-            {
-              "canonical": "Venus",
-              "aliases": []
-            },
-            {
-              "canonical": "Earth",
-              "aliases": [
-                "terra",
-                "the earth"
-              ]
-            },
-            {
-              "canonical": "Mars",
-              "aliases": [
-                "red planet"
-              ]
-            },
-            {
-              "canonical": "Jupiter",
-              "aliases": []
-            },
-            {
-              "canonical": "Saturn",
-              "aliases": []
-            },
-            {
-              "canonical": "Uranus",
-              "aliases": []
-            },
-            {
-              "canonical": "Neptune",
-              "aliases": []
-            }
-          ]
-        },
-        {
-          "id": "2026-12-14-sports",
-          "category": "Sports",
-          "prompt": "List as many countries that have won the FIFA Men's World Cup as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Brazil",
-              "aliases": [
-                "brasil",
-                "selecao"
-              ]
-            },
-            {
-              "canonical": "Germany",
-              "aliases": [
-                "west germany",
-                "frg",
-                "deutschland"
-              ]
-            },
-            {
-              "canonical": "Italy",
-              "aliases": [
-                "italia",
-                "azzurri"
-              ]
-            },
-            {
-              "canonical": "Argentina",
-              "aliases": [
-                "argentine republic"
-              ]
-            },
-            {
-              "canonical": "France",
-              "aliases": [
-                "french republic",
-                "les bleus"
-              ]
-            },
-            {
-              "canonical": "Uruguay",
-              "aliases": [
-                "oriental republic of uruguay"
-              ]
-            },
-            {
-              "canonical": "England",
-              "aliases": [
-                "eng"
-              ]
-            },
-            {
-              "canonical": "Spain",
-              "aliases": [
-                "espana",
-                "la roja"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-14-entertainment",
-          "category": "Entertainment",
-          "prompt": "List as many actors who have officially portrayed James Bond in Eon Productions films as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Sean Connery",
-              "aliases": [
-                "connery",
-                "sir sean connery"
-              ]
-            },
-            {
-              "canonical": "George Lazenby",
-              "aliases": [
-                "lazenby"
-              ]
-            },
-            {
-              "canonical": "Roger Moore",
-              "aliases": [
-                "moore",
-                "sir roger moore"
-              ]
-            },
-            {
-              "canonical": "Timothy Dalton",
-              "aliases": [
-                "dalton"
-              ]
-            },
-            {
-              "canonical": "Pierce Brosnan",
-              "aliases": [
-                "brosnan"
-              ]
-            },
-            {
-              "canonical": "Daniel Craig",
-              "aliases": [
-                "craig"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-14-arts",
-          "category": "Arts & Literature",
-          "prompt": "List as many completed novels by Jane Austen as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Sense and Sensibility",
-              "aliases": []
-            },
-            {
-              "canonical": "Pride and Prejudice",
-              "aliases": [
-                "p and p",
-                "p&p"
-              ]
-            },
-            {
-              "canonical": "Mansfield Park",
-              "aliases": []
-            },
-            {
-              "canonical": "Emma",
-              "aliases": []
-            },
-            {
-              "canonical": "Northanger Abbey",
-              "aliases": [
-                "northanger"
-              ]
-            },
-            {
-              "canonical": "Persuasion",
-              "aliases": []
-            }
-          ]
-        },
-        {
-          "id": "2026-12-14-general",
-          "category": "General Knowledge",
-          "prompt": "List as many colors of the rainbow (in the ROYGBIV set) as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Red",
-              "aliases": []
-            },
-            {
-              "canonical": "Orange",
-              "aliases": []
-            },
-            {
-              "canonical": "Yellow",
-              "aliases": []
-            },
-            {
-              "canonical": "Green",
-              "aliases": []
-            },
-            {
-              "canonical": "Blue",
-              "aliases": []
-            },
-            {
-              "canonical": "Indigo",
-              "aliases": []
-            },
-            {
-              "canonical": "Violet",
-              "aliases": [
-                "purple"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "questions": [
-        {
-          "id": "2026-12-15-history",
-          "category": "History",
-          "prompt": "List as many founding member countries of the European Economic Community (Treaty of Rome, 1957) as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Belgium",
-              "aliases": [
-                "kingdom of belgium"
-              ]
-            },
-            {
-              "canonical": "France",
-              "aliases": [
-                "french republic"
-              ]
-            },
-            {
-              "canonical": "Italy",
-              "aliases": [
-                "italian republic",
-                "italia"
-              ]
-            },
-            {
-              "canonical": "Luxembourg",
-              "aliases": [
-                "grand duchy of luxembourg"
-              ]
-            },
-            {
-              "canonical": "Netherlands",
-              "aliases": [
-                "holland",
-                "the netherlands",
-                "dutch"
-              ]
-            },
-            {
-              "canonical": "West Germany",
-              "aliases": [
-                "germany",
-                "federal republic of germany",
-                "frg",
-                "bundesrepublik"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-15-geography",
-          "category": "Geography",
-          "prompt": "List as many Canadian provinces as you can (not territories).",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Ontario",
-              "aliases": [
-                "on"
-              ]
-            },
-            {
-              "canonical": "Quebec",
-              "aliases": [
-                "qc"
-              ]
-            },
-            {
-              "canonical": "Nova Scotia",
-              "aliases": [
-                "ns"
-              ]
-            },
-            {
-              "canonical": "New Brunswick",
-              "aliases": [
-                "nb"
-              ]
-            },
-            {
-              "canonical": "Manitoba",
-              "aliases": [
-                "mb"
-              ]
-            },
-            {
-              "canonical": "British Columbia",
-              "aliases": [
-                "bc",
-                "b.c."
-              ]
-            },
-            {
-              "canonical": "Prince Edward Island",
-              "aliases": [
-                "pei",
-                "p.e.i."
-              ]
-            },
-            {
-              "canonical": "Saskatchewan",
-              "aliases": [
-                "sk",
-                "sask"
-              ]
-            },
-            {
-              "canonical": "Alberta",
-              "aliases": [
-                "ab"
-              ]
-            },
-            {
-              "canonical": "Newfoundland and Labrador",
-              "aliases": [
-                "newfoundland",
-                "nl",
-                "labrador"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-15-science",
-          "category": "Science & Nature",
-          "prompt": "List as many noble gases as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Helium",
-              "aliases": [
-                "he"
-              ]
-            },
-            {
-              "canonical": "Neon",
-              "aliases": [
-                "ne"
-              ]
-            },
-            {
-              "canonical": "Argon",
-              "aliases": [
-                "ar"
-              ]
-            },
-            {
-              "canonical": "Krypton",
-              "aliases": [
-                "kr"
-              ]
-            },
-            {
-              "canonical": "Xenon",
-              "aliases": [
-                "xe"
-              ]
-            },
-            {
-              "canonical": "Radon",
-              "aliases": [
-                "rn"
-              ]
-            },
-            {
-              "canonical": "Oganesson",
-              "aliases": [
-                "og",
-                "element 118",
-                "ununontium",
-                "uuo"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-15-sports",
-          "category": "Sports",
-          "prompt": "List as many host cities of the Summer Olympic Games from 2000 through 2024 as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Sydney",
-              "aliases": [
-                "sydney 2000",
-                "sydney australia"
-              ]
-            },
-            {
-              "canonical": "Athens",
-              "aliases": [
-                "athens 2004",
-                "athina"
-              ]
-            },
-            {
-              "canonical": "Beijing",
-              "aliases": [
-                "beijing 2008",
-                "peking"
-              ]
-            },
-            {
-              "canonical": "London",
-              "aliases": [
-                "london 2012"
-              ]
-            },
-            {
-              "canonical": "Rio de Janeiro",
-              "aliases": [
-                "rio",
-                "rio 2016",
-                "rio de janiero"
-              ]
-            },
-            {
-              "canonical": "Tokyo",
-              "aliases": [
-                "tokyo 2020",
-                "tokyo 2021"
-              ]
-            },
-            {
-              "canonical": "Paris",
-              "aliases": [
-                "paris 2024"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-15-entertainment",
-          "category": "Entertainment",
-          "prompt": "List as many films in the original Star Wars sequel trilogy and prequel trilogy as you can (Episodes I\u2013III and VII\u2013IX).",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "The Phantom Menace",
-              "aliases": [
-                "episode i",
-                "episode 1",
-                "star wars episode i",
-                "phantom menace"
-              ]
-            },
-            {
-              "canonical": "Attack of the Clones",
-              "aliases": [
-                "episode ii",
-                "episode 2",
-                "star wars episode ii"
-              ]
-            },
-            {
-              "canonical": "Revenge of the Sith",
-              "aliases": [
-                "episode iii",
-                "episode 3",
-                "star wars episode iii"
-              ]
-            },
-            {
-              "canonical": "The Force Awakens",
-              "aliases": [
-                "episode vii",
-                "episode 7",
-                "star wars episode vii",
-                "force awakens"
-              ]
-            },
-            {
-              "canonical": "The Last Jedi",
-              "aliases": [
-                "episode viii",
-                "episode 8",
-                "star wars episode viii",
-                "last jedi"
-              ]
-            },
-            {
-              "canonical": "The Rise of Skywalker",
-              "aliases": [
-                "episode ix",
-                "episode 9",
-                "star wars episode ix",
-                "rise of skywalker"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-15-arts",
-          "category": "Arts & Literature",
-          "prompt": "List as many books in C. S. Lewis's The Chronicles of Narnia as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "The Lion, the Witch and the Wardrobe",
-              "aliases": [
-                "lion witch wardrobe",
-                "lion the witch and the wardrobe"
-              ]
-            },
-            {
-              "canonical": "Prince Caspian",
-              "aliases": [
-                "caspian"
-              ]
-            },
-            {
-              "canonical": "The Voyage of the Dawn Treader",
-              "aliases": [
-                "voyage of the dawn treader",
-                "dawn treader"
-              ]
-            },
-            {
-              "canonical": "The Silver Chair",
-              "aliases": [
-                "silver chair"
-              ]
-            },
-            {
-              "canonical": "The Horse and His Boy",
-              "aliases": [
-                "horse and his boy"
-              ]
-            },
-            {
-              "canonical": "The Magician's Nephew",
-              "aliases": [
-                "magicians nephew",
-                "magician's nephew"
-              ]
-            },
-            {
-              "canonical": "The Last Battle",
-              "aliases": [
-                "last battle"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-15-general",
-          "category": "General Knowledge",
-          "prompt": "List as many continents (in the common seven-continent model) as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Africa",
-              "aliases": []
-            },
-            {
-              "canonical": "Antarctica",
-              "aliases": [
-                "antarctic"
-              ]
-            },
-            {
-              "canonical": "Asia",
-              "aliases": []
-            },
-            {
-              "canonical": "Europe",
-              "aliases": []
-            },
-            {
-              "canonical": "North America",
-              "aliases": [
-                "northern america"
-              ]
-            },
-            {
-              "canonical": "South America",
-              "aliases": [
-                "southern america"
-              ]
-            },
-            {
-              "canonical": "Australia",
-              "aliases": [
-                "oceania",
-                "australia/oceania",
-                "australasia"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "questions": [
-        {
-          "id": "2026-12-11-history",
-          "category": "History",
-          "prompt": "List as many Apollo missions that landed astronauts on the Moon as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Apollo 11",
-              "aliases": [
-                "apollo xi",
-                "apollo eleven",
-                "apollo11",
-                "11"
-              ]
-            },
-            {
-              "canonical": "Apollo 12",
-              "aliases": [
-                "apollo xii",
-                "apollo twelve",
-                "apollo12",
-                "12"
-              ]
-            },
-            {
-              "canonical": "Apollo 14",
-              "aliases": [
-                "apollo xiv",
-                "apollo fourteen",
-                "apollo14",
-                "14"
-              ]
-            },
-            {
-              "canonical": "Apollo 15",
-              "aliases": [
-                "apollo xv",
-                "apollo fifteen",
-                "apollo15",
-                "15"
-              ]
-            },
-            {
-              "canonical": "Apollo 16",
-              "aliases": [
-                "apollo xvi",
-                "apollo sixteen",
-                "apollo16",
-                "16"
-              ]
-            },
-            {
-              "canonical": "Apollo 17",
-              "aliases": [
-                "apollo xvii",
-                "apollo seventeen",
-                "apollo17",
-                "17"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-geography",
-          "category": "Geography",
-          "prompt": "List as many states of Australia as you can (not territories).",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "New South Wales",
-              "aliases": [
-                "nsw",
-                "n s w"
-              ]
-            },
-            {
-              "canonical": "Victoria",
-              "aliases": [
-                "vic"
-              ]
-            },
-            {
-              "canonical": "Queensland",
-              "aliases": [
-                "qld"
-              ]
-            },
-            {
-              "canonical": "South Australia",
-              "aliases": [
-                "sa"
-              ]
-            },
-            {
-              "canonical": "Western Australia",
-              "aliases": [
-                "wa"
-              ]
-            },
-            {
-              "canonical": "Tasmania",
-              "aliases": [
-                "tas",
-                "tassie",
-                "tazmania"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-science",
-          "category": "Science & Nature",
-          "prompt": "List as many of the six classical simple machines as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Lever",
-              "aliases": [
-                "levers"
-              ]
-            },
-            {
-              "canonical": "Wheel and Axle",
-              "aliases": [
-                "wheel and axel"
-              ]
-            },
-            {
-              "canonical": "Pulley",
-              "aliases": [
-                "pulleys"
-              ]
-            },
-            {
-              "canonical": "Inclined Plane",
-              "aliases": [
-                "ramp",
-                "incline"
-              ]
-            },
-            {
-              "canonical": "Wedge",
-              "aliases": [
-                "wedges"
-              ]
-            },
-            {
-              "canonical": "Screw",
-              "aliases": [
-                "screws"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-sports",
-          "category": "Sports",
-          "prompt": "List as many apparatus used in Olympic artistic gymnastics as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Floor Exercise",
-              "aliases": [
-                "floor",
-                "floor routine"
-              ]
-            },
-            {
-              "canonical": "Pommel Horse",
-              "aliases": [
-                "pommel"
-              ]
-            },
-            {
-              "canonical": "Still Rings",
-              "aliases": [
-                "rings"
-              ]
-            },
-            {
-              "canonical": "Vault",
-              "aliases": [
-                "vaulting",
-                "vaulting table"
-              ]
-            },
-            {
-              "canonical": "Parallel Bars",
-              "aliases": [
-                "parallel bar"
-              ]
-            },
-            {
-              "canonical": "Horizontal Bar",
-              "aliases": [
-                "high bar"
-              ]
-            },
-            {
-              "canonical": "Uneven Bars",
-              "aliases": [
-                "uneven bar",
-                "asymmetric bars",
-                "asymmetrical bars"
-              ]
-            },
-            {
-              "canonical": "Balance Beam",
-              "aliases": [
-                "beam"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-entertainment",
-          "category": "Entertainment",
-          "prompt": "List as many films in Peter Jackson's Middle-earth trilogies (The Lord of the Rings and The Hobbit) as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "The Fellowship of the Ring",
-              "aliases": [
-                "fellowship of the ring",
-                "fellowship",
-                "the lord of the rings the fellowship of the ring"
-              ]
-            },
-            {
-              "canonical": "The Two Towers",
-              "aliases": [
-                "two towers",
-                "the lord of the rings the two towers"
-              ]
-            },
-            {
-              "canonical": "The Return of the King",
-              "aliases": [
-                "return of the king",
-                "the lord of the rings the return of the king"
-              ]
-            },
-            {
-              "canonical": "An Unexpected Journey",
-              "aliases": [
-                "unexpected journey",
-                "the hobbit an unexpected journey"
-              ]
-            },
-            {
-              "canonical": "The Desolation of Smaug",
-              "aliases": [
-                "desolation of smaug",
-                "the hobbit the desolation of smaug"
-              ]
-            },
-            {
-              "canonical": "The Battle of the Five Armies",
-              "aliases": [
-                "battle of the five armies",
-                "battle of five armies",
-                "the hobbit the battle of the five armies"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-arts",
-          "category": "Arts & Literature",
-          "prompt": "List as many novels written by George Orwell as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "Burmese Days",
-              "aliases": []
-            },
-            {
-              "canonical": "A Clergyman's Daughter",
-              "aliases": [
-                "clergymans daughter",
-                "clergyman s daughter"
-              ]
-            },
-            {
-              "canonical": "Keep the Aspidistra Flying",
-              "aliases": [
-                "aspidistra"
-              ]
-            },
-            {
-              "canonical": "Coming Up for Air",
-              "aliases": []
-            },
-            {
-              "canonical": "Animal Farm",
-              "aliases": [
-                "animal farm a fairy story"
-              ]
-            },
-            {
-              "canonical": "Nineteen Eighty-Four",
-              "aliases": [
-                "1984",
-                "nineteen eightyfour"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-11-general",
-          "category": "General Knowledge",
-          "prompt": "List as many of the eight phases of the Moon as you can.",
-          "timeLimit": 30,
-          "answers": [
-            {
-              "canonical": "New Moon",
-              "aliases": [
-                "newmoon"
-              ]
-            },
-            {
-              "canonical": "Waxing Crescent",
-              "aliases": [
-                "waxing crescent moon",
-                "waxing cresent"
-              ]
-            },
-            {
-              "canonical": "First Quarter",
-              "aliases": [
-                "first quarter moon",
-                "1st quarter"
-              ]
-            },
-            {
-              "canonical": "Waxing Gibbous",
-              "aliases": [
-                "waxing gibbous moon",
-                "waxing gibous"
-              ]
-            },
-            {
-              "canonical": "Full Moon",
-              "aliases": [
-                "fullmoon"
-              ]
-            },
-            {
-              "canonical": "Waning Gibbous",
-              "aliases": [
-                "waning gibbous moon",
-                "waning gibous"
-              ]
-            },
-            {
-              "canonical": "Last Quarter",
-              "aliases": [
-                "third quarter",
-                "third quarter moon",
-                "last quarter moon",
-                "3rd quarter"
-              ]
-            },
-            {
-              "canonical": "Waning Crescent",
-              "aliases": [
-                "waning crescent moon",
-                "waning cresent"
+                "interjections",
+                "interj"
               ]
             }
           ]
