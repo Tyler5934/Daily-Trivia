@@ -43,7 +43,7 @@
         >
           <div class="screen-top-nav">
             <button type="button" class="btn btn--ghost" id="start-menu-top-btn">
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="start-heading" class="sr-only">How to Play</h2>
@@ -79,7 +79,6 @@
           aria-labelledby="menu-heading"
         >
           <h2 id="menu-heading" class="screen-title">Main Menu</h2>
-          <p class="lead">Browse your scores or play an earlier day’s set.</p>
 
           <div
             class="account-panel"
@@ -127,11 +126,9 @@
           <div class="menu-list" role="list">
             <button type="button" class="menu-item" id="history-btn" role="listitem">
               <span class="menu-item__label">Score History</span>
-              <span class="menu-item__hint">Past daily scores and stats</span>
             </button>
             <button type="button" class="menu-item" id="calendar-btn" role="listitem">
               <span class="menu-item__label">Play Previous Days</span>
-              <span class="menu-item__hint">Pick a date from the calendar</span>
             </button>
             <button
               type="button"
@@ -141,7 +138,6 @@
               hidden
             >
               <span class="menu-item__label">Today’s High Scores</span>
-              <span class="menu-item__hint">Global leaderboard for today’s set</span>
             </button>
           </div>
           <div class="btn-row">
@@ -159,7 +155,7 @@
         >
           <div class="screen-top-nav">
             <button type="button" class="btn btn--ghost" id="sign-in-menu-top-btn">
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="sign-in-heading" class="screen-title">Sign In</h2>
@@ -212,7 +208,7 @@
               class="btn btn--ghost"
               id="create-account-menu-top-btn"
             >
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="create-account-heading" class="screen-title">Create Account</h2>
@@ -261,7 +257,7 @@
         >
           <div class="screen-top-nav">
             <button type="button" class="btn btn--ghost" id="forgot-menu-top-btn">
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="forgot-heading" class="screen-title">Forgot Password</h2>
@@ -339,7 +335,7 @@
         >
           <div class="screen-top-nav">
             <button type="button" class="btn btn--ghost" id="history-menu-top-btn">
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="history-heading" class="screen-title">Score History</h2>
@@ -384,25 +380,11 @@
           </div>
           <div class="history-week" id="history-week" hidden>
             <div class="history-week__head">
-              <div class="history-week__head-text">
-                <h3 class="history-week__title" id="history-week-title">This Week</h3>
-                <p class="history-week__hint" id="history-week-hint">
-                  Mon–Sun week
-                </p>
-              </div>
-              <label class="history-date" for="history-date-input">
-                <span class="history-date__label">Jump to Date</span>
-                <input
-                  type="date"
-                  id="history-date-input"
-                  class="history-date__input"
-                  aria-describedby="history-date-hint"
-                />
-              </label>
+              <h3 class="history-week__title" id="history-week-title">Past 7 Days</h3>
+              <p class="history-week__hint" id="history-week-hint">
+                Mon–Sun week
+              </p>
             </div>
-            <p class="history-date__hint" id="history-date-hint">
-              Pick a date to show its Monday–Sunday week and daily leaderboard.
-            </p>
             <div
               class="history-bars"
               id="history-bars"
@@ -424,18 +406,59 @@
                 class="leaderboard__title"
                 id="history-leaderboard-heading"
               >
-                Daily Leaderboard
+                Leaderboard
               </h3>
-              <p class="leaderboard__date" id="history-leaderboard-date"></p>
             </div>
             <p class="leaderboard__hint" id="history-leaderboard-hint">
-              Tap a day in the week bars or pick a date to view that date’s top scores.
+              Tap a day in the week bars or calendar to view that date’s top scores.
             </p>
             <div
               class="leaderboard__body"
               id="history-leaderboard-body"
               aria-live="polite"
             ></div>
+          </div>
+          <div class="history-picker" id="history-picker" hidden>
+            <h3 class="history-picker__title">Pick a Date</h3>
+            <p class="lead history-picker__lead">
+              Tap a date that has a question set to show that day above. Played days show your saved score.
+            </p>
+            <div
+              class="calendar history-calendar"
+              id="history-calendar"
+              aria-label="Score History Calendar"
+            >
+              <div class="calendar__nav">
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--icon"
+                  id="hist-cal-prev"
+                  aria-label="Previous Month"
+                >
+                  ‹
+                </button>
+                <p class="calendar__month" id="hist-cal-month" aria-live="polite"></p>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--icon"
+                  id="hist-cal-next"
+                  aria-label="Next Month"
+                >
+                  ›
+                </button>
+              </div>
+              <div class="calendar__weekdays" aria-hidden="true">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span
+                ><span>Thu</span><span>Fri</span><span>Sat</span>
+              </div>
+              <div class="calendar__grid" id="hist-cal-grid" role="grid"></div>
+              <ul class="calendar__legend" aria-label="Legend">
+                <li><span class="cal-swatch cal-swatch--played"></span> Played</li>
+                <li><span class="cal-swatch cal-swatch--week"></span> Selected Week</li>
+                <li><span class="cal-swatch cal-swatch--today"></span> Today</li>
+                <li><span class="cal-swatch cal-swatch--available"></span> Unplayed</li>
+              </ul>
+            </div>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="history-back-btn">
@@ -456,7 +479,7 @@
               class="btn btn--ghost"
               id="today-scores-menu-top-btn"
             >
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="today-scores-heading" class="screen-title">Today’s High Scores</h2>
@@ -499,7 +522,7 @@
               class="btn btn--ghost"
               id="calendar-menu-top-btn"
             >
-              Menu
+              Back to Menu
             </button>
           </div>
           <h2 id="calendar-heading" class="screen-title">Play Previous Days</h2>
@@ -537,29 +560,6 @@
               <li><span class="cal-swatch cal-swatch--played"></span> Played</li>
               <li><span class="cal-swatch cal-swatch--disabled"></span> Unavailable</li>
             </ul>
-          </div>
-          <div
-            class="leaderboard leaderboard--compact"
-            id="calendar-leaderboard"
-            aria-labelledby="calendar-leaderboard-heading"
-          >
-            <div class="leaderboard__head">
-              <h3
-                class="leaderboard__title"
-                id="calendar-leaderboard-heading"
-              >
-                Today’s Leaderboard
-              </h3>
-              <p class="leaderboard__date" id="calendar-leaderboard-date"></p>
-            </div>
-            <p class="leaderboard__hint">
-              Global top scores for today’s set. Pick a past date above to play that day.
-            </p>
-            <div
-              class="leaderboard__body"
-              id="calendar-leaderboard-body"
-              aria-live="polite"
-            ></div>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="calendar-back-btn">
@@ -646,7 +646,7 @@
         >
           <div class="screen-top-nav">
             <button type="button" class="btn btn--ghost" id="results-menu-top-btn">
-              Menu
+              Back to Menu
             </button>
           </div>
 
