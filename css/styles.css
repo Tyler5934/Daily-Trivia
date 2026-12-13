@@ -528,9 +528,36 @@ body::before {
 }
 
 .history-bar {
+  appearance: none;
   display: flex;
   flex-direction: column;
   gap: 0.28rem;
+  width: 100%;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  padding: 0.35rem 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.history-bar:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--border);
+}
+
+.history-bar:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.history-bar--selected {
+  background: rgba(224, 122, 58, 0.1);
+  border-color: rgba(224, 122, 58, 0.45);
 }
 
 .history-bar__label {
@@ -585,6 +612,118 @@ body::before {
   margin: 0.65rem 0 0;
   color: var(--ink-muted);
   font-size: 0.92rem;
+}
+
+.history-calendar .cal-day--lb-selected {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.leaderboard {
+  margin-top: 1.2rem;
+  padding: 1rem 0.85rem 0.85rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.leaderboard--compact {
+  margin-top: 1.35rem;
+}
+
+.leaderboard__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.leaderboard__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.leaderboard__date {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.leaderboard__hint {
+  margin: 0 0 0.75rem;
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+}
+
+.leaderboard__message {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
+
+.leaderboard__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.leaderboard__table th,
+.leaderboard__table td {
+  padding: 0.45rem 0.35rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(232, 239, 235, 0.08);
+}
+
+.leaderboard__table th {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.leaderboard__table td:first-child,
+.leaderboard__table th:first-child {
+  width: 2.5rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaderboard__table td:last-child,
+.leaderboard__table th:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.leaderboard__row--you {
+  background: rgba(224, 122, 58, 0.12);
+}
+
+.leaderboard__row--you td {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.leaderboard__you-block {
+  margin-top: 0.65rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed rgba(232, 239, 235, 0.14);
+}
+
+.leaderboard__you-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
 .history-picker {

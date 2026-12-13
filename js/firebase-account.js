@@ -211,11 +211,91 @@ function createDisabledApi(reason) {
     getHistoryMap: function () {
       return {};
     },
+    getDailyLeaderboard: async function (dateId, options) {
+      if (shouldUseMockLeaderboard()) {
+        return buildMockLeaderboard(dateId, options);
+      }
+      return {
+        ok: false,
+        reason: "not-configured",
+        date: dateId || null,
+        top: [],
+        you: null,
+        message:
+          "Cloud leaderboards aren’t set up yet. The game still works with local scores.",
+      };
+    },
     validateEmail: validateEmail,
     validatePassword: validatePassword,
     validateUsername: validateUsername,
   };
   return api;
+}
+
+const LEADERBOARD_TOP_LIMIT = 10;
+
+function shouldUseMockLeaderboard() {
+  try {
+    if (window.DAILY_TRIVIA_MOCK_LEADERBOARD === true) return true;
+    const params = new URLSearchParams(window.location.search);
+    return params.get("mockLeaderboard") === "1";
+  } catch (err) {
+    return false;
+  }
+}
+
+function buildMockLeaderboard(dateId, options) {
+  const limit =
+    options && typeof options.limit === "number" && options.limit > 0
+      ? Math.min(Math.floor(options.limit), 50)
+      : LEADERBOARD_TOP_LIMIT;
+  const date =
+    typeof dateId === "string" && /^\d{4}-\d{2}-\d{2}$/.test(dateId)
+      ? dateId
+      : "2026-12-13";
+  const seed = [
+    { username: "TriviaFox", score: 28, profileId: "mockprofile00000001" },
+    { username: "QuizOtter", score: 24, profileId: "mockprofile00000002" },
+    { username: "DailySage", score: 21, profileId: "mockprofile00000003" },
+    { username: "MapWhiz", score: 19, profileId: "mockprofile00000004" },
+    { username: "SportsBee", score: 17, profileId: "mockprofile00000005" },
+    { username: "LitLynx", score: 15, profileId: "mockprofile00000006" },
+    { username: "SciNova", score: 14, profileId: "mockprofile00000007" },
+    { username: "ArtPulse", score: 12, profileId: "mockprofile00000008" },
+    { username: "KnowNest", score: 11, profileId: "mockprofile00000009" },
+    { username: "PlainJane", score: 9, profileId: "mockprofile00000010" },
+    { username: "LateBird", score: 6, profileId: "mockprofile00000011" },
+  ];
+  const youProfile = "mockprofile00000011";
+  const youName = "LateBird";
+  const top = seed.slice(0, limit).map(function (row, index) {
+    return {
+      rank: index + 1,
+      username: row.username,
+      score: row.score,
+      profileId: row.profileId,
+      isYou: row.profileId === youProfile,
+    };
+  });
+  const inTop = top.some(function (row) {
+    return row.isYou;
+  });
+  return {
+    ok: true,
+    reason: "mock",
+    date: date,
+    top: top,
+    you: inTop
+      ? null
+      : {
+          rank: 11,
+          username: youName,
+          score: 6,
+          profileId: youProfile,
+          isYou: true,
+        },
+    message: null,
+  };
 }
 
 async function createEnabledApi(config) {
@@ -238,6 +318,12 @@ async function createEnabledApi(config) {
       getDocs,
       setDoc,
       collection,
+      query,
+      orderBy,
+      limit,
+      where,
+      getCountFromServer,
+      writeBatch,
       runTransaction,
       connectFirestoreEmulator,
     },
@@ -304,6 +390,31 @@ async function createEnabledApi(config) {
     return map;
   }
 
+  function leaderboardEntryPayload(normalized) {
+    return {
+      username: state.username,
+      score: normalized.totalScore,
+      date: normalized.date,
+    };
+  }
+
+  /**
+   * Create-only score + public leaderboard row in one batch.
+   * Never overwrites an existing remote score or leaderboard entry.
+   */
+  async function writeFirstScoreAndLeaderboard(profileId, normalized) {
+    const batch = writeBatch(db);
+    batch.set(
+      doc(db, "profiles", profileId, "scores", normalized.date),
+      normalized
+    );
+    batch.set(
+      doc(db, "leaderboards", normalized.date, "entries", profileId),
+      leaderboardEntryPayload(normalized)
+    );
+    await batch.commit();
+  }
+
   /**
    * Upload localStorage dates that the account does not already have.
    * Never overwrites an existing remote score for a date.
@@ -317,10 +428,7 @@ async function createEnabledApi(config) {
       const normalized = normalizeScoreEntry(localMap[date], date);
       if (!normalized) continue;
       try {
-        await setDoc(
-          doc(db, "profiles", profileId, "scores", normalized.date),
-          normalized
-        );
+        await writeFirstScoreAndLeaderboard(profileId, normalized);
         state.scores[normalized.date] = normalized;
       } catch (err) {
         console.warn("Could not merge local score for", date, err);
@@ -376,9 +484,31 @@ async function createEnabledApi(config) {
     const localMap =
       typeof localHistoryReader === "function" ? localHistoryReader() : {};
     await mergeLocalHistory(state.profileId, localMap);
+    await backfillLeaderboardEntries(state.profileId);
 
     state.status = "signed_in";
     emit();
+  }
+
+  /**
+   * Create missing public leaderboard rows for scores that already exist
+   * (e.g. played before leaderboards shipped). Create-only — never overwrites.
+   */
+  async function backfillLeaderboardEntries(profileId) {
+    if (!state.username || !profileId) return;
+    const dates = Object.keys(state.scores);
+    for (let i = 0; i < dates.length; i += 1) {
+      const normalized = state.scores[dates[i]];
+      if (!normalized) continue;
+      try {
+        await setDoc(
+          doc(db, "leaderboards", normalized.date, "entries", profileId),
+          leaderboardEntryPayload(normalized)
+        );
+      } catch (err) {
+        /* already exists or denied — leave as-is */
+      }
+    }
   }
 
   let localHistoryReader = function () {
@@ -558,7 +688,7 @@ async function createEnabledApi(config) {
   }
 
   async function saveScoreIfFirst(entry) {
-    if (state.status !== "signed_in" || !state.profileId) {
+    if (state.status !== "signed_in" || !state.profileId || !state.username) {
       return { saved: false, reason: "not-signed-in" };
     }
     const normalized = normalizeScoreEntry(entry, entry && entry.date);
@@ -570,10 +700,7 @@ async function createEnabledApi(config) {
     }
 
     try {
-      await setDoc(
-        doc(db, "profiles", state.profileId, "scores", normalized.date),
-        normalized
-      );
+      await writeFirstScoreAndLeaderboard(state.profileId, normalized);
       state.scores[normalized.date] = normalized;
       emit();
       return { saved: true };
@@ -603,6 +730,115 @@ async function createEnabledApi(config) {
       return Object.assign({}, state.scores);
     }
     return null;
+  }
+
+  /**
+   * Public daily leaderboard for a calendar date.
+   * Returns top N (username + score) plus the signed-in player's own row when
+   * they have a score outside the top list. Readable while signed out.
+   */
+  async function getDailyLeaderboard(dateId, options) {
+    const date =
+      typeof dateId === "string" && /^\d{4}-\d{2}-\d{2}$/.test(dateId)
+        ? dateId
+        : null;
+    if (!date) {
+      return {
+        ok: false,
+        reason: "invalid-date",
+        date: null,
+        top: [],
+        you: null,
+        message: "Pick a valid date to view the leaderboard.",
+      };
+    }
+
+    const topLimit =
+      options && typeof options.limit === "number" && options.limit > 0
+        ? Math.min(Math.floor(options.limit), 50)
+        : LEADERBOARD_TOP_LIMIT;
+
+    try {
+      const entriesRef = collection(db, "leaderboards", date, "entries");
+      const topSnap = await getDocs(
+        query(entriesRef, orderBy("score", "desc"), orderBy("username"), limit(topLimit))
+      );
+
+      const top = [];
+      let youInTop = false;
+      topSnap.forEach(function (entryDoc) {
+        const data = entryDoc.data() || {};
+        const username =
+          typeof data.username === "string" ? data.username : "Player";
+        const score = typeof data.score === "number" ? data.score : 0;
+        const isYou =
+          state.status === "signed_in" &&
+          state.profileId &&
+          entryDoc.id === state.profileId;
+        if (isYou) youInTop = true;
+        top.push({
+          rank: top.length + 1,
+          username: username,
+          score: score,
+          profileId: entryDoc.id,
+          isYou: !!isYou,
+        });
+      });
+
+      let you = null;
+      if (
+        state.status === "signed_in" &&
+        state.profileId &&
+        !youInTop
+      ) {
+        const mineSnap = await getDoc(
+          doc(db, "leaderboards", date, "entries", state.profileId)
+        );
+        if (mineSnap.exists()) {
+          const mine = mineSnap.data() || {};
+          const myScore = typeof mine.score === "number" ? mine.score : 0;
+          const myUsername =
+            typeof mine.username === "string"
+              ? mine.username
+              : state.username || "You";
+          let rank = top.length + 1;
+          try {
+            const higherSnap = await getCountFromServer(
+              query(entriesRef, where("score", ">", myScore))
+            );
+            rank = (higherSnap.data().count || 0) + 1;
+          } catch (countErr) {
+            console.warn("Could not compute leaderboard rank:", countErr);
+          }
+          you = {
+            rank: rank,
+            username: myUsername,
+            score: myScore,
+            profileId: state.profileId,
+            isYou: true,
+          };
+        }
+      }
+
+      return {
+        ok: true,
+        reason: null,
+        date: date,
+        top: top,
+        you: you,
+        message: top.length === 0 ? "No scores on the board for this day yet." : null,
+      };
+    } catch (err) {
+      console.warn("Leaderboard fetch failed:", err);
+      return {
+        ok: false,
+        reason: "error",
+        date: date,
+        top: [],
+        you: null,
+        message: "Couldn’t load the leaderboard. Try again in a moment.",
+      };
+    }
   }
 
   return {
@@ -635,6 +871,7 @@ async function createEnabledApi(config) {
     claimUsername: claimUsername,
     saveScoreIfFirst: saveScoreIfFirst,
     getHistoryMap: getHistoryMap,
+    getDailyLeaderboard: getDailyLeaderboard,
     validateEmail: validateEmail,
     validatePassword: validatePassword,
     validateUsername: validateUsername,

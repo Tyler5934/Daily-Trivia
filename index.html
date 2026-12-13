@@ -350,19 +350,44 @@
                 Mon–Sun week
               </p>
             </div>
-            <ul
+            <div
               class="history-bars"
               id="history-bars"
+              role="list"
               aria-label="Scores for Selected Week"
-            ></ul>
+            ></div>
             <p class="history-week-empty" id="history-week-empty" hidden>
               No scores in this week.
             </p>
           </div>
+          <div
+            class="leaderboard"
+            id="history-leaderboard"
+            aria-labelledby="history-leaderboard-heading"
+            hidden
+          >
+            <div class="leaderboard__head">
+              <h3
+                class="leaderboard__title"
+                id="history-leaderboard-heading"
+              >
+                Daily Leaderboard
+              </h3>
+              <p class="leaderboard__date" id="history-leaderboard-date"></p>
+            </div>
+            <p class="leaderboard__hint" id="history-leaderboard-hint">
+              Tap a day in the week bars or calendar to view that date’s top scores.
+            </p>
+            <div
+              class="leaderboard__body"
+              id="history-leaderboard-body"
+              aria-live="polite"
+            ></div>
+          </div>
           <div class="history-picker" id="history-picker" hidden>
             <h3 class="history-picker__title">Pick Another Week</h3>
             <p class="lead history-picker__lead">
-              Tap a date to show that Monday–Sunday week above. Played days are marked.
+              Tap a date to show that Monday–Sunday week above and its daily leaderboard. Played days are marked.
             </p>
             <div
               class="calendar history-calendar"
@@ -448,6 +473,29 @@
               <li><span class="cal-swatch cal-swatch--played"></span> Played</li>
               <li><span class="cal-swatch cal-swatch--disabled"></span> Unavailable</li>
             </ul>
+          </div>
+          <div
+            class="leaderboard leaderboard--compact"
+            id="calendar-leaderboard"
+            aria-labelledby="calendar-leaderboard-heading"
+          >
+            <div class="leaderboard__head">
+              <h3
+                class="leaderboard__title"
+                id="calendar-leaderboard-heading"
+              >
+                Today’s Leaderboard
+              </h3>
+              <p class="leaderboard__date" id="calendar-leaderboard-date"></p>
+            </div>
+            <p class="leaderboard__hint">
+              Global top scores for today’s set. Pick a past date above to play that day.
+            </p>
+            <div
+              class="leaderboard__body"
+              id="calendar-leaderboard-body"
+              aria-live="polite"
+            ></div>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="calendar-back-btn">
