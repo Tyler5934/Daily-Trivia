@@ -20,6 +20,7 @@ import {
   deleteDoc,
   collection,
   getDocs,
+  writeBatch,
   Timestamp,
 } from "firebase/firestore";
 
@@ -415,6 +416,28 @@ describe("daily leaderboards", () => {
         validLeaderboardEntry(date, scorePayload.totalScore, "Alpha_One")
       )
     );
+  });
+
+  it("allows the client-style batch write of score + leaderboard together", async () => {
+    // Mirrors the previous writeBatch path; either sequential or batched must work.
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const scorePayload = validScore(date, [1, 2, 0, 0, 1, 0, 1]);
+    const batch = writeBatch(db);
+    batch.set(doc(db, "profiles", PROFILE_A, "scores", date), scorePayload);
+    batch.set(
+      doc(db, "leaderboards", date, "entries", PROFILE_A),
+      validLeaderboardEntry(date, scorePayload.totalScore, "Alpha_One")
+    );
+    await assertSucceeds(batch.commit());
+    const scoreSnap = await getDoc(
+      doc(db, "profiles", PROFILE_A, "scores", date)
+    );
+    const boardSnap = await getDoc(
+      doc(db, "leaderboards", date, "entries", PROFILE_A)
+    );
+    assert.equal(scoreSnap.exists(), true);
+    assert.equal(boardSnap.exists(), true);
+    assert.equal(boardSnap.data().score, scorePayload.totalScore);
   });
 
   it("allows public (signed-out) reads of leaderboard entries", async () => {
