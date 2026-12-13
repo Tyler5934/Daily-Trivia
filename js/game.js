@@ -27,6 +27,11 @@
    * Default: Mon–Sun week containing today.
    */
   let historyWeekMonday = null;
+  /** ISO date selected for the Score History daily leaderboard. */
+  let historyLeaderboardDate = null;
+  /** Monotonic token so stale leaderboard fetches don’t paint over newer ones. */
+  let historyLeaderboardRequestId = 0;
+  let calendarLeaderboardRequestId = 0;
 
   const CATEGORY_EMOJI = {
     History: "📜",
@@ -244,6 +249,10 @@
     historyWeekHint: document.getElementById("history-week-hint"),
     historyBars: document.getElementById("history-bars"),
     historyWeekEmpty: document.getElementById("history-week-empty"),
+    historyLeaderboard: document.getElementById("history-leaderboard"),
+    historyLeaderboardDate: document.getElementById("history-leaderboard-date"),
+    historyLeaderboardHint: document.getElementById("history-leaderboard-hint"),
+    historyLeaderboardBody: document.getElementById("history-leaderboard-body"),
     historyPicker: document.getElementById("history-picker"),
     histCalPrev: document.getElementById("hist-cal-prev"),
     histCalNext: document.getElementById("hist-cal-next"),
@@ -253,6 +262,9 @@
     calNext: document.getElementById("cal-next"),
     calMonth: document.getElementById("cal-month"),
     calGrid: document.getElementById("cal-grid"),
+    calendarLeaderboard: document.getElementById("calendar-leaderboard"),
+    calendarLeaderboardDate: document.getElementById("calendar-leaderboard-date"),
+    calendarLeaderboardBody: document.getElementById("calendar-leaderboard-body"),
     skipBtn: document.getElementById("skip-btn"),
     replayBtn: document.getElementById("replay-btn"),
     resultsMenuBtn: document.getElementById("results-menu-btn"),
@@ -597,6 +609,7 @@
     }
     if (els.calendarScreen && !els.calendarScreen.hidden) {
       renderCalendar();
+      loadCalendarLeaderboard();
     }
   }
 
@@ -713,6 +726,7 @@
       }
       if (els.calendarScreen && !els.calendarScreen.hidden) {
         renderCalendar();
+        loadCalendarLeaderboard();
       }
     } catch (err) {
       console.warn("Sign-out failed:", err);
@@ -1000,6 +1014,179 @@
     });
   }
 
+  function ensureHistoryLeaderboardDate(weekDates, todayIso) {
+    if (
+      historyLeaderboardDate &&
+      weekDates.indexOf(historyLeaderboardDate) !== -1 &&
+      historyLeaderboardDate <= todayIso
+    ) {
+      return historyLeaderboardDate;
+    }
+    if (weekDates.indexOf(todayIso) !== -1) {
+      historyLeaderboardDate = todayIso;
+      return historyLeaderboardDate;
+    }
+    for (let i = weekDates.length - 1; i >= 0; i -= 1) {
+      if (weekDates[i] <= todayIso) {
+        historyLeaderboardDate = weekDates[i];
+        return historyLeaderboardDate;
+      }
+    }
+    historyLeaderboardDate = weekDates[0];
+    return historyLeaderboardDate;
+  }
+
+  function selectHistoryLeaderboardDate(iso) {
+    const todayIso = nyCalendarDate();
+    if (!iso || iso > todayIso) return;
+    historyLeaderboardDate = iso;
+    historyWeekMonday = mondayOfWeek(iso);
+    const parts = parseIsoDate(iso);
+    historyCalView = { year: parts.year, monthIndex: parts.monthIndex };
+    renderHistoryScreen();
+    announce("Leaderboard for " + formatDisplayDate(iso) + ".");
+  }
+
+  function renderLeaderboardTable(result) {
+    const wrap = document.createElement("div");
+    if (!result || !result.ok) {
+      const msg = document.createElement("p");
+      msg.className = "leaderboard__message";
+      msg.textContent =
+        (result && result.message) ||
+        "Couldn’t load the leaderboard. Try again in a moment.";
+      wrap.appendChild(msg);
+      return wrap;
+    }
+
+    if (!result.top || result.top.length === 0) {
+      const msg = document.createElement("p");
+      msg.className = "leaderboard__message";
+      msg.textContent =
+        result.message || "No scores on the board for this day yet.";
+      wrap.appendChild(msg);
+      return wrap;
+    }
+
+    const table = document.createElement("table");
+    table.className = "leaderboard__table";
+    table.setAttribute("aria-label", "Top Scores");
+    const thead = document.createElement("thead");
+    thead.innerHTML =
+      "<tr><th scope=\"col\">Rank</th><th scope=\"col\">Username</th><th scope=\"col\">Score</th></tr>";
+    table.appendChild(thead);
+    const tbody = document.createElement("tbody");
+    result.top.forEach(function (row) {
+      const tr = document.createElement("tr");
+      if (row.isYou) tr.className = "leaderboard__row--you";
+      const rankTd = document.createElement("td");
+      rankTd.textContent = String(row.rank);
+      const nameTd = document.createElement("td");
+      nameTd.textContent = row.isYou
+        ? row.username + " (You)"
+        : row.username;
+      const scoreTd = document.createElement("td");
+      scoreTd.textContent = String(row.score);
+      tr.appendChild(rankTd);
+      tr.appendChild(nameTd);
+      tr.appendChild(scoreTd);
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    wrap.appendChild(table);
+
+    if (result.you) {
+      const block = document.createElement("div");
+      block.className = "leaderboard__you-block";
+      const label = document.createElement("p");
+      label.className = "leaderboard__you-label";
+      label.textContent = "Your Rank";
+      block.appendChild(label);
+      const youTable = document.createElement("table");
+      youTable.className = "leaderboard__table";
+      youTable.setAttribute("aria-label", "Your Rank");
+      const youBody = document.createElement("tbody");
+      const tr = document.createElement("tr");
+      tr.className = "leaderboard__row--you";
+      const rankTd = document.createElement("td");
+      rankTd.textContent = String(result.you.rank);
+      const nameTd = document.createElement("td");
+      nameTd.textContent = result.you.username + " (You)";
+      const scoreTd = document.createElement("td");
+      scoreTd.textContent = String(result.you.score);
+      tr.appendChild(rankTd);
+      tr.appendChild(nameTd);
+      tr.appendChild(scoreTd);
+      youBody.appendChild(tr);
+      youTable.appendChild(youBody);
+      block.appendChild(youTable);
+      wrap.appendChild(block);
+    }
+
+    return wrap;
+  }
+
+  function setLeaderboardLoading(bodyEl) {
+    if (!bodyEl) return;
+    bodyEl.innerHTML = "";
+    const msg = document.createElement("p");
+    msg.className = "leaderboard__message";
+    msg.textContent = "Loading leaderboard…";
+    bodyEl.appendChild(msg);
+  }
+
+  async function loadHistoryLeaderboard(dateIso) {
+    if (!els.historyLeaderboardBody) return;
+    const requestId = ++historyLeaderboardRequestId;
+    setLeaderboardLoading(els.historyLeaderboardBody);
+    const account = getAccount();
+    let result;
+    if (account && typeof account.getDailyLeaderboard === "function") {
+      result = await account.getDailyLeaderboard(dateIso);
+    } else {
+      result = {
+        ok: false,
+        reason: "not-ready",
+        date: dateIso,
+        top: [],
+        you: null,
+        message:
+          "Cloud leaderboards aren’t ready yet. The game still works with local scores.",
+      };
+    }
+    if (requestId !== historyLeaderboardRequestId) return;
+    els.historyLeaderboardBody.innerHTML = "";
+    els.historyLeaderboardBody.appendChild(renderLeaderboardTable(result));
+  }
+
+  async function loadCalendarLeaderboard() {
+    if (!els.calendarLeaderboardBody) return;
+    const todayIso = nyCalendarDate();
+    if (els.calendarLeaderboardDate) {
+      els.calendarLeaderboardDate.textContent = formatShortDate(todayIso);
+    }
+    const requestId = ++calendarLeaderboardRequestId;
+    setLeaderboardLoading(els.calendarLeaderboardBody);
+    const account = getAccount();
+    let result;
+    if (account && typeof account.getDailyLeaderboard === "function") {
+      result = await account.getDailyLeaderboard(todayIso);
+    } else {
+      result = {
+        ok: false,
+        reason: "not-ready",
+        date: todayIso,
+        top: [],
+        you: null,
+        message:
+          "Cloud leaderboards aren’t ready yet. The game still works with local scores.",
+      };
+    }
+    if (requestId !== calendarLeaderboardRequestId) return;
+    els.calendarLeaderboardBody.innerHTML = "";
+    els.calendarLeaderboardBody.appendChild(renderLeaderboardTable(result));
+  }
+
   function renderHistoryWeekBars(history) {
     if (!historyWeekMonday) {
       historyWeekMonday = mondayOfWeek(nyCalendarDate());
@@ -1008,6 +1195,7 @@
     const weekDates = weekDatesFromMonday(historyWeekMonday);
     const sundayIso = weekDates[6];
     const todayIso = nyCalendarDate();
+    const selectedIso = ensureHistoryLeaderboardDate(weekDates, todayIso);
 
     els.historyWeekTitle.textContent = formatWeekRangeLabel(historyWeekMonday);
     els.historyWeekHint.textContent =
@@ -1035,10 +1223,15 @@
     displayDates.forEach(function (iso) {
       const entry = history[iso];
       const score = entry ? Number(entry.totalScore) || 0 : null;
-      const li = document.createElement("li");
-      li.className = "history-bar";
-      if (iso === todayIso) li.classList.add("history-bar--today");
-      if (score === null) li.classList.add("history-bar--empty");
+      const selectable = iso <= todayIso;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "history-bar";
+      if (iso === todayIso) btn.classList.add("history-bar--today");
+      if (score === null) btn.classList.add("history-bar--empty");
+      if (iso === selectedIso) btn.classList.add("history-bar--selected");
+      btn.disabled = !selectable;
+      if (!selectable) btn.classList.add("history-bar--empty");
 
       const label = document.createElement("div");
       label.className = "history-bar__label";
@@ -1060,14 +1253,23 @@
       fill.style.width = pct + "%";
       track.appendChild(fill);
 
-      li.appendChild(label);
-      li.appendChild(track);
-      li.setAttribute(
+      btn.appendChild(label);
+      btn.appendChild(track);
+      btn.setAttribute("role", "listitem");
+      btn.setAttribute(
         "aria-label",
         formatDisplayDate(iso) +
-          (score === null ? ", not played" : ", " + score + " points")
+          (score === null ? ", not played" : ", " + score + " points") +
+          (iso === selectedIso ? ", selected for leaderboard" : "") +
+          (selectable ? ", show leaderboard" : ", future date")
       );
-      els.historyBars.appendChild(li);
+      btn.setAttribute("aria-pressed", iso === selectedIso ? "true" : "false");
+      if (selectable) {
+        btn.addEventListener("click", function () {
+          selectHistoryLeaderboardDate(iso);
+        });
+      }
+      els.historyBars.appendChild(btn);
     });
 
     els.historyWeekEmpty.hidden = playedInWeek > 0;
@@ -1098,11 +1300,7 @@
   }
 
   function selectHistoryWeek(iso) {
-    historyWeekMonday = mondayOfWeek(iso);
-    const parts = parseIsoDate(iso);
-    historyCalView = { year: parts.year, monthIndex: parts.monthIndex };
-    renderHistoryScreen();
-    announce("Showing week of " + formatDisplayDate(historyWeekMonday) + ".");
+    selectHistoryLeaderboardDate(iso);
   }
 
   function renderHistoryCalendar(history) {
@@ -1140,6 +1338,7 @@
       if (options.disabled) btn.classList.add("cal-day--disabled");
       if (options.played) btn.classList.add("cal-day--played");
       if (options.inWeek) btn.classList.add("cal-day--in-week");
+      if (options.lbSelected) btn.classList.add("cal-day--lb-selected");
       if (options.today) btn.classList.add("cal-day--today");
       btn.disabled = !!options.disabled;
 
@@ -1181,12 +1380,15 @@
       appendHistCell({ day: day, muted: true, disabled: true });
     }
 
+    const selectedLb = historyLeaderboardDate;
+
     for (let day = 1; day <= daysInMonth; day += 1) {
       const iso = isoFromParts(year, monthIndex, day);
       const isFuture = iso > todayIso;
       const isToday = iso === todayIso;
       const playedEntry = history[iso];
       const inWeek = weekSet.has(iso);
+      const lbSelected = iso === selectedLb;
       const selectable = !isFuture;
 
       let scoreLabel = "";
@@ -1198,8 +1400,11 @@
       if (inWeek) {
         ariaLabel += ", in selected week";
       }
+      if (lbSelected) {
+        ariaLabel += ", selected for leaderboard";
+      }
       if (selectable) {
-        ariaLabel += ", select this week";
+        ariaLabel += ", show week and leaderboard";
       } else {
         ariaLabel += ", future date";
       }
@@ -1211,6 +1416,7 @@
         disabled: !selectable,
         played: !!playedEntry,
         inWeek: inWeek,
+        lbSelected: lbSelected,
         scoreLabel: playedEntry ? scoreLabel : "",
         ariaLabel: ariaLabel,
         onClick: selectable
@@ -1239,23 +1445,37 @@
 
     syncHistoryRangeButtons();
 
+    // Always show week bars, picker, and leaderboard so public boards stay
+    // reachable even before the player has a personal score history.
+    els.historyWeek.hidden = false;
+    els.historyPicker.hidden = false;
+    if (els.historyLeaderboard) els.historyLeaderboard.hidden = false;
+
     if (allEntries.length === 0) {
       els.historyEmpty.hidden = false;
       els.historyStats.hidden = true;
-      els.historyWeek.hidden = true;
-      els.historyPicker.hidden = true;
       els.historyStats.innerHTML = "";
-      return;
+    } else {
+      els.historyEmpty.hidden = true;
+      const ranged = entriesInRange(allEntries, historyRangeDays, todayIso);
+      renderHistoryStats(ranged);
     }
 
-    els.historyEmpty.hidden = true;
-    els.historyWeek.hidden = false;
-    els.historyPicker.hidden = false;
-
-    const ranged = entriesInRange(allEntries, historyRangeDays, todayIso);
-    renderHistoryStats(ranged);
     renderHistoryWeekBars(history);
     renderHistoryCalendar(history);
+
+    const weekDates = weekDatesFromMonday(historyWeekMonday);
+    const lbDate = ensureHistoryLeaderboardDate(weekDates, todayIso);
+    if (els.historyLeaderboardDate) {
+      els.historyLeaderboardDate.textContent = formatShortDate(lbDate);
+    }
+    if (els.historyLeaderboardHint) {
+      els.historyLeaderboardHint.textContent =
+        "Top scores for " +
+        formatDisplayDate(lbDate) +
+        ". First completed play per player counts.";
+    }
+    loadHistoryLeaderboard(lbDate);
   }
 
   function ensureCalendarView() {
@@ -1413,6 +1633,7 @@
   function openCalendar() {
     ensureCalendarView();
     renderCalendar();
+    loadCalendarLeaderboard();
     showScreen("calendar");
     announce("Play Previous Days calendar.");
   }

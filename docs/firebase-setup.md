@@ -11,6 +11,7 @@ This guide walks through creating a free Firebase project and wiring it to the G
 - A verification email sent on account creation (play can continue while it’s pending)
 - A **unique public username** chosen after first sign-up (the only public player info)
 - **Synced score history** across devices (first completed play per date)
+- **Daily global leaderboards** (username + score) on Score History and Play Previous Days
 
 ## How auth works (and a tradeoff)
 
@@ -21,9 +22,10 @@ Accounts use Firebase Authentication’s **Email/Password** provider with the pl
 | Email + password hash | Firebase **Authentication** only | No |
 | Username | Firestore `usernames/…` and `profiles/…` | Yes (username only) |
 | Daily scores | `profiles/{id}/scores/{date}` | Yes (scores + username linkage) |
+| Daily leaderboard rows | `leaderboards/{date}/entries/{profileId}` | Yes (username + score only) |
 | Auth uid → internal profile id | `users/{uid}` | **No** — only that signed-in user |
 
-**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid.
+**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, or Auth uid.
 
 Because email is real, **Forgot Password** and verification emails work. There is no anonymous / username-only Auth path in this build.
 
@@ -69,26 +71,27 @@ Password-reset and verification emails link back through Firebase; keeping this 
 3. Choose **Start in production mode** (rules will deny everything until you publish the repo’s rules).
 4. Pick a location close to you (this cannot be changed later) → **Enable**.
 
-## 5. Publish security rules
+## 5. Publish security rules and indexes
 
-The repo includes `firestore.rules`. Those rules must be live before anyone signs in.
+The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
-### Option A — Console paste (simplest)
+### Option A — Console paste (rules) + CLI (indexes)
 
 1. In Firestore, open the **Rules** tab.
 2. Open `firestore.rules` from this repository.
 3. Copy the entire file into the console editor (replace any default rules).
 4. Click **Publish**.
+5. Deploy indexes with the CLI (below), or create the composite index when the console link appears after the first leaderboard query.
 
-### Option B — Firebase CLI
+### Option B — Firebase CLI (rules + indexes)
 
 ```bash
 # from the repo root (once), after npm i -g firebase-tools and firebase login
 firebase use YOUR_PROJECT_ID
-firebase deploy --only firestore:rules
+firebase deploy --only firestore:rules,firestore:indexes
 ```
 
-`firebase.json` in the repo already points at `firestore.rules`.
+`firebase.json` in the repo already points at `firestore.rules` and `firestore.indexes.json`.
 
 ## 6. Register a web app and copy the config
 
@@ -121,9 +124,11 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 3. **Create Account** with a real email + password (8+ characters) → choose a unique username on **Choose a Username**.
 4. Check that email for a verification message (optional to complete; play still works).
 5. Finish a day’s run → open **Score History** and confirm the score appears.
-6. On another browser/device, **Sign In** with the same email → history should sync.
-7. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
-8. **Sign Out** → the game still works; history falls back to this browser’s local scores.
+6. On **Score History**, tap a day in the week bars (or week-picker calendar) and confirm the **Daily Leaderboard** lists username + score (your row highlighted when applicable).
+7. Open **Play Previous Days** and confirm **Today’s Leaderboard** loads (readable while signed out).
+8. On another browser/device, **Sign In** with the same email → history should sync.
+9. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
+10. **Sign Out** → the game still works; history falls back to this browser’s local scores; public leaderboards still load.
 
 ### Local check without real credentials
 
@@ -156,7 +161,9 @@ That starts the Firestore emulator, runs allow/deny cases from `rules-test/` (in
 | Username save fails / permission denied | Publish the repo’s `firestore.rules` |
 | Reset / verification emails missing | Check spam; confirm Email/Password provider is enabled; confirm authorized domains |
 | Scores don’t sync | Confirm you’re signed in (username shown on the menu) and rules are published |
+| Leaderboard query / index error | Deploy `firestore.indexes.json` (`firebase deploy --only firestore:indexes`) and wait until the index is Enabled |
+| Leaderboard empty after a scored run | Confirm rules include `leaderboards/{date}/entries` create-once; hard-refresh after Pages deploys |
 
 ## Out of scope
 
-Leaderboards, public player search, and Google sign-in are not part of this setup.
+Public player search and Google sign-in are not part of this setup.

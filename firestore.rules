@@ -141,6 +141,26 @@ service cloud.firestore {
         && usernameKey(data.username) == nameKey;
     }
 
+    /**
+     * Public daily leaderboard row: username + score only (no email, name, or uid).
+     * Score must match the player's create-only score doc for that date (written
+     * together from the client). First entry per profile/date only.
+     */
+    function leaderboardEntryValid(dateId, profileId, data) {
+      return onlyKeys(data, ['username', 'score', 'date'])
+        && data.date == dateId
+        && isValidDateId(data.date)
+        && dateNotFuture(data.date)
+        && isIntGte0(data.score)
+        && isValidUsername(data.username)
+        && ownsProfile(profileId)
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.username
+          == data.username
+        && existsAfter(/databases/$(database)/documents/profiles/$(profileId)/scores/$(dateId))
+        && getAfter(/databases/$(database)/documents/profiles/$(profileId)/scores/$(dateId)).data.totalScore
+          == data.score;
+    }
+
     function ownsProfile(profileId) {
       return signedIn()
         && exists(/databases/$(database)/documents/users/$(request.auth.uid))
@@ -200,6 +220,23 @@ service cloud.firestore {
         allow create: if ownsProfile(profileId)
           && isValidDateId(dateId)
           && scoreDocValid(request.resource.data, dateId);
+        allow update, delete: if false;
+      }
+    }
+
+    // ——— public daily leaderboards (username + score only) ———
+    // Path: leaderboards/{date}/entries/{profileId}
+    // Readable by anyone (including signed out). Create-once by the profile owner.
+
+    match /leaderboards/{dateId} {
+      allow read: if false;
+      allow write: if false;
+
+      match /entries/{profileId} {
+        allow read: if true;
+        allow create: if isValidDateId(dateId)
+          && isValidProfileId(profileId)
+          && leaderboardEntryValid(dateId, profileId, request.resource.data);
         allow update, delete: if false;
       }
     }

@@ -388,11 +388,145 @@ describe("scores", () => {
   });
 });
 
+function validLeaderboardEntry(date, score, username) {
+  return {
+    date,
+    score,
+    username: username || "Alpha_One",
+  };
+}
+
+describe("daily leaderboards", () => {
+  const date = pastDate();
+
+  beforeEach(async () => {
+    await seedOwnerA();
+  });
+
+  it("allows the owner to create a matching score + leaderboard entry", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const scorePayload = validScore(date, [2, 1, 0, 3, 1, 0, 2]);
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), scorePayload)
+    );
+    await assertSucceeds(
+      setDoc(
+        doc(db, "leaderboards", date, "entries", PROFILE_A),
+        validLeaderboardEntry(date, scorePayload.totalScore, "Alpha_One")
+      )
+    );
+  });
+
+  it("allows public (signed-out) reads of leaderboard entries", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "leaderboards", date, "entries", PROFILE_A),
+        validLeaderboardEntry(date, 9, "Alpha_One")
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertSucceeds(
+      getDoc(doc(db, "leaderboards", date, "entries", PROFILE_A))
+    );
+    await assertSucceeds(
+      getDocs(collection(db, "leaderboards", date, "entries"))
+    );
+  });
+
+  it("denies overwriting or deleting a leaderboard entry", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const scorePayload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), scorePayload)
+    );
+    const ref = doc(db, "leaderboards", date, "entries", PROFILE_A);
+    await assertSucceeds(
+      setDoc(ref, validLeaderboardEntry(date, scorePayload.totalScore))
+    );
+    await assertFails(
+      setDoc(ref, validLeaderboardEntry(date, 99, "Alpha_One"))
+    );
+    await assertFails(updateDoc(ref, { score: 99 }));
+    await assertFails(deleteDoc(ref));
+  });
+
+  it("denies leaderboard entries that include email or auth uid fields", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const scorePayload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), scorePayload)
+    );
+    await assertFails(
+      setDoc(doc(db, "leaderboards", date, "entries", PROFILE_A), {
+        ...validLeaderboardEntry(date, scorePayload.totalScore),
+        email: "leak@example.com",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "leaderboards", date, "entries", PROFILE_A), {
+        ...validLeaderboardEntry(date, scorePayload.totalScore),
+        uid: USER_A,
+      })
+    );
+  });
+
+  it("denies a leaderboard entry whose score does not match the score doc", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const scorePayload = validScore(date, [2, 0, 0, 0, 0, 0, 0]);
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), scorePayload)
+    );
+    await assertFails(
+      setDoc(
+        doc(db, "leaderboards", date, "entries", PROFILE_A),
+        validLeaderboardEntry(date, 99, "Alpha_One")
+      )
+    );
+  });
+
+  it("denies another user writing under this profile’s leaderboard path", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(doc(db, "users", USER_B), {
+        profileId: PROFILE_B,
+        username: "Beta_Two",
+      });
+      await setDoc(doc(db, "profiles", PROFILE_B), {
+        username: "Beta_Two",
+        createdAt: Timestamp.now(),
+      });
+      await setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      );
+    });
+    const db = testEnv.authenticatedContext(USER_B).firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "leaderboards", date, "entries", PROFILE_A),
+        validLeaderboardEntry(date, 1, "Beta_Two")
+      )
+    );
+  });
+
+  it("denies unauthenticated leaderboard creates", async () => {
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "leaderboards", date, "entries", PROFILE_A),
+        validLeaderboardEntry(date, 1, "Alpha_One")
+      )
+    );
+  });
+});
+
 describe("smoke", () => {
   it("loads non-empty rules", () => {
     assert.ok(RULES.includes("rules_version"));
     assert.ok(RULES.includes("match /users/{uid}"));
     assert.ok(RULES.includes("match /usernames/{nameKey}"));
     assert.ok(RULES.includes("match /scores/{dateId}"));
+    assert.ok(RULES.includes("match /leaderboards/{dateId}"));
   });
 });
