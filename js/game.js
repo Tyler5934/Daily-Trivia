@@ -32,6 +32,7 @@
   /** Monotonic token so stale leaderboard fetches don’t paint over newer ones. */
   let historyLeaderboardRequestId = 0;
   let calendarLeaderboardRequestId = 0;
+  let todayScoresLeaderboardRequestId = 0;
 
   const CATEGORY_EMOJI = {
     History: "📜",
@@ -232,6 +233,7 @@
     usernameScreen: document.getElementById("username-screen"),
     historyScreen: document.getElementById("history-screen"),
     calendarScreen: document.getElementById("calendar-screen"),
+    todayScoresScreen: document.getElementById("today-scores-screen"),
     gameScreen: document.getElementById("game-screen"),
     resultsScreen: document.getElementById("results-screen"),
     startBtn: document.getElementById("start-btn"),
@@ -239,6 +241,15 @@
     menuBackBtn: document.getElementById("menu-back-btn"),
     historyBtn: document.getElementById("history-btn"),
     calendarBtn: document.getElementById("calendar-btn"),
+    todayHighScoresBtn: document.getElementById("today-high-scores-btn"),
+    todayScoresBackBtn: document.getElementById("today-scores-back-btn"),
+    todayScoresMenuTopBtn: document.getElementById("today-scores-menu-top-btn"),
+    todayScoresLeaderboardDate: document.getElementById(
+      "today-scores-leaderboard-date"
+    ),
+    todayScoresLeaderboardBody: document.getElementById(
+      "today-scores-leaderboard-body"
+    ),
     historyBackBtn: document.getElementById("history-back-btn"),
     calendarBackBtn: document.getElementById("calendar-back-btn"),
     historyRange: document.getElementById("history-range"),
@@ -269,6 +280,14 @@
     replayBtn: document.getElementById("replay-btn"),
     resultsMenuBtn: document.getElementById("results-menu-btn"),
     resultsMenuTopBtn: document.getElementById("results-menu-top-btn"),
+    startMenuTopBtn: document.getElementById("start-menu-top-btn"),
+    historyMenuTopBtn: document.getElementById("history-menu-top-btn"),
+    calendarMenuTopBtn: document.getElementById("calendar-menu-top-btn"),
+    signInMenuTopBtn: document.getElementById("sign-in-menu-top-btn"),
+    createAccountMenuTopBtn: document.getElementById(
+      "create-account-menu-top-btn"
+    ),
+    forgotMenuTopBtn: document.getElementById("forgot-menu-top-btn"),
     copySummaryBtn: document.getElementById("copy-summary-btn"),
     answerForm: document.getElementById("answer-form"),
     answerInput: document.getElementById("answer-input"),
@@ -369,8 +388,26 @@
     }
     els.historyScreen.hidden = name !== "history";
     els.calendarScreen.hidden = name !== "calendar";
+    if (els.todayScoresScreen) {
+      els.todayScoresScreen.hidden = name !== "today-scores";
+    }
     els.gameScreen.hidden = name !== "game";
     els.resultsScreen.hidden = name !== "results";
+  }
+
+  /** True when the player has an official completion for today’s NY date. */
+  function hasCompletedToday() {
+    const today = nyCalendarDate();
+    const history = getEffectiveHistory();
+    if (history && history[today]) return true;
+    // Local write can land before a signed-in remote cache refreshes.
+    const local = readLocalHistory();
+    return !!(local && local[today]);
+  }
+
+  function updateTodayHighScoresVisibility() {
+    if (!els.todayHighScoresBtn) return;
+    els.todayHighScoresBtn.hidden = !hasCompletedToday();
   }
 
   function readLocalHistory() {
@@ -676,12 +713,17 @@
       announce("Signed in as " + snap.username + ".");
     }
 
+    updateTodayHighScoresVisibility();
+
     if (els.historyScreen && !els.historyScreen.hidden) {
       renderHistoryScreen();
     }
     if (els.calendarScreen && !els.calendarScreen.hidden) {
       renderCalendar();
       loadCalendarLeaderboard();
+    }
+    if (els.todayScoresScreen && !els.todayScoresScreen.hidden) {
+      loadTodayScoresLeaderboard();
     }
   }
 
@@ -1259,6 +1301,34 @@
     els.calendarLeaderboardBody.appendChild(renderLeaderboardTable(result));
   }
 
+  async function loadTodayScoresLeaderboard() {
+    if (!els.todayScoresLeaderboardBody) return;
+    const todayIso = nyCalendarDate();
+    if (els.todayScoresLeaderboardDate) {
+      els.todayScoresLeaderboardDate.textContent = formatShortDate(todayIso);
+    }
+    const requestId = ++todayScoresLeaderboardRequestId;
+    setLeaderboardLoading(els.todayScoresLeaderboardBody);
+    const account = getAccount();
+    let result;
+    if (account && typeof account.getDailyLeaderboard === "function") {
+      result = await account.getDailyLeaderboard(todayIso);
+    } else {
+      result = {
+        ok: false,
+        reason: "not-ready",
+        date: todayIso,
+        top: [],
+        you: null,
+        message:
+          "Cloud leaderboards aren’t ready yet. The game still works with local scores.",
+      };
+    }
+    if (requestId !== todayScoresLeaderboardRequestId) return;
+    els.todayScoresLeaderboardBody.innerHTML = "";
+    els.todayScoresLeaderboardBody.appendChild(renderLeaderboardTable(result));
+  }
+
   function renderHistoryWeekBars(history) {
     if (!historyWeekMonday) {
       historyWeekMonday = mondayOfWeek(nyCalendarDate());
@@ -1692,6 +1762,7 @@
   function openMenu() {
     clearTimer();
     updateAccountPanel();
+    updateTodayHighScoresVisibility();
     showScreen("menu");
     announce("Main Menu.");
   }
@@ -1708,6 +1779,16 @@
     loadCalendarLeaderboard();
     showScreen("calendar");
     announce("Play Previous Days calendar.");
+  }
+
+  function openTodayHighScores() {
+    if (!hasCompletedToday()) {
+      updateTodayHighScoresVisibility();
+      return;
+    }
+    loadTodayScoresLeaderboard();
+    showScreen("today-scores");
+    announce("Today’s High Scores.");
   }
 
   function returnToStart() {
@@ -2288,9 +2369,18 @@
   els.startBtn.addEventListener("click", startGame);
   els.replayBtn.addEventListener("click", startGame);
   els.resultsMenuBtn.addEventListener("click", openMenu);
-  if (els.resultsMenuTopBtn) {
-    els.resultsMenuTopBtn.addEventListener("click", openMenu);
-  }
+  [
+    els.resultsMenuTopBtn,
+    els.startMenuTopBtn,
+    els.historyMenuTopBtn,
+    els.calendarMenuTopBtn,
+    els.signInMenuTopBtn,
+    els.createAccountMenuTopBtn,
+    els.forgotMenuTopBtn,
+    els.todayScoresMenuTopBtn,
+  ].forEach(function (btn) {
+    if (btn) btn.addEventListener("click", openMenu);
+  });
   els.copySummaryBtn.addEventListener("click", onCopySummary);
   els.skipBtn.addEventListener("click", onSkip);
   els.answerForm.addEventListener("submit", onSubmit);
@@ -2300,6 +2390,12 @@
   els.menuBackBtn.addEventListener("click", returnToStart);
   els.historyBtn.addEventListener("click", openHistory);
   els.calendarBtn.addEventListener("click", openCalendar);
+  if (els.todayHighScoresBtn) {
+    els.todayHighScoresBtn.addEventListener("click", openTodayHighScores);
+  }
+  if (els.todayScoresBackBtn) {
+    els.todayScoresBackBtn.addEventListener("click", openMenu);
+  }
   els.historyBackBtn.addEventListener("click", openMenu);
   els.calendarBackBtn.addEventListener("click", openMenu);
   els.calPrev.addEventListener("click", function () {
