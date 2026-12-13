@@ -345,11 +345,25 @@
           </div>
           <div class="history-week" id="history-week" hidden>
             <div class="history-week__head">
-              <h3 class="history-week__title" id="history-week-title">This Week</h3>
-              <p class="history-week__hint" id="history-week-hint">
-                Mon–Sun week
-              </p>
+              <div class="history-week__head-text">
+                <h3 class="history-week__title" id="history-week-title">This Week</h3>
+                <p class="history-week__hint" id="history-week-hint">
+                  Mon–Sun week
+                </p>
+              </div>
+              <label class="history-date" for="history-date-input">
+                <span class="history-date__label">Jump to Date</span>
+                <input
+                  type="date"
+                  id="history-date-input"
+                  class="history-date__input"
+                  aria-describedby="history-date-hint"
+                />
+              </label>
             </div>
+            <p class="history-date__hint" id="history-date-hint">
+              Pick a date to show its Monday–Sunday week and daily leaderboard.
+            </p>
             <div
               class="history-bars"
               id="history-bars"
@@ -376,54 +390,13 @@
               <p class="leaderboard__date" id="history-leaderboard-date"></p>
             </div>
             <p class="leaderboard__hint" id="history-leaderboard-hint">
-              Tap a day in the week bars or calendar to view that date’s top scores.
+              Tap a day in the week bars or pick a date to view that date’s top scores.
             </p>
             <div
               class="leaderboard__body"
               id="history-leaderboard-body"
               aria-live="polite"
             ></div>
-          </div>
-          <div class="history-picker" id="history-picker" hidden>
-            <h3 class="history-picker__title">Pick Another Week</h3>
-            <p class="lead history-picker__lead">
-              Tap a date to show that Monday–Sunday week above and its daily leaderboard. Played days are marked.
-            </p>
-            <div
-              class="calendar history-calendar"
-              id="history-calendar"
-              aria-label="Week Picker Calendar"
-            >
-              <div class="calendar__nav">
-                <button
-                  type="button"
-                  class="btn btn--ghost btn--icon"
-                  id="hist-cal-prev"
-                  aria-label="Previous Month"
-                >
-                  ‹
-                </button>
-                <p class="calendar__month" id="hist-cal-month" aria-live="polite"></p>
-                <button
-                  type="button"
-                  class="btn btn--ghost btn--icon"
-                  id="hist-cal-next"
-                  aria-label="Next Month"
-                >
-                  ›
-                </button>
-              </div>
-              <div class="calendar__weekdays" aria-hidden="true">
-                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span
-                ><span>Thu</span><span>Fri</span><span>Sat</span>
-              </div>
-              <div class="calendar__grid" id="hist-cal-grid" role="grid"></div>
-              <ul class="calendar__legend" aria-label="Legend">
-                <li><span class="cal-swatch cal-swatch--played"></span> Played</li>
-                <li><span class="cal-swatch cal-swatch--week"></span> Selected Week</li>
-                <li><span class="cal-swatch cal-swatch--today"></span> Today</li>
-              </ul>
-            </div>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="history-back-btn">
