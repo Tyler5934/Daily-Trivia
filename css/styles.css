@@ -810,10 +810,16 @@ body::before {
   color: var(--accent);
 }
 
-.results-top-nav {
+.screen-top-nav {
   display: flex;
   justify-content: flex-end;
   margin: -0.15rem 0 0.15rem;
+}
+
+.screen-top-nav .btn {
+  min-height: 2.25rem;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.9rem;
 }
 
 .calendar__nav {
@@ -1469,14 +1475,6 @@ body::before {
   }
 
   .history-date__input {
-    width: 100%;
-  }
-
-  .results-top-nav {
-    justify-content: stretch;
-  }
-
-  .results-top-nav .btn {
     width: 100%;
   }
 

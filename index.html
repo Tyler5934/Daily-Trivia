@@ -41,6 +41,11 @@
           class="screen"
           aria-labelledby="start-heading"
         >
+          <div class="screen-top-nav">
+            <button type="button" class="btn btn--ghost" id="start-menu-top-btn">
+              Menu
+            </button>
+          </div>
           <h2 id="start-heading" class="sr-only">How to Play</h2>
           <p class="daily-date" id="daily-date" aria-live="polite">
             Loading today’s questions…
@@ -128,6 +133,16 @@
               <span class="menu-item__label">Play Previous Days</span>
               <span class="menu-item__hint">Pick a date from the calendar</span>
             </button>
+            <button
+              type="button"
+              class="menu-item"
+              id="today-high-scores-btn"
+              role="listitem"
+              hidden
+            >
+              <span class="menu-item__label">Today’s High Scores</span>
+              <span class="menu-item__hint">Global leaderboard for today’s set</span>
+            </button>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="menu-back-btn">
@@ -142,6 +157,11 @@
           hidden
           aria-labelledby="sign-in-heading"
         >
+          <div class="screen-top-nav">
+            <button type="button" class="btn btn--ghost" id="sign-in-menu-top-btn">
+              Menu
+            </button>
+          </div>
           <h2 id="sign-in-heading" class="screen-title">Sign In</h2>
           <p class="lead">Use the email and password for your Daily Trivia account.</p>
           <form class="auth-form" id="sign-in-form" autocomplete="on" novalidate>
@@ -186,6 +206,15 @@
           hidden
           aria-labelledby="create-account-heading"
         >
+          <div class="screen-top-nav">
+            <button
+              type="button"
+              class="btn btn--ghost"
+              id="create-account-menu-top-btn"
+            >
+              Menu
+            </button>
+          </div>
           <h2 id="create-account-heading" class="screen-title">Create Account</h2>
           <p class="lead">
             Your email stays private. After you create an account, you’ll choose a public username.
@@ -230,6 +259,11 @@
           hidden
           aria-labelledby="forgot-heading"
         >
+          <div class="screen-top-nav">
+            <button type="button" class="btn btn--ghost" id="forgot-menu-top-btn">
+              Menu
+            </button>
+          </div>
           <h2 id="forgot-heading" class="screen-title">Forgot Password</h2>
           <p class="lead">
             Enter your email and we’ll send a reset link if an account exists for it.
@@ -303,6 +337,11 @@
           hidden
           aria-labelledby="history-heading"
         >
+          <div class="screen-top-nav">
+            <button type="button" class="btn btn--ghost" id="history-menu-top-btn">
+              Menu
+            </button>
+          </div>
           <h2 id="history-heading" class="screen-title">Score History</h2>
           <div
             class="history-range"
@@ -406,11 +445,63 @@
         </section>
 
         <section
+          id="today-scores-screen"
+          class="screen"
+          hidden
+          aria-labelledby="today-scores-heading"
+        >
+          <div class="screen-top-nav">
+            <button
+              type="button"
+              class="btn btn--ghost"
+              id="today-scores-menu-top-btn"
+            >
+              Menu
+            </button>
+          </div>
+          <h2 id="today-scores-heading" class="screen-title">Today’s High Scores</h2>
+          <p class="lead">
+            Global top scores for today’s Daily Trivia set.
+          </p>
+          <div
+            class="leaderboard"
+            id="today-scores-leaderboard"
+            aria-labelledby="today-scores-heading"
+          >
+            <div class="leaderboard__head">
+              <h3 class="leaderboard__title" id="today-scores-leaderboard-title">
+                Daily Leaderboard
+              </h3>
+              <p class="leaderboard__date" id="today-scores-leaderboard-date"></p>
+            </div>
+            <div
+              class="leaderboard__body"
+              id="today-scores-leaderboard-body"
+              aria-live="polite"
+            ></div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn--ghost" id="today-scores-back-btn">
+              Back to Menu
+            </button>
+          </div>
+        </section>
+
+        <section
           id="calendar-screen"
           class="screen"
           hidden
           aria-labelledby="calendar-heading"
         >
+          <div class="screen-top-nav">
+            <button
+              type="button"
+              class="btn btn--ghost"
+              id="calendar-menu-top-btn"
+            >
+              Menu
+            </button>
+          </div>
           <h2 id="calendar-heading" class="screen-title">Play Previous Days</h2>
           <p class="lead">
             Choose a date that has a question set. Future dates and empty days stay locked.
@@ -553,7 +644,7 @@
           hidden
           aria-labelledby="results-heading"
         >
-          <div class="results-top-nav">
+          <div class="screen-top-nav">
             <button type="button" class="btn btn--ghost" id="results-menu-top-btn">
               Menu
             </button>
