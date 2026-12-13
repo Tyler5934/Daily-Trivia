@@ -542,66 +542,149 @@
         {
           "id": "2026-12-12-history",
           "category": "History",
-          "prompt": "List as many of the Seven Wonders of the Ancient World as you can.",
+          "prompt": "List as many of the 15 republics of the Soviet Union at its dissolution as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Great Pyramid of Giza",
+              "canonical": "Russia",
               "aliases": [
-                "great pyramid",
-                "the great pyramid",
-                "pyramid of giza",
-                "pyramids of giza",
-                "pyramid of khufu",
-                "cheops pyramid",
-                "pyramid of cheops"
+                "rsfsr",
+                "russian sfsr",
+                "russian soviet federative socialist republic",
+                "russian federation",
+                "russa"
               ]
             },
             {
-              "canonical": "Hanging Gardens of Babylon",
+              "canonical": "Ukraine",
               "aliases": [
-                "hanging gardens",
-                "gardens of babylon"
+                "ukrainian ssr",
+                "ukrainian soviet socialist republic",
+                "the ukraine",
+                "ukrane"
               ]
             },
             {
-              "canonical": "Statue of Zeus at Olympia",
+              "canonical": "Belarus",
               "aliases": [
-                "statue of zeus",
-                "zeus at olympia",
-                "olympian zeus"
+                "byelorussia",
+                "belorussia",
+                "byelorussian ssr",
+                "belorussian ssr",
+                "belarusian ssr",
+                "byelorussian soviet socialist republic",
+                "belorussian soviet socialist republic",
+                "belarusian soviet socialist republic"
               ]
             },
             {
-              "canonical": "Temple of Artemis at Ephesus",
+              "canonical": "Uzbekistan",
               "aliases": [
-                "temple of artemis",
-                "temple of diana",
-                "artemision",
-                "temple of diana at ephesus"
+                "uzbek ssr",
+                "uzbek soviet socialist republic",
+                "uzbekstan"
               ]
             },
             {
-              "canonical": "Mausoleum at Halicarnassus",
+              "canonical": "Kazakhstan",
               "aliases": [
-                "mausoleum of halicarnassus",
-                "tomb of mausolus"
+                "kazakh ssr",
+                "kazakh soviet socialist republic",
+                "kazakstan",
+                "khazakhstan"
               ]
             },
             {
-              "canonical": "Colossus of Rhodes",
+              "canonical": "Georgia",
               "aliases": [
-                "colossus",
-                "the colossus"
+                "georgian ssr",
+                "georgian soviet socialist republic",
+                "sakartvelo"
               ]
             },
             {
-              "canonical": "Lighthouse of Alexandria",
+              "canonical": "Azerbaijan",
               "aliases": [
-                "pharos",
-                "pharos of alexandria",
-                "alexandria lighthouse",
-                "lighthouse at alexandria"
+                "azerbaijan ssr",
+                "azerbaijan soviet socialist republic",
+                "azerbaidzhan",
+                "azerbaycan",
+                "azerbaizan"
+              ]
+            },
+            {
+              "canonical": "Lithuania",
+              "aliases": [
+                "lithuanian ssr",
+                "lithuanian soviet socialist republic",
+                "lietuva"
+              ]
+            },
+            {
+              "canonical": "Moldova",
+              "aliases": [
+                "moldavian ssr",
+                "moldavian soviet socialist republic",
+                "moldovan soviet socialist republic",
+                "moldavia",
+                "republic of moldova"
+              ]
+            },
+            {
+              "canonical": "Latvia",
+              "aliases": [
+                "latvian ssr",
+                "latvian soviet socialist republic",
+                "latvija"
+              ]
+            },
+            {
+              "canonical": "Kyrgyzstan",
+              "aliases": [
+                "kirghizia",
+                "kirgizia",
+                "kirghiz ssr",
+                "kyrgyz republic",
+                "kirghizstan",
+                "kyrgystan",
+                "kirghiz soviet socialist republic",
+                "kyrgyz soviet socialist republic"
+              ]
+            },
+            {
+              "canonical": "Tajikistan",
+              "aliases": [
+                "tajik ssr",
+                "tajik soviet socialist republic",
+                "tadzhik soviet socialist republic",
+                "tadzhikistan",
+                "tadjikistan",
+                "tajikstan"
+              ]
+            },
+            {
+              "canonical": "Armenia",
+              "aliases": [
+                "armenian ssr",
+                "armenian soviet socialist republic",
+                "hayastan"
+              ]
+            },
+            {
+              "canonical": "Turkmenistan",
+              "aliases": [
+                "turkmen ssr",
+                "turkmen soviet socialist republic",
+                "turkmenia",
+                "turkmenstan"
+              ]
+            },
+            {
+              "canonical": "Estonia",
+              "aliases": [
+                "estonian ssr",
+                "estonian soviet socialist republic",
+                "eesti"
               ]
             }
           ]
@@ -609,74 +692,81 @@
         {
           "id": "2026-12-12-geography",
           "category": "Geography",
-          "prompt": "List as many countries that share a land border with Germany as you can.",
+          "prompt": "List as many of the 10 largest islands in the world, excluding continents, as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Denmark",
+              "canonical": "Greenland",
               "aliases": [
-                "danmark"
+                "kalaallit nunaat",
+                "gronland",
+                "grenland"
               ]
             },
             {
-              "canonical": "Poland",
+              "canonical": "New Guinea",
               "aliases": [
-                "polska",
-                "polland"
+                "new guinnea",
+                "new guinie"
               ]
             },
             {
-              "canonical": "Czech Republic",
+              "canonical": "Borneo",
               "aliases": [
-                "czechia",
-                "czech",
-                "the czech republic"
+                "bornoe",
+                "borneao"
               ]
             },
             {
-              "canonical": "Austria",
+              "canonical": "Madagascar",
               "aliases": [
-                "osterreich",
-                "oesterreich"
+                "madigascar",
+                "madagaskar",
+                "madagasgar"
               ]
             },
             {
-              "canonical": "Switzerland",
+              "canonical": "Baffin Island",
               "aliases": [
-                "swiss",
-                "schweiz",
-                "suisse",
-                "svizzera"
+                "baffin",
+                "baffinland"
               ]
             },
             {
-              "canonical": "France",
+              "canonical": "Sumatra",
               "aliases": [
-                "french republic"
+                "sumatera",
+                "sumarta"
               ]
             },
             {
-              "canonical": "Luxembourg",
+              "canonical": "Honshu",
               "aliases": [
-                "luxemburg",
-                "grand duchy of luxembourg"
+                "honshu island",
+                "honsu",
+                "honshuu"
               ]
             },
             {
-              "canonical": "Belgium",
+              "canonical": "Victoria Island",
               "aliases": [
-                "belguim",
-                "belgique",
-                "belgie"
+                "victoria island canada"
               ]
             },
             {
-              "canonical": "Netherlands",
+              "canonical": "Great Britain",
               "aliases": [
-                "holland",
-                "the netherlands",
-                "nederland",
-                "kingdom of the netherlands"
+                "britain",
+                "great britian",
+                "great britan",
+                "island of great britain"
+              ]
+            },
+            {
+              "canonical": "Ellesmere Island",
+              "aliases": [
+                "ellesmere",
+                "ellesmer"
               ]
             }
           ]
@@ -684,90 +774,76 @@
         {
           "id": "2026-12-12-science",
           "category": "Science & Nature",
-          "prompt": "List as many of the ten main cloud types as you can.",
+          "prompt": "List as many of the 10 minerals on the Mohs hardness scale as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Cirrus",
+              "canonical": "Talc",
               "aliases": [
-                "cirrus cloud",
-                "cirrus clouds",
-                "cirris"
+                "talcum",
+                "talcum powder"
               ]
             },
             {
-              "canonical": "Cirrocumulus",
+              "canonical": "Gypsum",
               "aliases": [
-                "cirro cumulus",
-                "cirrocumulus cloud",
-                "cirrocumulus clouds"
+                "gypum",
+                "gypsom"
               ]
             },
             {
-              "canonical": "Cirrostratus",
+              "canonical": "Calcite",
               "aliases": [
-                "cirro stratus",
-                "cirrostratus cloud",
-                "cirrostratus clouds"
+                "calsite",
+                "kalcite"
               ]
             },
             {
-              "canonical": "Altocumulus",
+              "canonical": "Fluorite",
               "aliases": [
-                "alto cumulus",
-                "altocumulus cloud",
-                "altocumulus clouds"
+                "fluorspar",
+                "flourite"
               ]
             },
             {
-              "canonical": "Altostratus",
+              "canonical": "Apatite",
               "aliases": [
-                "alto stratus",
-                "altostratus cloud",
-                "altostratus clouds"
+                "apatit",
+                "appetite"
               ]
             },
             {
-              "canonical": "Nimbostratus",
+              "canonical": "Orthoclase",
               "aliases": [
-                "nimbo stratus",
-                "nimbus stratus",
-                "nimbostratus cloud",
-                "nimbostratus clouds"
+                "feldspar",
+                "felspar",
+                "orthoclase feldspar",
+                "potassium feldspar"
               ]
             },
             {
-              "canonical": "Stratocumulus",
+              "canonical": "Quartz",
               "aliases": [
-                "strato cumulus",
-                "stratocumulus cloud",
-                "stratocumulus clouds"
+                "qwartz"
               ]
             },
             {
-              "canonical": "Stratus",
+              "canonical": "Topaz",
               "aliases": [
-                "stratus cloud",
-                "stratus clouds"
+                "topas"
               ]
             },
             {
-              "canonical": "Cumulus",
+              "canonical": "Corundum",
               "aliases": [
-                "cumulus cloud",
-                "cumulus clouds",
-                "cumulous"
+                "corundom",
+                "carundum"
               ]
             },
             {
-              "canonical": "Cumulonimbus",
+              "canonical": "Diamond",
               "aliases": [
-                "cumulo nimbus",
-                "cumulonimbus cloud",
-                "cumulonimbus clouds",
-                "thunderhead",
-                "thunderheads",
-                "cumulonibus"
+                "diamonds"
               ]
             }
           ]
@@ -775,55 +851,106 @@
         {
           "id": "2026-12-12-sports",
           "category": "Sports",
-          "prompt": "List as many men's golfers who have won the Masters, the PGA Championship, the U.S. Open, and the Open Championship as you can.",
+          "prompt": "List as many players on the 1992 United States men's Olympic basketball Dream Team as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Gene Sarazen",
+              "canonical": "Charles Barkley",
               "aliases": [
-                "sarazen",
-                "sarazan",
-                "gene sarazan"
+                "barkley",
+                "sir charles",
+                "chuck barkley",
+                "barkely"
               ]
             },
             {
-              "canonical": "Ben Hogan",
+              "canonical": "Larry Bird",
               "aliases": [
-                "hogan",
-                "ben hogen"
+                "bird",
+                "larry joe bird"
               ]
             },
             {
-              "canonical": "Gary Player",
+              "canonical": "Clyde Drexler",
               "aliases": [
-                "player"
+                "drexler",
+                "clyde the glide"
               ]
             },
             {
-              "canonical": "Jack Nicklaus",
+              "canonical": "Patrick Ewing",
               "aliases": [
-                "nicklaus",
-                "jack nicholas",
-                "nicholas",
-                "golden bear"
+                "ewing",
+                "patrick aloysius ewing"
               ]
             },
             {
-              "canonical": "Tiger Woods",
+              "canonical": "Magic Johnson",
               "aliases": [
-                "tiger",
-                "woods",
-                "tiger wood"
+                "magic",
+                "earvin johnson",
+                "earvin magic johnson"
               ]
             },
             {
-              "canonical": "Rory McIlroy",
+              "canonical": "Michael Jordan",
               "aliases": [
-                "mcilroy",
-                "rory",
-                "rory mcelroy",
-                "mc ilroy",
-                "rory macilroy"
+                "jordan",
+                "mj",
+                "air jordan",
+                "mike jordan",
+                "micheal jordan"
+              ]
+            },
+            {
+              "canonical": "Christian Laettner",
+              "aliases": [
+                "laettner",
+                "christian latner",
+                "christian laetner"
+              ]
+            },
+            {
+              "canonical": "Karl Malone",
+              "aliases": [
+                "malone",
+                "the mailman",
+                "mailman"
+              ]
+            },
+            {
+              "canonical": "Chris Mullin",
+              "aliases": [
+                "mullin",
+                "mullen",
+                "mullins",
+                "christopher mullin",
+                "chris mullen"
+              ]
+            },
+            {
+              "canonical": "Scottie Pippen",
+              "aliases": [
+                "pippen",
+                "pippin",
+                "scotty pippen",
+                "scottie pippin",
+                "scott pippen"
+              ]
+            },
+            {
+              "canonical": "David Robinson",
+              "aliases": [
+                "robinson",
+                "the admiral",
+                "admiral"
+              ]
+            },
+            {
+              "canonical": "John Stockton",
+              "aliases": [
+                "stockton",
+                "stokton"
               ]
             }
           ]
@@ -831,54 +958,103 @@
         {
           "id": "2026-12-12-entertainment",
           "category": "Entertainment",
-          "prompt": "List as many actors who have played James Bond in the official Eon Productions film series as you can.",
+          "prompt": "List as many feature films directed by Hayao Miyazaki as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Sean Connery",
+              "canonical": "The Castle of Cagliostro",
               "aliases": [
-                "connery",
-                "shaun connery",
-                "shawn connery",
-                "sir sean connery"
+                "castle of cagliostro",
+                "cagliostro",
+                "lupin iii the castle of cagliostro",
+                "lupin the third the castle of cagliostro"
               ]
             },
             {
-              "canonical": "George Lazenby",
+              "canonical": "Nausicaä of the Valley of the Wind",
               "aliases": [
-                "lazenby",
-                "lazenbury",
-                "george lazenbury"
+                "nausicaa",
+                "valley of the wind",
+                "kaze no tani no naushika"
               ]
             },
             {
-              "canonical": "Roger Moore",
+              "canonical": "Castle in the Sky",
               "aliases": [
-                "moore",
-                "roger more",
-                "sir roger moore"
+                "laputa",
+                "laputa castle in the sky",
+                "tenku no shiro laputa"
               ]
             },
             {
-              "canonical": "Timothy Dalton",
+              "canonical": "My Neighbor Totoro",
               "aliases": [
-                "dalton",
-                "tim dalton"
+                "totoro",
+                "my neighbour totoro",
+                "tonari no totoro"
               ]
             },
             {
-              "canonical": "Pierce Brosnan",
+              "canonical": "Kiki's Delivery Service",
               "aliases": [
-                "brosnan",
-                "pearce brosnan",
-                "pierce bronson"
+                "kiki",
+                "kikis delivery service",
+                "kiki delivery service",
+                "majo no takkyubin"
               ]
             },
             {
-              "canonical": "Daniel Craig",
+              "canonical": "Porco Rosso",
               "aliases": [
-                "craig",
-                "daniel craige"
+                "porco",
+                "kurenai no buta"
+              ]
+            },
+            {
+              "canonical": "Princess Mononoke",
+              "aliases": [
+                "mononoke",
+                "mononoke hime",
+                "mononokehime"
+              ]
+            },
+            {
+              "canonical": "Spirited Away",
+              "aliases": [
+                "sen to chihiro no kamikakushi",
+                "sen to chihiro",
+                "the spiriting away of sen and chihiro"
+              ]
+            },
+            {
+              "canonical": "Howl's Moving Castle",
+              "aliases": [
+                "howls moving castle",
+                "howl moving castle",
+                "hauru no ugoku shiro"
+              ]
+            },
+            {
+              "canonical": "Ponyo",
+              "aliases": [
+                "ponyo on the cliff by the sea",
+                "gake no ue no ponyo"
+              ]
+            },
+            {
+              "canonical": "The Wind Rises",
+              "aliases": [
+                "wind rises",
+                "kaze tachinu",
+                "the winds rises"
+              ]
+            },
+            {
+              "canonical": "The Boy and the Heron",
+              "aliases": [
+                "boy and the heron",
+                "how do you live",
+                "kimitachi wa do ikiru ka"
               ]
             }
           ]
@@ -886,45 +1062,114 @@
         {
           "id": "2026-12-12-arts",
           "category": "Arts & Literature",
-          "prompt": "List as many of Jane Austen's six major novels as you can.",
+          "prompt": "List as many of Charles Dickens's 15 novels as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Sense and Sensibility",
+              "canonical": "The Pickwick Papers",
               "aliases": [
-                "sense and sensability",
-                "sense sensibility"
+                "pickwick papers",
+                "pickwick",
+                "the posthumous papers of the pickwick club",
+                "posthumous papers of the pickwick club"
               ]
             },
             {
-              "canonical": "Pride and Prejudice",
+              "canonical": "Oliver Twist",
               "aliases": [
-                "pride and predjudice",
-                "pride prejudice",
-                "pride and prejudise"
+                "oliver",
+                "oliver twist or the parish boys progress"
               ]
             },
             {
-              "canonical": "Mansfield Park",
+              "canonical": "Nicholas Nickleby",
               "aliases": [
-                "mansfeild park"
+                "nickleby",
+                "the life and adventures of nicholas nickleby",
+                "nicholas nickelby"
               ]
             },
             {
-              "canonical": "Emma",
-              "aliases": []
-            },
-            {
-              "canonical": "Northanger Abbey",
+              "canonical": "The Old Curiosity Shop",
               "aliases": [
-                "northhanger abbey",
-                "northanger abby"
+                "old curiosity shop",
+                "curiosity shop"
               ]
             },
             {
-              "canonical": "Persuasion",
+              "canonical": "Barnaby Rudge",
               "aliases": [
-                "persuation"
+                "barnaby",
+                "rudge"
+              ]
+            },
+            {
+              "canonical": "Martin Chuzzlewit",
+              "aliases": [
+                "chuzzlewit",
+                "the life and adventures of martin chuzzlewit",
+                "chuzzelwit"
+              ]
+            },
+            {
+              "canonical": "Dombey and Son",
+              "aliases": [
+                "dombey",
+                "dealings with the firm of dombey and son"
+              ]
+            },
+            {
+              "canonical": "David Copperfield",
+              "aliases": [
+                "copperfield",
+                "the personal history of david copperfield",
+                "david copperfeild"
+              ]
+            },
+            {
+              "canonical": "Bleak House",
+              "aliases": [
+                "bleek house"
+              ]
+            },
+            {
+              "canonical": "Hard Times",
+              "aliases": [
+                "hard times for these times"
+              ]
+            },
+            {
+              "canonical": "Little Dorrit",
+              "aliases": [
+                "dorrit",
+                "little dorit"
+              ]
+            },
+            {
+              "canonical": "A Tale of Two Cities",
+              "aliases": [
+                "tale of two cities",
+                "two cities"
+              ]
+            },
+            {
+              "canonical": "Great Expectations",
+              "aliases": [
+                "great expectation"
+              ]
+            },
+            {
+              "canonical": "Our Mutual Friend",
+              "aliases": [
+                "mutual friend"
+              ]
+            },
+            {
+              "canonical": "The Mystery of Edwin Drood",
+              "aliases": [
+                "edwin drood",
+                "mystery of edwin drood",
+                "drood"
               ]
             }
           ]
@@ -932,62 +1177,112 @@
         {
           "id": "2026-12-12-general",
           "category": "General Knowledge",
-          "prompt": "List as many of the eight Ivy League schools as you can.",
+          "prompt": "List as many of the 12 labors of Hercules as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Harvard University",
+              "canonical": "Nemean Lion",
               "aliases": [
-                "harvard",
-                "harvard college"
+                "lion of nemea",
+                "nemea lion",
+                "lion"
               ]
             },
             {
-              "canonical": "Yale University",
+              "canonical": "Lernaean Hydra",
               "aliases": [
-                "yale"
+                "hydra",
+                "lernean hydra",
+                "hydra of lerna"
               ]
             },
             {
-              "canonical": "University of Pennsylvania",
+              "canonical": "Ceryneian Hind",
               "aliases": [
-                "penn",
-                "upenn",
-                "u penn",
-                "university of penn",
-                "u of penn"
+                "golden hind",
+                "cerynitian hind",
+                "keryneian hind",
+                "cerynean hind",
+                "hind of ceryneia"
               ]
             },
             {
-              "canonical": "Princeton University",
+              "canonical": "Erymanthian Boar",
               "aliases": [
-                "princeton"
+                "boar of erymanthus",
+                "erymantherian boar",
+                "boar"
               ]
             },
             {
-              "canonical": "Columbia University",
+              "canonical": "Augean Stables",
               "aliases": [
-                "columbia",
-                "columbia college"
+                "augeian stables",
+                "stables of augeas",
+                "augeas stables",
+                "augean stable",
+                "stables"
               ]
             },
             {
-              "canonical": "Brown University",
+              "canonical": "Stymphalian Birds",
               "aliases": [
-                "brown"
+                "stymphalian bird",
+                "birds of stymphalus",
+                "stymphalus birds",
+                "birds"
               ]
             },
             {
-              "canonical": "Dartmouth College",
+              "canonical": "Cretan Bull",
               "aliases": [
-                "dartmouth",
-                "dartmouth university"
+                "bull of crete",
+                "crete bull",
+                "bull"
               ]
             },
             {
-              "canonical": "Cornell University",
+              "canonical": "Mares of Diomedes",
               "aliases": [
-                "cornell"
+                "horses of diomedes",
+                "diomedes",
+                "mares of diomedes the thracian"
+              ]
+            },
+            {
+              "canonical": "Belt of Hippolyta",
+              "aliases": [
+                "girdle of hippolyta",
+                "girdle of hippolyte",
+                "belt of hippolyte",
+                "hippolyta",
+                "hippolyte",
+                "hippolyta's belt"
+              ]
+            },
+            {
+              "canonical": "Cattle of Geryon",
+              "aliases": [
+                "oxen of geryon",
+                "cattle of geryones",
+                "geryon",
+                "geryones"
+              ]
+            },
+            {
+              "canonical": "Apples of the Hesperides",
+              "aliases": [
+                "golden apples of the hesperides",
+                "golden apples",
+                "hesperides",
+                "apples of hesperides"
+              ]
+            },
+            {
+              "canonical": "Cerberus",
+              "aliases": [
+                "kerberos",
+                "capture of cerberus"
               ]
             }
           ]
