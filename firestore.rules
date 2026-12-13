@@ -151,7 +151,7 @@ service cloud.firestore {
     /**
      * After this request’s writes settle: private mapping points at profileId.
      * Used so a first-time username claim can create users + usernames + profile
-     * together without storing Google uid on public docs.
+     * together without storing Auth uid on public docs.
      */
     function willOwnProfile(profileId) {
       return signedIn()
@@ -160,9 +160,10 @@ service cloud.firestore {
           == profileId;
     }
 
-    // ——— private Google-uid → internal profile mapping ———
+    // ——— private Auth-uid → internal profile mapping ———
     // Readable/writable only by that signed-in user.
-    // Must NOT contain email, display name, photo, or other Google profile fields.
+    // Must NOT contain email or other Firebase Auth profile fields.
+    // Email lives only in Firebase Authentication, never in Firestore.
 
     match /users/{uid} {
       allow read: if isOwner(uid);
@@ -181,7 +182,7 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
-    // ——— public profiles keyed by random internal id (not Google uid) ———
+    // ——— public profiles keyed by random internal id (not Auth uid) ———
 
     match /profiles/{profileId} {
       allow read: if true;

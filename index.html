@@ -86,14 +86,25 @@
               <p class="account-panel__text">
                 Sign in to sync scores across devices. Play still works without an account.
               </p>
-              <button type="button" class="btn btn--primary btn--block" id="sign-in-btn">
-                Sign In With Google
-              </button>
+              <div class="btn-row btn-row--stack">
+                <button type="button" class="btn btn--primary btn--block" id="open-sign-in-btn">
+                  Sign In
+                </button>
+                <button type="button" class="btn btn--ghost btn--block" id="open-create-account-btn">
+                  Create Account
+                </button>
+              </div>
               <p class="account-panel__note" id="account-status-note" hidden></p>
             </div>
             <div class="account-panel__signed-in" id="account-signed-in" hidden>
               <p class="account-panel__label">Signed In As</p>
               <p class="account-panel__username" id="account-username"></p>
+              <p class="account-panel__note account-panel__note--soft" id="verify-email-note" hidden>
+                Check your inbox to verify your email.
+                <button type="button" class="btn-link" id="resend-verify-btn">
+                  Resend Verification Email
+                </button>
+              </p>
               <button type="button" class="btn btn--ghost btn--block" id="sign-out-btn">
                 Sign Out
               </button>
@@ -126,6 +137,128 @@
         </section>
 
         <section
+          id="sign-in-screen"
+          class="screen"
+          hidden
+          aria-labelledby="sign-in-heading"
+        >
+          <h2 id="sign-in-heading" class="screen-title">Sign In</h2>
+          <p class="lead">Use the email and password for your Daily Trivia account.</p>
+          <form class="auth-form" id="sign-in-form" autocomplete="on" novalidate>
+            <label class="field-label" for="sign-in-email">Email</label>
+            <input
+              class="answer-input"
+              id="sign-in-email"
+              type="email"
+              name="email"
+              autocomplete="email"
+              inputmode="email"
+              required
+            />
+            <label class="field-label" for="sign-in-password">Password</label>
+            <input
+              class="answer-input"
+              id="sign-in-password"
+              type="password"
+              name="password"
+              autocomplete="current-password"
+              minlength="8"
+              required
+            />
+            <p class="load-error" id="sign-in-error" hidden role="alert"></p>
+            <div class="btn-row btn-row--stack">
+              <button type="submit" class="btn btn--primary btn--block" id="sign-in-submit-btn">
+                Sign In
+              </button>
+              <button type="button" class="btn btn--ghost btn--block" id="open-forgot-btn">
+                Forgot Password
+              </button>
+              <button type="button" class="btn btn--ghost btn--block" id="sign-in-back-btn">
+                Back to Menu
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section
+          id="create-account-screen"
+          class="screen"
+          hidden
+          aria-labelledby="create-account-heading"
+        >
+          <h2 id="create-account-heading" class="screen-title">Create Account</h2>
+          <p class="lead">
+            Your email stays private. After you create an account, you’ll choose a public username.
+          </p>
+          <form class="auth-form" id="create-account-form" autocomplete="on" novalidate>
+            <label class="field-label" for="create-email">Email</label>
+            <input
+              class="answer-input"
+              id="create-email"
+              type="email"
+              name="email"
+              autocomplete="email"
+              inputmode="email"
+              required
+            />
+            <label class="field-label" for="create-password">Password</label>
+            <input
+              class="answer-input"
+              id="create-password"
+              type="password"
+              name="password"
+              autocomplete="new-password"
+              minlength="8"
+              required
+            />
+            <p class="field-hint">At least 8 characters.</p>
+            <p class="load-error" id="create-account-error" hidden role="alert"></p>
+            <div class="btn-row btn-row--stack">
+              <button type="submit" class="btn btn--primary btn--block" id="create-account-submit-btn">
+                Create Account
+              </button>
+              <button type="button" class="btn btn--ghost btn--block" id="create-account-back-btn">
+                Back to Menu
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section
+          id="forgot-password-screen"
+          class="screen"
+          hidden
+          aria-labelledby="forgot-heading"
+        >
+          <h2 id="forgot-heading" class="screen-title">Forgot Password</h2>
+          <p class="lead">
+            Enter your email and we’ll send a reset link if an account exists for it.
+          </p>
+          <form class="auth-form" id="forgot-form" autocomplete="on" novalidate>
+            <label class="field-label" for="forgot-email">Email</label>
+            <input
+              class="answer-input"
+              id="forgot-email"
+              type="email"
+              name="email"
+              autocomplete="email"
+              inputmode="email"
+              required
+            />
+            <p class="load-error" id="forgot-error" hidden role="alert"></p>
+            <p class="field-hint" id="forgot-success" hidden role="status"></p>
+            <div class="btn-row btn-row--stack">
+              <button type="submit" class="btn btn--primary btn--block" id="forgot-submit-btn">
+                Send Reset Email
+              </button>
+              <button type="button" class="btn btn--ghost btn--block" id="forgot-back-btn">
+                Back to Sign In
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section
           id="username-screen"
           class="screen"
           hidden
@@ -133,7 +266,7 @@
         >
           <h2 id="username-heading" class="screen-title">Choose a Username</h2>
           <p class="lead">
-            Pick a unique public username. This is the only information other players could ever see — not your Google name or email.
+            Pick a unique public username. This is the only information other players could ever see — your email stays private.
           </p>
           <form class="username-form" id="username-form" autocomplete="off">
             <label class="field-label" for="username-input">Username</label>

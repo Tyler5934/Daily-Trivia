@@ -29,8 +29,8 @@ const RULES = readFileSync(resolve(ROOT, "firestore.rules"), "utf8");
 
 const PROJECT_ID = "demo-daily-trivia";
 
-const USER_A = "google-user-aaa";
-const USER_B = "google-user-bbb";
+const USER_A = "auth-user-aaa";
+const USER_B = "auth-user-bbb";
 const PROFILE_A = "profileaaaaaaaaaaaaaa";
 const PROFILE_B = "profilebbbbbbbbbbbbbb";
 
@@ -140,7 +140,7 @@ describe("private users/{uid} mapping", () => {
     await assertFails(getDoc(doc(db, "users", USER_A)));
   });
 
-  it("denies writing email or Google display name into the mapping", async () => {
+  it("denies writing email or Auth profile fields into the mapping", async () => {
     const db = testEnv.authenticatedContext(USER_A).firestore();
     await assertFails(
       setDoc(doc(db, "users", USER_A), {
@@ -153,7 +153,7 @@ describe("private users/{uid} mapping", () => {
       setDoc(doc(db, "users", USER_A), {
         profileId: PROFILE_A,
         username: "Alpha_One",
-        displayName: "Google Name",
+        displayName: "Auth Display Name",
       })
     );
     await assertFails(
