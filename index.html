@@ -405,7 +405,7 @@
               </h3>
             </div>
             <p class="leaderboard__hint" id="history-leaderboard-hint">
-              Tap a day in the week bars or calendar to view that date’s top scores.
+              Tap a played day to open your saved results. Tap an unplayed day to view that date’s top scores.
             </p>
             <div
               class="leaderboard__body"
@@ -416,7 +416,7 @@
           <div class="history-picker" id="history-picker" hidden>
             <h3 class="history-picker__title">Pick a Date</h3>
             <p class="lead history-picker__lead">
-              Tap a date that has a question set to show that day above. Played days show your saved score.
+              Tap a played day to open your saved results page. Unplayed days with a question set update the week and leaderboard above.
             </p>
             <div
               class="calendar history-calendar"
@@ -665,6 +665,13 @@
             aria-live="polite"
           ></p>
 
+          <p
+            class="results-history-note"
+            id="results-history-note"
+            hidden
+            role="status"
+          ></p>
+
           <div class="score-summary" id="score-summary" aria-label="Shareable Score Summary">
             <pre class="score-summary__text" id="summary-text" aria-live="polite"><span id="summary-title-line">Daily Trivia</span>
 <span id="summary-score-line">Daily Score: 0</span>
@@ -689,6 +696,14 @@
           <div class="btn-row">
             <button type="button" class="btn btn--primary" id="replay-btn">
               Replay
+            </button>
+            <button
+              type="button"
+              class="btn btn--primary"
+              id="results-history-back-btn"
+              hidden
+            >
+              Back to Score History
             </button>
             <button type="button" class="btn btn--ghost" id="results-menu-btn">
               Menu

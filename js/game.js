@@ -35,6 +35,11 @@
   let historyLeaderboardRequestId = 0;
   let todayScoresLeaderboardRequestId = 0;
   let resultsPlaceRequestId = 0;
+  /**
+   * When set, the results screen is showing a saved Score History run for this
+   * YYYY-MM-DD (not a just-finished live play).
+   */
+  let viewingHistoryDate = null;
 
   const CATEGORY_EMOJI = {
     History: "📜",
@@ -292,8 +297,11 @@
     calGrid: document.getElementById("cal-grid"),
     skipBtn: document.getElementById("skip-btn"),
     replayBtn: document.getElementById("replay-btn"),
+    resultsHistoryBackBtn: document.getElementById("results-history-back-btn"),
+    resultsHistoryNote: document.getElementById("results-history-note"),
     resultsMenuBtn: document.getElementById("results-menu-btn"),
     resultsMenuTopBtn: document.getElementById("results-menu-top-btn"),
+    resultsHeading: document.getElementById("results-heading"),
     historyMenuTopBtn: document.getElementById("history-menu-top-btn"),
     calendarMenuTopBtn: document.getElementById("calendar-menu-top-btn"),
     signInMenuTopBtn: document.getElementById("sign-in-menu-top-btn"),
@@ -481,10 +489,16 @@
   }
 
   function buildScoreEntry() {
+    // Local history keeps per-question answer lists when available. Firestore
+    // normalizeScoreEntry strips to category/score/total only.
     const categories = state.results.map((result) => ({
       category: result.category,
       score: result.score,
       total: result.total,
+      prompt: result.prompt || "",
+      found: Array.isArray(result.found) ? result.found.slice() : [],
+      missed: Array.isArray(result.missed) ? result.missed.slice() : [],
+      wrong: Array.isArray(result.wrong) ? result.wrong.slice() : [],
     }));
     return {
       date: ACTIVE_DATE,
@@ -494,6 +508,100 @@
         state.shareText ||
         buildShareText(ACTIVE_DATE, state.totalScore, state.results),
     };
+  }
+
+  function categoryHasAnswerDetails(cat) {
+    return (
+      !!cat &&
+      typeof cat === "object" &&
+      (Array.isArray(cat.found) ||
+        Array.isArray(cat.missed) ||
+        Array.isArray(cat.wrong))
+    );
+  }
+
+  function entryHasAnswerDetails(entry) {
+    if (!entry || !Array.isArray(entry.categories)) return false;
+    return entry.categories.some(categoryHasAnswerDetails);
+  }
+
+  /**
+   * Prefer the signed-in/effective score totals, but keep richer local answer
+   * details when this browser still has them for the same date.
+   */
+  function resolveHistoryEntry(iso) {
+    const effective = getEffectiveHistory();
+    const entry = effective && effective[iso] ? effective[iso] : null;
+    if (!entry) return null;
+
+    const localMap = readLocalHistory();
+    const local = localMap && localMap[iso] ? localMap[iso] : null;
+    if (!local || !entryHasAnswerDetails(local)) return entry;
+    if (entryHasAnswerDetails(entry)) return entry;
+
+    const localByCategory = {};
+    (local.categories || []).forEach(function (cat) {
+      if (cat && cat.category) localByCategory[cat.category] = cat;
+    });
+
+    const mergedCategories = (entry.categories || []).map(function (cat) {
+      const rich = localByCategory[cat.category];
+      if (!rich || !categoryHasAnswerDetails(rich)) return cat;
+      return {
+        category: cat.category,
+        score: cat.score,
+        total: cat.total,
+        prompt: rich.prompt || "",
+        found: Array.isArray(rich.found) ? rich.found.slice() : [],
+        missed: Array.isArray(rich.missed) ? rich.missed.slice() : [],
+        wrong: Array.isArray(rich.wrong) ? rich.wrong.slice() : [],
+      };
+    });
+
+    return Object.assign({}, entry, {
+      categories: mergedCategories,
+      shareText: entry.shareText || local.shareText || "",
+    });
+  }
+
+  function categoryResultsFromEntry(entry) {
+    if (!entry || !Array.isArray(entry.categories)) return [];
+    return entry.categories.map(function (cat) {
+      const hasDetails = categoryHasAnswerDetails(cat);
+      return {
+        category: cat.category,
+        prompt: cat.prompt || "",
+        score: Number(cat.score) || 0,
+        total: Number(cat.total) || 0,
+        found: hasDetails && Array.isArray(cat.found) ? cat.found.slice() : null,
+        missed:
+          hasDetails && Array.isArray(cat.missed) ? cat.missed.slice() : null,
+        wrong: hasDetails && Array.isArray(cat.wrong) ? cat.wrong.slice() : [],
+      };
+    });
+  }
+
+  function setResultsHistoryNote(message) {
+    if (!els.resultsHistoryNote) return;
+    if (!message) {
+      els.resultsHistoryNote.hidden = true;
+      els.resultsHistoryNote.textContent = "";
+      return;
+    }
+    els.resultsHistoryNote.hidden = false;
+    els.resultsHistoryNote.textContent = message;
+  }
+
+  function setResultsChrome(options) {
+    const fromHistory = !!(options && options.fromHistory);
+    if (els.replayBtn) els.replayBtn.hidden = fromHistory;
+    if (els.resultsHistoryBackBtn) {
+      els.resultsHistoryBackBtn.hidden = !fromHistory;
+    }
+    if (!fromHistory) {
+      setResultsHistoryNote("");
+      if (els.resultsHeading) els.resultsHeading.textContent = "Daily Score";
+    }
   }
 
   function setCloudSaveStatus(message, kind) {
@@ -1440,17 +1548,26 @@
       let unavailableReason = ", unavailable";
       if (iso > bounds.max) unavailableReason = ", future date";
       else if (iso < bounds.min) unavailableReason = ", before question bank";
+      const played = score !== null;
       btn.setAttribute(
         "aria-label",
         formatDisplayDate(iso) +
-          (score === null ? ", not played" : ", " + score + " points") +
+          (played ? ", " + score + " points" : ", not played") +
           (iso === selectedIso ? ", selected for leaderboard" : "") +
-          (selectable ? ", show leaderboard" : unavailableReason)
+          (selectable
+            ? played
+              ? ", open saved results"
+              : ", show leaderboard"
+            : unavailableReason)
       );
       btn.setAttribute("aria-pressed", iso === selectedIso ? "true" : "false");
       if (selectable) {
         btn.addEventListener("click", function () {
-          selectHistoryLeaderboardDate(iso);
+          if (played) {
+            openHistoricalResults(iso);
+          } else {
+            selectHistoryLeaderboardDate(iso);
+          }
         });
       }
       els.historyBars.appendChild(btn);
@@ -1594,7 +1711,9 @@
         ariaLabel += ", selected for leaderboard";
       }
       if (selectable) {
-        ariaLabel += ", show week and leaderboard";
+        ariaLabel += playedEntry
+          ? ", open saved results"
+          : ", show week and leaderboard";
       } else if (isFuture) {
         ariaLabel += ", future date";
       } else {
@@ -1614,7 +1733,11 @@
         ariaLabel: ariaLabel,
         onClick: selectable
           ? function () {
-              selectHistoryWeek(iso);
+              if (playedEntry) {
+                openHistoricalResults(iso);
+              } else {
+                selectHistoryWeek(iso);
+              }
             }
           : null,
       });
@@ -1670,7 +1793,7 @@
       els.historyLeaderboardHint.textContent =
         "Top scores for " +
         formatDisplayDate(lbDate) +
-        ". First completed play per player counts.";
+        ". Tap a played day above to open your saved results. First completed play per player counts.";
     }
     loadHistoryLeaderboard(lbDate);
   }
@@ -1816,6 +1939,8 @@
 
   function openMenu() {
     clearTimer();
+    viewingHistoryDate = null;
+    setResultsChrome({ fromHistory: false });
     updateAccountPanel();
     updateTodayHighScoresVisibility();
     showScreen("menu");
@@ -1823,6 +1948,8 @@
   }
 
   function openHistory() {
+    viewingHistoryDate = null;
+    setResultsChrome({ fromHistory: false });
     renderHistoryScreen();
     showScreen("history");
     announce("Score History.");
@@ -2169,8 +2296,69 @@
     }
   }
 
+  function renderCategoryResultCards(results, options) {
+    const showAnswerDetails = !(options && options.showAnswerDetails === false);
+    els.categoryResults.innerHTML = "";
+    (results || []).forEach(function (result, i) {
+      const card = document.createElement("article");
+      card.className = "category-card";
+      card.style.animationDelay = i * 0.05 + "s";
+
+      const head = document.createElement("div");
+      head.className = "category-card__head";
+
+      const name = document.createElement("h3");
+      name.className = "category-card__name";
+      const emoji = CATEGORY_EMOJI[result.category] || "⭐";
+      name.textContent = emoji + " " + result.category;
+
+      const score = document.createElement("p");
+      score.className = "category-card__score";
+      score.textContent = result.score + " / " + result.total;
+
+      head.appendChild(name);
+      head.appendChild(score);
+      card.appendChild(head);
+
+      if (showAnswerDetails && Array.isArray(result.found)) {
+        const breakdown = document.createElement("div");
+        breakdown.className = "answer-breakdown";
+
+        appendAnswerSection(breakdown, {
+          kind: "correct",
+          label: "Correct",
+          items: result.found,
+          emptyText: "None found this round.",
+        });
+
+        appendAnswerSection(breakdown, {
+          kind: "missed",
+          label: "Missed",
+          items: Array.isArray(result.missed) ? result.missed : [],
+          emptyText:
+            result.found.length === result.total
+              ? "You found every answer!"
+              : "None missed.",
+        });
+
+        appendAnswerSection(breakdown, {
+          kind: "wrong",
+          label: "Wrong Guesses",
+          items: result.wrong || [],
+          emptyText: "No wrong guesses.",
+        });
+
+        card.appendChild(breakdown);
+      }
+
+      els.categoryResults.appendChild(card);
+    });
+  }
+
   function showResults() {
     clearTimer();
+    viewingHistoryDate = null;
+    setResultsChrome({ fromHistory: false });
     showScreen("results");
 
     els.finalScore.textContent = String(state.totalScore);
@@ -2192,61 +2380,67 @@
       refreshResultsPlace();
     }
 
-    els.categoryResults.innerHTML = "";
-    state.results.forEach((result, i) => {
-      const card = document.createElement("article");
-      card.className = "category-card";
-      card.style.animationDelay = i * 0.05 + "s";
-
-      const head = document.createElement("div");
-      head.className = "category-card__head";
-
-      const name = document.createElement("h3");
-      name.className = "category-card__name";
-      const emoji = CATEGORY_EMOJI[result.category] || "⭐";
-      name.textContent = emoji + " " + result.category;
-
-      const score = document.createElement("p");
-      score.className = "category-card__score";
-      score.textContent = result.score + " / " + result.total;
-
-      head.appendChild(name);
-      head.appendChild(score);
-      card.appendChild(head);
-
-      const breakdown = document.createElement("div");
-      breakdown.className = "answer-breakdown";
-
-      appendAnswerSection(breakdown, {
-        kind: "correct",
-        label: "Correct",
-        items: result.found,
-        emptyText: "None found this round.",
-      });
-
-      appendAnswerSection(breakdown, {
-        kind: "missed",
-        label: "Missed",
-        items: result.missed,
-        emptyText:
-          result.found.length === result.total
-            ? "You found every answer!"
-            : "None missed.",
-      });
-
-      appendAnswerSection(breakdown, {
-        kind: "wrong",
-        label: "Wrong Guesses",
-        items: result.wrong || [],
-        emptyText: "No wrong guesses.",
-      });
-
-      card.appendChild(breakdown);
-      els.categoryResults.appendChild(card);
-    });
+    renderCategoryResultCards(state.results, { showAnswerDetails: true });
 
     announce(
       "Game over. Your daily score is " + state.totalScore + " points."
+    );
+  }
+
+  /**
+   * Reopen the results screen for a saved Score History date.
+   * Uses stored run data; rebuilds the share summary via buildShareText with
+   * that run's question date. Missing per-question details are noted.
+   */
+  function openHistoricalResults(iso) {
+    const dateIso = clampHistoryDate(iso);
+    const entry = resolveHistoryEntry(dateIso);
+    if (!entry) {
+      selectHistoryLeaderboardDate(dateIso);
+      announce("No saved score for " + formatDisplayDate(dateIso) + ".");
+      return;
+    }
+
+    historyLeaderboardDate = dateIso;
+    historyWeekMonday = mondayOfWeek(dateIso);
+    viewingHistoryDate = dateIso;
+
+    const categoryResults = categoryResultsFromEntry(entry);
+    const totalScore = Number(entry.totalScore) || 0;
+    const hasDetails = entryHasAnswerDetails(entry);
+
+    clearTimer();
+    setResultsChrome({ fromHistory: true });
+    setCloudSaveStatus("", null);
+    hideResultsPlace();
+    showScreen("results");
+
+    if (els.resultsHeading) {
+      els.resultsHeading.textContent = "Daily Score";
+    }
+    els.finalScore.textContent = String(totalScore);
+    els.finalSub.textContent = formatDisplayDate(dateIso) + " · saved score";
+
+    if (hasDetails) {
+      setResultsHistoryNote("");
+    } else {
+      setResultsHistoryNote(
+        "Answer-by-answer details were not saved for this day. Category scores are shown below."
+      );
+    }
+
+    state.shareText = buildShareText(dateIso, totalScore, categoryResults);
+    paintShareSummary(state.shareText);
+    renderCategoryResultCards(categoryResults, {
+      showAnswerDetails: hasDetails,
+    });
+
+    announce(
+      "Saved results for " +
+        formatDisplayDate(dateIso) +
+        ". Score " +
+        totalScore +
+        " points."
     );
   }
 
@@ -2303,6 +2497,8 @@
       announce("Questions are not ready yet.");
       return;
     }
+    viewingHistoryDate = null;
+    setResultsChrome({ fromHistory: false });
     state.index = 0;
     state.totalScore = 0;
     state.results = [];
@@ -2466,6 +2662,9 @@
 
   els.startBtn.addEventListener("click", startGame);
   els.replayBtn.addEventListener("click", startGame);
+  if (els.resultsHistoryBackBtn) {
+    els.resultsHistoryBackBtn.addEventListener("click", openHistory);
+  }
   els.resultsMenuBtn.addEventListener("click", openMenu);
   [
     els.resultsMenuTopBtn,

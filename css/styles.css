@@ -1229,6 +1229,21 @@ body::before {
   color: var(--ink-muted);
 }
 
+.results-history-note {
+  margin: 0;
+  padding: 0.75rem 0.95rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.results-history-note[hidden] {
+  display: none !important;
+}
+
 .score-summary {
   display: flex;
   flex-wrap: wrap;
