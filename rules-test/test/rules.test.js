@@ -1,0 +1,398 @@
+/**
+ * Firestore security rules tests for Daily Trivia.
+ * Run via: npm test  (starts the emulator through firebase emulators:exec)
+ */
+import { readFileSync } from "node:fs";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import assert from "node:assert/strict";
+import { after, before, beforeEach, describe, it } from "node:test";
+import {
+  assertFails,
+  assertSucceeds,
+  initializeTestEnvironment,
+} from "@firebase/rules-unit-testing";
+import {
+  doc,
+  getDoc,
+  setDoc,
+  updateDoc,
+  deleteDoc,
+  collection,
+  getDocs,
+  Timestamp,
+} from "firebase/firestore";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const ROOT = resolve(__dirname, "../..");
+const RULES = readFileSync(resolve(ROOT, "firestore.rules"), "utf8");
+
+const PROJECT_ID = "demo-daily-trivia";
+
+const USER_A = "google-user-aaa";
+const USER_B = "google-user-bbb";
+const PROFILE_A = "profileaaaaaaaaaaaaaa";
+const PROFILE_B = "profilebbbbbbbbbbbbbb";
+
+function pastDate() {
+  const d = new Date();
+  d.setUTCDate(d.getUTCDate() - 2);
+  const y = d.getUTCFullYear();
+  const m = String(d.getUTCMonth() + 1).padStart(2, "0");
+  const day = String(d.getUTCDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function futureDate() {
+  const d = new Date();
+  d.setUTCDate(d.getUTCDate() + 5);
+  const y = d.getUTCFullYear();
+  const m = String(d.getUTCMonth() + 1).padStart(2, "0");
+  const day = String(d.getUTCDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function validCategories(scores) {
+  const cats = [
+    "History",
+    "Geography",
+    "Science & Nature",
+    "Sports",
+    "Entertainment",
+    "Arts & Literature",
+    "General Knowledge",
+  ];
+  return cats.map((category, i) => ({
+    category,
+    score: scores[i] ?? 0,
+    total: 10,
+  }));
+}
+
+function validScore(date, scores) {
+  const categories = validCategories(scores);
+  const totalScore = categories.reduce((sum, c) => sum + c.score, 0);
+  return {
+    date,
+    totalScore,
+    categories,
+    shareText: `Daily Score: ${totalScore}\n📜${categories[0].score}`,
+  };
+}
+
+let testEnv;
+
+before(async () => {
+  testEnv = await initializeTestEnvironment({
+    projectId: PROJECT_ID,
+    firestore: {
+      rules: RULES,
+      host: "127.0.0.1",
+      port: 8080,
+    },
+  });
+});
+
+after(async () => {
+  if (testEnv) {
+    await testEnv.cleanup();
+  }
+});
+
+beforeEach(async () => {
+  await testEnv.clearFirestore();
+});
+
+async function seedOwnerA() {
+  await testEnv.withSecurityRulesDisabled(async (context) => {
+    const db = context.firestore();
+    await setDoc(doc(db, "users", USER_A), {
+      profileId: PROFILE_A,
+      username: "Alpha_One",
+    });
+    await setDoc(doc(db, "usernames", "alpha_one"), {
+      profileId: PROFILE_A,
+      username: "Alpha_One",
+    });
+    await setDoc(doc(db, "profiles", PROFILE_A), {
+      username: "Alpha_One",
+      createdAt: Timestamp.now(),
+    });
+  });
+}
+
+describe("private users/{uid} mapping", () => {
+  it("allows the owner to read their mapping", async () => {
+    await seedOwnerA();
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(getDoc(doc(db, "users", USER_A)));
+  });
+
+  it("denies other users reading the private mapping", async () => {
+    await seedOwnerA();
+    const db = testEnv.authenticatedContext(USER_B).firestore();
+    await assertFails(getDoc(doc(db, "users", USER_A)));
+  });
+
+  it("denies unauthenticated reads of the private mapping", async () => {
+    await seedOwnerA();
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(getDoc(doc(db, "users", USER_A)));
+  });
+
+  it("denies writing email or Google display name into the mapping", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_A,
+        username: "Alpha_One",
+        email: "secret@example.com",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_A,
+        username: "Alpha_One",
+        displayName: "Google Name",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_A,
+        username: "Alpha_One",
+        photoURL: "https://example.com/a.png",
+      })
+    );
+  });
+
+  it("denies user B writing user A mapping", async () => {
+    const db = testEnv.authenticatedContext(USER_B).firestore();
+    await assertFails(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_B,
+        username: "Hacker",
+      })
+    );
+  });
+});
+
+describe("usernames claims", () => {
+  it("allows a first-time claim in a consistent multi-doc write", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    // Rules use getAfter/existsAfter, so create mapping + claim + profile together.
+    await assertSucceeds(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_A,
+        username: "FreshPlayer",
+      })
+    );
+    // After mapping exists, username + profile creates must see willOwnProfile.
+    // Create them as separate writes now that users/{uid} exists.
+    await assertSucceeds(
+      setDoc(doc(db, "usernames", "freshplayer"), {
+        profileId: PROFILE_A,
+        username: "FreshPlayer",
+      })
+    );
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A), {
+        username: "FreshPlayer",
+        createdAt: Timestamp.now(),
+      })
+    );
+  });
+
+  it("allows public read of username docs", async () => {
+    await seedOwnerA();
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertSucceeds(getDoc(doc(db, "usernames", "alpha_one")));
+  });
+
+  it("denies claiming an existing username", async () => {
+    await seedOwnerA();
+    const db = testEnv.authenticatedContext(USER_B).firestore();
+    await assertSucceeds(
+      setDoc(doc(db, "users", USER_B), {
+        profileId: PROFILE_B,
+        username: "Alpha_One",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "usernames", "alpha_one"), {
+        profileId: PROFILE_B,
+        username: "Alpha_One",
+      })
+    );
+  });
+
+  it("denies updating or deleting a username claim", async () => {
+    await seedOwnerA();
+    const ownerDb = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      updateDoc(doc(ownerDb, "usernames", "alpha_one"), {
+        username: "Renamed",
+      })
+    );
+    await assertFails(deleteDoc(doc(ownerDb, "usernames", "alpha_one")));
+  });
+
+  it("denies username docs that include email", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_A,
+        username: "NoEmail",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "usernames", "noemail"), {
+        profileId: PROFILE_A,
+        username: "NoEmail",
+        email: "leak@example.com",
+      })
+    );
+  });
+});
+
+describe("public profiles", () => {
+  it("allows anyone to read a profile username", async () => {
+    await seedOwnerA();
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertSucceeds(getDoc(doc(db, "profiles", PROFILE_A)));
+  });
+
+  it("denies profile creates that embed email", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(doc(db, "users", USER_A), {
+        profileId: PROFILE_A,
+        username: "Clean",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A), {
+        username: "Clean",
+        createdAt: Timestamp.now(),
+        email: "nope@example.com",
+      })
+    );
+  });
+});
+
+describe("scores", () => {
+  const date = pastDate();
+
+  beforeEach(async () => {
+    await seedOwnerA();
+  });
+
+  it("allows the owner to create a valid first score", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [2, 1, 0, 3, 1, 0, 2])
+      )
+    );
+  });
+
+  it("allows public read of score docs", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 1, 1, 1, 1, 1, 1])
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertSucceeds(
+      getDoc(doc(db, "profiles", PROFILE_A, "scores", date))
+    );
+    await assertSucceeds(
+      getDocs(collection(db, "profiles", PROFILE_A, "scores"))
+    );
+  });
+
+  it("denies overwriting an existing score", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const ref = doc(db, "profiles", PROFILE_A, "scores", date);
+    await assertSucceeds(setDoc(ref, validScore(date, [2, 0, 0, 0, 0, 0, 0])));
+    await assertFails(setDoc(ref, validScore(date, [9, 9, 9, 9, 9, 9, 9])));
+    await assertFails(updateDoc(ref, { totalScore: 99 }));
+  });
+
+  it("denies deleting scores", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const ref = doc(db, "profiles", PROFILE_A, "scores", date);
+    await assertSucceeds(setDoc(ref, validScore(date, [1, 0, 0, 0, 0, 0, 0])));
+    await assertFails(deleteDoc(ref));
+  });
+
+  it("denies another user writing scores under this profile", async () => {
+    const db = testEnv.authenticatedContext(USER_B).firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      )
+    );
+  });
+
+  it("denies scores that store email", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const payload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    payload.email = "leak@example.com";
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
+    );
+  });
+
+  it("denies scores where totalScore does not equal category sum", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const payload = validScore(date, [1, 1, 1, 1, 1, 1, 1]);
+    payload.totalScore = 999;
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
+    );
+  });
+
+  it("denies negative category scores", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const payload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    payload.categories[0].score = -1;
+    payload.totalScore = -1;
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
+    );
+  });
+
+  it("denies future play dates", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const bad = futureDate();
+    await assertFails(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", bad),
+        validScore(bad, [1, 0, 0, 0, 0, 0, 0])
+      )
+    );
+  });
+
+  it("denies unauthenticated score creates", async () => {
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      )
+    );
+  });
+});
+
+describe("smoke", () => {
+  it("loads non-empty rules", () => {
+    assert.ok(RULES.includes("rules_version"));
+    assert.ok(RULES.includes("match /users/{uid}"));
+    assert.ok(RULES.includes("match /usernames/{nameKey}"));
+    assert.ok(RULES.includes("match /scores/{dateId}"));
+  });
+});

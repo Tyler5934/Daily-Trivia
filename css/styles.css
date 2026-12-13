@@ -317,6 +317,70 @@ body::before {
   font-size: 0.92rem;
 }
 
+.account-panel {
+  padding: 1rem 1.05rem;
+  border-radius: 0.95rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.account-panel[hidden] {
+  display: none !important;
+}
+
+.account-panel__text,
+.account-panel__note,
+.account-panel__label {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
+
+.account-panel__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.account-panel__username {
+  margin: 0.2rem 0 0.85rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.account-panel__note {
+  margin-top: 0.75rem;
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+.account-panel__signed-out .btn,
+.account-panel__signed-in .btn {
+  margin-top: 0.85rem;
+}
+
+.username-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.field-label {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.field-hint {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+}
+
 .history-range {
   display: inline-flex;
   flex-wrap: wrap;

@@ -224,6 +224,7 @@
   const els = {
     startScreen: document.getElementById("start-screen"),
     menuScreen: document.getElementById("menu-screen"),
+    usernameScreen: document.getElementById("username-screen"),
     historyScreen: document.getElementById("history-screen"),
     calendarScreen: document.getElementById("calendar-screen"),
     gameScreen: document.getElementById("game-screen"),
@@ -279,6 +280,20 @@
     liveRegion: document.getElementById("live-region"),
     dailyDate: document.getElementById("daily-date"),
     loadError: document.getElementById("load-error"),
+    accountPanel: document.getElementById("account-panel"),
+    accountSignedOut: document.getElementById("account-signed-out"),
+    accountSignedIn: document.getElementById("account-signed-in"),
+    accountLoading: document.getElementById("account-loading"),
+    accountUnconfigured: document.getElementById("account-unconfigured"),
+    accountUsername: document.getElementById("account-username"),
+    accountStatusNote: document.getElementById("account-status-note"),
+    signInBtn: document.getElementById("sign-in-btn"),
+    signOutBtn: document.getElementById("sign-out-btn"),
+    usernameForm: document.getElementById("username-form"),
+    usernameInput: document.getElementById("username-input"),
+    usernameError: document.getElementById("username-error"),
+    usernameSubmitBtn: document.getElementById("username-submit-btn"),
+    usernameCancelBtn: document.getElementById("username-cancel-btn"),
   };
 
   const state = {
@@ -304,13 +319,16 @@
   function showScreen(name) {
     els.startScreen.hidden = name !== "start";
     els.menuScreen.hidden = name !== "menu";
+    if (els.usernameScreen) {
+      els.usernameScreen.hidden = name !== "username";
+    }
     els.historyScreen.hidden = name !== "history";
     els.calendarScreen.hidden = name !== "calendar";
     els.gameScreen.hidden = name !== "game";
     els.resultsScreen.hidden = name !== "results";
   }
 
-  function readHistory() {
+  function readLocalHistory() {
     try {
       const raw = window.localStorage.getItem(HISTORY_KEY);
       if (!raw) return {};
@@ -325,6 +343,11 @@
     }
   }
 
+  /** Back-compat alias used by tests and older helpers. */
+  function readHistory() {
+    return getEffectiveHistory();
+  }
+
   function writeHistory(map) {
     try {
       window.localStorage.setItem(HISTORY_KEY, JSON.stringify(map));
@@ -335,28 +358,260 @@
     }
   }
 
-  /**
-   * Persist the first completed play for ACTIVE_DATE only.
-   * Replays and later runs leave the official score untouched.
-   */
-  function saveOfficialScoreIfFirst() {
-    if (!ACTIVE_DATE) return false;
-    const history = readHistory();
-    if (history[ACTIVE_DATE]) return false;
+  function getAccount() {
+    return window.DailyTriviaAccount || null;
+  }
 
+  function isSignedInWithProfile() {
+    const account = getAccount();
+    if (!account || !account.configured) return false;
+    const snap = account.getState();
+    return snap && snap.status === "signed_in" && !!snap.profileId;
+  }
+
+  /**
+   * When signed in, history/calendar read from the account cache.
+   * When signed out, use localStorage only (unchanged behavior).
+   */
+  function getEffectiveHistory() {
+    const account = getAccount();
+    if (account && account.configured) {
+      const remote = account.getHistoryMap();
+      if (remote) return remote;
+    }
+    return readLocalHistory();
+  }
+
+  function buildScoreEntry() {
     const categories = state.results.map((result) => ({
       category: result.category,
       score: result.score,
       total: result.total,
     }));
-
-    history[ACTIVE_DATE] = {
+    return {
       date: ACTIVE_DATE,
       totalScore: state.totalScore,
       categories: categories,
       shareText: state.shareText || buildShareText(),
     };
-    return writeHistory(history);
+  }
+
+  /**
+   * Persist the first completed play for ACTIVE_DATE only.
+   * Replays and later runs leave the official score untouched.
+   * Always writes localStorage; also creates a remote score when signed in.
+   */
+  function saveOfficialScoreIfFirst() {
+    if (!ACTIVE_DATE) return false;
+    const entry = buildScoreEntry();
+
+    const local = readLocalHistory();
+    let wroteLocal = false;
+    if (!local[ACTIVE_DATE]) {
+      local[ACTIVE_DATE] = entry;
+      wroteLocal = writeHistory(local);
+    }
+
+    const account = getAccount();
+    if (account && account.configured && isSignedInWithProfile()) {
+      account.saveScoreIfFirst(entry).catch(function (err) {
+        console.warn("Could not save remote score:", err);
+      });
+    }
+
+    return wroteLocal;
+  }
+
+  function setUsernameError(message) {
+    if (!els.usernameError) return;
+    if (!message) {
+      els.usernameError.hidden = true;
+      els.usernameError.textContent = "";
+      return;
+    }
+    els.usernameError.hidden = false;
+    els.usernameError.textContent = message;
+  }
+
+  function updateAccountPanel(snap) {
+    if (!els.accountPanel) return;
+
+    const account = getAccount();
+    els.accountPanel.hidden = false;
+
+    const hideAll = function () {
+      if (els.accountSignedOut) els.accountSignedOut.hidden = true;
+      if (els.accountSignedIn) els.accountSignedIn.hidden = true;
+      if (els.accountLoading) els.accountLoading.hidden = true;
+      if (els.accountUnconfigured) els.accountUnconfigured.hidden = true;
+    };
+
+    hideAll();
+
+    if (!account || !account.configured) {
+      if (els.accountUnconfigured) els.accountUnconfigured.hidden = false;
+      return;
+    }
+
+    const stateSnap = snap || account.getState();
+    if (els.accountStatusNote) {
+      els.accountStatusNote.hidden = true;
+      els.accountStatusNote.textContent = "";
+    }
+
+    if (stateSnap.status === "loading") {
+      if (els.accountLoading) els.accountLoading.hidden = false;
+      return;
+    }
+
+    if (stateSnap.status === "signed_in" && stateSnap.username) {
+      if (els.accountSignedIn) els.accountSignedIn.hidden = false;
+      if (els.accountUsername) {
+        els.accountUsername.textContent = stateSnap.username;
+      }
+      return;
+    }
+
+    if (els.accountSignedOut) els.accountSignedOut.hidden = false;
+  }
+
+  function openUsernamePicker() {
+    setUsernameError("");
+    if (els.usernameInput) {
+      els.usernameInput.value = "";
+      els.usernameInput.disabled = false;
+    }
+    if (els.usernameSubmitBtn) els.usernameSubmitBtn.disabled = false;
+    showScreen("username");
+    announce("Choose a username.");
+    window.requestAnimationFrame(function () {
+      if (els.usernameInput) els.usernameInput.focus();
+    });
+  }
+
+  function onAccountStateChange(snap) {
+    updateAccountPanel(snap);
+
+    if (snap && snap.status === "needs_username") {
+      openUsernamePicker();
+      return;
+    }
+
+    // If the player finished username setup while on that screen, return to menu.
+    if (
+      snap &&
+      snap.status === "signed_in" &&
+      els.usernameScreen &&
+      !els.usernameScreen.hidden
+    ) {
+      openMenu();
+      announce("Signed in as " + snap.username + ".");
+    }
+
+    // Refresh history/calendar views if they are open so remote scores show up.
+    if (els.historyScreen && !els.historyScreen.hidden) {
+      renderHistoryScreen();
+    }
+    if (els.calendarScreen && !els.calendarScreen.hidden) {
+      renderCalendar();
+    }
+  }
+
+  async function onSignInClick() {
+    const account = getAccount();
+    if (!account || !account.configured) return;
+    if (els.signInBtn) els.signInBtn.disabled = true;
+    if (els.accountStatusNote) {
+      els.accountStatusNote.hidden = true;
+      els.accountStatusNote.textContent = "";
+    }
+    try {
+      const snap = await account.signInWithGoogle();
+      if (snap && snap.status === "needs_username") {
+        openUsernamePicker();
+      } else if (snap && snap.status === "signed_in") {
+        announce("Signed in as " + snap.username + ".");
+      }
+    } catch (err) {
+      console.warn("Sign-in failed:", err);
+      const message =
+        err && err.code === "auth/popup-closed-by-user"
+          ? "Sign-in popup was closed."
+          : "Sign-in failed. Try again.";
+      if (els.accountStatusNote) {
+        els.accountStatusNote.hidden = false;
+        els.accountStatusNote.textContent = message;
+      }
+      announce(message);
+    } finally {
+      if (els.signInBtn) els.signInBtn.disabled = false;
+      updateAccountPanel();
+    }
+  }
+
+  async function onSignOutClick() {
+    const account = getAccount();
+    if (!account || !account.configured) return;
+    try {
+      await account.signOut();
+      announce("Signed out.");
+      if (els.historyScreen && !els.historyScreen.hidden) {
+        renderHistoryScreen();
+      }
+      if (els.calendarScreen && !els.calendarScreen.hidden) {
+        renderCalendar();
+      }
+    } catch (err) {
+      console.warn("Sign-out failed:", err);
+      announce("Could not sign out.");
+    }
+  }
+
+  async function onUsernameSubmit(event) {
+    event.preventDefault();
+    const account = getAccount();
+    if (!account || !account.configured) return;
+    setUsernameError("");
+    if (els.usernameSubmitBtn) els.usernameSubmitBtn.disabled = true;
+    if (els.usernameInput) els.usernameInput.disabled = true;
+    try {
+      const snap = await account.claimUsername(
+        els.usernameInput ? els.usernameInput.value : ""
+      );
+      announce("Username saved. Signed in as " + snap.username + ".");
+      openMenu();
+    } catch (err) {
+      const message =
+        (err && err.message) || "Could not save that username. Try another.";
+      setUsernameError(message);
+      announce(message);
+      if (els.usernameInput) els.usernameInput.disabled = false;
+      if (els.usernameSubmitBtn) els.usernameSubmitBtn.disabled = false;
+      if (els.usernameInput) els.usernameInput.focus();
+    }
+  }
+
+  async function onUsernameCancel() {
+    const account = getAccount();
+    if (account && account.configured) {
+      try {
+        await account.signOut();
+      } catch (err) {
+        console.warn("Sign-out during username cancel failed:", err);
+      }
+    }
+    setUsernameError("");
+    openMenu();
+    announce("Signed out.");
+  }
+
+  function bindAccountUi(account) {
+    if (!account) return;
+    if (typeof account.setLocalHistoryReader === "function") {
+      account.setLocalHistoryReader(readLocalHistory);
+    }
+    account.onChange(onAccountStateChange);
+    updateAccountPanel(account.getState());
   }
 
   function bankDateSet() {
@@ -991,6 +1246,7 @@
 
   function openMenu() {
     clearTimer();
+    updateAccountPanel();
     showScreen("menu");
     announce("Main Menu.");
   }
@@ -1575,6 +1831,8 @@
     pickDaySet: pickDaySet,
     formatDisplayDate: formatDisplayDate,
     readHistory: readHistory,
+    readLocalHistory: readLocalHistory,
+    getEffectiveHistory: getEffectiveHistory,
     HISTORY_KEY: HISTORY_KEY,
     mondayOfWeek: mondayOfWeek,
     addDaysIso: addDaysIso,
@@ -1634,6 +1892,40 @@
     });
   }
 
+  if (els.signInBtn) {
+    els.signInBtn.addEventListener("click", onSignInClick);
+  }
+  if (els.signOutBtn) {
+    els.signOutBtn.addEventListener("click", onSignOutClick);
+  }
+  if (els.usernameForm) {
+    els.usernameForm.addEventListener("submit", onUsernameSubmit);
+  }
+  if (els.usernameCancelBtn) {
+    els.usernameCancelBtn.addEventListener("click", onUsernameCancel);
+  }
+
+  function initAccountBridge() {
+    if (window.DailyTriviaAccount) {
+      bindAccountUi(window.DailyTriviaAccount);
+      return;
+    }
+    window.addEventListener(
+      "dailytrivia-account-ready",
+      function (event) {
+        bindAccountUi(event.detail || window.DailyTriviaAccount);
+      },
+      { once: true }
+    );
+    // Fallback if the module event already fired before this listener.
+    if (window.DailyTriviaAccountReady) {
+      window.DailyTriviaAccountReady.then(function (api) {
+        if (api) bindAccountUi(api);
+      });
+    }
+  }
+
   showScreen("start");
+  initAccountBridge();
   loadQuestionBank();
 })();

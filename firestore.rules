@@ -1,0 +1,206 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ——— helpers ———
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function onlyKeys(data, keys) {
+      return data.keys().hasOnly(keys);
+    }
+
+    function isNonEmptyString(value, minLen, maxLen) {
+      return value is string
+        && value.size() >= minLen
+        && value.size() <= maxLen;
+    }
+
+    // Display username: 3–20 letters, numbers, underscore.
+    function isValidUsername(value) {
+      return value is string
+        && value.matches('^[A-Za-z0-9_]{3,20}$');
+    }
+
+    function usernameKey(value) {
+      return value.lower();
+    }
+
+    // Random internal profile id (UUID-like / opaque string).
+    function isValidProfileId(value) {
+      return value is string
+        && value.matches('^[A-Za-z0-9_-]{16,64}$');
+    }
+
+    function isValidDateId(value) {
+      return value is string
+        && value.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function dateParts(value) {
+      return value.split('-');
+    }
+
+    /**
+     * Reject play dates that are in the future relative to request.time.
+     *
+     * America/New_York is always behind or equal to the UTC calendar date, so
+     * capping at "UTC calendar date of request.time" never allows a future NY
+     * date. A 2-hour buffer absorbs modest client/server clock skew.
+     */
+    function dateNotFuture(dateStr) {
+      let parts = dateParts(dateStr);
+      let y = int(parts[0]);
+      let m = int(parts[1]);
+      let d = int(parts[2]);
+      return m >= 1 && m <= 12 && d >= 1 && d <= 31
+        && timestamp.date(y, m, d) <= request.time + duration.value(2, 'h');
+    }
+
+    // Web SDK numbers are stored as doubles; accept whole numbers only.
+    function isIntGte0(value) {
+      return value is number && value >= 0 && value == int(value);
+    }
+
+    function categoryEntryValid(entry) {
+      return entry.keys().hasOnly(['category', 'score', 'total'])
+        && isNonEmptyString(entry.category, 1, 40)
+        && isIntGte0(entry.score)
+        && isIntGte0(entry.total)
+        && entry.score <= entry.total;
+    }
+
+    function categoriesValid(list) {
+      return list is list
+        && list.size() >= 1
+        && list.size() <= 12
+        && list[0].keys().hasOnly(['category', 'score', 'total'])
+        && categoryEntryValid(list[0])
+        && (list.size() < 2 || categoryEntryValid(list[1]))
+        && (list.size() < 3 || categoryEntryValid(list[2]))
+        && (list.size() < 4 || categoryEntryValid(list[3]))
+        && (list.size() < 5 || categoryEntryValid(list[4]))
+        && (list.size() < 6 || categoryEntryValid(list[5]))
+        && (list.size() < 7 || categoryEntryValid(list[6]))
+        && (list.size() < 8 || categoryEntryValid(list[7]))
+        && (list.size() < 9 || categoryEntryValid(list[8]))
+        && (list.size() < 10 || categoryEntryValid(list[9]))
+        && (list.size() < 11 || categoryEntryValid(list[10]))
+        && (list.size() < 12 || categoryEntryValid(list[11]));
+    }
+
+    function sumCategoryScores(list) {
+      return list[0].score
+        + (list.size() > 1 ? list[1].score : 0)
+        + (list.size() > 2 ? list[2].score : 0)
+        + (list.size() > 3 ? list[3].score : 0)
+        + (list.size() > 4 ? list[4].score : 0)
+        + (list.size() > 5 ? list[5].score : 0)
+        + (list.size() > 6 ? list[6].score : 0)
+        + (list.size() > 7 ? list[7].score : 0)
+        + (list.size() > 8 ? list[8].score : 0)
+        + (list.size() > 9 ? list[9].score : 0)
+        + (list.size() > 10 ? list[10].score : 0)
+        + (list.size() > 11 ? list[11].score : 0);
+    }
+
+    function scoreDocValid(data, dateId) {
+      return onlyKeys(data, ['date', 'totalScore', 'categories', 'shareText'])
+        && data.date == dateId
+        && isValidDateId(data.date)
+        && dateNotFuture(data.date)
+        && isIntGte0(data.totalScore)
+        && categoriesValid(data.categories)
+        && data.totalScore == sumCategoryScores(data.categories)
+        && data.shareText is string
+        && data.shareText.size() <= 500;
+    }
+
+    function privateUserDocValid(data) {
+      return onlyKeys(data, ['profileId', 'username'])
+        && isValidProfileId(data.profileId)
+        && isValidUsername(data.username);
+    }
+
+    function publicProfileValid(data) {
+      return onlyKeys(data, ['username', 'createdAt'])
+        && isValidUsername(data.username)
+        && data.createdAt is timestamp;
+    }
+
+    function usernameClaimValid(nameKey, data) {
+      return onlyKeys(data, ['profileId', 'username'])
+        && isValidProfileId(data.profileId)
+        && isValidUsername(data.username)
+        && usernameKey(data.username) == nameKey;
+    }
+
+    function ownsProfile(profileId) {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.profileId
+          == profileId;
+    }
+
+    /**
+     * After this request’s writes settle: private mapping points at profileId.
+     * Used so a first-time username claim can create users + usernames + profile
+     * together without storing Google uid on public docs.
+     */
+    function willOwnProfile(profileId) {
+      return signedIn()
+        && existsAfter(/databases/$(database)/documents/users/$(request.auth.uid))
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.profileId
+          == profileId;
+    }
+
+    // ——— private Google-uid → internal profile mapping ———
+    // Readable/writable only by that signed-in user.
+    // Must NOT contain email, display name, photo, or other Google profile fields.
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && privateUserDocValid(request.resource.data);
+      allow delete: if false;
+    }
+
+    // ——— public username directory (create-only; not stealable) ———
+
+    match /usernames/{nameKey} {
+      allow read: if true;
+      allow create: if signedIn()
+        && usernameClaimValid(nameKey, request.resource.data)
+        && willOwnProfile(request.resource.data.profileId);
+      allow update, delete: if false;
+    }
+
+    // ——— public profiles keyed by random internal id (not Google uid) ———
+
+    match /profiles/{profileId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && isValidProfileId(profileId)
+        && publicProfileValid(request.resource.data)
+        && willOwnProfile(profileId)
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.username
+          == request.resource.data.username;
+      allow update, delete: if false;
+
+      // First completed play per date only — create-only, no update/delete.
+      match /scores/{dateId} {
+        allow read: if true;
+        allow create: if ownsProfile(profileId)
+          && isValidDateId(dateId)
+          && scoreDocValid(request.resource.data, dateId);
+        allow update, delete: if false;
+      }
+    }
+  }
+}

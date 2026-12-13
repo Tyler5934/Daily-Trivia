@@ -7,7 +7,7 @@ Seven categories. Thirty seconds. Type as many correct answers as you can. A new
 ## How to Play
 
 - Open the link above and start today’s run (the start screen shows the date for the set in play).
-- Use **Main Menu** for **Score History** and **Play Previous Days** (calendar of dates that have a set; future and empty days stay locked).
+- Use **Main Menu** for **Score History** and **Play Previous Days** (calendar of dates that have a set; future and empty days stay locked). If cloud save is enabled on the site, you can optionally **Sign In With Google** there to sync scores (you’ll pick a public username once).
 - You’ll get one question each for History, Geography, Science & Nature, Sports, Entertainment, Arts & Literature, and General Knowledge.
 - Type an answer and press Enter (or Submit). Each unique correct answer is worth 1 point; duplicates don’t count.
 - Close spellings still count — near-misses are autocorrected to the real answer.
