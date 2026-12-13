@@ -542,13 +542,15 @@
         {
           "id": "2026-12-12-history",
           "category": "History",
-          "prompt": "List as many of the original 13 colonies of the United States as you can.",
+          "prompt": "List as many of the original 13 US colonies as you can.",
           "timeLimit": 30,
           "answers": [
             {
               "canonical": "New Hampshire",
               "aliases": [
                 "nh",
+                "n.h.",
+                "n hampshire",
                 "new hampsire",
                 "province of new hampshire"
               ]
@@ -557,6 +559,7 @@
               "canonical": "Massachusetts",
               "aliases": [
                 "ma",
+                "m.a.",
                 "mass",
                 "massachussetts",
                 "massachusets",
@@ -569,6 +572,7 @@
               "canonical": "Rhode Island",
               "aliases": [
                 "ri",
+                "r.i.",
                 "road island",
                 "rhode island and providence plantations"
               ]
@@ -577,6 +581,7 @@
               "canonical": "Connecticut",
               "aliases": [
                 "ct",
+                "c.t.",
                 "conn",
                 "conneticut",
                 "connecticut colony"
@@ -586,6 +591,8 @@
               "canonical": "New York",
               "aliases": [
                 "ny",
+                "n.y.",
+                "n york",
                 "new yourk",
                 "province of new york"
               ]
@@ -594,6 +601,8 @@
               "canonical": "New Jersey",
               "aliases": [
                 "nj",
+                "n.j.",
+                "n jersey",
                 "new jersy",
                 "province of new jersey"
               ]
@@ -602,6 +611,7 @@
               "canonical": "Pennsylvania",
               "aliases": [
                 "pa",
+                "p.a.",
                 "penn",
                 "penna",
                 "pensylvania",
@@ -612,6 +622,7 @@
               "canonical": "Delaware",
               "aliases": [
                 "de",
+                "d.e.",
                 "del",
                 "delware",
                 "delaware colony"
@@ -621,6 +632,7 @@
               "canonical": "Maryland",
               "aliases": [
                 "md",
+                "m.d.",
                 "mary land",
                 "province of maryland"
               ]
@@ -629,6 +641,7 @@
               "canonical": "Virginia",
               "aliases": [
                 "va",
+                "v.a.",
                 "virgina",
                 "colony of virginia"
               ]
@@ -637,6 +650,7 @@
               "canonical": "North Carolina",
               "aliases": [
                 "nc",
+                "n.c.",
                 "n carolina",
                 "north carolia",
                 "province of north carolina"
@@ -646,6 +660,7 @@
               "canonical": "South Carolina",
               "aliases": [
                 "sc",
+                "s.c.",
                 "s carolina",
                 "south carolia",
                 "province of south carolina"
@@ -655,6 +670,7 @@
               "canonical": "Georgia",
               "aliases": [
                 "ga",
+                "g.a.",
                 "gerogia",
                 "province of georgia"
               ]
@@ -664,98 +680,129 @@
         {
           "id": "2026-12-12-geography",
           "category": "Geography",
-          "prompt": "List as many sovereign countries in South America as you can.",
+          "prompt": "List as many US states that border the Atlantic Ocean as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Argentina",
+              "canonical": "Maine",
               "aliases": [
-                "argentine republic",
-                "republic of argentina",
-                "argintina"
+                "me",
+                "m.e.",
+                "main"
               ]
             },
             {
-              "canonical": "Bolivia",
+              "canonical": "New Hampshire",
               "aliases": [
-                "plurinational state of bolivia",
-                "boliva"
+                "nh",
+                "n.h.",
+                "n hampshire",
+                "new hampsire"
               ]
             },
             {
-              "canonical": "Brazil",
+              "canonical": "Massachusetts",
               "aliases": [
-                "brasil",
-                "federative republic of brazil"
+                "ma",
+                "m.a.",
+                "mass",
+                "massachussetts",
+                "massachusets"
               ]
             },
             {
-              "canonical": "Chile",
+              "canonical": "Rhode Island",
               "aliases": [
-                "republic of chile",
-                "chili",
-                "chille"
+                "ri",
+                "r.i.",
+                "road island"
               ]
             },
             {
-              "canonical": "Colombia",
+              "canonical": "Connecticut",
               "aliases": [
-                "columbia",
-                "republic of colombia"
+                "ct",
+                "c.t.",
+                "conn",
+                "conneticut"
               ]
             },
             {
-              "canonical": "Ecuador",
+              "canonical": "New York",
               "aliases": [
-                "equador",
-                "republic of ecuador"
+                "ny",
+                "n.y.",
+                "n york",
+                "new yourk"
               ]
             },
             {
-              "canonical": "Guyana",
+              "canonical": "New Jersey",
               "aliases": [
-                "co-operative republic of guyana",
-                "british guiana",
-                "guyanna"
+                "nj",
+                "n.j.",
+                "n jersey",
+                "new jersy"
               ]
             },
             {
-              "canonical": "Paraguay",
+              "canonical": "Delaware",
               "aliases": [
-                "republic of paraguay",
-                "paraguai",
-                "paraguy"
+                "de",
+                "d.e.",
+                "del",
+                "delware"
               ]
             },
             {
-              "canonical": "Peru",
+              "canonical": "Maryland",
               "aliases": [
-                "republic of peru",
-                "perru"
+                "md",
+                "m.d.",
+                "mary land"
               ]
             },
             {
-              "canonical": "Suriname",
+              "canonical": "Virginia",
               "aliases": [
-                "surinam",
-                "republic of suriname",
-                "dutch guiana"
+                "va",
+                "v.a.",
+                "virgina"
               ]
             },
             {
-              "canonical": "Uruguay",
+              "canonical": "North Carolina",
               "aliases": [
-                "oriental republic of uruguay",
-                "eastern republic of uruguay",
-                "uraguay"
+                "nc",
+                "n.c.",
+                "n carolina",
+                "north carolia"
               ]
             },
             {
-              "canonical": "Venezuela",
+              "canonical": "South Carolina",
               "aliases": [
-                "bolivarian republic of venezuela",
-                "venezuala",
-                "venesuela"
+                "sc",
+                "s.c.",
+                "s carolina",
+                "south carolia"
+              ]
+            },
+            {
+              "canonical": "Georgia",
+              "aliases": [
+                "ga",
+                "g.a.",
+                "gerogia"
+              ]
+            },
+            {
+              "canonical": "Florida",
+              "aliases": [
+                "fl",
+                "f.l.",
+                "fla",
+                "flordia"
               ]
             }
           ]
@@ -763,95 +810,66 @@
         {
           "id": "2026-12-12-science",
           "category": "Science & Nature",
-          "prompt": "List as many of the 11 major organ systems of the human body as you can.",
+          "prompt": "Name as many planets in our solar system as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Integumentary System",
+              "canonical": "Mercury",
               "aliases": [
-                "integumentary",
-                "integument",
-                "skin system",
-                "skin"
+                "mercurie",
+                "mercurry"
               ]
             },
             {
-              "canonical": "Skeletal System",
+              "canonical": "Venus",
               "aliases": [
-                "skeletal",
-                "skeleton"
+                "venis",
+                "veenus"
               ]
             },
             {
-              "canonical": "Muscular System",
+              "canonical": "Earth",
               "aliases": [
-                "muscular",
-                "muscles",
-                "muscle system"
+                "the earth",
+                "terra",
+                "erth"
               ]
             },
             {
-              "canonical": "Nervous System",
+              "canonical": "Mars",
               "aliases": [
-                "nervous",
-                "neurological system"
+                "red planet",
+                "the red planet"
               ]
             },
             {
-              "canonical": "Endocrine System",
+              "canonical": "Jupiter",
               "aliases": [
-                "endocrine",
-                "hormonal system",
-                "hormone system"
+                "jove",
+                "jupitor",
+                "jupter"
               ]
             },
             {
-              "canonical": "Cardiovascular System",
+              "canonical": "Saturn",
               "aliases": [
-                "cardiovascular",
-                "circulatory system",
-                "circulatory"
+                "saturne",
+                "saturnus"
               ]
             },
             {
-              "canonical": "Lymphatic System",
+              "canonical": "Uranus",
               "aliases": [
-                "lymphatic",
-                "lymph system",
-                "immune system",
-                "lymphatic and immune system"
+                "ouranos",
+                "uranius",
+                "urainus"
               ]
             },
             {
-              "canonical": "Respiratory System",
+              "canonical": "Neptune",
               "aliases": [
-                "respiratory",
-                "pulmonary system"
-              ]
-            },
-            {
-              "canonical": "Digestive System",
-              "aliases": [
-                "digestive",
-                "gastrointestinal system",
-                "gi system"
-              ]
-            },
-            {
-              "canonical": "Urinary System",
-              "aliases": [
-                "urinary",
-                "excretory system",
-                "excretory",
-                "renal system"
-              ]
-            },
-            {
-              "canonical": "Reproductive System",
-              "aliases": [
-                "reproductive",
-                "male reproductive system",
-                "female reproductive system"
+                "neptun",
+                "neptunus"
               ]
             }
           ]
@@ -859,85 +877,69 @@
         {
           "id": "2026-12-12-sports",
           "category": "Sports",
-          "prompt": "List as many of the 9 standard defensive fielding positions in baseball as you can.",
+          "prompt": "Name as many standard positions in basketball as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Pitcher",
+              "canonical": "Point Guard",
               "aliases": [
-                "p",
-                "pitchers"
+                "pg",
+                "p.g.",
+                "1",
+                "the 1",
+                "number 1",
+                "one",
+                "point"
               ]
             },
             {
-              "canonical": "Catcher",
+              "canonical": "Shooting Guard",
+              "aliases": [
+                "sg",
+                "s.g.",
+                "2",
+                "the 2",
+                "number 2",
+                "two",
+                "two guard",
+                "off guard"
+              ]
+            },
+            {
+              "canonical": "Small Forward",
+              "aliases": [
+                "sf",
+                "s.f.",
+                "3",
+                "the 3",
+                "number 3",
+                "three",
+                "small"
+              ]
+            },
+            {
+              "canonical": "Power Forward",
+              "aliases": [
+                "pf",
+                "p.f.",
+                "4",
+                "the 4",
+                "number 4",
+                "four",
+                "power"
+              ]
+            },
+            {
+              "canonical": "Center",
               "aliases": [
                 "c",
-                "catchers"
-              ]
-            },
-            {
-              "canonical": "First Baseman",
-              "aliases": [
-                "first base",
-                "1b",
-                "1st base",
-                "1st baseman",
-                "firstbase"
-              ]
-            },
-            {
-              "canonical": "Second Baseman",
-              "aliases": [
-                "second base",
-                "2b",
-                "2nd base",
-                "2nd baseman",
-                "secondbase"
-              ]
-            },
-            {
-              "canonical": "Third Baseman",
-              "aliases": [
-                "third base",
-                "3b",
-                "3rd base",
-                "3rd baseman",
-                "thirdbase"
-              ]
-            },
-            {
-              "canonical": "Shortstop",
-              "aliases": [
-                "ss",
-                "short stop",
-                "shortstops"
-              ]
-            },
-            {
-              "canonical": "Left Fielder",
-              "aliases": [
-                "lf",
-                "left field",
-                "leftfield"
-              ]
-            },
-            {
-              "canonical": "Center Fielder",
-              "aliases": [
-                "cf",
-                "center field",
-                "centre field",
-                "centre fielder",
-                "centerfield"
-              ]
-            },
-            {
-              "canonical": "Right Fielder",
-              "aliases": [
-                "rf",
-                "right field",
-                "rightfield"
+                "5",
+                "the 5",
+                "number 5",
+                "five",
+                "centre",
+                "the center",
+                "the centre"
               ]
             }
           ]
@@ -945,74 +947,107 @@
         {
           "id": "2026-12-12-entertainment",
           "category": "Entertainment",
-          "prompt": "List as many Walt Disney Animation Studios films released 1989-1999 (the Disney Renaissance) as you can.",
+          "prompt": "Name as many official Disney Princesses as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "The Little Mermaid",
+              "canonical": "Snow White",
               "aliases": [
-                "little mermaid"
+                "snowwhite",
+                "princess snow white"
               ]
             },
             {
-              "canonical": "The Rescuers Down Under",
+              "canonical": "Cinderella",
               "aliases": [
-                "rescuers down under",
-                "rescuers downunder"
+                "cindy",
+                "cinderela",
+                "ella",
+                "princess cinderella"
               ]
             },
             {
-              "canonical": "Beauty and the Beast",
+              "canonical": "Aurora",
               "aliases": [
-                "beauty and beast"
+                "sleeping beauty",
+                "the sleeping beauty",
+                "briar rose",
+                "princess aurora"
               ]
             },
             {
-              "canonical": "Aladdin",
+              "canonical": "Ariel",
               "aliases": [
-                "aladin",
-                "alladin"
+                "little mermaid",
+                "the little mermaid",
+                "princess ariel"
               ]
             },
             {
-              "canonical": "The Lion King",
+              "canonical": "Belle",
               "aliases": [
-                "lion king"
+                "beauty",
+                "beauty and the beast",
+                "princess belle"
+              ]
+            },
+            {
+              "canonical": "Jasmine",
+              "aliases": [
+                "jasmin",
+                "princess jasmine"
               ]
             },
             {
               "canonical": "Pocahontas",
               "aliases": [
-                "pocahontus",
                 "pocahantas",
-                "pocohontas"
-              ]
-            },
-            {
-              "canonical": "The Hunchback of Notre Dame",
-              "aliases": [
-                "hunchback of notre dame",
-                "hunchback"
-              ]
-            },
-            {
-              "canonical": "Hercules",
-              "aliases": [
-                "herculese",
-                "herkules"
+                "pokahontas",
+                "matoaka",
+                "princess pocahontas"
               ]
             },
             {
               "canonical": "Mulan",
               "aliases": [
-                "mullan",
-                "fa mulan"
+                "fa mulan",
+                "hua mulan",
+                "princess mulan"
               ]
             },
             {
-              "canonical": "Tarzan",
+              "canonical": "Tiana",
               "aliases": [
-                "tarzen"
+                "tianna",
+                "princess tiana"
+              ]
+            },
+            {
+              "canonical": "Rapunzel",
+              "aliases": [
+                "rapunsel",
+                "punzel",
+                "princess rapunzel"
+              ]
+            },
+            {
+              "canonical": "Merida",
+              "aliases": [
+                "mereda",
+                "princess merida"
+              ]
+            },
+            {
+              "canonical": "Moana",
+              "aliases": [
+                "vaiana",
+                "princess moana"
+              ]
+            },
+            {
+              "canonical": "Raya",
+              "aliases": [
+                "princess raya"
               ]
             }
           ]
@@ -1020,7 +1055,7 @@
         {
           "id": "2026-12-12-arts",
           "category": "Arts & Literature",
-          "prompt": "List as many of the 7 Harry Potter books by J. K. Rowling as you can.",
+          "prompt": "Name as many books in the Harry Potter series as you can.",
           "timeLimit": 30,
           "answers": [
             {
@@ -1090,92 +1125,99 @@
         {
           "id": "2026-12-12-general",
           "category": "General Knowledge",
-          "prompt": "List as many of the 12 traditional monthly birthstones (one primary stone for each month) as you can.",
+          "prompt": "List as many zodiac signs in Western astrology as you can.",
           "timeLimit": 30,
           "answers": [
             {
-              "canonical": "Garnet",
+              "canonical": "Aries",
               "aliases": [
-                "garnets",
-                "garnett"
+                "aires",
+                "arie",
+                "airies"
               ]
             },
             {
-              "canonical": "Amethyst",
+              "canonical": "Taurus",
               "aliases": [
-                "amethysts",
-                "amethist"
+                "tauras",
+                "tauris"
               ]
             },
             {
-              "canonical": "Aquamarine",
+              "canonical": "Gemini",
               "aliases": [
-                "aquamarines",
-                "aqua marine",
-                "aquamarin"
+                "gemeni",
+                "gemni",
+                "geminii"
               ]
             },
             {
-              "canonical": "Diamond",
+              "canonical": "Cancer",
               "aliases": [
-                "diamonds",
-                "diamand"
+                "canser",
+                "cancor"
               ]
             },
             {
-              "canonical": "Emerald",
+              "canonical": "Leo",
+              "aliases": []
+            },
+            {
+              "canonical": "Virgo",
               "aliases": [
-                "emeralds",
-                "emrald"
+                "vergo",
+                "vrigo",
+                "virgio"
               ]
             },
             {
-              "canonical": "Pearl",
+              "canonical": "Libra",
               "aliases": [
-                "pearls",
-                "peral"
+                "lybra",
+                "librah"
               ]
             },
             {
-              "canonical": "Ruby",
+              "canonical": "Scorpio",
               "aliases": [
-                "rubies",
-                "rubie"
+                "scorpius",
+                "scorpion",
+                "skorpio"
               ]
             },
             {
-              "canonical": "Peridot",
+              "canonical": "Sagittarius",
               "aliases": [
-                "peridots",
-                "peridote"
+                "sagitarius",
+                "sagittarious",
+                "saggitarius",
+                "saggittarius",
+                "sagitarrius"
               ]
             },
             {
-              "canonical": "Sapphire",
+              "canonical": "Capricorn",
               "aliases": [
-                "sapphires",
-                "saphire"
+                "capricon",
+                "capricornus",
+                "capricorne"
               ]
             },
             {
-              "canonical": "Opal",
+              "canonical": "Aquarius",
               "aliases": [
-                "opals"
+                "aquarious",
+                "aquaris",
+                "acquarius"
               ]
             },
             {
-              "canonical": "Topaz",
+              "canonical": "Pisces",
               "aliases": [
-                "topazes",
-                "topas"
-              ]
-            },
-            {
-              "canonical": "Turquoise",
-              "aliases": [
-                "turqoise",
-                "turquiose",
-                "turkoise"
+                "pices",
+                "pieces",
+                "piscies",
+                "piscis"
               ]
             }
           ]
