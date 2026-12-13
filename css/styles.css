@@ -1217,6 +1217,13 @@ body::before {
   animation: score-pop 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
 }
 
+.results-hero__place {
+  margin: 0.55rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .results-hero__sub {
   margin: 0.5rem 0 0;
   color: var(--ink-muted);
