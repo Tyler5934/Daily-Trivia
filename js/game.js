@@ -18,6 +18,8 @@
   let ARCHIVE_MODE = false;
   /** Visible month in the archive calendar: { year, monthIndex 0-11 }. */
   let calendarView = null;
+  /** Visible month in the score-history date picker calendar. */
+  let historyCalView = null;
   /** Stats window: 7 | 30 | 365 (days ending today, NY). */
   let historyRangeDays = 7;
   /**
@@ -29,7 +31,6 @@
   let historyLeaderboardDate = null;
   /** Monotonic token so stale leaderboard fetches don’t paint over newer ones. */
   let historyLeaderboardRequestId = 0;
-  let calendarLeaderboardRequestId = 0;
   let todayScoresLeaderboardRequestId = 0;
 
   const CATEGORY_EMOJI = {
@@ -258,18 +259,21 @@
     historyWeekHint: document.getElementById("history-week-hint"),
     historyBars: document.getElementById("history-bars"),
     historyWeekEmpty: document.getElementById("history-week-empty"),
-    historyDateInput: document.getElementById("history-date-input"),
     historyLeaderboard: document.getElementById("history-leaderboard"),
-    historyLeaderboardDate: document.getElementById("history-leaderboard-date"),
+    historyLeaderboardHeading: document.getElementById(
+      "history-leaderboard-heading"
+    ),
     historyLeaderboardHint: document.getElementById("history-leaderboard-hint"),
     historyLeaderboardBody: document.getElementById("history-leaderboard-body"),
+    historyPicker: document.getElementById("history-picker"),
+    histCalPrev: document.getElementById("hist-cal-prev"),
+    histCalNext: document.getElementById("hist-cal-next"),
+    histCalMonth: document.getElementById("hist-cal-month"),
+    histCalGrid: document.getElementById("hist-cal-grid"),
     calPrev: document.getElementById("cal-prev"),
     calNext: document.getElementById("cal-next"),
     calMonth: document.getElementById("cal-month"),
     calGrid: document.getElementById("cal-grid"),
-    calendarLeaderboard: document.getElementById("calendar-leaderboard"),
-    calendarLeaderboardDate: document.getElementById("calendar-leaderboard-date"),
-    calendarLeaderboardBody: document.getElementById("calendar-leaderboard-body"),
     skipBtn: document.getElementById("skip-btn"),
     replayBtn: document.getElementById("replay-btn"),
     resultsMenuBtn: document.getElementById("results-menu-btn"),
@@ -714,7 +718,6 @@
     }
     if (els.calendarScreen && !els.calendarScreen.hidden) {
       renderCalendar();
-      loadCalendarLeaderboard();
     }
     if (els.todayScoresScreen && !els.todayScoresScreen.hidden) {
       loadTodayScoresLeaderboard();
@@ -834,7 +837,6 @@
       }
       if (els.calendarScreen && !els.calendarScreen.hidden) {
         renderCalendar();
-        loadCalendarLeaderboard();
       }
     } catch (err) {
       console.warn("Sign-out failed:", err);
@@ -906,8 +908,8 @@
   }
 
   /**
-   * Selectable Jump-to-Date bounds: earliest bank date → today (America/New_York).
-   * Continuous range for the native date input (not only days with questions).
+   * Week-bar / selection bounds: earliest bank date → today (America/New_York).
+   * Continuous range so Mon–Sun strips stay usable around sparse bank days.
    */
   function historyDateBounds() {
     const todayIso = nyCalendarDate();
@@ -1000,66 +1002,16 @@
     }).format(utc);
   }
 
-  function formatWeekRangeLabel(mondayIso) {
-    const sundayIso = addDaysIso(mondayIso, 6);
-    const start = parseIsoDate(mondayIso);
-    const end = parseIsoDate(sundayIso);
-    const monthNames = [
-      "Jan",
-      "Feb",
-      "Mar",
-      "Apr",
-      "May",
-      "Jun",
-      "Jul",
-      "Aug",
-      "Sep",
-      "Oct",
-      "Nov",
-      "Dec",
-    ];
-    const startMonth = monthNames[start.monthIndex];
-    const endMonth = monthNames[end.monthIndex];
-    const sameYear = start.year === end.year;
-    const sameMonth = sameYear && start.monthIndex === end.monthIndex;
-
-    if (sameMonth) {
-      return (
-        startMonth +
-        " " +
-        start.day +
-        " – " +
-        end.day +
-        ", " +
-        end.year
-      );
-    }
-    if (sameYear) {
-      return (
-        startMonth +
-        " " +
-        start.day +
-        " – " +
-        endMonth +
-        " " +
-        end.day +
-        ", " +
-        end.year
-      );
-    }
-    return (
-      startMonth +
-      " " +
-      start.day +
-      ", " +
-      start.year +
-      " – " +
-      endMonth +
-      " " +
-      end.day +
-      ", " +
-      end.year
-    );
+  /** Medium date for headings, e.g. "Dec 12, 2026". */
+  function formatBoardDate(iso) {
+    const [y, m, d] = iso.split("-").map(Number);
+    const utc = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+    return new Intl.DateTimeFormat("en-US", {
+      timeZone: "UTC",
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    }).format(utc);
   }
 
   function listHistoryEntries(history) {
@@ -1172,17 +1124,10 @@
     if (!iso) return;
     historyLeaderboardDate = clamped;
     historyWeekMonday = mondayOfWeek(clamped);
+    const parts = parseIsoDate(clamped);
+    historyCalView = { year: parts.year, monthIndex: parts.monthIndex };
     renderHistoryScreen();
     announce("Leaderboard for " + formatDisplayDate(clamped) + ".");
-  }
-
-  function syncHistoryDateInput(selectedIso) {
-    if (!els.historyDateInput) return;
-    const bounds = historyDateBounds();
-    els.historyDateInput.min = bounds.min;
-    els.historyDateInput.max = bounds.max;
-    const value = clampHistoryDate(selectedIso || bounds.max);
-    els.historyDateInput.value = value;
   }
 
   function renderLeaderboardTable(result) {
@@ -1297,33 +1242,6 @@
     els.historyLeaderboardBody.appendChild(renderLeaderboardTable(result));
   }
 
-  async function loadCalendarLeaderboard() {
-    if (!els.calendarLeaderboardBody) return;
-    const todayIso = nyCalendarDate();
-    if (els.calendarLeaderboardDate) {
-      els.calendarLeaderboardDate.textContent = formatShortDate(todayIso);
-    }
-    const requestId = ++calendarLeaderboardRequestId;
-    setLeaderboardLoading(els.calendarLeaderboardBody);
-    const account = getAccount();
-    let result;
-    if (account && typeof account.getDailyLeaderboard === "function") {
-      result = await account.getDailyLeaderboard(todayIso);
-    } else {
-      result = {
-        ok: false,
-        reason: "not-ready",
-        date: todayIso,
-        top: [],
-        you: null,
-        message:
-          "Cloud leaderboards aren’t ready yet. The game still works with local scores.",
-      };
-    }
-    if (requestId !== calendarLeaderboardRequestId) return;
-    els.calendarLeaderboardBody.innerHTML = "";
-    els.calendarLeaderboardBody.appendChild(renderLeaderboardTable(result));
-  }
 
   async function loadTodayScoresLeaderboard() {
     if (!els.todayScoresLeaderboardBody) return;
@@ -1366,12 +1284,15 @@
     selectedIso = clampHistoryDate(selectedIso);
     historyLeaderboardDate = selectedIso;
 
-    els.historyWeekTitle.textContent = formatWeekRangeLabel(historyWeekMonday);
-    els.historyWeekHint.textContent =
-      "Mon–Sun · " +
-      (historyWeekMonday <= todayIso && sundayIso >= todayIso
-        ? "This Week"
-        : "Selected Week");
+    if (els.historyWeekTitle) {
+      els.historyWeekTitle.textContent = "Past 7 Days";
+    }
+    if (els.historyWeekHint) {
+      els.historyWeekHint.textContent =
+        historyWeekMonday <= todayIso && sundayIso >= todayIso
+          ? "Mon–Sun · This Week"
+          : "Mon–Sun · Selected Week";
+    }
 
     els.historyBars.innerHTML = "";
 
@@ -1448,11 +1369,177 @@
     els.historyBars.hidden = false;
   }
 
+  function ensureHistoryCalView() {
+    if (historyCalView) return;
+    const anchor = historyLeaderboardDate || historyWeekMonday || nyCalendarDate();
+    const parts = parseIsoDate(anchor);
+    historyCalView = { year: parts.year, monthIndex: parts.monthIndex };
+  }
+
+  function shiftHistoryCalMonth(delta) {
+    ensureHistoryCalView();
+    let year = historyCalView.year;
+    let monthIndex = historyCalView.monthIndex + delta;
+    while (monthIndex < 0) {
+      monthIndex += 12;
+      year -= 1;
+    }
+    while (monthIndex > 11) {
+      monthIndex -= 12;
+      year += 1;
+    }
+    historyCalView = { year: year, monthIndex: monthIndex };
+    renderHistoryCalendar(readHistory());
+  }
+
+  function selectHistoryWeek(iso) {
+    selectHistoryLeaderboardDate(iso);
+  }
+
+  function renderHistoryCalendar(history) {
+    if (!els.histCalGrid || !els.histCalMonth) return;
+    ensureHistoryCalView();
+    const year = historyCalView.year;
+    const monthIndex = historyCalView.monthIndex;
+    const todayIso = nyCalendarDate();
+    const available = bankDateSet();
+    const weekDates = weekDatesFromMonday(
+      historyWeekMonday || mondayOfWeek(todayIso)
+    );
+    const weekSet = new Set(weekDates);
+
+    const monthLabel = new Intl.DateTimeFormat("en-US", {
+      month: "long",
+      year: "numeric",
+      timeZone: "UTC",
+    }).format(new Date(Date.UTC(year, monthIndex, 1, 12, 0, 0)));
+    els.histCalMonth.textContent = monthLabel;
+
+    const firstDow = new Date(Date.UTC(year, monthIndex, 1, 12, 0, 0)).getUTCDay();
+    const daysInMonth = new Date(
+      Date.UTC(year, monthIndex + 1, 0, 12, 0, 0)
+    ).getUTCDate();
+    const prevMonthDays = new Date(
+      Date.UTC(year, monthIndex, 0, 12, 0, 0)
+    ).getUTCDate();
+
+    els.histCalGrid.innerHTML = "";
+
+    function appendHistCell(options) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "cal-day";
+      if (options.muted) btn.classList.add("cal-day--muted");
+      if (options.disabled) btn.classList.add("cal-day--disabled");
+      if (options.available) btn.classList.add("cal-day--available");
+      if (options.played) btn.classList.add("cal-day--played");
+      if (options.inWeek) btn.classList.add("cal-day--in-week");
+      if (options.lbSelected) btn.classList.add("cal-day--lb-selected");
+      if (options.today) btn.classList.add("cal-day--today");
+      btn.disabled = !!options.disabled;
+
+      const num = document.createElement("span");
+      num.className = "cal-day__num";
+      num.textContent = String(options.day);
+      btn.appendChild(num);
+
+      if (options.scoreLabel) {
+        const score = document.createElement("span");
+        score.className = "cal-day__score";
+        score.textContent = options.scoreLabel;
+        btn.appendChild(score);
+      }
+
+      if (options.iso) {
+        btn.dataset.date = options.iso;
+        btn.setAttribute(
+          "aria-label",
+          options.ariaLabel || formatDisplayDate(options.iso)
+        );
+        if (options.inWeek) {
+          btn.setAttribute("aria-current", "true");
+        }
+      } else {
+        btn.setAttribute("aria-hidden", "true");
+        btn.tabIndex = -1;
+      }
+
+      if (options.onClick) {
+        btn.addEventListener("click", options.onClick);
+      }
+
+      els.histCalGrid.appendChild(btn);
+    }
+
+    for (let i = 0; i < firstDow; i += 1) {
+      const day = prevMonthDays - firstDow + 1 + i;
+      appendHistCell({ day: day, muted: true, disabled: true });
+    }
+
+    const selectedLb = historyLeaderboardDate;
+
+    for (let day = 1; day <= daysInMonth; day += 1) {
+      const iso = isoFromParts(year, monthIndex, day);
+      const hasSet = available.has(iso);
+      const isFuture = iso > todayIso;
+      const isToday = iso === todayIso;
+      const playedEntry = history[iso];
+      const inWeek = weekSet.has(iso);
+      const lbSelected = iso === selectedLb;
+      const selectable = hasSet && !isFuture;
+
+      let scoreLabel = "";
+      let ariaLabel = formatDisplayDate(iso);
+      if (playedEntry) {
+        scoreLabel = String(playedEntry.totalScore);
+        ariaLabel += ", scored " + playedEntry.totalScore;
+      } else if (selectable) {
+        ariaLabel += ", unplayed";
+      }
+      if (inWeek) {
+        ariaLabel += ", in selected week";
+      }
+      if (lbSelected) {
+        ariaLabel += ", selected for leaderboard";
+      }
+      if (selectable) {
+        ariaLabel += ", show week and leaderboard";
+      } else if (isFuture) {
+        ariaLabel += ", future date";
+      } else {
+        ariaLabel += ", no question set";
+      }
+
+      appendHistCell({
+        day: day,
+        iso: iso,
+        today: isToday,
+        disabled: !selectable,
+        available: selectable && !playedEntry,
+        played: !!playedEntry && selectable,
+        inWeek: inWeek,
+        lbSelected: lbSelected,
+        scoreLabel: playedEntry && selectable ? scoreLabel : "",
+        ariaLabel: ariaLabel,
+        onClick: selectable
+          ? function () {
+              selectHistoryWeek(iso);
+            }
+          : null,
+      });
+    }
+
+    const filled = firstDow + daysInMonth;
+    const trailing = (7 - (filled % 7)) % 7;
+    for (let i = 1; i <= trailing; i += 1) {
+      appendHistCell({ day: i, muted: true, disabled: true });
+    }
+  }
+
   function renderHistoryScreen() {
     const history = readHistory();
     const allEntries = listHistoryEntries(history);
     const todayIso = nyCalendarDate();
-    const bounds = historyDateBounds();
 
     if (!historyWeekMonday) {
       historyWeekMonday = mondayOfWeek(clampHistoryDate(todayIso));
@@ -1460,9 +1547,10 @@
 
     syncHistoryRangeButtons();
 
-    // Always show week bars, date control, and leaderboard so public boards stay
+    // Always show week bars, calendar, and leaderboard so public boards stay
     // reachable even before the player has a personal score history.
     els.historyWeek.hidden = false;
+    if (els.historyPicker) els.historyPicker.hidden = false;
     if (els.historyLeaderboard) els.historyLeaderboard.hidden = false;
 
     if (allEntries.length === 0) {
@@ -1476,19 +1564,16 @@
     }
 
     renderHistoryWeekBars(history);
+    renderHistoryCalendar(history);
 
     const weekDates = weekDatesFromMonday(historyWeekMonday);
     let lbDate = ensureHistoryLeaderboardDate(weekDates, todayIso);
     lbDate = clampHistoryDate(lbDate);
     historyLeaderboardDate = lbDate;
-    syncHistoryDateInput(lbDate);
 
-    if (els.historyDateInput) {
-      els.historyDateInput.disabled = bounds.min > bounds.max;
-    }
-
-    if (els.historyLeaderboardDate) {
-      els.historyLeaderboardDate.textContent = formatShortDate(lbDate);
+    if (els.historyLeaderboardHeading) {
+      els.historyLeaderboardHeading.textContent =
+        formatBoardDate(lbDate) + " Leaderboard";
     }
     if (els.historyLeaderboardHint) {
       els.historyLeaderboardHint.textContent =
@@ -1655,7 +1740,6 @@
   function openCalendar() {
     ensureCalendarView();
     renderCalendar();
-    loadCalendarLeaderboard();
     showScreen("calendar");
     announce("Play Previous Days calendar.");
   }
@@ -2302,14 +2386,14 @@
     });
   }
 
-  if (els.historyDateInput) {
-    els.historyDateInput.addEventListener("change", function () {
-      const value = els.historyDateInput.value;
-      if (!value) {
-        syncHistoryDateInput(historyLeaderboardDate);
-        return;
-      }
-      selectHistoryLeaderboardDate(value);
+  if (els.histCalPrev) {
+    els.histCalPrev.addEventListener("click", function () {
+      shiftHistoryCalMonth(-1);
+    });
+  }
+  if (els.histCalNext) {
+    els.histCalNext.addEventListener("click", function () {
+      shiftHistoryCalMonth(1);
     });
   }
 
