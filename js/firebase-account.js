@@ -1,7 +1,9 @@
 /**
  * Optional Firebase Auth + Firestore account layer for Daily Trivia.
- * Loaded as an ES module; Firebase CDN modules are imported only when
- * js/firebase-config.js has real values (placeholders → no CDN fetch).
+ * Email/password auth via the official CDN (dynamic import only when configured).
+ *
+ * The player's email lives only in Firebase Authentication — it is never written
+ * to Firestore. Public data is username + scores under a random profileId.
  *
  * Exposes window.DailyTriviaAccount for the classic game.js script.
  */
@@ -24,6 +26,8 @@ const PLACEHOLDER_MARKERS = [
 ];
 
 const USERNAME_RE = /^[A-Za-z0-9_]{3,20}$/;
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const MIN_PASSWORD_LENGTH = 8;
 
 function isConfigured(config) {
   if (!config || typeof config !== "object") return false;
@@ -65,6 +69,55 @@ function validateUsername(raw) {
     };
   }
   return { ok: true, username: username };
+}
+
+function validateEmail(raw) {
+  const email = String(raw || "").trim();
+  if (!email || !EMAIL_RE.test(email)) {
+    return { ok: false, error: "Enter a valid email address." };
+  }
+  return { ok: true, email: email };
+}
+
+function validatePassword(raw) {
+  const password = String(raw || "");
+  if (password.length < MIN_PASSWORD_LENGTH) {
+    return {
+      ok: false,
+      error: "Password must be at least " + MIN_PASSWORD_LENGTH + " characters.",
+    };
+  }
+  return { ok: true, password: password };
+}
+
+function mapAuthError(err, context) {
+  const code = err && err.code ? String(err.code) : "";
+  switch (code) {
+    case "auth/email-already-in-use":
+      return "That email is already registered. Try signing in instead.";
+    case "auth/invalid-email":
+      return "Enter a valid email address.";
+    case "auth/weak-password":
+      return "Password must be at least " + MIN_PASSWORD_LENGTH + " characters.";
+    case "auth/user-not-found":
+    case "auth/wrong-password":
+    case "auth/invalid-credential":
+      return "Wrong email or password.";
+    case "auth/too-many-requests":
+      return "Too many attempts. Wait a moment and try again.";
+    case "auth/network-request-failed":
+      return "Network error. Check your connection and try again.";
+    case "auth/missing-email":
+      return "Enter your email address.";
+    default:
+      if (context === "reset") {
+        return "Could not send a reset email. Try again.";
+      }
+      if (context === "create") {
+        return "Could not create the account. Try again.";
+      }
+      return "Something went wrong. Try again.";
+  }
 }
 
 function normalizeScoreEntry(entry, dateKey) {
@@ -120,12 +173,15 @@ function createDisabledApi(reason) {
       username: null,
       scores: {},
       needsUsername: false,
+      emailVerified: false,
     },
     isConfigured: function () {
       return false;
     },
     getState: function () {
-      return Object.assign({}, api.state, { scores: Object.assign({}, api.state.scores) });
+      return Object.assign({}, api.state, {
+        scores: Object.assign({}, api.state.scores),
+      });
     },
     onChange: function (callback) {
       if (typeof callback === "function") {
@@ -133,7 +189,16 @@ function createDisabledApi(reason) {
       }
       return function () {};
     },
-    signInWithGoogle: async function () {
+    signIn: async function () {
+      throw new Error("Firebase is not configured.");
+    },
+    createAccount: async function () {
+      throw new Error("Firebase is not configured.");
+    },
+    sendPasswordReset: async function () {
+      throw new Error("Firebase is not configured.");
+    },
+    resendVerificationEmail: async function () {
       throw new Error("Firebase is not configured.");
     },
     signOut: async function () {},
@@ -146,6 +211,9 @@ function createDisabledApi(reason) {
     getHistoryMap: function () {
       return {};
     },
+    validateEmail: validateEmail,
+    validatePassword: validatePassword,
+    validateUsername: validateUsername,
   };
   return api;
 }
@@ -155,8 +223,10 @@ async function createEnabledApi(config) {
     { initializeApp },
     {
       getAuth,
-      GoogleAuthProvider,
-      signInWithPopup,
+      createUserWithEmailAndPassword,
+      signInWithEmailAndPassword,
+      sendPasswordResetEmail,
+      sendEmailVerification,
       signOut,
       onAuthStateChanged,
       connectAuthEmulator,
@@ -188,9 +258,6 @@ async function createEnabledApi(config) {
     connectFirestoreEmulator(db, "127.0.0.1", 8080);
   }
 
-  const provider = new GoogleAuthProvider();
-  provider.setCustomParameters({ prompt: "select_account" });
-
   const listeners = new Set();
   const state = {
     status: "loading",
@@ -199,6 +266,7 @@ async function createEnabledApi(config) {
     username: null,
     scores: {},
     needsUsername: false,
+    emailVerified: false,
   };
 
   function emit() {
@@ -219,6 +287,7 @@ async function createEnabledApi(config) {
       profileId: state.profileId,
       username: state.username,
       needsUsername: state.needsUsername,
+      emailVerified: state.emailVerified,
       scores: Object.assign({}, state.scores),
     };
   }
@@ -254,7 +323,6 @@ async function createEnabledApi(config) {
         );
         state.scores[normalized.date] = normalized;
       } catch (err) {
-        // Create-only rules: already exists or validation failed — skip.
         console.warn("Could not merge local score for", date, err);
       }
     }
@@ -268,12 +336,14 @@ async function createEnabledApi(config) {
       state.username = null;
       state.scores = {};
       state.needsUsername = false;
+      state.emailVerified = false;
       emit();
       return;
     }
 
     state.status = "loading";
     state.uid = user.uid;
+    state.emailVerified = !!user.emailVerified;
     emit();
 
     const userRef = doc(db, "users", user.uid);
@@ -341,10 +411,86 @@ async function createEnabledApi(config) {
       });
   });
 
-  async function signInWithGoogle() {
-    await signInWithPopup(auth, provider);
+  async function createAccount(rawEmail, rawPassword) {
+    const emailCheck = validateEmail(rawEmail);
+    if (!emailCheck.ok) throw new Error(emailCheck.error);
+    const passwordCheck = validatePassword(rawPassword);
+    if (!passwordCheck.ok) throw new Error(passwordCheck.error);
+
+    let credential;
+    try {
+      credential = await createUserWithEmailAndPassword(
+        auth,
+        emailCheck.email,
+        passwordCheck.password
+      );
+    } catch (err) {
+      throw new Error(mapAuthError(err, "create"));
+    }
+
+    // Cheap verification: send once on create; play can continue while pending.
+    try {
+      await sendEmailVerification(credential.user);
+    } catch (verifyErr) {
+      console.warn("Could not send verification email:", verifyErr);
+    }
+
     await authReady;
     return getState();
+  }
+
+  async function signIn(rawEmail, rawPassword) {
+    const emailCheck = validateEmail(rawEmail);
+    if (!emailCheck.ok) throw new Error(emailCheck.error);
+    const passwordCheck = validatePassword(rawPassword);
+    if (!passwordCheck.ok) throw new Error(passwordCheck.error);
+
+    try {
+      await signInWithEmailAndPassword(
+        auth,
+        emailCheck.email,
+        passwordCheck.password
+      );
+    } catch (err) {
+      throw new Error(mapAuthError(err, "sign-in"));
+    }
+
+    await authReady;
+    return getState();
+  }
+
+  async function sendPasswordReset(rawEmail) {
+    const emailCheck = validateEmail(rawEmail);
+    if (!emailCheck.ok) throw new Error(emailCheck.error);
+    try {
+      await sendPasswordResetEmail(auth, emailCheck.email);
+    } catch (err) {
+      // Avoid leaking whether an email is registered: show a generic success-style
+      // message for user-not-found, and map other failures clearly.
+      if (err && err.code === "auth/user-not-found") {
+        return { sent: true };
+      }
+      throw new Error(mapAuthError(err, "reset"));
+    }
+    return { sent: true };
+  }
+
+  async function resendVerificationEmail() {
+    const user = auth.currentUser;
+    if (!user) {
+      throw new Error("Sign in before resending a verification email.");
+    }
+    if (user.emailVerified) {
+      state.emailVerified = true;
+      emit();
+      return { sent: false, alreadyVerified: true };
+    }
+    try {
+      await sendEmailVerification(user);
+      return { sent: true };
+    } catch (err) {
+      throw new Error(mapAuthError(err, "reset"));
+    }
   }
 
   async function signOutUser() {
@@ -380,19 +526,17 @@ async function createEnabledApi(config) {
         throw new Error("That username is taken. Try another.");
       }
 
-      // Private mapping: profileId + username only (no email / Google name / photo).
+      // Private mapping: profileId + username only — never email.
       transaction.set(userRef, {
         profileId: profileId,
         username: username,
       });
 
-      // Public claim — keyed by lowercase username; no Google uid field.
       transaction.set(usernameRef, {
         profileId: profileId,
         username: username,
       });
 
-      // Public profile — username is the only player-facing field.
       transaction.set(profileRef, {
         username: username,
         createdAt: new Date(),
@@ -403,6 +547,7 @@ async function createEnabledApi(config) {
     state.username = username;
     state.needsUsername = false;
     state.scores = {};
+    state.emailVerified = !!(auth.currentUser && auth.currentUser.emailVerified);
 
     const localMap = localHistoryReader();
     await mergeLocalHistory(profileId, localMap);
@@ -434,7 +579,6 @@ async function createEnabledApi(config) {
       return { saved: true };
     } catch (err) {
       console.warn("Remote score save failed:", err);
-      // Refresh cache in case the doc already existed.
       try {
         const existing = await getDoc(
           doc(db, "profiles", state.profileId, "scores", normalized.date)
@@ -483,11 +627,16 @@ async function createEnabledApi(config) {
       };
     },
     setLocalHistoryReader: setLocalHistoryReader,
-    signInWithGoogle: signInWithGoogle,
+    signIn: signIn,
+    createAccount: createAccount,
+    sendPasswordReset: sendPasswordReset,
+    resendVerificationEmail: resendVerificationEmail,
     signOut: signOutUser,
     claimUsername: claimUsername,
     saveScoreIfFirst: saveScoreIfFirst,
     getHistoryMap: getHistoryMap,
+    validateEmail: validateEmail,
+    validatePassword: validatePassword,
     validateUsername: validateUsername,
   };
 }

@@ -287,8 +287,33 @@
     accountUnconfigured: document.getElementById("account-unconfigured"),
     accountUsername: document.getElementById("account-username"),
     accountStatusNote: document.getElementById("account-status-note"),
-    signInBtn: document.getElementById("sign-in-btn"),
+    verifyEmailNote: document.getElementById("verify-email-note"),
+    resendVerifyBtn: document.getElementById("resend-verify-btn"),
+    openSignInBtn: document.getElementById("open-sign-in-btn"),
+    openCreateAccountBtn: document.getElementById("open-create-account-btn"),
     signOutBtn: document.getElementById("sign-out-btn"),
+    signInScreen: document.getElementById("sign-in-screen"),
+    createAccountScreen: document.getElementById("create-account-screen"),
+    forgotPasswordScreen: document.getElementById("forgot-password-screen"),
+    signInForm: document.getElementById("sign-in-form"),
+    signInEmail: document.getElementById("sign-in-email"),
+    signInPassword: document.getElementById("sign-in-password"),
+    signInError: document.getElementById("sign-in-error"),
+    signInSubmitBtn: document.getElementById("sign-in-submit-btn"),
+    openForgotBtn: document.getElementById("open-forgot-btn"),
+    signInBackBtn: document.getElementById("sign-in-back-btn"),
+    createAccountForm: document.getElementById("create-account-form"),
+    createEmail: document.getElementById("create-email"),
+    createPassword: document.getElementById("create-password"),
+    createAccountError: document.getElementById("create-account-error"),
+    createAccountSubmitBtn: document.getElementById("create-account-submit-btn"),
+    createAccountBackBtn: document.getElementById("create-account-back-btn"),
+    forgotForm: document.getElementById("forgot-form"),
+    forgotEmail: document.getElementById("forgot-email"),
+    forgotError: document.getElementById("forgot-error"),
+    forgotSuccess: document.getElementById("forgot-success"),
+    forgotSubmitBtn: document.getElementById("forgot-submit-btn"),
+    forgotBackBtn: document.getElementById("forgot-back-btn"),
     usernameForm: document.getElementById("username-form"),
     usernameInput: document.getElementById("username-input"),
     usernameError: document.getElementById("username-error"),
@@ -319,6 +344,13 @@
   function showScreen(name) {
     els.startScreen.hidden = name !== "start";
     els.menuScreen.hidden = name !== "menu";
+    if (els.signInScreen) els.signInScreen.hidden = name !== "sign-in";
+    if (els.createAccountScreen) {
+      els.createAccountScreen.hidden = name !== "create-account";
+    }
+    if (els.forgotPasswordScreen) {
+      els.forgotPasswordScreen.hidden = name !== "forgot";
+    }
     if (els.usernameScreen) {
       els.usernameScreen.hidden = name !== "username";
     }
@@ -422,15 +454,19 @@
     return wroteLocal;
   }
 
-  function setUsernameError(message) {
-    if (!els.usernameError) return;
+  function setFormError(el, message) {
+    if (!el) return;
     if (!message) {
-      els.usernameError.hidden = true;
-      els.usernameError.textContent = "";
+      el.hidden = true;
+      el.textContent = "";
       return;
     }
-    els.usernameError.hidden = false;
-    els.usernameError.textContent = message;
+    el.hidden = false;
+    el.textContent = message;
+  }
+
+  function setUsernameError(message) {
+    setFormError(els.usernameError, message);
   }
 
   function updateAccountPanel(snap) {
@@ -469,10 +505,57 @@
       if (els.accountUsername) {
         els.accountUsername.textContent = stateSnap.username;
       }
+      if (els.verifyEmailNote) {
+        els.verifyEmailNote.hidden = !!stateSnap.emailVerified;
+      }
+      return;
+    }
+
+    // needs_username still counts as authenticated for the menu panel;
+    // the username screen handles the next step.
+    if (stateSnap.status === "needs_username") {
+      if (els.accountSignedOut) els.accountSignedOut.hidden = false;
       return;
     }
 
     if (els.accountSignedOut) els.accountSignedOut.hidden = false;
+  }
+
+  function openSignInScreen() {
+    setFormError(els.signInError, "");
+    if (els.signInForm) els.signInForm.reset();
+    if (els.signInSubmitBtn) els.signInSubmitBtn.disabled = false;
+    showScreen("sign-in");
+    announce("Sign in.");
+    window.requestAnimationFrame(function () {
+      if (els.signInEmail) els.signInEmail.focus();
+    });
+  }
+
+  function openCreateAccountScreen() {
+    setFormError(els.createAccountError, "");
+    if (els.createAccountForm) els.createAccountForm.reset();
+    if (els.createAccountSubmitBtn) els.createAccountSubmitBtn.disabled = false;
+    showScreen("create-account");
+    announce("Create account.");
+    window.requestAnimationFrame(function () {
+      if (els.createEmail) els.createEmail.focus();
+    });
+  }
+
+  function openForgotPasswordScreen() {
+    setFormError(els.forgotError, "");
+    if (els.forgotSuccess) {
+      els.forgotSuccess.hidden = true;
+      els.forgotSuccess.textContent = "";
+    }
+    if (els.forgotForm) els.forgotForm.reset();
+    if (els.forgotSubmitBtn) els.forgotSubmitBtn.disabled = false;
+    showScreen("forgot");
+    announce("Forgot password.");
+    window.requestAnimationFrame(function () {
+      if (els.forgotEmail) els.forgotEmail.focus();
+    });
   }
 
   function openUsernamePicker() {
@@ -497,18 +580,18 @@
       return;
     }
 
-    // If the player finished username setup while on that screen, return to menu.
     if (
       snap &&
       snap.status === "signed_in" &&
-      els.usernameScreen &&
-      !els.usernameScreen.hidden
+      ((els.usernameScreen && !els.usernameScreen.hidden) ||
+        (els.signInScreen && !els.signInScreen.hidden) ||
+        (els.createAccountScreen && !els.createAccountScreen.hidden) ||
+        (els.forgotPasswordScreen && !els.forgotPasswordScreen.hidden))
     ) {
       openMenu();
       announce("Signed in as " + snap.username + ".");
     }
 
-    // Refresh history/calendar views if they are open so remote scores show up.
     if (els.historyScreen && !els.historyScreen.hidden) {
       renderHistoryScreen();
     }
@@ -517,35 +600,105 @@
     }
   }
 
-  async function onSignInClick() {
+  async function onSignInSubmit(event) {
+    event.preventDefault();
     const account = getAccount();
     if (!account || !account.configured) return;
-    if (els.signInBtn) els.signInBtn.disabled = true;
-    if (els.accountStatusNote) {
-      els.accountStatusNote.hidden = true;
-      els.accountStatusNote.textContent = "";
-    }
+    setFormError(els.signInError, "");
+    if (els.signInSubmitBtn) els.signInSubmitBtn.disabled = true;
     try {
-      const snap = await account.signInWithGoogle();
+      const snap = await account.signIn(
+        els.signInEmail ? els.signInEmail.value : "",
+        els.signInPassword ? els.signInPassword.value : ""
+      );
       if (snap && snap.status === "needs_username") {
         openUsernamePicker();
       } else if (snap && snap.status === "signed_in") {
+        openMenu();
         announce("Signed in as " + snap.username + ".");
       }
     } catch (err) {
-      console.warn("Sign-in failed:", err);
       const message =
-        err && err.code === "auth/popup-closed-by-user"
-          ? "Sign-in popup was closed."
-          : "Sign-in failed. Try again.";
-      if (els.accountStatusNote) {
-        els.accountStatusNote.hidden = false;
-        els.accountStatusNote.textContent = message;
-      }
+        (err && err.message) || "Could not sign in. Check your email and password.";
+      setFormError(els.signInError, message);
       announce(message);
     } finally {
-      if (els.signInBtn) els.signInBtn.disabled = false;
-      updateAccountPanel();
+      if (els.signInSubmitBtn) els.signInSubmitBtn.disabled = false;
+    }
+  }
+
+  async function onCreateAccountSubmit(event) {
+    event.preventDefault();
+    const account = getAccount();
+    if (!account || !account.configured) return;
+    setFormError(els.createAccountError, "");
+    if (els.createAccountSubmitBtn) els.createAccountSubmitBtn.disabled = true;
+    try {
+      const snap = await account.createAccount(
+        els.createEmail ? els.createEmail.value : "",
+        els.createPassword ? els.createPassword.value : ""
+      );
+      if (snap && snap.status === "needs_username") {
+        openUsernamePicker();
+        announce("Account created. Choose a username.");
+      } else if (snap && snap.status === "signed_in") {
+        openMenu();
+      }
+    } catch (err) {
+      const message =
+        (err && err.message) || "Could not create the account. Try again.";
+      setFormError(els.createAccountError, message);
+      announce(message);
+    } finally {
+      if (els.createAccountSubmitBtn) els.createAccountSubmitBtn.disabled = false;
+    }
+  }
+
+  async function onForgotSubmit(event) {
+    event.preventDefault();
+    const account = getAccount();
+    if (!account || !account.configured) return;
+    setFormError(els.forgotError, "");
+    if (els.forgotSuccess) {
+      els.forgotSuccess.hidden = true;
+      els.forgotSuccess.textContent = "";
+    }
+    if (els.forgotSubmitBtn) els.forgotSubmitBtn.disabled = true;
+    try {
+      await account.sendPasswordReset(
+        els.forgotEmail ? els.forgotEmail.value : ""
+      );
+      const ok =
+        "If an account exists for that email, a reset link is on the way. Check your inbox.";
+      if (els.forgotSuccess) {
+        els.forgotSuccess.hidden = false;
+        els.forgotSuccess.textContent = ok;
+      }
+      announce(ok);
+    } catch (err) {
+      const message =
+        (err && err.message) || "Could not send a reset email. Try again.";
+      setFormError(els.forgotError, message);
+      announce(message);
+    } finally {
+      if (els.forgotSubmitBtn) els.forgotSubmitBtn.disabled = false;
+    }
+  }
+
+  async function onResendVerifyClick() {
+    const account = getAccount();
+    if (!account || !account.configured) return;
+    if (els.resendVerifyBtn) els.resendVerifyBtn.disabled = true;
+    try {
+      const result = await account.resendVerificationEmail();
+      const message = result && result.alreadyVerified
+        ? "Your email is already verified."
+        : "Verification email sent. Check your inbox.";
+      announce(message);
+    } catch (err) {
+      announce((err && err.message) || "Could not resend verification email.");
+    } finally {
+      if (els.resendVerifyBtn) els.resendVerifyBtn.disabled = false;
     }
   }
 
@@ -1892,11 +2045,38 @@
     });
   }
 
-  if (els.signInBtn) {
-    els.signInBtn.addEventListener("click", onSignInClick);
+  if (els.openSignInBtn) {
+    els.openSignInBtn.addEventListener("click", openSignInScreen);
+  }
+  if (els.openCreateAccountBtn) {
+    els.openCreateAccountBtn.addEventListener("click", openCreateAccountScreen);
   }
   if (els.signOutBtn) {
     els.signOutBtn.addEventListener("click", onSignOutClick);
+  }
+  if (els.resendVerifyBtn) {
+    els.resendVerifyBtn.addEventListener("click", onResendVerifyClick);
+  }
+  if (els.signInForm) {
+    els.signInForm.addEventListener("submit", onSignInSubmit);
+  }
+  if (els.openForgotBtn) {
+    els.openForgotBtn.addEventListener("click", openForgotPasswordScreen);
+  }
+  if (els.signInBackBtn) {
+    els.signInBackBtn.addEventListener("click", openMenu);
+  }
+  if (els.createAccountForm) {
+    els.createAccountForm.addEventListener("submit", onCreateAccountSubmit);
+  }
+  if (els.createAccountBackBtn) {
+    els.createAccountBackBtn.addEventListener("click", openMenu);
+  }
+  if (els.forgotForm) {
+    els.forgotForm.addEventListener("submit", onForgotSubmit);
+  }
+  if (els.forgotBackBtn) {
+    els.forgotBackBtn.addEventListener("click", openSignInScreen);
   }
   if (els.usernameForm) {
     els.usernameForm.addEventListener("submit", onUsernameSubmit);

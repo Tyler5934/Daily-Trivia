@@ -1,4 +1,4 @@
-# Firebase setup (optional Google sign-in)
+# Firebase setup (optional email & password accounts)
 
 Daily Trivia works without Firebase. Scores stay in the browser (`localStorage`) until you turn on cloud save.
 
@@ -6,19 +6,26 @@ This guide walks through creating a free Firebase project and wiring it to the G
 
 ## What you get
 
-- **Sign In With Google** from the main menu
-- A **unique public username** (chosen once; the only public player info)
+- **Sign In** / **Create Account** with email and password from the main menu
+- **Forgot Password** reset emails
+- A verification email sent on account creation (play can continue while it’s pending)
+- A **unique public username** chosen after first sign-up (the only public player info)
 - **Synced score history** across devices (first completed play per date)
 
-## Privacy (what is stored)
+## How auth works (and a tradeoff)
 
-| Stored | Where | Public? |
+Accounts use Firebase Authentication’s **Email/Password** provider with the player’s **real email**.
+
+| Data | Where it lives | Public? |
 | --- | --- | --- |
+| Email + password hash | Firebase **Authentication** only | No |
 | Username | Firestore `usernames/…` and `profiles/…` | Yes (username only) |
-| Daily scores (date, total, per-category counts, share text) | `profiles/{id}/scores/{date}` | Yes (scores + username linkage) |
-| Mapping from Google account → internal profile id | `users/{Google uid}` | **No** — only that signed-in user can read it |
+| Daily scores | `profiles/{id}/scores/{date}` | Yes (scores + username linkage) |
+| Auth uid → internal profile id | `users/{uid}` | **No** — only that signed-in user |
 
-**Not stored** in Firestore: Google email, Google display name, profile photo, or any other Google profile fields. Public docs are keyed by a random internal id, not the Google uid.
+**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid.
+
+Because email is real, **Forgot Password** and verification emails work. There is no anonymous / username-only Auth path in this build.
 
 ---
 
@@ -32,22 +39,28 @@ This guide walks through creating a free Firebase project and wiring it to the G
 
 Stay on the **Spark** (no-cost) plan. Auth + Firestore for this game’s traffic fit Spark.
 
-## 2. Enable Google sign-in
+## 2. Enable Email/Password sign-in
 
 1. In the left sidebar: **Build** → **Authentication**.
 2. Click **Get started** if prompted.
 3. Open the **Sign-in method** tab.
-4. Click **Google** → turn **Enable** on → set a project support email → **Save**.
+4. Click **Email/Password** → turn **Enable** on → **Save**.
+5. Leave “Email link (passwordless)” off unless you intentionally want it later.
 
-## 3. Authorize the GitHub Pages domain
+You do **not** need the Google sign-in provider for this game.
+
+## 3. Authorized domains (for the hosted site)
+
+Firebase Auth only allows sign-in from listed domains.
 
 1. Still under **Authentication**, open the **Settings** tab.
 2. Find **Authorized domains**.
-3. Click **Add domain** and add:
+3. Confirm `localhost` is present (local testing).
+4. Click **Add domain** and add:
 
    `tyler5934.github.io`
 
-4. Leave the default `localhost` entry (useful for local testing).
+Password-reset and verification emails link back through Firebase; keeping this domain authorized avoids common “unauthorized domain” errors on the live site.
 
 ## 4. Create Firestore (production mode)
 
@@ -99,16 +112,18 @@ window.DAILY_TRIVIA_FIREBASE_CONFIG = {
 6. Commit and push that file (or merge a PR that only fills in the real config).
 7. Wait for GitHub Pages to update, then hard-refresh the live site.
 
-Until placeholders are replaced, the main menu shows a friendly “cloud save isn’t set up” note and **does not** break signed-out play.
+Until placeholders are replaced, the main menu shows a friendly “cloud save isn’t set up” note and **does not** break signed-out play. The Firebase CDN is not loaded while placeholders remain.
 
 ## 7. Verify
 
 1. Open https://tyler5934.github.io/Daily-Trivia/
-2. Open **Main menu** — you should see **Sign In With Google** (not the “isn’t set up” note).
-3. Sign in → on first account, choose a username on **Choose a Username** (3–20 letters/numbers/underscore).
-4. Finish a day’s run → open **Score history** and confirm the score appears.
-5. On another browser/device, sign in with the same Google account → history should sync.
-6. **Sign Out** → the game still works; history falls back to this browser’s local scores.
+2. Open **Main Menu** — you should see **Sign In** and **Create Account** (not the “isn’t set up” note).
+3. **Create Account** with a real email + password (8+ characters) → choose a unique username on **Choose a Username**.
+4. Check that email for a verification message (optional to complete; play still works).
+5. Finish a day’s run → open **Score History** and confirm the score appears.
+6. On another browser/device, **Sign In** with the same email → history should sync.
+7. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
+8. **Sign Out** → the game still works; history falls back to this browser’s local scores.
 
 ### Local check without real credentials
 
@@ -117,6 +132,7 @@ With placeholders still in place:
 ```bash
 python3 -m http.server 8088
 # open http://127.0.0.1:8088/ → Main menu shows the not-configured message
+# Sign In / Create Account screens are reachable only after config is filled in
 ```
 
 ### Rules unit tests (developers)
@@ -127,7 +143,7 @@ npm install
 npm test
 ```
 
-That starts the Firestore emulator, runs allow/deny cases from `rules-test/`, then exits.
+That starts the Firestore emulator, runs allow/deny cases from `rules-test/` (including attempts to store email in Firestore), then exits.
 
 ---
 
@@ -136,10 +152,11 @@ That starts the Firestore emulator, runs allow/deny cases from `rules-test/`, th
 | Symptom | Likely fix |
 | --- | --- |
 | Menu still says cloud save isn’t set up | Config placeholders not replaced, or Pages hasn’t picked up the commit |
-| Sign-in popup errors mentioning unauthorized domain | Add `tyler5934.github.io` under Authentication → Settings → Authorized domains |
+| Sign-in / create fails with unauthorized domain | Add `tyler5934.github.io` under Authentication → Settings → Authorized domains |
 | Username save fails / permission denied | Publish the repo’s `firestore.rules` |
+| Reset / verification emails missing | Check spam; confirm Email/Password provider is enabled; confirm authorized domains |
 | Scores don’t sync | Confirm you’re signed in (username shown on the menu) and rules are published |
 
 ## Out of scope
 
-Leaderboards and public player search are not part of this setup.
+Leaderboards, public player search, and Google sign-in are not part of this setup.
