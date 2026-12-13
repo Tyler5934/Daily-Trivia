@@ -128,14 +128,20 @@ function normalizeScoreEntry(entry, dateKey) {
       : dateKey;
   if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
 
+  function wholeNumber(value) {
+    const n = Number(value);
+    if (!Number.isFinite(n) || n < 0) return 0;
+    return Math.trunc(n);
+  }
+
   const categories = Array.isArray(entry.categories)
     ? entry.categories
         .map(function (cat) {
           if (!cat || typeof cat !== "object") return null;
           return {
             category: String(cat.category || ""),
-            score: Number(cat.score) || 0,
-            total: Number(cat.total) || 0,
+            score: wholeNumber(cat.score),
+            total: wholeNumber(cat.total),
           };
         })
         .filter(function (cat) {
@@ -145,16 +151,17 @@ function normalizeScoreEntry(entry, dateKey) {
 
   if (categories.length === 0) return null;
 
+  const summed = categories.reduce(function (sum, cat) {
+    return sum + cat.score;
+  }, 0);
   const totalScore =
-    typeof entry.totalScore === "number"
-      ? entry.totalScore
-      : categories.reduce(function (sum, cat) {
-          return sum + (Number(cat.score) || 0);
-        }, 0);
+    typeof entry.totalScore === "number" ? wholeNumber(entry.totalScore) : summed;
+  // Keep Firestore rules happy: total must equal the category sum.
+  const safeTotal = totalScore === summed ? totalScore : summed;
 
   return {
     date: date,
-    totalScore: totalScore,
+    totalScore: safeTotal,
     categories: categories,
     shareText:
       typeof entry.shareText === "string" ? entry.shareText.slice(0, 500) : "",
@@ -323,7 +330,6 @@ async function createEnabledApi(config) {
       limit,
       where,
       getCountFromServer,
-      writeBatch,
       runTransaction,
       connectFirestoreEmulator,
     },
@@ -398,21 +404,44 @@ async function createEnabledApi(config) {
     };
   }
 
+  function firebaseErrorCode(err) {
+    if (!err) return "";
+    if (typeof err.code === "string") return err.code;
+    if (err.error && typeof err.error.code === "string") return err.error.code;
+    return "";
+  }
+
   /**
-   * Create-only score + public leaderboard row in one batch.
-   * Never overwrites an existing remote score or leaderboard entry.
+   * Create-only personal score, then (best-effort) public leaderboard row.
+   *
+   * These are separate writes on purpose: a leaderboard permission/index/rules
+   * failure must not roll back the player's account score. Never overwrites
+   * an existing score or leaderboard entry (rules are create-only).
    */
   async function writeFirstScoreAndLeaderboard(profileId, normalized) {
-    const batch = writeBatch(db);
-    batch.set(
+    await setDoc(
       doc(db, "profiles", profileId, "scores", normalized.date),
       normalized
     );
-    batch.set(
-      doc(db, "leaderboards", normalized.date, "entries", profileId),
-      leaderboardEntryPayload(normalized)
-    );
-    await batch.commit();
+
+    try {
+      await setDoc(
+        doc(db, "leaderboards", normalized.date, "entries", profileId),
+        leaderboardEntryPayload(normalized)
+      );
+      return { scoreSaved: true, leaderboardSaved: true };
+    } catch (lbErr) {
+      console.error(
+        "Leaderboard entry save failed:",
+        firebaseErrorCode(lbErr) || lbErr,
+        lbErr
+      );
+      return {
+        scoreSaved: true,
+        leaderboardSaved: false,
+        leaderboardError: lbErr,
+      };
+    }
   }
 
   /**
@@ -431,7 +460,12 @@ async function createEnabledApi(config) {
         await writeFirstScoreAndLeaderboard(profileId, normalized);
         state.scores[normalized.date] = normalized;
       } catch (err) {
-        console.warn("Could not merge local score for", date, err);
+        console.error(
+          "Could not merge local score for",
+          date,
+          firebaseErrorCode(err) || err,
+          err
+        );
       }
     }
   }
@@ -700,12 +734,23 @@ async function createEnabledApi(config) {
     }
 
     try {
-      await writeFirstScoreAndLeaderboard(state.profileId, normalized);
+      const writeResult = await writeFirstScoreAndLeaderboard(
+        state.profileId,
+        normalized
+      );
       state.scores[normalized.date] = normalized;
       emit();
-      return { saved: true };
+      return {
+        saved: true,
+        leaderboardSaved: !!writeResult.leaderboardSaved,
+        leaderboardError: writeResult.leaderboardError || null,
+      };
     } catch (err) {
-      console.warn("Remote score save failed:", err);
+      console.error(
+        "Remote score save failed:",
+        firebaseErrorCode(err) || err,
+        err
+      );
       try {
         const existing = await getDoc(
           doc(db, "profiles", state.profileId, "scores", normalized.date)
@@ -721,7 +766,12 @@ async function createEnabledApi(config) {
       } catch (readErr) {
         /* ignore */
       }
-      return { saved: false, reason: "error", error: err };
+      return {
+        saved: false,
+        reason: "error",
+        error: err,
+        code: firebaseErrorCode(err) || null,
+      };
     }
   }
 

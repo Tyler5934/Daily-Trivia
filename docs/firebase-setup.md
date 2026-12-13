@@ -163,6 +163,19 @@ That starts the Firestore emulator, runs allow/deny cases from `rules-test/` (in
 | Scores don’t sync | Confirm you’re signed in (username shown on the menu) and rules are published |
 | Leaderboard query / index error | Deploy `firestore.indexes.json` (`firebase deploy --only firestore:indexes`) and wait until the index is Enabled |
 | Leaderboard empty after a scored run | Confirm rules include `leaderboards/{date}/entries` create-once; hard-refresh after Pages deploys |
+| Signed in but Score History stays empty after a run | See **Cloud score save checklist** below |
+
+## Cloud score save checklist
+
+If you finish a day while signed in and the results screen says the cloud save failed (or Score History stays empty):
+
+1. **Browser console (F12 → Console)** while finishing a run: look for `Remote score save failed:` or `Leaderboard entry save failed:` and note the Firebase error **code** (e.g. `permission-denied`).
+2. **Results banner:** a successful account save shows “Score saved to your account.” A failure shows a clear message and still keeps the score in this browser.
+3. **Firestore rules:** in Firebase Console → Firestore → **Rules**, confirm the published rules include both `match /profiles/{profileId}/scores/{dateId}` and `match /leaderboards/{dateId}/entries/{profileId}`. If you only published the older (pre-leaderboard) rules, re-publish from this repo (`firebase deploy --only firestore:rules` or paste `firestore.rules`).
+4. **Indexes:** deploy `firestore.indexes.json` and wait until the composite index on `entries` (`score` DESC, `username` ASC) shows **Enabled**. Missing indexes break leaderboard *reads*, not score writes.
+5. **Auth mapping:** Firestore → `users/{yourAuthUid}` should exist with `profileId` + `username` only (no email). Without that doc you’ll be stuck on **Choose a Username**.
+6. **Data check:** after a successful save, `profiles/{profileId}/scores/{YYYY-MM-DD}` should exist. Leaderboard row (optional for history): `leaderboards/{date}/entries/{profileId}`.
+7. Hard-refresh the live site after deploying rules/Pages so you’re not on a cached `js/firebase-account.js`.
 
 ## Out of scope
 
