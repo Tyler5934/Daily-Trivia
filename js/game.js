@@ -3,6 +3,8 @@
 
   const BANK_URL = "data/question-bank.json";
   const TZ = "America/New_York";
+  /** localStorage key for official daily scores (first completed play per date). */
+  const HISTORY_KEY = "dailyTrivia.scoreHistory";
 
   /** Active day's questions after bank load (or empty until ready). */
   let QUESTIONS = [];
@@ -10,6 +12,12 @@
   let ACTIVE_DATE = "";
   /** True when ACTIVE_DATE is not today's NY date. */
   let USED_FALLBACK_DATE = false;
+  /** Full loaded bank (kept for calendar + returning to today). */
+  let BANK = null;
+  /** True when the player chose a specific archive/calendar date (no fallback). */
+  let ARCHIVE_MODE = false;
+  /** Visible month in the archive calendar: { year, monthIndex 0-11 }. */
+  let calendarView = null;
 
   const CATEGORY_EMOJI = {
     History: "📜",
@@ -206,9 +214,25 @@
 
   const els = {
     startScreen: document.getElementById("start-screen"),
+    menuScreen: document.getElementById("menu-screen"),
+    historyScreen: document.getElementById("history-screen"),
+    calendarScreen: document.getElementById("calendar-screen"),
     gameScreen: document.getElementById("game-screen"),
     resultsScreen: document.getElementById("results-screen"),
     startBtn: document.getElementById("start-btn"),
+    menuBtn: document.getElementById("menu-btn"),
+    menuBackBtn: document.getElementById("menu-back-btn"),
+    historyBtn: document.getElementById("history-btn"),
+    calendarBtn: document.getElementById("calendar-btn"),
+    historyBackBtn: document.getElementById("history-back-btn"),
+    calendarBackBtn: document.getElementById("calendar-back-btn"),
+    historyStats: document.getElementById("history-stats"),
+    historyEmpty: document.getElementById("history-empty"),
+    historyList: document.getElementById("history-list"),
+    calPrev: document.getElementById("cal-prev"),
+    calNext: document.getElementById("cal-next"),
+    calMonth: document.getElementById("cal-month"),
+    calGrid: document.getElementById("cal-grid"),
     skipBtn: document.getElementById("skip-btn"),
     replayBtn: document.getElementById("replay-btn"),
     copySummaryBtn: document.getElementById("copy-summary-btn"),
@@ -258,8 +282,400 @@
 
   function showScreen(name) {
     els.startScreen.hidden = name !== "start";
+    els.menuScreen.hidden = name !== "menu";
+    els.historyScreen.hidden = name !== "history";
+    els.calendarScreen.hidden = name !== "calendar";
     els.gameScreen.hidden = name !== "game";
     els.resultsScreen.hidden = name !== "results";
+  }
+
+  function readHistory() {
+    try {
+      const raw = window.localStorage.getItem(HISTORY_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+        return {};
+      }
+      return parsed;
+    } catch (err) {
+      console.warn("Could not read score history:", err);
+      return {};
+    }
+  }
+
+  function writeHistory(map) {
+    try {
+      window.localStorage.setItem(HISTORY_KEY, JSON.stringify(map));
+      return true;
+    } catch (err) {
+      console.warn("Could not save score history:", err);
+      return false;
+    }
+  }
+
+  /**
+   * Persist the first completed play for ACTIVE_DATE only.
+   * Replays and later runs leave the official score untouched.
+   */
+  function saveOfficialScoreIfFirst() {
+    if (!ACTIVE_DATE) return false;
+    const history = readHistory();
+    if (history[ACTIVE_DATE]) return false;
+
+    const categories = state.results.map((result) => ({
+      category: result.category,
+      score: result.score,
+      total: result.total,
+    }));
+
+    history[ACTIVE_DATE] = {
+      date: ACTIVE_DATE,
+      totalScore: state.totalScore,
+      categories: categories,
+      shareText: state.shareText || buildShareText(),
+    };
+    return writeHistory(history);
+  }
+
+  function bankDateSet() {
+    const dates = new Set();
+    if (!BANK || !Array.isArray(BANK.days)) return dates;
+    BANK.days.forEach((day) => {
+      if (
+        day &&
+        typeof day.date === "string" &&
+        Array.isArray(day.questions) &&
+        day.questions.length > 0
+      ) {
+        dates.add(day.date);
+      }
+    });
+    return dates;
+  }
+
+  function findExactDay(dateIso) {
+    if (!BANK || !Array.isArray(BANK.days)) return null;
+    return (
+      BANK.days.find(
+        (day) =>
+          day &&
+          day.date === dateIso &&
+          Array.isArray(day.questions) &&
+          day.questions.length > 0
+      ) || null
+    );
+  }
+
+  function pad2(n) {
+    return String(n).padStart(2, "0");
+  }
+
+  function isoFromParts(year, monthIndex, day) {
+    return year + "-" + pad2(monthIndex + 1) + "-" + pad2(day);
+  }
+
+  function parseIsoDate(iso) {
+    const [y, m, d] = iso.split("-").map(Number);
+    return { year: y, monthIndex: m - 1, day: d };
+  }
+
+  function updateStartButtonLabel() {
+    if (!els.startBtn) return;
+    const today = nyCalendarDate();
+    if (ACTIVE_DATE && ACTIVE_DATE !== today) {
+      els.startBtn.textContent = "Play this day";
+    } else {
+      els.startBtn.textContent = "Start today’s run";
+    }
+  }
+
+  function renderHistoryScreen() {
+    const history = readHistory();
+    const entries = Object.keys(history)
+      .map((key) => history[key])
+      .filter((entry) => entry && typeof entry.date === "string")
+      .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+
+    els.historyList.innerHTML = "";
+    els.historyStats.innerHTML = "";
+
+    if (entries.length === 0) {
+      els.historyEmpty.hidden = false;
+      els.historyList.hidden = true;
+      els.historyStats.hidden = true;
+      return;
+    }
+
+    els.historyEmpty.hidden = true;
+    els.historyList.hidden = false;
+    els.historyStats.hidden = false;
+
+    const scores = entries.map((entry) => Number(entry.totalScore) || 0);
+    const daysPlayed = entries.length;
+    const best = Math.max.apply(null, scores);
+    const average =
+      scores.reduce(function (sum, n) {
+        return sum + n;
+      }, 0) / daysPlayed;
+
+    [
+      { label: "Days played", value: String(daysPlayed) },
+      {
+        label: "Average",
+        value: Number.isInteger(average)
+          ? String(average)
+          : average.toFixed(1),
+      },
+      { label: "Best", value: String(best) },
+    ].forEach(function (stat) {
+      const card = document.createElement("div");
+      card.className = "history-stat";
+      const value = document.createElement("p");
+      value.className = "history-stat__value";
+      value.textContent = stat.value;
+      const label = document.createElement("p");
+      label.className = "history-stat__label";
+      label.textContent = stat.label;
+      card.appendChild(value);
+      card.appendChild(label);
+      els.historyStats.appendChild(card);
+    });
+
+    entries.forEach(function (entry) {
+      const li = document.createElement("li");
+      li.className = "history-item";
+
+      const head = document.createElement("div");
+      head.className = "history-item__head";
+
+      const dateEl = document.createElement("p");
+      dateEl.className = "history-item__date";
+      dateEl.textContent = formatDisplayDate(entry.date);
+
+      const scoreEl = document.createElement("p");
+      scoreEl.className = "history-item__score";
+      scoreEl.textContent = String(entry.totalScore) + " pts";
+
+      head.appendChild(dateEl);
+      head.appendChild(scoreEl);
+      li.appendChild(head);
+
+      const categories = Array.isArray(entry.categories) ? entry.categories : [];
+      if (categories.length) {
+        const cats = document.createElement("p");
+        cats.className = "history-item__categories";
+        cats.textContent = categories
+          .map(function (cat) {
+            const emoji = CATEGORY_EMOJI[cat.category] || "⭐";
+            return emoji + cat.score;
+          })
+          .join(" · ");
+        li.appendChild(cats);
+      }
+
+      if (entry.shareText) {
+        const share = document.createElement("pre");
+        share.className = "history-item__share";
+        share.textContent = entry.shareText;
+        li.appendChild(share);
+      }
+
+      els.historyList.appendChild(li);
+    });
+  }
+
+  function ensureCalendarView() {
+    if (calendarView) return;
+    const today = parseIsoDate(nyCalendarDate());
+    calendarView = { year: today.year, monthIndex: today.monthIndex };
+  }
+
+  function shiftCalendarMonth(delta) {
+    ensureCalendarView();
+    let year = calendarView.year;
+    let monthIndex = calendarView.monthIndex + delta;
+    while (monthIndex < 0) {
+      monthIndex += 12;
+      year -= 1;
+    }
+    while (monthIndex > 11) {
+      monthIndex -= 12;
+      year += 1;
+    }
+    calendarView = { year: year, monthIndex: monthIndex };
+    renderCalendar();
+  }
+
+  function renderCalendar() {
+    ensureCalendarView();
+    const year = calendarView.year;
+    const monthIndex = calendarView.monthIndex;
+    const todayIso = nyCalendarDate();
+    const available = bankDateSet();
+    const history = readHistory();
+
+    const monthLabel = new Intl.DateTimeFormat("en-US", {
+      month: "long",
+      year: "numeric",
+      timeZone: "UTC",
+    }).format(new Date(Date.UTC(year, monthIndex, 1, 12, 0, 0)));
+    els.calMonth.textContent = monthLabel;
+
+    const firstDow = new Date(Date.UTC(year, monthIndex, 1, 12, 0, 0)).getUTCDay();
+    const daysInMonth = new Date(
+      Date.UTC(year, monthIndex + 1, 0, 12, 0, 0)
+    ).getUTCDate();
+    const prevMonthDays = new Date(
+      Date.UTC(year, monthIndex, 0, 12, 0, 0)
+    ).getUTCDate();
+
+    els.calGrid.innerHTML = "";
+
+    function appendCell(options) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "cal-day";
+      if (options.muted) btn.classList.add("cal-day--muted");
+      if (options.disabled) btn.classList.add("cal-day--disabled");
+      if (options.available) btn.classList.add("cal-day--available");
+      if (options.played) btn.classList.add("cal-day--played");
+      if (options.today) btn.classList.add("cal-day--today");
+      btn.disabled = !!options.disabled;
+
+      const num = document.createElement("span");
+      num.className = "cal-day__num";
+      num.textContent = String(options.day);
+      btn.appendChild(num);
+
+      if (options.scoreLabel) {
+        const score = document.createElement("span");
+        score.className = "cal-day__score";
+        score.textContent = options.scoreLabel;
+        btn.appendChild(score);
+      }
+
+      if (options.iso) {
+        btn.dataset.date = options.iso;
+        btn.setAttribute(
+          "aria-label",
+          options.ariaLabel || formatDisplayDate(options.iso)
+        );
+      } else {
+        btn.setAttribute("aria-hidden", "true");
+        btn.tabIndex = -1;
+      }
+
+      if (options.onClick) {
+        btn.addEventListener("click", options.onClick);
+      }
+
+      els.calGrid.appendChild(btn);
+    }
+
+    for (let i = 0; i < firstDow; i += 1) {
+      const day = prevMonthDays - firstDow + 1 + i;
+      appendCell({ day: day, muted: true, disabled: true });
+    }
+
+    for (let day = 1; day <= daysInMonth; day += 1) {
+      const iso = isoFromParts(year, monthIndex, day);
+      const hasSet = available.has(iso);
+      const isFuture = iso > todayIso;
+      const isToday = iso === todayIso;
+      const playedEntry = history[iso];
+      const playable = hasSet && !isFuture;
+
+      let scoreLabel = "";
+      let ariaLabel = formatDisplayDate(iso);
+      if (playedEntry) {
+        scoreLabel = String(playedEntry.totalScore) + " pts";
+        ariaLabel += ", scored " + playedEntry.totalScore;
+      } else if (playable) {
+        scoreLabel = "Play";
+        ariaLabel += ", available to play";
+      } else if (isFuture && hasSet) {
+        ariaLabel += ", locked until that day";
+      } else {
+        ariaLabel += ", no question set";
+      }
+
+      appendCell({
+        day: day,
+        iso: iso,
+        today: isToday,
+        disabled: !playable,
+        available: playable && !playedEntry,
+        played: playable && !!playedEntry,
+        scoreLabel: playable ? scoreLabel : "",
+        ariaLabel: ariaLabel,
+        onClick: playable
+          ? function () {
+              selectArchiveDate(iso);
+            }
+          : null,
+      });
+    }
+
+    const filled = firstDow + daysInMonth;
+    const trailing = (7 - (filled % 7)) % 7;
+    for (let i = 1; i <= trailing; i += 1) {
+      appendCell({ day: i, muted: true, disabled: true });
+    }
+  }
+
+  function openMenu() {
+    clearTimer();
+    showScreen("menu");
+    announce("Main menu.");
+  }
+
+  function openHistory() {
+    renderHistoryScreen();
+    showScreen("history");
+    announce("Score history.");
+  }
+
+  function openCalendar() {
+    ensureCalendarView();
+    renderCalendar();
+    showScreen("calendar");
+    announce("Play previous days calendar.");
+  }
+
+  function returnToStart() {
+    if (!BANK) {
+      showScreen("start");
+      return;
+    }
+    ARCHIVE_MODE = false;
+    const target = targetDateFromQuery();
+    applyDaySelection(BANK, target);
+    showScreen("start");
+    announce("Back to start.");
+  }
+
+  function selectArchiveDate(dateIso) {
+    const day = findExactDay(dateIso);
+    if (!day) {
+      announce("No question set for that date.");
+      return;
+    }
+    QUESTIONS = day.questions;
+    ACTIVE_DATE = day.date;
+    USED_FALLBACK_DATE = false;
+    ARCHIVE_MODE = true;
+    state.ready = true;
+    els.startBtn.disabled = false;
+    els.startBtn.hidden = false;
+    if (els.loadError) {
+      els.loadError.hidden = true;
+      els.loadError.textContent = "";
+    }
+    showLoadedDate(nyCalendarDate());
+    updateStartButtonLabel();
+    showScreen("start");
+    announce("Ready to play " + formatDisplayDate(dateIso) + ".");
   }
 
   function clearTimer() {
@@ -530,6 +946,9 @@
     els.copySummaryBtn.classList.remove("btn--copied");
     els.copySummaryBtn.setAttribute("aria-label", "Copy score summary");
 
+    // First completed play for this date becomes the official stored score.
+    saveOfficialScoreIfFirst();
+
     els.categoryResults.innerHTML = "";
     state.results.forEach((result, i) => {
       const card = document.createElement("article");
@@ -689,7 +1108,9 @@
     els.dailyDate.hidden = false;
     const pretty = formatDisplayDate(ACTIVE_DATE);
     const realToday = nyCalendarDate();
-    if (USED_FALLBACK_DATE) {
+    if (ARCHIVE_MODE && ACTIVE_DATE !== realToday) {
+      els.dailyDate.textContent = "Archive · " + pretty;
+    } else if (USED_FALLBACK_DATE) {
       els.dailyDate.textContent =
         "Playing " + pretty + " (latest available set)";
     } else if (ACTIVE_DATE === realToday) {
@@ -702,6 +1123,8 @@
     els.dailyDate.dataset.date = ACTIVE_DATE;
     els.dailyDate.dataset.today = todayIso;
     els.dailyDate.dataset.fallback = USED_FALLBACK_DATE ? "1" : "0";
+    els.dailyDate.dataset.archive = ARCHIVE_MODE ? "1" : "0";
+    updateStartButtonLabel();
   }
 
   function applyDaySelection(bank, targetDate) {
@@ -715,6 +1138,7 @@
     QUESTIONS = picked.day.questions;
     ACTIVE_DATE = picked.day.date;
     USED_FALLBACK_DATE = picked.fallback;
+    ARCHIVE_MODE = false;
     state.ready = true;
     els.startBtn.disabled = false;
     els.startBtn.hidden = false;
@@ -759,6 +1183,7 @@
         if (!bank || !Array.isArray(bank.days)) {
           throw new Error("Invalid bank shape");
         }
+        BANK = bank;
         const target = targetDateFromQuery();
         applyDaySelection(bank, target);
       })
@@ -779,6 +1204,8 @@
     nyCalendarDate: nyCalendarDate,
     pickDaySet: pickDaySet,
     formatDisplayDate: formatDisplayDate,
+    readHistory: readHistory,
+    HISTORY_KEY: HISTORY_KEY,
   };
 
   els.startBtn.addEventListener("click", startGame);
@@ -787,6 +1214,19 @@
   els.skipBtn.addEventListener("click", onSkip);
   els.answerForm.addEventListener("submit", onSubmit);
   document.addEventListener("keydown", onKeyDown);
+
+  els.menuBtn.addEventListener("click", openMenu);
+  els.menuBackBtn.addEventListener("click", returnToStart);
+  els.historyBtn.addEventListener("click", openHistory);
+  els.calendarBtn.addEventListener("click", openCalendar);
+  els.historyBackBtn.addEventListener("click", openMenu);
+  els.calendarBackBtn.addEventListener("click", openMenu);
+  els.calPrev.addEventListener("click", function () {
+    shiftCalendarMonth(-1);
+  });
+  els.calNext.addEventListener("click", function () {
+    shiftCalendarMonth(1);
+  });
 
   showScreen("start");
   loadQuestionBank();
