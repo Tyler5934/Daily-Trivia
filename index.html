@@ -36,6 +36,9 @@
           aria-labelledby="start-heading"
         >
           <h2 id="start-heading" class="sr-only">How to play</h2>
+          <p class="daily-date" id="daily-date" aria-live="polite">
+            Loading today’s questions…
+          </p>
           <p class="lead">
             One question each for History, Geography, Science &amp; Nature,
             Sports, Entertainment, Arts &amp; Literature, and General Knowledge.
@@ -47,8 +50,9 @@
             <li>You have 30 seconds per question — beat the clock.</li>
             <li>Skip anytime with no penalty if you’re stuck.</li>
           </ul>
+          <p class="load-error" id="load-error" hidden role="alert"></p>
           <div class="btn-row">
-            <button type="button" class="btn btn--primary" id="start-btn">
+            <button type="button" class="btn btn--primary" id="start-btn" disabled>
               Start today’s run
             </button>
           </div>
@@ -167,7 +171,6 @@
 
     <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
 
-    <script src="js/questions.js"></script>
     <script src="js/game.js"></script>
   </body>
 </html>

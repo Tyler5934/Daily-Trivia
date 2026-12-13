@@ -1,7 +1,15 @@
 (function () {
   "use strict";
 
-  const QUESTIONS = window.DAILY_TRIVIA_QUESTIONS || [];
+  const BANK_URL = "data/question-bank.json";
+  const TZ = "America/New_York";
+
+  /** Active day's questions after bank load (or empty until ready). */
+  let QUESTIONS = [];
+  /** Calendar date of the set in play (may be earlier than today on fallback). */
+  let ACTIVE_DATE = "";
+  /** True when ACTIVE_DATE is not today's NY date. */
+  let USED_FALLBACK_DATE = false;
 
   const CATEGORY_EMOJI = {
     History: "📜",
@@ -12,6 +20,73 @@
     "Arts & Literature": "📚",
     "General Knowledge": "💡",
   };
+
+  /** Calendar YYYY-MM-DD in America/New_York for an instant (default: now). */
+  function nyCalendarDate(date) {
+    const d = date instanceof Date ? date : new Date();
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: TZ,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(d);
+    const year = parts.find((p) => p.type === "year").value;
+    const month = parts.find((p) => p.type === "month").value;
+    const day = parts.find((p) => p.type === "day").value;
+    return year + "-" + month + "-" + day;
+  }
+
+  /**
+   * Pick the day's set: exact date match, else most recent earlier date,
+   * else the latest available set. Never returns null if days is non-empty.
+   */
+  function pickDaySet(days, targetDate) {
+    if (!Array.isArray(days) || days.length === 0) {
+      return null;
+    }
+
+    const sorted = days
+      .slice()
+      .filter((d) => d && typeof d.date === "string" && Array.isArray(d.questions))
+      .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+
+    if (sorted.length === 0) return null;
+
+    const exact = sorted.find((d) => d.date === targetDate);
+    if (exact) {
+      return { day: exact, fallback: false };
+    }
+
+    let earlier = null;
+    for (let i = 0; i < sorted.length; i += 1) {
+      if (sorted[i].date < targetDate) {
+        earlier = sorted[i];
+      } else {
+        break;
+      }
+    }
+
+    if (earlier) {
+      return { day: earlier, fallback: true };
+    }
+
+    // Target is before every entry — use the earliest (latest available for that case
+    // is still "something playable"; prefer latest overall when nothing is earlier).
+    const latest = sorted[sorted.length - 1];
+    return { day: latest, fallback: latest.date !== targetDate };
+  }
+
+  function formatDisplayDate(isoDate) {
+    const [y, m, d] = isoDate.split("-").map(Number);
+    const utc = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+    return new Intl.DateTimeFormat("en-US", {
+      timeZone: "UTC",
+      weekday: "long",
+      month: "long",
+      day: "numeric",
+      year: "numeric",
+    }).format(utc);
+  }
 
   /** Normalize for case / punctuation / accent-insensitive matching. */
   function normalizeAnswer(value) {
@@ -157,6 +232,8 @@
     summaryEmojiLine: document.getElementById("summary-emoji-line"),
     categoryResults: document.getElementById("category-results"),
     liveRegion: document.getElementById("live-region"),
+    dailyDate: document.getElementById("daily-date"),
+    loadError: document.getElementById("load-error"),
   };
 
   const state = {
@@ -172,6 +249,7 @@
     timerId: null,
     locked: false,
     shareText: "",
+    ready: false,
   };
 
   function announce(message) {
@@ -559,8 +637,8 @@
   }
 
   function startGame() {
-    if (!QUESTIONS.length) {
-      announce("No questions loaded.");
+    if (!state.ready || !QUESTIONS.length) {
+      announce("Questions are not ready yet.");
       return;
     }
     state.index = 0;
@@ -583,6 +661,118 @@
     finishQuestion("skip");
   }
 
+  function showLoadError(message) {
+    state.ready = false;
+    els.startBtn.disabled = true;
+    els.startBtn.hidden = true;
+    if (els.dailyDate) {
+      els.dailyDate.textContent = "";
+      els.dailyDate.hidden = true;
+    }
+    if (els.loadError) {
+      els.loadError.hidden = false;
+      els.loadError.textContent = message;
+    }
+    announce(message);
+  }
+
+  function showLoadedDate(todayIso) {
+    if (!els.dailyDate) return;
+    els.dailyDate.hidden = false;
+    const pretty = formatDisplayDate(ACTIVE_DATE);
+    const realToday = nyCalendarDate();
+    if (USED_FALLBACK_DATE) {
+      els.dailyDate.textContent =
+        "Playing " + pretty + " (latest available set)";
+    } else if (ACTIVE_DATE === realToday) {
+      els.dailyDate.textContent = "Today · " + pretty;
+    } else {
+      // Exact bank match for a non-today date (e.g. local ?date= override).
+      els.dailyDate.textContent = pretty;
+    }
+    // Keep a data attribute for tests / debugging.
+    els.dailyDate.dataset.date = ACTIVE_DATE;
+    els.dailyDate.dataset.today = todayIso;
+    els.dailyDate.dataset.fallback = USED_FALLBACK_DATE ? "1" : "0";
+  }
+
+  function applyDaySelection(bank, targetDate) {
+    const picked = pickDaySet(bank.days, targetDate);
+    if (!picked || !picked.day.questions || picked.day.questions.length === 0) {
+      showLoadError(
+        "The question bank loaded, but no playable day was found. Please try again later."
+      );
+      return false;
+    }
+    QUESTIONS = picked.day.questions;
+    ACTIVE_DATE = picked.day.date;
+    USED_FALLBACK_DATE = picked.fallback;
+    state.ready = true;
+    els.startBtn.disabled = false;
+    els.startBtn.hidden = false;
+    if (els.loadError) {
+      els.loadError.hidden = true;
+      els.loadError.textContent = "";
+    }
+    showLoadedDate(targetDate);
+    return true;
+  }
+
+  function targetDateFromQuery() {
+    // Optional ?date=YYYY-MM-DD override for local verification of fallbacks.
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const raw = params.get("date");
+      if (raw && /^\d{4}-\d{2}-\d{2}$/.test(raw)) {
+        return raw;
+      }
+    } catch (err) {
+      /* ignore */
+    }
+    return nyCalendarDate();
+  }
+
+  function loadQuestionBank() {
+    const isFileProtocol = window.location.protocol === "file:";
+    if (els.dailyDate) {
+      els.dailyDate.hidden = false;
+      els.dailyDate.textContent = "Loading today’s questions…";
+    }
+    els.startBtn.disabled = true;
+
+    fetch(BANK_URL, { cache: "no-cache" })
+      .then(function (response) {
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
+        }
+        return response.json();
+      })
+      .then(function (bank) {
+        if (!bank || !Array.isArray(bank.days)) {
+          throw new Error("Invalid bank shape");
+        }
+        const target = targetDateFromQuery();
+        applyDaySelection(bank, target);
+      })
+      .catch(function (err) {
+        console.error("Failed to load question bank:", err);
+        let message =
+          "Couldn’t load today’s questions. Check your connection and refresh the page.";
+        if (isFileProtocol) {
+          message =
+            "Couldn’t load the question bank. Opening this page as a file (file://) can’t fetch data/question-bank.json — serve the folder over HTTP (for example: python3 -m http.server) or use the GitHub Pages link.";
+        }
+        showLoadError(message);
+      });
+  }
+
+  // Expose pure helpers for automated checks (no gameplay side effects).
+  window.__DAILY_TRIVIA_TEST__ = {
+    nyCalendarDate: nyCalendarDate,
+    pickDaySet: pickDaySet,
+    formatDisplayDate: formatDisplayDate,
+  };
+
   els.startBtn.addEventListener("click", startGame);
   els.replayBtn.addEventListener("click", startGame);
   els.copySummaryBtn.addEventListener("click", onCopySummary);
@@ -590,4 +780,5 @@
   els.answerForm.addEventListener("submit", onSubmit);
 
   showScreen("start");
+  loadQuestionBank();
 })();
