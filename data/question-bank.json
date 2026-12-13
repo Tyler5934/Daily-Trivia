@@ -535,6 +535,464 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "questions": [
+        {
+          "id": "2026-12-12-history",
+          "category": "History",
+          "prompt": "List as many of the Seven Wonders of the Ancient World as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Great Pyramid of Giza",
+              "aliases": [
+                "great pyramid",
+                "the great pyramid",
+                "pyramid of giza",
+                "pyramids of giza",
+                "pyramid of khufu",
+                "cheops pyramid",
+                "pyramid of cheops"
+              ]
+            },
+            {
+              "canonical": "Hanging Gardens of Babylon",
+              "aliases": [
+                "hanging gardens",
+                "gardens of babylon"
+              ]
+            },
+            {
+              "canonical": "Statue of Zeus at Olympia",
+              "aliases": [
+                "statue of zeus",
+                "zeus at olympia",
+                "olympian zeus"
+              ]
+            },
+            {
+              "canonical": "Temple of Artemis at Ephesus",
+              "aliases": [
+                "temple of artemis",
+                "temple of diana",
+                "artemision",
+                "temple of diana at ephesus"
+              ]
+            },
+            {
+              "canonical": "Mausoleum at Halicarnassus",
+              "aliases": [
+                "mausoleum of halicarnassus",
+                "tomb of mausolus"
+              ]
+            },
+            {
+              "canonical": "Colossus of Rhodes",
+              "aliases": [
+                "colossus",
+                "the colossus"
+              ]
+            },
+            {
+              "canonical": "Lighthouse of Alexandria",
+              "aliases": [
+                "pharos",
+                "pharos of alexandria",
+                "alexandria lighthouse",
+                "lighthouse at alexandria"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-geography",
+          "category": "Geography",
+          "prompt": "List as many countries that share a land border with Germany as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Denmark",
+              "aliases": [
+                "danmark"
+              ]
+            },
+            {
+              "canonical": "Poland",
+              "aliases": [
+                "polska",
+                "polland"
+              ]
+            },
+            {
+              "canonical": "Czech Republic",
+              "aliases": [
+                "czechia",
+                "czech",
+                "the czech republic"
+              ]
+            },
+            {
+              "canonical": "Austria",
+              "aliases": [
+                "osterreich",
+                "oesterreich"
+              ]
+            },
+            {
+              "canonical": "Switzerland",
+              "aliases": [
+                "swiss",
+                "schweiz",
+                "suisse",
+                "svizzera"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "french republic"
+              ]
+            },
+            {
+              "canonical": "Luxembourg",
+              "aliases": [
+                "luxemburg",
+                "grand duchy of luxembourg"
+              ]
+            },
+            {
+              "canonical": "Belgium",
+              "aliases": [
+                "belguim",
+                "belgique",
+                "belgie"
+              ]
+            },
+            {
+              "canonical": "Netherlands",
+              "aliases": [
+                "holland",
+                "the netherlands",
+                "nederland",
+                "kingdom of the netherlands"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-science",
+          "category": "Science & Nature",
+          "prompt": "List as many of the ten main cloud types as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Cirrus",
+              "aliases": [
+                "cirrus cloud",
+                "cirrus clouds",
+                "cirris"
+              ]
+            },
+            {
+              "canonical": "Cirrocumulus",
+              "aliases": [
+                "cirro cumulus",
+                "cirrocumulus cloud",
+                "cirrocumulus clouds"
+              ]
+            },
+            {
+              "canonical": "Cirrostratus",
+              "aliases": [
+                "cirro stratus",
+                "cirrostratus cloud",
+                "cirrostratus clouds"
+              ]
+            },
+            {
+              "canonical": "Altocumulus",
+              "aliases": [
+                "alto cumulus",
+                "altocumulus cloud",
+                "altocumulus clouds"
+              ]
+            },
+            {
+              "canonical": "Altostratus",
+              "aliases": [
+                "alto stratus",
+                "altostratus cloud",
+                "altostratus clouds"
+              ]
+            },
+            {
+              "canonical": "Nimbostratus",
+              "aliases": [
+                "nimbo stratus",
+                "nimbus stratus",
+                "nimbostratus cloud",
+                "nimbostratus clouds"
+              ]
+            },
+            {
+              "canonical": "Stratocumulus",
+              "aliases": [
+                "strato cumulus",
+                "stratocumulus cloud",
+                "stratocumulus clouds"
+              ]
+            },
+            {
+              "canonical": "Stratus",
+              "aliases": [
+                "stratus cloud",
+                "stratus clouds"
+              ]
+            },
+            {
+              "canonical": "Cumulus",
+              "aliases": [
+                "cumulus cloud",
+                "cumulus clouds",
+                "cumulous"
+              ]
+            },
+            {
+              "canonical": "Cumulonimbus",
+              "aliases": [
+                "cumulo nimbus",
+                "cumulonimbus cloud",
+                "cumulonimbus clouds",
+                "thunderhead",
+                "thunderheads",
+                "cumulonibus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-sports",
+          "category": "Sports",
+          "prompt": "List as many men's golfers who have won the Masters, the PGA Championship, the U.S. Open, and the Open Championship as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Gene Sarazen",
+              "aliases": [
+                "sarazen",
+                "sarazan",
+                "gene sarazan"
+              ]
+            },
+            {
+              "canonical": "Ben Hogan",
+              "aliases": [
+                "hogan",
+                "ben hogen"
+              ]
+            },
+            {
+              "canonical": "Gary Player",
+              "aliases": [
+                "player"
+              ]
+            },
+            {
+              "canonical": "Jack Nicklaus",
+              "aliases": [
+                "nicklaus",
+                "jack nicholas",
+                "nicholas",
+                "golden bear"
+              ]
+            },
+            {
+              "canonical": "Tiger Woods",
+              "aliases": [
+                "tiger",
+                "woods",
+                "tiger wood"
+              ]
+            },
+            {
+              "canonical": "Rory McIlroy",
+              "aliases": [
+                "mcilroy",
+                "rory",
+                "rory mcelroy",
+                "mc ilroy",
+                "rory macilroy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-entertainment",
+          "category": "Entertainment",
+          "prompt": "List as many actors who have played James Bond in the official Eon Productions film series as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Sean Connery",
+              "aliases": [
+                "connery",
+                "shaun connery",
+                "shawn connery",
+                "sir sean connery"
+              ]
+            },
+            {
+              "canonical": "George Lazenby",
+              "aliases": [
+                "lazenby",
+                "lazenbury",
+                "george lazenbury"
+              ]
+            },
+            {
+              "canonical": "Roger Moore",
+              "aliases": [
+                "moore",
+                "roger more",
+                "sir roger moore"
+              ]
+            },
+            {
+              "canonical": "Timothy Dalton",
+              "aliases": [
+                "dalton",
+                "tim dalton"
+              ]
+            },
+            {
+              "canonical": "Pierce Brosnan",
+              "aliases": [
+                "brosnan",
+                "pearce brosnan",
+                "pierce bronson"
+              ]
+            },
+            {
+              "canonical": "Daniel Craig",
+              "aliases": [
+                "craig",
+                "daniel craige"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-arts",
+          "category": "Arts & Literature",
+          "prompt": "List as many of Jane Austen's six major novels as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Sense and Sensibility",
+              "aliases": [
+                "sense and sensability",
+                "sense sensibility"
+              ]
+            },
+            {
+              "canonical": "Pride and Prejudice",
+              "aliases": [
+                "pride and predjudice",
+                "pride prejudice",
+                "pride and prejudise"
+              ]
+            },
+            {
+              "canonical": "Mansfield Park",
+              "aliases": [
+                "mansfeild park"
+              ]
+            },
+            {
+              "canonical": "Emma",
+              "aliases": []
+            },
+            {
+              "canonical": "Northanger Abbey",
+              "aliases": [
+                "northhanger abbey",
+                "northanger abby"
+              ]
+            },
+            {
+              "canonical": "Persuasion",
+              "aliases": [
+                "persuation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-general",
+          "category": "General Knowledge",
+          "prompt": "List as many of the eight Ivy League schools as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Harvard University",
+              "aliases": [
+                "harvard",
+                "harvard college"
+              ]
+            },
+            {
+              "canonical": "Yale University",
+              "aliases": [
+                "yale"
+              ]
+            },
+            {
+              "canonical": "University of Pennsylvania",
+              "aliases": [
+                "penn",
+                "upenn",
+                "u penn",
+                "university of penn",
+                "u of penn"
+              ]
+            },
+            {
+              "canonical": "Princeton University",
+              "aliases": [
+                "princeton"
+              ]
+            },
+            {
+              "canonical": "Columbia University",
+              "aliases": [
+                "columbia",
+                "columbia college"
+              ]
+            },
+            {
+              "canonical": "Brown University",
+              "aliases": [
+                "brown"
+              ]
+            },
+            {
+              "canonical": "Dartmouth College",
+              "aliases": [
+                "dartmouth",
+                "dartmouth university"
+              ]
+            },
+            {
+              "canonical": "Cornell University",
+              "aliases": [
+                "cornell"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
