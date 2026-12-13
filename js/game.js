@@ -451,27 +451,62 @@
     const sundayIso = addDaysIso(mondayIso, 6);
     const start = parseIsoDate(mondayIso);
     const end = parseIsoDate(sundayIso);
-    const startUtc = new Date(
-      Date.UTC(start.year, start.monthIndex, start.day, 12, 0, 0)
-    );
-    const endUtc = new Date(
-      Date.UTC(end.year, end.monthIndex, end.day, 12, 0, 0)
-    );
+    const monthNames = [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec",
+    ];
+    const startMonth = monthNames[start.monthIndex];
+    const endMonth = monthNames[end.monthIndex];
     const sameYear = start.year === end.year;
     const sameMonth = sameYear && start.monthIndex === end.monthIndex;
-    const startFmt = new Intl.DateTimeFormat("en-US", {
-      timeZone: "UTC",
-      month: "short",
-      day: "numeric",
-      year: sameYear ? undefined : "numeric",
-    }).format(startUtc);
-    const endFmt = new Intl.DateTimeFormat("en-US", {
-      timeZone: "UTC",
-      month: sameMonth ? undefined : "short",
-      day: "numeric",
-      year: "numeric",
-    }).format(endUtc);
-    return startFmt + " – " + endFmt;
+
+    if (sameMonth) {
+      return (
+        startMonth +
+        " " +
+        start.day +
+        " – " +
+        end.day +
+        ", " +
+        end.year
+      );
+    }
+    if (sameYear) {
+      return (
+        startMonth +
+        " " +
+        start.day +
+        " – " +
+        endMonth +
+        " " +
+        end.day +
+        ", " +
+        end.year
+      );
+    }
+    return (
+      startMonth +
+      " " +
+      start.day +
+      ", " +
+      start.year +
+      " – " +
+      endMonth +
+      " " +
+      end.day +
+      ", " +
+      end.year
+    );
   }
 
   function listHistoryEntries(history) {
@@ -534,9 +569,8 @@
           return sum + n;
         }, 0) / daysPlayed;
       bestLabel = String(best);
-      averageLabel = Number.isInteger(average)
-        ? String(average)
-        : average.toFixed(1);
+      // Always one decimal so range averages read consistently (e.g. 10.0 vs 9.2).
+      averageLabel = average.toFixed(1);
     }
 
     [
