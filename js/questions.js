@@ -7,7 +7,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "history-1",
     category: "History",
-    prompt: "Name one of the original 13 colonies of the United States.",
+    prompt: "Name as many of the original 13 colonies of the United States as you can.",
     timeLimit: 30,
     answers: [
       { canonical: "Delaware", aliases: ["de"] },
@@ -34,7 +34,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "geography-1",
     category: "Geography",
-    prompt: "Name a country that shares a land border with Brazil.",
+    prompt: "Name as many countries that share a land border with Brazil as you can.",
     timeLimit: 30,
     answers: [
       { canonical: "Argentina", aliases: ["argentine republic"] },
@@ -61,7 +61,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "science-1",
     category: "Science & Nature",
-    prompt: "Name a common cloud type (cloud genus).",
+    prompt: "Name as many common cloud types (cloud genera) as you can.",
     timeLimit: 30,
     answers: [
       { canonical: "Cirrus", aliases: ["ci"] },
@@ -82,7 +82,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "sports-1",
     category: "Sports",
-    prompt: "Name a common player position in American football.",
+    prompt: "Name as many common player positions in American football as you can.",
     timeLimit: 30,
     answers: [
       {
@@ -154,7 +154,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "entertainment-1",
     category: "Entertainment",
-    prompt: "Name a Pixar theatrical feature film.",
+    prompt: "Name as many Pixar theatrical feature films as you can.",
     timeLimit: 30,
     answers: [
       { canonical: "Toy Story", aliases: ["toystory"] },
@@ -217,7 +217,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "arts-1",
     category: "Arts & Literature",
-    prompt: "Name a play written by William Shakespeare.",
+    prompt: "Name as many plays written by William Shakespeare as you can.",
     timeLimit: 30,
     answers: [
       {
@@ -291,7 +291,7 @@ window.DAILY_TRIVIA_QUESTIONS = [
   {
     id: "general-1",
     category: "General Knowledge",
-    prompt: "Name a sign of the zodiac.",
+    prompt: "Name as many signs of the zodiac as you can.",
     timeLimit: 30,
     answers: [
       { canonical: "Aries", aliases: ["ram"] },

@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
     <meta
       name="description"
       content="Daily Trivia — seven categories, thirty seconds each. How many can you name?"
@@ -10,7 +11,7 @@
     <title>Daily Trivia</title>
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c45c26'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='14' fill='white'%3EDT%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e07a3a'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='14' fill='%230b0f0e'%3EDT%3C/text%3E%3C/svg%3E"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -42,6 +43,7 @@
           <ul class="rules">
             <li>Type answers into the text field and press Enter to submit.</li>
             <li>Each unique correct answer scores 1 point; duplicates don’t count.</li>
+            <li>Close spellings still count — near-misses are autocorrected.</li>
             <li>You have 30 seconds per question — beat the clock.</li>
             <li>Skip anytime with no penalty if you’re stuck.</li>
           </ul>
@@ -126,6 +128,19 @@
             <p class="results-hero__label" id="results-heading">Daily score</p>
             <p class="results-hero__score" id="final-score">0</p>
             <p class="results-hero__sub" id="final-sub">points</p>
+          </div>
+
+          <div class="score-summary" id="score-summary" aria-label="Shareable score summary">
+            <pre class="score-summary__text" id="summary-text" aria-live="polite"><span id="summary-score-line">Daily Score: 0</span>
+<span id="summary-emoji-line"></span></pre>
+            <button
+              type="button"
+              class="btn btn--ghost"
+              id="copy-summary-btn"
+              aria-label="Copy score summary"
+            >
+              Copy
+            </button>
           </div>
 
           <div
