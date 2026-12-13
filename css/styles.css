@@ -1277,11 +1277,6 @@ body::before {
   white-space: nowrap;
 }
 
-.score-summary__link {
-  overflow-wrap: anywhere;
-  word-break: break-all;
-}
-
 .category-results {
   display: flex;
   flex-direction: column;
