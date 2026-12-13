@@ -235,6 +235,7 @@
     calGrid: document.getElementById("cal-grid"),
     skipBtn: document.getElementById("skip-btn"),
     replayBtn: document.getElementById("replay-btn"),
+    resultsMenuBtn: document.getElementById("results-menu-btn"),
     copySummaryBtn: document.getElementById("copy-summary-btn"),
     answerForm: document.getElementById("answer-form"),
     answerInput: document.getElementById("answer-input"),
@@ -1210,6 +1211,7 @@
 
   els.startBtn.addEventListener("click", startGame);
   els.replayBtn.addEventListener("click", startGame);
+  els.resultsMenuBtn.addEventListener("click", openMenu);
   els.copySummaryBtn.addEventListener("click", onCopySummary);
   els.skipBtn.addEventListener("click", onSkip);
   els.answerForm.addEventListener("submit", onSubmit);
