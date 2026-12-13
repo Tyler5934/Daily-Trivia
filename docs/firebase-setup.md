@@ -124,7 +124,7 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 3. **Create Account** with a real email + password (8+ characters) → choose a unique username on **Choose a Username**.
 4. Check that email for a verification message (optional to complete; play still works).
 5. Finish a day’s run → open **Score History** and confirm the score appears.
-6. On **Score History**, tap a day in the week bars (or week-picker calendar) and confirm the **Daily Leaderboard** lists username + score (your row highlighted when applicable).
+6. On **Score History**, tap a day in the week bars (or use **Jump to Date**) and confirm the **Daily Leaderboard** lists username + score (your row highlighted when applicable).
 7. Open **Play Previous Days** and confirm **Today’s Leaderboard** loads (readable while signed out).
 8. On another browser/device, **Sign In** with the same email → history should sync.
 9. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.

@@ -8,7 +8,7 @@ Seven categories. Thirty seconds. Type as many correct answers as you can. A new
 
 - Open the link above and start today’s run (the start screen shows the date for the set in play).
 - Use **Main Menu** for **Score History** and **Play Previous Days** (calendar of dates that have a set; future and empty days stay locked). If cloud save is enabled on the site, you can optionally **Sign In** or **Create Account** with email and password to sync scores (you’ll pick a public username once; your email stays private). Signed-in first finishes also appear on that day’s **Daily Leaderboard** (username and score only).
-- On **Score History**, tap a day in the week bars or week-picker calendar to view that date’s global top scores. **Play Previous Days** shows today’s board for a quick look before you pick a past set.
+- On **Score History**, tap a day in the week bars or use **Jump to Date** to view that date’s Monday–Sunday week and global top scores. **Play Previous Days** shows today’s board for a quick look before you pick a past set.
 - You’ll get one question each for History, Geography, Science & Nature, Sports, Entertainment, Arts & Literature, and General Knowledge.
 - Type an answer and press Enter (or Submit). Each unique correct answer is worth 1 point; duplicates don’t count.
 - Close spellings still count — near-misses are autocorrected to the real answer.
