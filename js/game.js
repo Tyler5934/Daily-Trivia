@@ -2244,7 +2244,7 @@
    * Shared copy/share summary for a completed run.
    * dateIso is the question date of that run (YYYY-MM-DD), never "today",
    * so past-day result views keep the correct date in the template:
-   * Daily Trivia DATE / Daily Score: NUMBER / EMOJIS
+   * Daily Trivia DATE / Score: NUMBER / EMOJIS
    */
   function buildShareText(dateIso, totalScore, categoryResults) {
     const date = dateIso || ACTIVE_DATE;
@@ -2262,7 +2262,7 @@
       "Daily Trivia " +
       formatShareDate(date) +
       "\n" +
-      "Daily Score: " +
+      "Score: " +
       score +
       "\n" +
       emojiLine

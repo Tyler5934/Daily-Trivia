@@ -77,7 +77,7 @@ function validScore(date, scores) {
     date,
     totalScore,
     categories,
-    shareText: `Daily Score: ${totalScore}\n📜${categories[0].score}`,
+    shareText: `Score: ${totalScore}\n📜${categories[0].score}`,
   };
 }
 

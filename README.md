@@ -14,7 +14,7 @@ Seven categories. Thirty seconds. Type as many correct answers as you can. A new
 - Close spellings still count: near-misses are autocorrected to the real answer.
 - You have 30 seconds per question. The timer keeps running when you get answers right.
 - Skip anytime with no penalty if you’re stuck (Skip Question button, **Escape**, or **Tab**).
-- At the end, you’ll see a shareable summary: `Daily Trivia` plus the run’s date (e.g. `December 13, 2026`), `Daily Score: NUMBER`, and a line of category emojis with counts (e.g. `📜2 | 🌍1 | 🔬0`). Use **Copy** to share it. When signed in, the results screen also shows your place among that day’s players so far.
+- At the end, you’ll see a shareable summary: `Daily Trivia` plus the run’s date (e.g. `December 13, 2026`), `Score: NUMBER`, and a line of category emojis with counts (e.g. `📜2 | 🌍1 | 🔬0`). Use **Copy** to share it. When signed in, the results screen also shows your place among that day’s players so far.
 - Your **first completed play** of a date is saved as that day’s official score in this browser (replays don’t overwrite it). Archive days you finish also count for that date’s history.
 
 Questions live in `data/question-bank.json`. Serve the site over HTTP (GitHub Pages or a local static server); opening `index.html` as a `file://` page can’t fetch the bank.
