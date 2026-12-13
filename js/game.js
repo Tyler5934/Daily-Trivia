@@ -3,6 +3,8 @@
 
   const BANK_URL = "data/question-bank.json";
   const TZ = "America/New_York";
+  /** Play URL appended to the copied score summary. */
+  const SHARE_SITE_URL = "https://tyler5934.github.io/Daily-Trivia/index.html";
   /** localStorage key for official daily scores (first completed play per date). */
   const HISTORY_KEY = "dailyTrivia.scoreHistory";
 
@@ -307,6 +309,7 @@
     scoreSummary: document.getElementById("score-summary"),
     summaryScoreLine: document.getElementById("summary-score-line"),
     summaryEmojiLine: document.getElementById("summary-emoji-line"),
+    summaryLinkLine: document.getElementById("summary-link-line"),
     categoryResults: document.getElementById("category-results"),
     liveRegion: document.getElementById("live-region"),
     dailyDate: document.getElementById("daily-date"),
@@ -2106,7 +2109,14 @@
       })
       .join(" | ");
 
-    return "Daily Score: " + state.totalScore + "\n" + emojiLine;
+    return (
+      "Daily Score: " +
+      state.totalScore +
+      "\n" +
+      emojiLine +
+      "\n" +
+      SHARE_SITE_URL
+    );
   }
 
   function showResults() {
@@ -2126,6 +2136,7 @@
     const lines = state.shareText.split("\n");
     els.summaryScoreLine.textContent = lines[0] || "";
     els.summaryEmojiLine.textContent = lines[1] || "";
+    els.summaryLinkLine.textContent = lines[2] || "";
     els.copySummaryBtn.textContent = "Copy";
     els.copySummaryBtn.classList.remove("btn--copied");
     els.copySummaryBtn.setAttribute("aria-label", "Copy Score Summary");
