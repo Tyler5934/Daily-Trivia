@@ -3,6 +3,16 @@
 
   const QUESTIONS = window.DAILY_TRIVIA_QUESTIONS || [];
 
+  const CATEGORY_EMOJI = {
+    History: "📜",
+    Geography: "🌍",
+    "Science & Nature": "🔬",
+    Sports: "🏈",
+    Entertainment: "🎬",
+    "Arts & Literature": "📚",
+    "General Knowledge": "💡",
+  };
+
   /** Normalize for case / punctuation / accent-insensitive matching. */
   function normalizeAnswer(value) {
     return String(value || "")
@@ -15,18 +25,108 @@
       .trim();
   }
 
+  function levenshtein(a, b) {
+    if (a === b) return 0;
+    const aLen = a.length;
+    const bLen = b.length;
+    if (aLen === 0) return bLen;
+    if (bLen === 0) return aLen;
+
+    let prev = new Array(bLen + 1);
+    let curr = new Array(bLen + 1);
+    for (let j = 0; j <= bLen; j += 1) {
+      prev[j] = j;
+    }
+
+    for (let i = 1; i <= aLen; i += 1) {
+      curr[0] = i;
+      const aChar = a.charCodeAt(i - 1);
+      for (let j = 1; j <= bLen; j += 1) {
+        const cost = aChar === b.charCodeAt(j - 1) ? 0 : 1;
+        curr[j] = Math.min(
+          prev[j] + 1,
+          curr[j - 1] + 1,
+          prev[j - 1] + cost
+        );
+      }
+      const swap = prev;
+      prev = curr;
+      curr = swap;
+    }
+    return prev[bLen];
+  }
+
+  /** Length-scaled edit-distance tolerance; no fuzzy for short strings. */
+  function maxFuzzyDistance(length) {
+    if (length <= 3) return 0;
+    if (length <= 5) return 1;
+    return Math.floor(length / 4);
+  }
+
   function buildMatchIndex(answers) {
-    const map = new Map();
+    const exact = new Map();
+    const candidates = [];
     answers.forEach((entry, index) => {
       const keys = [entry.canonical, ...(entry.aliases || [])];
       keys.forEach((key) => {
         const normalized = normalizeAnswer(key);
-        if (normalized) {
-          map.set(normalized, index);
+        if (!normalized) return;
+        if (!exact.has(normalized)) {
+          exact.set(normalized, index);
         }
+        candidates.push({ normalized, index, length: normalized.length });
       });
     });
-    return map;
+    return { exact, candidates };
+  }
+
+  /**
+   * Resolve typed input to an answer index.
+   * Exact matches win; otherwise the unique closest fuzzy match within tolerance.
+   * Ambiguous ties across different answers are rejected.
+   */
+  function resolveAnswer(normalized, matchIndex) {
+    if (!normalized) return undefined;
+
+    if (matchIndex.exact.has(normalized)) {
+      return matchIndex.exact.get(normalized);
+    }
+
+    const inputLen = normalized.length;
+    const tolerance = maxFuzzyDistance(inputLen);
+    if (tolerance <= 0) return undefined;
+
+    let bestDistance = Infinity;
+    let bestIndex = undefined;
+    let ambiguous = false;
+
+    matchIndex.candidates.forEach((candidate) => {
+      const pairTolerance = Math.min(
+        tolerance,
+        maxFuzzyDistance(candidate.length)
+      );
+      if (pairTolerance <= 0) return;
+
+      const lengthDiff = Math.abs(inputLen - candidate.length);
+      if (lengthDiff > pairTolerance) return;
+
+      const distance = levenshtein(normalized, candidate.normalized);
+      if (distance > pairTolerance || distance === 0) return;
+
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        bestIndex = candidate.index;
+        ambiguous = false;
+      } else if (
+        distance === bestDistance &&
+        candidate.index !== bestIndex
+      ) {
+        ambiguous = true;
+      }
+    });
+
+    if (ambiguous || bestIndex === undefined) return undefined;
+    return bestIndex;
   }
 
   const els = {
@@ -36,6 +136,7 @@
     startBtn: document.getElementById("start-btn"),
     skipBtn: document.getElementById("skip-btn"),
     replayBtn: document.getElementById("replay-btn"),
+    copySummaryBtn: document.getElementById("copy-summary-btn"),
     answerForm: document.getElementById("answer-form"),
     answerInput: document.getElementById("answer-input"),
     feedback: document.getElementById("feedback"),
@@ -49,6 +150,9 @@
     foundEmpty: document.getElementById("found-empty"),
     finalScore: document.getElementById("final-score"),
     finalSub: document.getElementById("final-sub"),
+    scoreSummary: document.getElementById("score-summary"),
+    summaryScoreLine: document.getElementById("summary-score-line"),
+    summaryEmojiLine: document.getElementById("summary-emoji-line"),
     categoryResults: document.getElementById("category-results"),
     liveRegion: document.getElementById("live-region"),
   };
@@ -63,6 +167,7 @@
     remaining: 30,
     timerId: null,
     locked: false,
+    shareText: "",
   };
 
   function announce(message) {
@@ -127,6 +232,7 @@
 
   function startTimer() {
     clearTimer();
+    // 30s total per question — do not restart on correct answers.
     state.remaining = state.question.timeLimit || 30;
     updateTimerDisplay();
     state.timerId = window.setInterval(() => {
@@ -182,7 +288,7 @@
       return;
     }
 
-    const answerIndex = state.matchIndex.get(normalized);
+    const answerIndex = resolveAnswer(normalized, state.matchIndex);
     if (answerIndex === undefined) {
       els.answerInput.setAttribute("aria-invalid", "true");
       setFeedback("Not on the list — try another!", "bad");
@@ -200,6 +306,8 @@
       return;
     }
 
+    // Timer keeps running — correct answers never reset it.
+    const canonical = state.question.answers[answerIndex].canonical;
     state.found.add(answerIndex);
     state.totalScore += 1;
     els.answerInput.value = "";
@@ -207,9 +315,7 @@
     setFeedback("Nice! +" + 1, "ok");
     renderFound();
     updateLiveScore();
-    announce(
-      "Correct: " + state.question.answers[answerIndex].canonical + "."
-    );
+    announce("Correct: " + canonical + ".");
   }
 
   function finishQuestion(reason) {
@@ -246,6 +352,17 @@
     }, delay);
   }
 
+  function buildShareText() {
+    const emojiLine = state.results
+      .map((result) => {
+        const emoji = CATEGORY_EMOJI[result.category] || "⭐";
+        return emoji.repeat(result.score);
+      })
+      .join("");
+
+    return "Daily Score: " + state.totalScore + "\n" + emojiLine;
+  }
+
   function showResults() {
     clearTimer();
     showScreen("results");
@@ -258,6 +375,14 @@
     els.finalSub.textContent =
       "out of " + maxPossible + " possible across " + QUESTIONS.length + " categories";
 
+    state.shareText = buildShareText();
+    const lines = state.shareText.split("\n");
+    els.summaryScoreLine.textContent = lines[0] || "";
+    els.summaryEmojiLine.textContent = lines[1] || "";
+    els.copySummaryBtn.textContent = "Copy";
+    els.copySummaryBtn.classList.remove("btn--copied");
+    els.copySummaryBtn.setAttribute("aria-label", "Copy score summary");
+
     els.categoryResults.innerHTML = "";
     state.results.forEach((result, i) => {
       const card = document.createElement("article");
@@ -269,7 +394,8 @@
 
       const name = document.createElement("h3");
       name.className = "category-card__name";
-      name.textContent = result.category;
+      const emoji = CATEGORY_EMOJI[result.category] || "⭐";
+      name.textContent = emoji + " " + result.category;
 
       const score = document.createElement("p");
       score.className = "category-card__score";
@@ -314,6 +440,54 @@
     );
   }
 
+  function copyWithFallback(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+
+    return new Promise(function (resolve, reject) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-9999px";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        const ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) resolve();
+        else reject(new Error("Copy command failed"));
+      } catch (err) {
+        document.body.removeChild(ta);
+        reject(err);
+      }
+    });
+  }
+
+  function onCopySummary() {
+    if (!state.shareText) return;
+    copyWithFallback(state.shareText)
+      .then(() => {
+        els.copySummaryBtn.textContent = "Copied!";
+        els.copySummaryBtn.classList.add("btn--copied");
+        announce("Score summary copied.");
+        window.setTimeout(() => {
+          els.copySummaryBtn.textContent = "Copy";
+          els.copySummaryBtn.classList.remove("btn--copied");
+        }, 1600);
+      })
+      .catch(() => {
+        els.copySummaryBtn.textContent = "Copy failed";
+        announce("Could not copy score summary.");
+        window.setTimeout(() => {
+          els.copySummaryBtn.textContent = "Copy";
+        }, 1600);
+      });
+  }
+
   function startGame() {
     if (!QUESTIONS.length) {
       announce("No questions loaded.");
@@ -322,6 +496,7 @@
     state.index = 0;
     state.totalScore = 0;
     state.results = [];
+    state.shareText = "";
     showScreen("game");
     loadQuestion();
   }
@@ -340,6 +515,7 @@
 
   els.startBtn.addEventListener("click", startGame);
   els.replayBtn.addEventListener("click", startGame);
+  els.copySummaryBtn.addEventListener("click", onCopySummary);
   els.skipBtn.addEventListener("click", onSkip);
   els.answerForm.addEventListener("submit", onSubmit);
 
