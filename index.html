@@ -9,10 +9,9 @@
       content="Daily Trivia — seven categories, thirty seconds each. How many can you name?"
     />
     <title>Daily Trivia</title>
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e07a3a'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='14' fill='%230b0f0e'%3EDT%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="icons/icon-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" sizes="180x180" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,7 +23,14 @@
   <body>
     <div class="app">
       <header class="brand">
-        <div class="brand__mark" aria-hidden="true">DT</div>
+        <img
+          class="brand__mark"
+          src="icons/logo-96.png"
+          width="48"
+          height="48"
+          alt=""
+          aria-hidden="true"
+        />
         <h1 class="brand__title">Daily Trivia</h1>
         <p class="brand__tag">Seven categories. Thirty seconds. Type what you know.</p>
       </header>
@@ -123,6 +129,7 @@
           <div class="game-actions">
             <button type="button" class="btn btn--ghost" id="skip-btn">
               Skip question
+              <kbd class="hotkey-hint" aria-hidden="true">Esc</kbd>
             </button>
           </div>
         </section>
