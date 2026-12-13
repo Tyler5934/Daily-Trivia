@@ -661,6 +661,14 @@
     finishQuestion("skip");
   }
 
+  /** Escape skips only while a question is actively playable. */
+  function onKeyDown(event) {
+    if (event.key !== "Escape") return;
+    if (els.gameScreen.hidden || state.locked || els.skipBtn.disabled) return;
+    event.preventDefault();
+    onSkip();
+  }
+
   function showLoadError(message) {
     state.ready = false;
     els.startBtn.disabled = true;
@@ -778,6 +786,7 @@
   els.copySummaryBtn.addEventListener("click", onCopySummary);
   els.skipBtn.addEventListener("click", onSkip);
   els.answerForm.addEventListener("submit", onSubmit);
+  document.addEventListener("keydown", onKeyDown);
 
   showScreen("start");
   loadQuestionBank();
