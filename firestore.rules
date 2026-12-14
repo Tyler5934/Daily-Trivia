@@ -68,12 +68,14 @@ service cloud.firestore {
       return value is number && value >= 0 && value == int(value);
     }
 
+    // score may exceed total by up to 2 for the perfect-category bonus
+    // (all answers found in a question). Past scores are unchanged.
     function categoryEntryValid(entry) {
       return entry.keys().hasOnly(['category', 'score', 'total'])
         && isNonEmptyString(entry.category, 1, 40)
         && isIntGte0(entry.score)
         && isIntGte0(entry.total)
-        && entry.score <= entry.total;
+        && entry.score <= entry.total + 2;
     }
 
     function categoriesValid(list) {

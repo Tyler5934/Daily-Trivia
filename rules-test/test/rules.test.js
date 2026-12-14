@@ -367,6 +367,23 @@ describe("scores", () => {
     );
   });
 
+  it("allows a perfect-category bonus of total + 2", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    // total is 10 per category in validCategories; score 12 = all found + 2 bonus.
+    const payload = validScore(date, [12, 10, 0, 0, 0, 0, 0]);
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
+    );
+  });
+
+  it("denies category scores above total + 2", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const payload = validScore(date, [13, 0, 0, 0, 0, 0, 0]);
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
+    );
+  });
+
   it("denies future play dates", async () => {
     const db = testEnv.authenticatedContext(USER_A).firestore();
     const bad = futureDate();

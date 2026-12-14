@@ -12,6 +12,8 @@
    * Resume always lands on the intermission screen (never mid-timer).
    */
   const RUN_STATE_KEY = "dailyTrivia.runState";
+  /** Extra points when every answer in a category is found. */
+  const PERFECT_CATEGORY_BONUS = 2;
 
   /** Active day's questions after bank load (or empty until ready). */
   let QUESTIONS = [];
@@ -29,7 +31,11 @@
   let historyCalView = null;
   /** Stats window: 7 | 30 | 365 (days ending today, NY). */
   let historyRangeDays = 7;
-  /** ISO date selected for the Stats daily leaderboard. */
+  /**
+   * Stats embedded leaderboard always uses today’s NY date.
+   * Prior days’ boards live on High Scores; this tracks the calendar
+   * month anchor only (not a selectable board day).
+   */
   let historyLeaderboardDate = null;
   /** ISO date selected on the High Scores page (defaults to today, NY). */
   let todayScoresDate = null;
@@ -506,12 +512,16 @@
       root.style.setProperty("--vv-height", window.innerHeight + "px");
       root.style.setProperty("--vv-keyboard-inset", "0px");
       root.style.setProperty("--vv-offset-top", "0px");
+      document.body.classList.remove("keyboard-open");
       return;
     }
     const keyboardInset = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
     root.style.setProperty("--vv-height", vv.height + "px");
     root.style.setProperty("--vv-offset-top", vv.offsetTop + "px");
     root.style.setProperty("--vv-keyboard-inset", keyboardInset + "px");
+    // Collapse category/prompt while the OSK is up so feedback + answer lists
+    // stay in the visible area above the keyboard on phones.
+    document.body.classList.toggle("keyboard-open", keyboardInset > 120);
   }
 
   function readAllRunStates() {
@@ -1495,23 +1505,20 @@
     });
   }
 
+  /** Stats leaderboard is always today’s NY calendar date. */
   function ensureHistoryLeaderboardDate(todayIso) {
-    if (historyLeaderboardDate && historyLeaderboardDate <= todayIso) {
-      historyLeaderboardDate = clampHistoryDate(historyLeaderboardDate);
-      return historyLeaderboardDate;
-    }
-    historyLeaderboardDate = clampHistoryDate(todayIso);
+    const today = todayIso || nyCalendarDate();
+    historyLeaderboardDate = clampHistoryDate(today);
     return historyLeaderboardDate;
   }
 
-  function selectHistoryLeaderboardDate(iso) {
-    const clamped = clampHistoryDate(iso);
-    if (!iso) return;
-    historyLeaderboardDate = clamped;
-    const parts = parseIsoDate(clamped);
-    historyCalView = { year: parts.year, monthIndex: parts.monthIndex };
-    renderHistoryScreen();
-    announce("Leaderboard for " + formatDisplayDate(clamped) + ".");
+  /** Point players to High Scores for prior days’ boards. */
+  function announcePriorLeaderboardsOnHighScores(iso) {
+    announce(
+      "Previous days’ leaderboards are on High Scores" +
+        (iso ? " (asked about " + formatDisplayDate(iso) + ")" : "") +
+        "."
+    );
   }
 
   function renderLeaderboardTable(result) {
@@ -1679,9 +1686,7 @@
     const todayIso = nyCalendarDate();
     const displayDates = rollingPastDays(todayIso, 7);
     const bounds = historyDateBounds();
-    let selectedIso = ensureHistoryLeaderboardDate(todayIso);
-    selectedIso = clampHistoryDate(selectedIso);
-    historyLeaderboardDate = selectedIso;
+    ensureHistoryLeaderboardDate(todayIso);
 
     if (els.historyWeekTitle) {
       els.historyWeekTitle.textContent = "Past 7 Days";
@@ -1712,7 +1717,7 @@
       btn.className = "history-bar";
       if (iso === todayIso) btn.classList.add("history-bar--today");
       if (score === null) btn.classList.add("history-bar--empty");
-      if (iso === selectedIso) btn.classList.add("history-bar--selected");
+      if (iso === todayIso) btn.classList.add("history-bar--selected");
       btn.disabled = !selectable;
       if (!selectable) btn.classList.add("history-bar--empty");
 
@@ -1747,20 +1752,20 @@
         "aria-label",
         formatDisplayDate(iso) +
           (played ? ", " + score + " points" : ", not played") +
-          (iso === selectedIso ? ", selected for leaderboard" : "") +
+          (iso === todayIso ? ", today’s leaderboard" : "") +
           (selectable
             ? played
               ? ", open saved results"
-              : ", show leaderboard"
+              : ", previous boards on High Scores"
             : unavailableReason)
       );
-      btn.setAttribute("aria-pressed", iso === selectedIso ? "true" : "false");
+      btn.setAttribute("aria-pressed", iso === todayIso ? "true" : "false");
       if (selectable) {
         btn.addEventListener("click", function () {
           if (played) {
             openHistoricalResults(iso);
           } else {
-            selectHistoryLeaderboardDate(iso);
+            announcePriorLeaderboardsOnHighScores(iso);
           }
         });
       }
@@ -1795,7 +1800,7 @@
   }
 
   function selectHistoryWeek(iso) {
-    selectHistoryLeaderboardDate(iso);
+    announcePriorLeaderboardsOnHighScores(iso);
   }
 
   function renderHistoryCalendar(history) {
@@ -1875,8 +1880,6 @@
       appendHistCell({ day: day, muted: true, disabled: true });
     }
 
-    const selectedLb = historyLeaderboardDate;
-
     for (let day = 1; day <= daysInMonth; day += 1) {
       const iso = isoFromParts(year, monthIndex, day);
       const hasSet = available.has(iso);
@@ -1884,7 +1887,7 @@
       const isToday = iso === todayIso;
       const playedEntry = history[iso];
       const inWeek = weekSet.has(iso);
-      const lbSelected = iso === selectedLb;
+      const lbSelected = isToday;
       const selectable = hasSet && !isFuture;
 
       let scoreLabel = "";
@@ -1899,12 +1902,12 @@
         ariaLabel += ", in past 7 days";
       }
       if (lbSelected) {
-        ariaLabel += ", selected for leaderboard";
+        ariaLabel += ", today’s leaderboard";
       }
       if (selectable) {
         ariaLabel += playedEntry
           ? ", open saved results"
-          : ", show leaderboard";
+          : ", previous boards on High Scores";
       } else if (isFuture) {
         ariaLabel += ", future date";
       } else {
@@ -1967,19 +1970,16 @@
     renderHistoryWeekBars(history);
     renderHistoryCalendar(history);
 
-    let lbDate = ensureHistoryLeaderboardDate(todayIso);
-    lbDate = clampHistoryDate(lbDate);
-    historyLeaderboardDate = lbDate;
+    const lbDate = ensureHistoryLeaderboardDate(todayIso);
 
     if (els.historyLeaderboardHeading) {
-      els.historyLeaderboardHeading.textContent =
-        formatBoardDate(lbDate) + " Leaderboard";
+      els.historyLeaderboardHeading.textContent = "Today’s Leaderboard";
     }
     if (els.historyLeaderboardHint) {
       els.historyLeaderboardHint.textContent =
         "Top scores for " +
         formatDisplayDate(lbDate) +
-        ". Tap a played day above to open your saved results. First completed play per player counts.";
+        ". Tap a played day above to open your saved results. Previous days’ boards are on High Scores. First completed play per player counts.";
     }
     loadHistoryLeaderboard(lbDate);
   }
@@ -2487,7 +2487,7 @@
           "Your progress is saved on this device. Start when you’re ready.";
       } else {
         els.intermissionLead.textContent =
-          "Take a breather. Your progress is saved on this device.";
+          "Your progress is saved on this device.";
       }
     }
   }
@@ -2602,9 +2602,18 @@
     state.totalScore += 1;
     els.answerInput.removeAttribute("aria-invalid");
     clearAnswerInput();
-    setFeedback("Nice! +" + 1, "ok");
     renderFound();
     updateLiveScore();
+
+    // Full answer set found: perfect category bonus, Congrats, then intermission.
+    if (state.found.size === state.question.answers.length) {
+      setFeedback("Congrats! +2", "ok");
+      announce("Congrats. Perfect category bonus.");
+      finishQuestion("perfect");
+      return;
+    }
+
+    setFeedback("Nice! +" + 1, "ok");
     announce("Correct: " + canonical + ".");
   }
 
@@ -2621,24 +2630,33 @@
     const found = foundIndexes.map(
       (i) => state.question.answers[i].canonical
     );
+    const answerTotal = state.question.answers.length;
     const missed = state.question.answers
       .map((answer, index) => ({ answer, index }))
       .filter(({ index }) => !state.found.has(index))
       .map(({ answer }) => answer.canonical);
     const wrong = Array.from(state.wrongAnswers.values());
+    const isPerfect = found.length === answerTotal && answerTotal > 0;
+    const bonus = isPerfect ? PERFECT_CATEGORY_BONUS : 0;
+    const categoryScore = found.length + bonus;
+    if (bonus > 0) {
+      state.totalScore += bonus;
+      updateLiveScore();
+    }
 
     state.results.push({
       category: state.question.category,
       prompt: state.question.prompt,
-      score: found.length,
-      total: state.question.answers.length,
+      score: categoryScore,
+      total: answerTotal,
       found,
       missed,
       wrong,
       reason,
     });
 
-    const delay = reason === "skip" ? 200 : 650;
+    const delay =
+      reason === "skip" ? 200 : reason === "perfect" ? 1100 : 650;
     window.setTimeout(() => {
       state.index += 1;
       if (state.index >= QUESTIONS.length) {
@@ -2822,7 +2840,7 @@
     els.finalScore.textContent = String(state.totalScore);
     hideResultsPlace();
     const maxPossible = QUESTIONS.reduce(
-      (sum, q) => sum + q.answers.length,
+      (sum, q) => sum + q.answers.length + PERFECT_CATEGORY_BONUS,
       0
     );
     els.finalSub.textContent =
@@ -2854,12 +2872,14 @@
     const dateIso = clampHistoryDate(iso);
     const entry = resolveHistoryEntry(dateIso);
     if (!entry) {
-      selectHistoryLeaderboardDate(dateIso);
-      announce("No saved score for " + formatDisplayDate(dateIso) + ".");
+      announce(
+        "No saved score for " +
+          formatDisplayDate(dateIso) +
+          ". Previous days’ leaderboards are on High Scores."
+      );
       return;
     }
 
-    historyLeaderboardDate = dateIso;
     viewingHistoryDate = dateIso;
 
     const categoryResults = categoryResultsFromEntry(entry);

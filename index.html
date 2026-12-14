@@ -409,7 +409,7 @@
               </h3>
             </div>
             <p class="leaderboard__hint" id="history-leaderboard-hint">
-              Tap a played day to open your saved results. Tap an unplayed day to view that date’s top scores.
+              Today’s leaderboard. Tap a played day to open your saved results. Previous days’ boards are on High Scores.
             </p>
             <div
               class="leaderboard__body"
@@ -420,7 +420,7 @@
           <div class="history-picker" id="history-picker" hidden>
             <h3 class="history-picker__title">Pick a Date</h3>
             <p class="lead history-picker__lead">
-              Tap a played day to open your saved results page. Unplayed days with a question set update the leaderboard above.
+              Tap a played day to open your saved results page. Previous days’ leaderboards are on High Scores.
             </p>
             <div
               class="calendar history-calendar"
@@ -638,6 +638,11 @@
               </div>
             </div>
 
+            <div class="game-question" id="game-question">
+              <p class="category" id="category">History</p>
+              <h2 class="prompt" id="prompt">Question Prompt</h2>
+            </div>
+
             <form class="answer-form" id="answer-form" autocomplete="off">
               <label class="sr-only" for="answer-input">Your Answer</label>
               <input
@@ -660,11 +665,21 @@
                 </button>
               </div>
             </form>
+
+            <p class="feedback" id="feedback" aria-live="polite"></p>
           </div>
 
           <div class="game-body" id="game-body">
-            <p class="category" id="category">History</p>
-            <h2 class="prompt" id="prompt">Question Prompt</h2>
+            <div class="wrong" id="wrong" hidden>
+              <h3 class="wrong__title">Wrong Answers</h3>
+              <ul class="wrong__list" id="wrong-list" aria-live="polite"></ul>
+            </div>
+
+            <div class="found" id="found">
+              <h3 class="found__title">Found Answers</h3>
+              <p class="found__empty" id="found-empty">None yet. Keep naming!</p>
+              <ul class="found__list" id="found-list" aria-live="polite"></ul>
+            </div>
 
             <div class="end-run" id="end-run">
               <button type="button" class="btn btn--ghost btn--block" id="end-run-btn">
@@ -692,19 +707,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="wrong" id="wrong" hidden>
-              <h3 class="wrong__title">Wrong Answers</h3>
-              <ul class="wrong__list" id="wrong-list" aria-live="polite"></ul>
-            </div>
-
-            <p class="feedback" id="feedback" aria-live="polite"></p>
-
-            <div class="found">
-              <h3 class="found__title">Found Answers</h3>
-              <p class="found__empty" id="found-empty">None yet. Keep naming!</p>
-              <ul class="found__list" id="found-list" aria-live="polite"></ul>
-            </div>
           </div>
         </section>
 
@@ -716,7 +718,7 @@
         >
           <h2 id="intermission-heading" class="screen-title">Ready for the Next Question?</h2>
           <p class="lead" id="intermission-lead">
-            Take a breather. Your progress is saved on this device.
+            Your progress is saved on this device.
           </p>
           <p class="intermission-meta" id="intermission-meta" aria-live="polite">
             Question 2 of 7 · Score: 0

@@ -1022,12 +1022,88 @@ body.is-play-screen .app {
   border-bottom: 1px solid var(--border);
 }
 
+.game-sticky-top .feedback {
+  min-height: 1.25rem;
+}
+
+.game-question {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
 .game-body {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
   min-height: 0;
   padding-bottom: max(0.5rem, calc(var(--vv-keyboard-inset, 0px) * 0.1));
+}
+
+/* With the OSK up, compact the sticky dock so feedback + answer lists
+   stay in the visible band above the keyboard. */
+body.is-play-screen.keyboard-open .game-sticky-top {
+  gap: 0.3rem;
+  padding-top: 0.1rem;
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.1rem;
+}
+
+body.is-play-screen.keyboard-open .game-body {
+  gap: 0.45rem;
+}
+
+body.is-play-screen.keyboard-open .game-question .category {
+  display: none;
+}
+
+body.is-play-screen.keyboard-open .game-question .prompt {
+  font-size: 0.92rem;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+}
+
+body.is-play-screen.keyboard-open .meta-bar {
+  gap: 0.35rem;
+}
+
+body.is-play-screen.keyboard-open .timer {
+  font-size: 1.15rem;
+  min-width: 3.4rem;
+}
+
+body.is-play-screen.keyboard-open .pill {
+  font-size: 0.72rem;
+  padding: 0.22rem 0.45rem;
+}
+
+body.is-play-screen.keyboard-open .score-live {
+  font-size: 0.78rem;
+}
+
+body.is-play-screen.keyboard-open .answer-input {
+  padding: 0.5rem 0.7rem;
+  font-size: 0.92rem;
+}
+
+body.is-play-screen.keyboard-open .answer-actions .btn {
+  padding: 0.5rem 0.55rem;
+}
+
+body.is-play-screen.keyboard-open .wrong__title,
+body.is-play-screen.keyboard-open .found__title {
+  margin-bottom: 0.3rem;
+  font-size: 0.72rem;
+}
+
+body.is-play-screen.keyboard-open .wrong__item,
+body.is-play-screen.keyboard-open .found__item {
+  padding: 0.22rem 0.5rem;
+  font-size: 0.8rem;
 }
 
 @media (max-height: 720px) {
@@ -1173,6 +1249,8 @@ body.is-play-screen .app {
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
+  margin-top: 0.5rem;
+  padding-top: 0.35rem;
 }
 
 .end-run__prompt {
@@ -1221,7 +1299,11 @@ body.is-play-screen .app {
 }
 
 .wrong {
-  margin-top: 0.55rem;
+  margin-top: 0.15rem;
+}
+
+.feedback + .wrong {
+  margin-top: 0.15rem;
 }
 
 .wrong__title {
