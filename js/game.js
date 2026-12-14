@@ -2542,6 +2542,11 @@
     updateIntermissionCopy();
     updateStartButtonLabel();
     showScreen("intermission");
+    if (els.nextQuestionBtn) {
+      window.requestAnimationFrame(function () {
+        els.nextQuestionBtn.focus();
+      });
+    }
     announce(
       "Intermission. Question " +
         (state.index + 1) +
@@ -3190,12 +3195,24 @@
   }
 
   /**
-   * Escape / Tab skip only while a question is actively playable.
-   * Tab uses preventDefault so focus does not leave the answer field.
+   * Intermission: Enter / Tab start the next question.
+   * Active question: Escape / Tab skip (Tab preventDefault keeps focus).
    */
   function onKeyDown(event) {
     const isEscape = event.key === "Escape";
     const isTab = event.key === "Tab";
+    const isEnter = event.key === "Enter";
+
+    if (
+      els.intermissionScreen &&
+      !els.intermissionScreen.hidden &&
+      (isEnter || isTab)
+    ) {
+      event.preventDefault();
+      beginNextQuestion();
+      return;
+    }
+
     if (!isEscape && !isTab) return;
     if (
       els.gameScreen.hidden ||
