@@ -728,6 +728,9 @@
         return;
       }
       if (!entryHasAnswerDetails(secondaryEntry)) return;
+      // Do not borrow details from a different run (e.g. a later replay that
+      // was written into localStorage while cloud already had the day).
+      if (!officialScoresAlign(primaryEntry, secondaryEntry)) return;
 
       const richByCategory = {};
       (secondaryEntry.categories || []).forEach(function (cat) {
@@ -747,6 +750,48 @@
     });
 
     return out;
+  }
+
+  /** True when two saved runs look like the same official score (not a replay). */
+  function officialScoresAlign(a, b) {
+    if (!a || !b) return false;
+    if ((Number(a.totalScore) || 0) !== (Number(b.totalScore) || 0)) {
+      return false;
+    }
+    const aCats = Array.isArray(a.categories) ? a.categories : [];
+    const bCats = Array.isArray(b.categories) ? b.categories : [];
+    if (aCats.length !== bCats.length) return false;
+    for (let i = 0; i < aCats.length; i += 1) {
+      const left = aCats[i] || {};
+      const right = bCats[i] || {};
+      if (String(left.category || "") !== String(right.category || "")) {
+        return false;
+      }
+      if ((Number(left.score) || 0) !== (Number(right.score) || 0)) {
+        return false;
+      }
+      if ((Number(left.total) || 0) !== (Number(right.total) || 0)) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function remoteScoreForDate(dateIso) {
+    const account = getAccount();
+    if (!account || !account.configured || !isSignedInWithProfile()) {
+      return null;
+    }
+    const remote = account.getHistoryMap();
+    if (!remote || !remote[dateIso]) return null;
+    return remote[dateIso];
+  }
+
+  function hasOfficialScoreForDate(dateIso) {
+    if (!dateIso) return false;
+    const local = readLocalHistory();
+    if (local && local[dateIso]) return true;
+    return !!remoteScoreForDate(dateIso);
   }
 
   /**
@@ -922,10 +967,57 @@
     setResultsPlace(result.place.rank, result.place.total);
   }
 
+  function applyCloudSaveResult(result, localFallbackMessage) {
+    if (!result) return;
+    if (result.saved) {
+      if (result.leaderboardSaved === false) {
+        setCloudSaveStatus(
+          "Score saved to your account, but the public leaderboard didn’t update. Try refreshing later.",
+          "warn"
+        );
+        if (result.leaderboardError) {
+          console.error(
+            "Leaderboard save failed after score save:",
+            result.leaderboardError.code || result.leaderboardError,
+            result.leaderboardError
+          );
+        }
+      } else {
+        setCloudSaveStatus("Score saved to your account.", "ok");
+        refreshResultsPlace();
+      }
+      return;
+    }
+    if (result.reason === "already-exists") {
+      setCloudSaveStatus(
+        "Your official score for this day was already saved.",
+        "ok"
+      );
+      refreshResultsPlace();
+      return;
+    }
+    if (result.reason === "error") {
+      const code = result.code || (result.error && result.error.code) || "";
+      console.error(
+        "Cloud score save failed:",
+        code || result.error,
+        result.error
+      );
+      setCloudSaveStatus(
+        "Couldn’t save your score to the cloud" +
+          (code ? " (" + code + ")" : "") +
+          ". " +
+          localFallbackMessage,
+        "bad"
+      );
+      return;
+    }
+    setCloudSaveStatus("", null);
+  }
+
   /**
    * Persist the first completed play for ACTIVE_DATE only.
-   * Replays and later runs leave the official score untouched.
-   * Always writes localStorage; also creates a remote score when signed in.
+   * Replays and later runs leave the official score untouched (local and cloud).
    * Cloud failures are surfaced on the results screen (not silent).
    */
   function saveOfficialScoreIfFirst() {
@@ -934,11 +1026,50 @@
     setCloudSaveStatus("", null);
 
     const local = readLocalHistory();
+    const localExisting = local[ACTIVE_DATE] || null;
+    const remoteExisting = remoteScoreForDate(ACTIVE_DATE);
     let wroteLocal = false;
-    if (!local[ACTIVE_DATE]) {
-      local[ACTIVE_DATE] = entry;
-      wroteLocal = writeHistory(local);
+
+    // Replay (or any later finish): do not replace local or cloud account data.
+    if (localExisting || remoteExisting) {
+      const account = getAccount();
+      if (account && account.configured && isSignedInWithProfile()) {
+        if (remoteExisting) {
+          setCloudSaveStatus(
+            "Your official score for this day was already saved.",
+            "ok"
+          );
+          refreshResultsPlace();
+        } else if (localExisting) {
+          // Official run is local-only so far; sync that first play, never this replay.
+          setCloudSaveStatus("Saving score to your account…", null);
+          account
+            .saveScoreIfFirst(localExisting)
+            .then(function (result) {
+              applyCloudSaveResult(
+                result,
+                "Your first score is still saved in this browser."
+              );
+            })
+            .catch(function (err) {
+              console.error(
+                "Cloud score save failed:",
+                (err && err.code) || err,
+                err
+              );
+              setCloudSaveStatus(
+                "Couldn’t save your score to the cloud. Your first score is still saved in this browser.",
+                "bad"
+              );
+            });
+        }
+      }
+      return false;
     }
+
+    // True first completion for this date.
+    local[ACTIVE_DATE] = entry;
+    wroteLocal = writeHistory(local);
 
     const account = getAccount();
     if (account && account.configured && isSignedInWithProfile()) {
@@ -946,50 +1077,10 @@
       account
         .saveScoreIfFirst(entry)
         .then(function (result) {
-          if (!result) return;
-          if (result.saved) {
-            if (result.leaderboardSaved === false) {
-              setCloudSaveStatus(
-                "Score saved to your account, but the public leaderboard didn’t update. Try refreshing later.",
-                "warn"
-              );
-              if (result.leaderboardError) {
-                console.error(
-                  "Leaderboard save failed after score save:",
-                  result.leaderboardError.code || result.leaderboardError,
-                  result.leaderboardError
-                );
-              }
-            } else {
-              setCloudSaveStatus("Score saved to your account.", "ok");
-              refreshResultsPlace();
-            }
-            return;
-          }
-          if (result.reason === "already-exists") {
-            setCloudSaveStatus(
-              "Your official score for this day was already saved.",
-              "ok"
-            );
-            refreshResultsPlace();
-            return;
-          }
-          if (result.reason === "error") {
-            const code = result.code || (result.error && result.error.code) || "";
-            console.error(
-              "Cloud score save failed:",
-              code || result.error,
-              result.error
-            );
-            setCloudSaveStatus(
-              "Couldn’t save your score to the cloud" +
-                (code ? " (" + code + ")" : "") +
-                ". It’s still saved in this browser.",
-              "bad"
-            );
-            return;
-          }
-          setCloudSaveStatus("", null);
+          applyCloudSaveResult(
+            result,
+            "It’s still saved in this browser."
+          );
         })
         .catch(function (err) {
           console.error(
@@ -3352,6 +3443,8 @@
     getEffectiveHistory: getEffectiveHistory,
     mergeHistoryMaps: mergeHistoryMaps,
     entryHasAnswerDetails: entryHasAnswerDetails,
+    officialScoresAlign: officialScoresAlign,
+    hasOfficialScoreForDate: hasOfficialScoreForDate,
     openHistoricalResults: openHistoricalResults,
     HISTORY_KEY: HISTORY_KEY,
     RUN_STATE_KEY: RUN_STATE_KEY,
