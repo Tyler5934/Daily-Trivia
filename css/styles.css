@@ -1041,8 +1041,8 @@ body.is-play-screen .app {
   padding-bottom: max(0.5rem, calc(var(--vv-keyboard-inset, 0px) * 0.1));
 }
 
-/* With the OSK up, compact the sticky dock so feedback + answer lists
-   stay in the visible band above the keyboard. */
+/* With the OSK up, compact the sticky dock so timer, prompt, and answer
+   controls stay usable above the keyboard. Prompt wraps fully (no ellipsis). */
 body.is-play-screen.keyboard-open .game-sticky-top {
   gap: 0.3rem;
   padding-top: 0.1rem;
@@ -1058,13 +1058,25 @@ body.is-play-screen.keyboard-open .game-question .category {
   display: none;
 }
 
+body.is-play-screen.keyboard-open .game-question {
+  min-width: 0;
+  max-height: min(7.5rem, calc(var(--vv-height, 40vh) * 0.32));
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
 body.is-play-screen.keyboard-open .game-question .prompt {
   font-size: 0.92rem;
-  line-height: 1.2;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1;
-  overflow: hidden;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  /* Never clamp or ellipsize the prompt while the keyboard is open. */
+  display: block;
+  -webkit-line-clamp: unset;
+  text-overflow: clip;
+  white-space: normal;
+  overflow: visible;
 }
 
 body.is-play-screen.keyboard-open .meta-bar {

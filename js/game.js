@@ -516,8 +516,8 @@
     root.style.setProperty("--vv-height", vv.height + "px");
     root.style.setProperty("--vv-offset-top", vv.offsetTop + "px");
     root.style.setProperty("--vv-keyboard-inset", keyboardInset + "px");
-    // Collapse category/prompt while the OSK is up so feedback + answer lists
-    // stay in the visible area above the keyboard on phones.
+    // Toggle compact play layout while the OSK is up. Category hides;
+    // prompt still wraps in full (scrolls inside the sticky dock if tall).
     document.body.classList.toggle("keyboard-open", keyboardInset > 120);
   }
 
