@@ -3,8 +3,6 @@
 
   const BANK_URL = "data/question-bank.json";
   const TZ = "America/New_York";
-  /** Play URL appended to the copied score summary. */
-  const SHARE_SITE_URL = "https://tyler5934.github.io/Daily-Trivia/index.html";
   /** localStorage key for official daily scores (first completed play per date). */
   const HISTORY_KEY = "dailyTrivia.scoreHistory";
   /**
@@ -359,7 +357,6 @@
     summaryTitleLine: document.getElementById("summary-title-line"),
     summaryScoreLine: document.getElementById("summary-score-line"),
     summaryEmojiLine: document.getElementById("summary-emoji-line"),
-    summaryLinkLine: document.getElementById("summary-link-line"),
     categoryResults: document.getElementById("category-results"),
     liveRegion: document.getElementById("live-region"),
     dailyDate: document.getElementById("daily-date"),
@@ -2747,14 +2744,12 @@
    * Shared copy/share summary for a completed run.
    * dateIso is the question date of that run (YYYY-MM-DD), never "today",
    * so past-day result views keep the correct date in the template:
-   * Daily Trivia DATE / Daily Score: NUMBER / EMOJIS [/ LINK]
-   * Historic Stats views pass includeLink: false so the play URL is omitted.
+   * Daily Trivia DATE / Daily Score: NUMBER / EMOJIS
    */
-  function buildShareText(dateIso, totalScore, categoryResults, options) {
+  function buildShareText(dateIso, totalScore, categoryResults) {
     const date = dateIso || ACTIVE_DATE;
     const score = totalScore != null ? totalScore : state.totalScore;
     const results = categoryResults || state.results;
-    const includeLink = !(options && options.includeLink === false);
     // Category emoji + count in question order, including zeros: 📜2 | 🌍0 | …
     const emojiLine = (results || [])
       .map((result) => {
@@ -2763,18 +2758,15 @@
       })
       .join(" | ");
 
-    let text =
+    return (
       "Daily Trivia " +
       formatShareDate(date) +
       "\n" +
       "Daily Score: " +
       score +
       "\n" +
-      emojiLine;
-    if (includeLink) {
-      text += "\n" + SHARE_SITE_URL;
-    }
-    return text;
+      emojiLine
+    );
   }
 
   /** Paint emoji/score tokens so pairs wrap as units, not mid-token. */
@@ -2795,11 +2787,7 @@
     });
   }
 
-  /**
-   * Paint the share preview from a built summary string.
-   * Live end-of-run summaries are four lines (link last). Historic Stats
-   * summaries are three lines (no play URL); the link span is hidden then.
-   */
+  /** Paint the three-line share preview from a built summary string. */
   function paintShareSummary(shareText) {
     const lines = String(shareText || "").split("\n");
     if (els.summaryTitleLine) {
@@ -2809,18 +2797,6 @@
       els.summaryScoreLine.textContent = lines[1] || "";
     }
     paintEmojiLine(lines[2] || "");
-    if (els.summaryLinkLine) {
-      const link = (lines[3] || "").trim();
-      if (link) {
-        // Leading newline lives inside the span so hiding it leaves no blank line.
-        els.summaryLinkLine.textContent = "\n" + link;
-        els.summaryLinkLine.hidden = false;
-      } else {
-        els.summaryLinkLine.textContent = "";
-        els.summaryLinkLine.hidden = true;
-      }
-      els.summaryLinkLine.classList.add("score-summary__link");
-    }
     if (els.copySummaryBtn) {
       els.copySummaryBtn.textContent = "Copy";
       els.copySummaryBtn.classList.remove("btn--copied");
@@ -2941,8 +2917,8 @@
   /**
    * Reopen the results screen for a saved Stats date.
    * Uses stored run data; rebuilds the share summary via buildShareText with
-   * that run's question date and without the play link. Missing per-question
-   * details are noted; prompts fall back to the question bank when absent.
+   * that run's question date. Missing per-question details are noted;
+   * prompts fall back to the question bank when absent.
    */
   function openHistoricalResults(iso) {
     const dateIso = clampHistoryDate(iso);
@@ -2982,9 +2958,7 @@
       );
     }
 
-    state.shareText = buildShareText(dateIso, totalScore, categoryResults, {
-      includeLink: false,
-    });
+    state.shareText = buildShareText(dateIso, totalScore, categoryResults);
     paintShareSummary(state.shareText);
     renderCategoryResultCards(categoryResults, {
       showAnswerDetails: hasDetails,
@@ -3270,7 +3244,6 @@
     paintShareSummary: paintShareSummary,
     promptsByCategoryForDate: promptsByCategoryForDate,
     resolveResultPrompt: resolveResultPrompt,
-    SHARE_SITE_URL: SHARE_SITE_URL,
     readHistory: readHistory,
     readLocalHistory: readLocalHistory,
     getEffectiveHistory: getEffectiveHistory,

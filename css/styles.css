@@ -1479,15 +1479,6 @@ body.is-play-screen.keyboard-open .found__item {
   white-space: nowrap;
 }
 
-.score-summary__link {
-  overflow-wrap: anywhere;
-  word-break: break-all;
-}
-
-.score-summary__link[hidden] {
-  display: none !important;
-}
-
 .category-results {
   display: flex;
   flex-direction: column;
