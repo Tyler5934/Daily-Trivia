@@ -223,14 +223,31 @@ service cloud.firestore {
           == request.resource.data.username;
       allow update, delete: if false;
 
-      // First completed play per date only: create-only, no update/delete.
+      // First completed play per date: create for scores; optional one-time
+      // detailsJson enrichment when the doc was saved without answer details.
       // Owner-only read: may include per-question answer details (not public).
+      // Totals / categories never change after create.
       match /scores/{dateId} {
         allow read: if ownsProfile(profileId);
         allow create: if ownsProfile(profileId)
           && isValidDateId(dateId)
           && scoreDocValid(request.resource.data, dateId);
-        allow update, delete: if false;
+        // Lightweight check only: avoid re-running categoriesValid (expression budget).
+        allow update: if ownsProfile(profileId)
+          && isValidDateId(dateId)
+          && request.resource.data.keys().hasOnly([
+              'date', 'totalScore', 'categories', 'shareText', 'detailsJson'
+            ])
+          && request.resource.data.date == resource.data.date
+          && request.resource.data.totalScore == resource.data.totalScore
+          && request.resource.data.categories == resource.data.categories
+          && request.resource.data.shareText == resource.data.shareText
+          && (!('detailsJson' in resource.data)
+            || resource.data.detailsJson == '')
+          && request.resource.data.detailsJson is string
+          && request.resource.data.detailsJson.size() > 0
+          && request.resource.data.detailsJson.size() <= 12000;
+        allow delete: if false;
       }
     }
 

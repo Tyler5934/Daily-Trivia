@@ -381,6 +381,38 @@ describe("scores", () => {
     await assertFails(updateDoc(ref, { totalScore: 99 }));
   });
 
+  it("allows adding detailsJson to a lean score without changing totals", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const ref = doc(db, "profiles", PROFILE_A, "scores", date);
+    const lean = validScore(date, [2, 1, 0, 0, 0, 0, 0]);
+    await assertSucceeds(setDoc(ref, lean));
+    await assertSucceeds(
+      updateDoc(ref, {
+        detailsJson: JSON.stringify([
+          { prompt: "History Q", found: ["A"], missed: ["B"], wrong: [] },
+          { prompt: "", found: [], missed: [], wrong: [] },
+          { prompt: "", found: [], missed: [], wrong: [] },
+          { prompt: "", found: [], missed: [], wrong: [] },
+          { prompt: "", found: [], missed: [], wrong: [] },
+          { prompt: "", found: [], missed: [], wrong: [] },
+          { prompt: "", found: [], missed: [], wrong: [] },
+        ]),
+      })
+    );
+  });
+
+  it("denies changing totals while enriching detailsJson", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const ref = doc(db, "profiles", PROFILE_A, "scores", date);
+    await assertSucceeds(setDoc(ref, validScore(date, [2, 0, 0, 0, 0, 0, 0])));
+    await assertFails(
+      updateDoc(ref, {
+        totalScore: 3,
+        detailsJson: JSON.stringify([{ prompt: "x", found: ["A"], missed: [], wrong: [] }]),
+      })
+    );
+  });
+
   it("denies deleting scores", async () => {
     const db = testEnv.authenticatedContext(USER_A).firestore();
     const ref = doc(db, "profiles", PROFILE_A, "scores", date);
