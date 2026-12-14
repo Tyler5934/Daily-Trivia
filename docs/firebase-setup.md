@@ -21,11 +21,11 @@ Accounts use Firebase Authentication’s **Email/Password** provider with the pl
 | --- | --- | --- |
 | Email + password hash | Firebase **Authentication** only | No |
 | Username | Firestore `usernames/…` and `profiles/…` | Yes (username only) |
-| Daily scores | `profiles/{id}/scores/{date}` | Yes (scores + username linkage) |
+| Daily scores | `profiles/{id}/scores/{date}` | **No**: only the signed-in owner (may include per-question answer details) |
 | Daily leaderboard rows | `leaderboards/{date}/entries/{profileId}` | Yes (username + score only) |
 | Auth uid → internal profile id | `users/{uid}` | **No**: only that signed-in user |
 
-**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, or Auth uid.
+**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, Auth uid, or answer-by-answer details. Private score docs may include a `detailsJson` blob (prompt plus found, missed, and wrong-guess lists) for Stats sync across devices; category maps stay score-only.
 
 Because email is real, **Forgot Password** and verification emails work. There is no anonymous / username-only Auth path in this build.
 
@@ -75,7 +75,7 @@ Password-reset and verification emails link back through Firebase; keeping this 
 
 The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
-**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid higher scores with `permission-denied`.
+**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example private score docs with optional answer-detail fields, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new runs that store found/missed/wrong lists).
 
 ### Option A: Console paste (rules) + CLI (indexes)
 

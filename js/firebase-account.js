@@ -120,6 +120,117 @@ function mapAuthError(err, context) {
   }
 }
 
+/** Caps for packed answer details (see firestore.rules detailsJson). */
+const SCORE_DETAIL_PROMPT_MAX = 200;
+const SCORE_DETAIL_ANSWER_MAX = 80;
+const SCORE_DETAIL_FOUND_MAX = 20;
+const SCORE_DETAIL_MISSED_MAX = 20;
+const SCORE_DETAIL_WRONG_MAX = 30;
+const SCORE_DETAILS_JSON_MAX = 12000;
+
+function clampDetailString(value, maxLen) {
+  if (typeof value !== "string") return "";
+  return value.length > maxLen ? value.slice(0, maxLen) : value;
+}
+
+function normalizeAnswerList(list, maxItems) {
+  if (!Array.isArray(list)) return [];
+  const out = [];
+  for (let i = 0; i < list.length && out.length < maxItems; i += 1) {
+    const item = list[i];
+    if (typeof item !== "string") continue;
+    out.push(clampDetailString(item, SCORE_DETAIL_ANSWER_MAX));
+  }
+  return out;
+}
+
+function categoryHasAnswerDetails(cat) {
+  return (
+    !!cat &&
+    typeof cat === "object" &&
+    (Array.isArray(cat.found) ||
+      Array.isArray(cat.missed) ||
+      Array.isArray(cat.wrong))
+  );
+}
+
+function sanitizeDetailBlock(block) {
+  if (!block || typeof block !== "object") {
+    return { prompt: "", found: [], missed: [], wrong: [] };
+  }
+  return {
+    prompt: clampDetailString(
+      typeof block.prompt === "string" ? block.prompt : "",
+      SCORE_DETAIL_PROMPT_MAX
+    ),
+    found: normalizeAnswerList(block.found, SCORE_DETAIL_FOUND_MAX),
+    missed: normalizeAnswerList(block.missed, SCORE_DETAIL_MISSED_MAX),
+    wrong: normalizeAnswerList(block.wrong, SCORE_DETAIL_WRONG_MAX),
+  };
+}
+
+function detailBlockHasAnswers(block) {
+  return (
+    !!block &&
+    (block.found.length > 0 ||
+      block.missed.length > 0 ||
+      block.wrong.length > 0 ||
+      !!block.prompt)
+  );
+}
+
+/**
+ * Build a parallel details array from rich category objects (local history /
+ * in-memory). Returns null when nothing worth storing.
+ */
+function extractDetailsList(categories) {
+  if (!Array.isArray(categories) || categories.length === 0) return null;
+  let any = false;
+  const list = categories.map(function (cat) {
+    if (!categoryHasAnswerDetails(cat) && !(cat && cat.prompt)) {
+      return { prompt: "", found: [], missed: [], wrong: [] };
+    }
+    const block = sanitizeDetailBlock(cat);
+    if (detailBlockHasAnswers(block)) any = true;
+    return block;
+  });
+  return any ? list : null;
+}
+
+function parseDetailsJson(raw) {
+  if (typeof raw !== "string" || !raw) return null;
+  try {
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return null;
+    return parsed.map(sanitizeDetailBlock);
+  } catch (err) {
+    console.warn("Could not parse score detailsJson:", err);
+    return null;
+  }
+}
+
+function applyDetailsToCategories(categories, detailsList) {
+  if (!detailsList || !Array.isArray(detailsList)) return categories;
+  return categories.map(function (cat, index) {
+    const block = detailsList[index];
+    if (!block || !detailBlockHasAnswers(block)) return cat;
+    const next = {
+      category: cat.category,
+      score: cat.score,
+      total: cat.total,
+      found: block.found.slice(),
+      missed: block.missed.slice(),
+      wrong: block.wrong.slice(),
+    };
+    if (block.prompt) next.prompt = block.prompt;
+    return next;
+  });
+}
+
+/**
+ * In-memory / localStorage shape: categories may include prompt/found/missed/wrong.
+ * Firestore shape uses lean categories plus optional detailsJson (packed).
+ */
 function normalizeScoreEntry(entry, dateKey) {
   if (!entry || typeof entry !== "object") return null;
   const date =
@@ -134,15 +245,31 @@ function normalizeScoreEntry(entry, dateKey) {
     return Math.trunc(n);
   }
 
-  const categories = Array.isArray(entry.categories)
+  let categories = Array.isArray(entry.categories)
     ? entry.categories
         .map(function (cat) {
           if (!cat || typeof cat !== "object") return null;
-          return {
+          const normalized = {
             category: String(cat.category || ""),
             score: wholeNumber(cat.score),
             total: wholeNumber(cat.total),
           };
+          if (!normalized.category) return null;
+
+          if (categoryHasAnswerDetails(cat)) {
+            const block = sanitizeDetailBlock(cat);
+            if (block.prompt) normalized.prompt = block.prompt;
+            normalized.found = block.found;
+            normalized.missed = block.missed;
+            normalized.wrong = block.wrong;
+          } else if (typeof cat.prompt === "string" && cat.prompt.trim()) {
+            normalized.prompt = clampDetailString(
+              cat.prompt,
+              SCORE_DETAIL_PROMPT_MAX
+            );
+          }
+
+          return normalized;
         })
         .filter(function (cat) {
           return cat && cat.category;
@@ -150,6 +277,14 @@ function normalizeScoreEntry(entry, dateKey) {
     : [];
 
   if (categories.length === 0) return null;
+
+  // Cloud docs store answer lists in detailsJson to keep category maps lean.
+  if (!categories.some(categoryHasAnswerDetails)) {
+    categories = applyDetailsToCategories(
+      categories,
+      parseDetailsJson(entry.detailsJson)
+    );
+  }
 
   const summed = categories.reduce(function (sum, cat) {
     return sum + cat.score;
@@ -166,6 +301,42 @@ function normalizeScoreEntry(entry, dateKey) {
     shareText:
       typeof entry.shareText === "string" ? entry.shareText.slice(0, 500) : "",
   };
+}
+
+/**
+ * Pack an in-memory score entry for a private Firestore score create.
+ * Categories stay score-only; answer details go in detailsJson when present.
+ */
+function firestoreScorePayload(normalized) {
+  if (!normalized) return null;
+  const leanCategories = (normalized.categories || []).map(function (cat) {
+    return {
+      category: cat.category,
+      score: cat.score,
+      total: cat.total,
+    };
+  });
+  const payload = {
+    date: normalized.date,
+    totalScore: normalized.totalScore,
+    categories: leanCategories,
+    shareText:
+      typeof normalized.shareText === "string"
+        ? normalized.shareText.slice(0, 500)
+        : "",
+  };
+  const details = extractDetailsList(normalized.categories);
+  if (details) {
+    const json = JSON.stringify(details);
+    if (json.length <= SCORE_DETAILS_JSON_MAX) {
+      payload.detailsJson = json;
+    } else {
+      console.warn(
+        "Score detailsJson too large; saving category scores without answer details."
+      );
+    }
+  }
+  return payload;
 }
 
 function createDisabledApi(reason) {
@@ -428,9 +599,13 @@ async function createEnabledApi(config) {
    * an existing score or leaderboard entry (rules are create-only).
    */
   async function writeFirstScoreAndLeaderboard(profileId, normalized) {
+    const payload = firestoreScorePayload(normalized);
+    if (!payload) {
+      throw new Error("Invalid score payload.");
+    }
     await setDoc(
-      doc(db, "profiles", profileId, "scores", normalized.date),
-      normalized
+      doc(db, "profiles", profileId, "scores", payload.date),
+      payload
     );
 
     try {

@@ -81,6 +81,20 @@ function validScore(date, scores) {
   };
 }
 
+/** Score payload with packed answer details (private score docs). */
+function validScoreWithDetails(date, scores) {
+  const payload = validScore(date, scores);
+  payload.detailsJson = JSON.stringify(
+    payload.categories.map((cat, i) => ({
+      prompt: `Sample prompt for ${cat.category}`,
+      found: i === 0 ? ["Answer A", "Answer B"] : [],
+      missed: i === 0 ? ["Answer C"] : ["Lone Miss"],
+      wrong: i === 0 ? ["Nope"] : [],
+    }))
+  );
+  return payload;
+}
+
 let testEnv;
 
 before(async () => {
@@ -297,7 +311,7 @@ describe("scores", () => {
     );
   });
 
-  it("allows public read of score docs", async () => {
+  it("allows the owner to read their score docs", async () => {
     await testEnv.withSecurityRulesDisabled(async (context) => {
       const db = context.firestore();
       await setDoc(
@@ -305,12 +319,57 @@ describe("scores", () => {
         validScore(date, [1, 1, 1, 1, 1, 1, 1])
       );
     });
-    const db = testEnv.unauthenticatedContext().firestore();
+    const db = testEnv.authenticatedContext(USER_A).firestore();
     await assertSucceeds(
       getDoc(doc(db, "profiles", PROFILE_A, "scores", date))
     );
     await assertSucceeds(
       getDocs(collection(db, "profiles", PROFILE_A, "scores"))
+    );
+  });
+
+  it("denies public and other-user reads of private score docs", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 1, 1, 1, 1, 1, 1])
+      );
+    });
+    const anon = testEnv.unauthenticatedContext().firestore();
+    await assertFails(getDoc(doc(anon, "profiles", PROFILE_A, "scores", date)));
+    await assertFails(getDocs(collection(anon, "profiles", PROFILE_A, "scores")));
+    const other = testEnv.authenticatedContext(USER_B).firestore();
+    await assertFails(
+      getDoc(doc(other, "profiles", PROFILE_A, "scores", date))
+    );
+  });
+
+  it("allows creating a score with per-question answer details", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScoreWithDetails(date, [2, 1, 0, 3, 1, 0, 2])
+      )
+    );
+  });
+
+  it("denies oversized detailsJson on score docs", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const payload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    payload.detailsJson = "x".repeat(12001);
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
+    );
+  });
+
+  it("denies answer-detail fields nested on category maps", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const payload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    payload.categories[0].found = ["Nope"];
+    await assertFails(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), payload)
     );
   });
 

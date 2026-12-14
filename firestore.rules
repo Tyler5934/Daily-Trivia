@@ -70,6 +70,9 @@ service cloud.firestore {
 
     // score may exceed total by up to 2 for the perfect-category bonus
     // (all answers found in a question). Past scores are unchanged.
+    // Per-question answer details live in optional top-level detailsJson
+    // (not per-category map keys) so rule evaluation stays under the
+    // Firestore expression budget. Leaderboard rows stay username + score.
     function categoryEntryValid(entry) {
       return entry.keys().hasOnly(['category', 'score', 'total'])
         && isNonEmptyString(entry.category, 1, 40)
@@ -113,7 +116,9 @@ service cloud.firestore {
     }
 
     function scoreDocValid(data, dateId) {
-      return onlyKeys(data, ['date', 'totalScore', 'categories', 'shareText'])
+      return onlyKeys(data, [
+          'date', 'totalScore', 'categories', 'shareText', 'detailsJson'
+        ])
         && data.date == dateId
         && isValidDateId(data.date)
         && dateNotFuture(data.date)
@@ -121,7 +126,9 @@ service cloud.firestore {
         && categoriesValid(data.categories)
         && data.totalScore == sumCategoryScores(data.categories)
         && data.shareText is string
-        && data.shareText.size() <= 500;
+        && data.shareText.size() <= 500
+        && (!('detailsJson' in data)
+          || (data.detailsJson is string && data.detailsJson.size() <= 12000));
     }
 
     function privateUserDocValid(data) {
@@ -217,8 +224,9 @@ service cloud.firestore {
       allow update, delete: if false;
 
       // First completed play per date only: create-only, no update/delete.
+      // Owner-only read: may include per-question answer details (not public).
       match /scores/{dateId} {
-        allow read: if true;
+        allow read: if ownsProfile(profileId);
         allow create: if ownsProfile(profileId)
           && isValidDateId(dateId)
           && scoreDocValid(request.resource.data, dateId);

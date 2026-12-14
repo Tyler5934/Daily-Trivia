@@ -664,22 +664,110 @@
     return snap && snap.status === "signed_in" && !!snap.profileId;
   }
 
+  function categoryHasAnswerDetails(cat) {
+    return (
+      !!cat &&
+      typeof cat === "object" &&
+      (Array.isArray(cat.found) ||
+        Array.isArray(cat.missed) ||
+        Array.isArray(cat.wrong))
+    );
+  }
+
+  function entryHasAnswerDetails(entry) {
+    if (!entry || !Array.isArray(entry.categories)) return false;
+    return entry.categories.some(categoryHasAnswerDetails);
+  }
+
   /**
-   * When signed in, history/calendar read from the account cache.
-   * When signed out, use localStorage only (unchanged behavior).
+   * Copy answer lists (and prompt) from a richer category onto a score row
+   * without changing the official score/total.
+   */
+  function mergeCategoryDetails(baseCat, richCat) {
+    if (!baseCat) return baseCat;
+    if (!richCat || !categoryHasAnswerDetails(richCat)) return baseCat;
+    return {
+      category: baseCat.category,
+      score: baseCat.score,
+      total: baseCat.total,
+      prompt: richCat.prompt || baseCat.prompt || "",
+      found: Array.isArray(richCat.found) ? richCat.found.slice() : [],
+      missed: Array.isArray(richCat.missed) ? richCat.missed.slice() : [],
+      wrong: Array.isArray(richCat.wrong) ? richCat.wrong.slice() : [],
+    };
+  }
+
+  /**
+   * Prefer primary totals/dates; fill missing answer details from secondary
+   * (typically localStorage) so signed-in cloud history does not drop them.
+   */
+  function mergeHistoryMaps(primary, secondary) {
+    const out = {};
+    const primaryMap = primary && typeof primary === "object" ? primary : {};
+    const secondaryMap =
+      secondary && typeof secondary === "object" ? secondary : {};
+
+    Object.keys(primaryMap).forEach(function (iso) {
+      out[iso] = primaryMap[iso];
+    });
+
+    Object.keys(secondaryMap).forEach(function (iso) {
+      const secondaryEntry = secondaryMap[iso];
+      if (!secondaryEntry) return;
+      const primaryEntry = out[iso];
+      if (!primaryEntry) {
+        out[iso] = secondaryEntry;
+        return;
+      }
+      if (entryHasAnswerDetails(primaryEntry)) {
+        if (!primaryEntry.shareText && secondaryEntry.shareText) {
+          out[iso] = Object.assign({}, primaryEntry, {
+            shareText: secondaryEntry.shareText,
+          });
+        }
+        return;
+      }
+      if (!entryHasAnswerDetails(secondaryEntry)) return;
+
+      const richByCategory = {};
+      (secondaryEntry.categories || []).forEach(function (cat) {
+        if (cat && cat.category) richByCategory[cat.category] = cat;
+      });
+
+      const mergedCategories = (primaryEntry.categories || []).map(function (
+        cat
+      ) {
+        return mergeCategoryDetails(cat, richByCategory[cat.category]);
+      });
+
+      out[iso] = Object.assign({}, primaryEntry, {
+        categories: mergedCategories,
+        shareText: primaryEntry.shareText || secondaryEntry.shareText || "",
+      });
+    });
+
+    return out;
+  }
+
+  /**
+   * When signed in, history/calendar read from the account cache, merged with
+   * any richer local answer details for the same dates. When signed out, use
+   * localStorage only.
    */
   function getEffectiveHistory() {
     const account = getAccount();
     if (account && account.configured) {
       const remote = account.getHistoryMap();
-      if (remote) return remote;
+      if (remote) {
+        return mergeHistoryMaps(remote, readLocalHistory());
+      }
     }
     return readLocalHistory();
   }
 
   function buildScoreEntry() {
-    // Local history keeps per-question answer lists when available. Firestore
-    // normalizeScoreEntry strips to category/score/total only.
+    // Persist full per-question details locally and (when signed in) on the
+    // private cloud score doc so Stats can reopen the live results breakdown.
     const categories = state.results.map((result) => ({
       category: result.category,
       score: result.score,
@@ -699,58 +787,13 @@
     };
   }
 
-  function categoryHasAnswerDetails(cat) {
-    return (
-      !!cat &&
-      typeof cat === "object" &&
-      (Array.isArray(cat.found) ||
-        Array.isArray(cat.missed) ||
-        Array.isArray(cat.wrong))
-    );
-  }
-
-  function entryHasAnswerDetails(entry) {
-    if (!entry || !Array.isArray(entry.categories)) return false;
-    return entry.categories.some(categoryHasAnswerDetails);
-  }
-
   /**
-   * Prefer the signed-in/effective score totals, but keep richer local answer
-   * details when this browser still has them for the same date.
+   * Resolve a saved Stats entry for a date (already detail-merged via
+   * getEffectiveHistory).
    */
   function resolveHistoryEntry(iso) {
     const effective = getEffectiveHistory();
-    const entry = effective && effective[iso] ? effective[iso] : null;
-    if (!entry) return null;
-
-    const localMap = readLocalHistory();
-    const local = localMap && localMap[iso] ? localMap[iso] : null;
-    if (!local || !entryHasAnswerDetails(local)) return entry;
-    if (entryHasAnswerDetails(entry)) return entry;
-
-    const localByCategory = {};
-    (local.categories || []).forEach(function (cat) {
-      if (cat && cat.category) localByCategory[cat.category] = cat;
-    });
-
-    const mergedCategories = (entry.categories || []).map(function (cat) {
-      const rich = localByCategory[cat.category];
-      if (!rich || !categoryHasAnswerDetails(rich)) return cat;
-      return {
-        category: cat.category,
-        score: cat.score,
-        total: cat.total,
-        prompt: rich.prompt || "",
-        found: Array.isArray(rich.found) ? rich.found.slice() : [],
-        missed: Array.isArray(rich.missed) ? rich.missed.slice() : [],
-        wrong: Array.isArray(rich.wrong) ? rich.wrong.slice() : [],
-      };
-    });
-
-    return Object.assign({}, entry, {
-      categories: mergedCategories,
-      shareText: entry.shareText || local.shareText || "",
-    });
+    return effective && effective[iso] ? effective[iso] : null;
   }
 
   function categoryResultsFromEntry(entry) {
@@ -2543,16 +2586,59 @@
     state.index = QUESTIONS.length;
   }
 
+  /**
+   * When ending mid-question, keep that question's found / missed / wrong
+   * guesses in the saved results (score for answers found so far).
+   */
+  function captureOpenQuestionOnEndRun() {
+    if (!state.question || state.index >= QUESTIONS.length) return;
+    if (state.results.length !== state.index) return;
+
+    const foundIndexes = Array.from(state.found).sort(function (a, b) {
+      return a - b;
+    });
+    const found = foundIndexes.map(function (i) {
+      return state.question.answers[i].canonical;
+    });
+    const answerTotal = state.question.answers.length;
+    const missed = state.question.answers
+      .map(function (answer, index) {
+        return { answer: answer, index: index };
+      })
+      .filter(function (item) {
+        return !state.found.has(item.index);
+      })
+      .map(function (item) {
+        return item.answer.canonical;
+      });
+    const wrong = Array.from(state.wrongAnswers.values());
+    const isPerfect = found.length === answerTotal && answerTotal > 0;
+    const bonus = isPerfect ? PERFECT_CATEGORY_BONUS : 0;
+
+    state.results.push({
+      category: state.question.category,
+      prompt: state.question.prompt,
+      score: found.length + bonus,
+      total: answerTotal,
+      found: found,
+      missed: missed,
+      wrong: wrong,
+      reason: "ended",
+    });
+  }
+
   function endRunNow() {
     if (!state.runInProgress) return;
     clearTimer();
     state.questionActive = false;
     state.locked = true;
     hideEndRunConfirm();
-    // Keep only fully finished questions. An open question counts as unanswered.
+    // Drop a result that finished but has not advanced yet (timer/UI delay).
     if (state.results.length > state.index) {
       state.results = state.results.slice(0, state.index);
     }
+    // Keep progress on the open question (including wrong guesses typed).
+    captureOpenQuestionOnEndRun();
     state.totalScore = state.results.reduce(function (sum, result) {
       return sum + (Number(result.score) || 0);
     }, 0);
@@ -2917,8 +3003,8 @@
   /**
    * Reopen the results screen for a saved Stats date.
    * Uses stored run data; rebuilds the share summary via buildShareText with
-   * that run's question date. Missing per-question details are noted;
-   * prompts fall back to the question bank when absent.
+   * that run's question date. Days saved before answer details existed show
+   * category scores (and bank prompts when available) with a short note.
    */
   function openHistoricalResults(iso) {
     const dateIso = clampHistoryDate(iso);
@@ -2954,7 +3040,7 @@
       setResultsHistoryNote("");
     } else {
       setResultsHistoryNote(
-        "Answer-by-answer details were not saved for this day. Category scores are shown below."
+        "Only category scores were saved for this day."
       );
     }
 
@@ -3247,6 +3333,9 @@
     readHistory: readHistory,
     readLocalHistory: readLocalHistory,
     getEffectiveHistory: getEffectiveHistory,
+    mergeHistoryMaps: mergeHistoryMaps,
+    entryHasAnswerDetails: entryHasAnswerDetails,
+    openHistoricalResults: openHistoricalResults,
     HISTORY_KEY: HISTORY_KEY,
     RUN_STATE_KEY: RUN_STATE_KEY,
     mondayOfWeek: mondayOfWeek,
