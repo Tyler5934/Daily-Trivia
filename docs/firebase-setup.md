@@ -75,7 +75,7 @@ Password-reset and verification emails link back through Firebase; keeping this 
 
 The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
-**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example private score docs with optional answer-detail fields, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new runs that store found/missed/wrong lists).
+**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example private score docs with optional `detailsJson`, one-time detail enrichment updates, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new runs that store answer details, or repairs that add `detailsJson` to an older lean score doc).
 
 ### Option A: Console paste (rules) + CLI (indexes)
 

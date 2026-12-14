@@ -664,13 +664,16 @@
     return snap && snap.status === "signed_in" && !!snap.profileId;
   }
 
+  /**
+   * True when a category has real answer lists (not merely empty [] shells).
+   * Empty found/missed/wrong arrays must not block merging richer local details.
+   */
   function categoryHasAnswerDetails(cat) {
+    if (!cat || typeof cat !== "object") return false;
     return (
-      !!cat &&
-      typeof cat === "object" &&
-      (Array.isArray(cat.found) ||
-        Array.isArray(cat.missed) ||
-        Array.isArray(cat.wrong))
+      (Array.isArray(cat.found) && cat.found.length > 0) ||
+      (Array.isArray(cat.missed) && cat.missed.length > 0) ||
+      (Array.isArray(cat.wrong) && cat.wrong.length > 0)
     );
   }
 
@@ -697,9 +700,20 @@
     };
   }
 
+  function categoryScoresMatch(a, b) {
+    if (!a || !b) return false;
+    return (
+      String(a.category || "") === String(b.category || "") &&
+      (Number(a.score) || 0) === (Number(b.score) || 0) &&
+      (Number(a.total) || 0) === (Number(b.total) || 0)
+    );
+  }
+
   /**
    * Prefer primary totals/dates; fill missing answer details from secondary
    * (typically localStorage) so signed-in cloud history does not drop them.
+   * Only borrow details for categories whose score/total match, so a later
+   * replay cannot overwrite the official Stats breakdown.
    */
   function mergeHistoryMaps(primary, secondary) {
     const out = {};
@@ -719,7 +733,7 @@
         out[iso] = secondaryEntry;
         return;
       }
-      if (entryHasAnswerDetails(primaryEntry)) {
+      if (!entryHasAnswerDetails(secondaryEntry)) {
         if (!primaryEntry.shareText && secondaryEntry.shareText) {
           out[iso] = Object.assign({}, primaryEntry, {
             shareText: secondaryEntry.shareText,
@@ -727,21 +741,40 @@
         }
         return;
       }
-      if (!entryHasAnswerDetails(secondaryEntry)) return;
-      // Do not borrow details from a different run (e.g. a later replay that
-      // was written into localStorage while cloud already had the day).
-      if (!officialScoresAlign(primaryEntry, secondaryEntry)) return;
+
+      // Different daily totals means a different run (e.g. a replay).
+      if (
+        (Number(primaryEntry.totalScore) || 0) !==
+        (Number(secondaryEntry.totalScore) || 0)
+      ) {
+        return;
+      }
 
       const richByCategory = {};
       (secondaryEntry.categories || []).forEach(function (cat) {
         if (cat && cat.category) richByCategory[cat.category] = cat;
       });
 
+      let changed = false;
       const mergedCategories = (primaryEntry.categories || []).map(function (
         cat
       ) {
-        return mergeCategoryDetails(cat, richByCategory[cat.category]);
+        if (categoryHasAnswerDetails(cat)) return cat;
+        const rich = richByCategory[cat.category];
+        if (!rich || !categoryHasAnswerDetails(rich)) return cat;
+        if (!categoryScoresMatch(cat, rich)) return cat;
+        changed = true;
+        return mergeCategoryDetails(cat, rich);
       });
+
+      if (!changed) {
+        if (!primaryEntry.shareText && secondaryEntry.shareText) {
+          out[iso] = Object.assign({}, primaryEntry, {
+            shareText: secondaryEntry.shareText,
+          });
+        }
+        return;
+      }
 
       out[iso] = Object.assign({}, primaryEntry, {
         categories: mergedCategories,
@@ -750,6 +783,25 @@
     });
 
     return out;
+  }
+
+  /** Official scores + answer lists from a detailed run of the same totals. */
+  function buildEnrichedOfficialEntry(official, detailed) {
+    if (!official || !detailed) return null;
+    if (!entryHasAnswerDetails(detailed)) return null;
+    if (!officialScoresAlign(official, detailed)) return null;
+    const richByCategory = {};
+    (detailed.categories || []).forEach(function (cat) {
+      if (cat && cat.category) richByCategory[cat.category] = cat;
+    });
+    return {
+      date: official.date,
+      totalScore: official.totalScore,
+      shareText: official.shareText || detailed.shareText || "",
+      categories: (official.categories || []).map(function (cat) {
+        return mergeCategoryDetails(cat, richByCategory[cat.category]);
+      }),
+    };
   }
 
   /** True when two saved runs look like the same official score (not a replay). */
@@ -1030,11 +1082,105 @@
     const remoteExisting = remoteScoreForDate(ACTIVE_DATE);
     let wroteLocal = false;
 
-    // Replay (or any later finish): do not replace local or cloud account data.
+    // Replay (or any later finish): do not replace official totals. If the
+    // official score is missing answer details and this run matches those
+    // totals, enrich local/cloud details only (repair lean score docs).
     if (localExisting || remoteExisting) {
+      const official = remoteExisting || localExisting;
       const account = getAccount();
+
+      if (
+        official &&
+        !entryHasAnswerDetails(official) &&
+        entryHasAnswerDetails(entry)
+      ) {
+        const enriched = buildEnrichedOfficialEntry(official, entry);
+        if (enriched && entryHasAnswerDetails(enriched)) {
+          local[ACTIVE_DATE] = enriched;
+          writeHistory(local);
+          if (account && account.configured && isSignedInWithProfile()) {
+            if (typeof account.enrichScoreDetails === "function") {
+              setCloudSaveStatus("Saving answer details to your account…", null);
+              account
+                .enrichScoreDetails(enriched)
+                .then(function (result) {
+                  if (result && result.enriched) {
+                    setCloudSaveStatus(
+                      "Answer details saved to your account.",
+                      "ok"
+                    );
+                    refreshResultsPlace();
+                    return;
+                  }
+                  if (result && result.reason === "already-has-details") {
+                    setCloudSaveStatus(
+                      "Your official score for this day was already saved.",
+                      "ok"
+                    );
+                    refreshResultsPlace();
+                    return;
+                  }
+                  setCloudSaveStatus(
+                    "Your official score for this day was already saved.",
+                    "ok"
+                  );
+                  refreshResultsPlace();
+                })
+                .catch(function (err) {
+                  console.error(
+                    "Cloud detail enrichment failed:",
+                    (err && err.code) || err,
+                    err
+                  );
+                  setCloudSaveStatus(
+                    "Your official score for this day was already saved.",
+                    "ok"
+                  );
+                  refreshResultsPlace();
+                });
+              return true;
+            }
+          }
+          return true;
+        }
+      }
+
+      if (
+        localExisting &&
+        entryHasAnswerDetails(localExisting) &&
+        remoteExisting &&
+        !entryHasAnswerDetails(remoteExisting) &&
+        account &&
+        account.configured &&
+        isSignedInWithProfile() &&
+        typeof account.enrichScoreDetails === "function" &&
+        officialScoresAlign(remoteExisting, localExisting)
+      ) {
+        const enriched = buildEnrichedOfficialEntry(
+          remoteExisting,
+          localExisting
+        );
+        if (enriched) {
+          account.enrichScoreDetails(enriched).catch(function (err) {
+            console.error(
+              "Cloud detail enrichment failed:",
+              (err && err.code) || err,
+              err
+            );
+          });
+        }
+      }
+
       if (account && account.configured && isSignedInWithProfile()) {
         if (remoteExisting) {
+          // Keep a local copy of rich cloud details for Stats offline/merge.
+          if (
+            entryHasAnswerDetails(remoteExisting) &&
+            !entryHasAnswerDetails(localExisting)
+          ) {
+            local[ACTIVE_DATE] = remoteExisting;
+            writeHistory(local);
+          }
           setCloudSaveStatus(
             "Your official score for this day was already saved.",
             "ok"

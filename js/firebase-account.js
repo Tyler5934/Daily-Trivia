@@ -145,13 +145,17 @@ function normalizeAnswerList(list, maxItems) {
 }
 
 function categoryHasAnswerDetails(cat) {
+  if (!cat || typeof cat !== "object") return false;
   return (
-    !!cat &&
-    typeof cat === "object" &&
-    (Array.isArray(cat.found) ||
-      Array.isArray(cat.missed) ||
-      Array.isArray(cat.wrong))
+    (Array.isArray(cat.found) && cat.found.length > 0) ||
+    (Array.isArray(cat.missed) && cat.missed.length > 0) ||
+    (Array.isArray(cat.wrong) && cat.wrong.length > 0)
   );
+}
+
+function entryHasAnswerDetails(entry) {
+  if (!entry || !Array.isArray(entry.categories)) return false;
+  return entry.categories.some(categoryHasAnswerDetails);
 }
 
 function sanitizeDetailBlock(block) {
@@ -386,6 +390,9 @@ function createDisabledApi(reason) {
     saveScoreIfFirst: async function () {
       return { saved: false, reason: "not-configured" };
     },
+    enrichScoreDetails: async function () {
+      return { enriched: false, reason: "not-configured" };
+    },
     getHistoryMap: function () {
       return {};
     },
@@ -504,6 +511,7 @@ async function createEnabledApi(config) {
       getDoc,
       getDocs,
       setDoc,
+      updateDoc,
       collection,
       query,
       orderBy,
@@ -631,15 +639,34 @@ async function createEnabledApi(config) {
   /**
    * Upload localStorage dates that the account does not already have.
    * Never overwrites an existing remote score for a date.
+   * If remote is lean and local has matching answer details, enrich detailsJson.
    */
   async function mergeLocalHistory(profileId, localMap) {
     if (!localMap || typeof localMap !== "object") return;
     const dates = Object.keys(localMap);
     for (let i = 0; i < dates.length; i += 1) {
       const date = dates[i];
-      if (state.scores[date]) continue;
       const normalized = normalizeScoreEntry(localMap[date], date);
       if (!normalized) continue;
+      if (state.scores[date]) {
+        if (
+          !entryHasAnswerDetails(state.scores[date]) &&
+          entryHasAnswerDetails(normalized) &&
+          state.scores[date].totalScore === normalized.totalScore
+        ) {
+          try {
+            await enrichScoreDetails(normalized);
+          } catch (err) {
+            console.error(
+              "Could not enrich remote score details for",
+              date,
+              firebaseErrorCode(err) || err,
+              err
+            );
+          }
+        }
+        continue;
+      }
       try {
         await writeFirstScoreAndLeaderboard(profileId, normalized);
         state.scores[normalized.date] = normalized;
@@ -651,6 +678,69 @@ async function createEnabledApi(config) {
           err
         );
       }
+    }
+  }
+
+  /**
+   * Add detailsJson to an existing lean score doc. Does not change totals.
+   * Requires Firestore rules that allow details-only enrichment updates.
+   */
+  async function enrichScoreDetails(entry) {
+    if (state.status !== "signed_in" || !state.profileId || !state.username) {
+      return { enriched: false, reason: "not-signed-in" };
+    }
+    const normalized = normalizeScoreEntry(entry, entry && entry.date);
+    if (!normalized || !entryHasAnswerDetails(normalized)) {
+      return { enriched: false, reason: "invalid" };
+    }
+    const existing = state.scores[normalized.date];
+    if (!existing) {
+      return { enriched: false, reason: "missing" };
+    }
+    if (entryHasAnswerDetails(existing)) {
+      return { enriched: false, reason: "already-has-details" };
+    }
+    if (existing.totalScore !== normalized.totalScore) {
+      return { enriched: false, reason: "score-mismatch" };
+    }
+
+    const payload = firestoreScorePayload(normalized);
+    if (!payload || typeof payload.detailsJson !== "string") {
+      return { enriched: false, reason: "no-details" };
+    }
+
+    try {
+      await updateDoc(
+        doc(db, "profiles", state.profileId, "scores", normalized.date),
+        { detailsJson: payload.detailsJson }
+      );
+      const merged = normalizeScoreEntry(
+        {
+          date: existing.date,
+          totalScore: existing.totalScore,
+          categories: existing.categories,
+          shareText: existing.shareText || normalized.shareText || "",
+          detailsJson: payload.detailsJson,
+        },
+        normalized.date
+      );
+      if (merged) {
+        state.scores[merged.date] = merged;
+        emit();
+      }
+      return { enriched: true };
+    } catch (err) {
+      console.error(
+        "Remote score detail enrichment failed:",
+        firebaseErrorCode(err) || err,
+        err
+      );
+      return {
+        enriched: false,
+        reason: "error",
+        error: err,
+        code: firebaseErrorCode(err) || null,
+      };
     }
   }
 
@@ -1145,6 +1235,7 @@ async function createEnabledApi(config) {
     signOut: signOutUser,
     claimUsername: claimUsername,
     saveScoreIfFirst: saveScoreIfFirst,
+    enrichScoreDetails: enrichScoreDetails,
     getHistoryMap: getHistoryMap,
     getDailyLeaderboard: getDailyLeaderboard,
     validateEmail: validateEmail,
