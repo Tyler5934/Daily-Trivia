@@ -125,10 +125,7 @@
 
           <div class="menu-list" role="list">
             <button type="button" class="menu-item" id="history-btn" role="listitem">
-              <span class="menu-item__label">Score History</span>
-            </button>
-            <button type="button" class="menu-item" id="calendar-btn" role="listitem">
-              <span class="menu-item__label">Play Previous Days</span>
+              <span class="menu-item__label">Stats</span>
             </button>
             <button
               type="button"
@@ -136,7 +133,10 @@
               id="today-high-scores-btn"
               role="listitem"
             >
-              <span class="menu-item__label">Today’s High Scores</span>
+              <span class="menu-item__label">High Scores</span>
+            </button>
+            <button type="button" class="menu-item" id="calendar-btn" role="listitem">
+              <span class="menu-item__label">Previous Days</span>
             </button>
           </div>
           <div class="btn-row">
@@ -337,7 +337,7 @@
               Back to Menu
             </button>
           </div>
-          <h2 id="history-heading" class="screen-title">Score History</h2>
+          <h2 id="history-heading" class="screen-title">Stats</h2>
           <div
             class="history-range"
             id="history-range"
@@ -381,17 +381,17 @@
             <div class="history-week__head">
               <h3 class="history-week__title" id="history-week-title">Past 7 Days</h3>
               <p class="history-week__hint" id="history-week-hint">
-                Mon–Sun week
+                Today first, then prior days
               </p>
             </div>
             <div
               class="history-bars"
               id="history-bars"
               role="list"
-              aria-label="Scores for Selected Week"
+              aria-label="Scores for Past 7 Days"
             ></div>
             <p class="history-week-empty" id="history-week-empty" hidden>
-              No scores in this week.
+              No scores in the past 7 days.
             </p>
           </div>
           <div
@@ -420,12 +420,12 @@
           <div class="history-picker" id="history-picker" hidden>
             <h3 class="history-picker__title">Pick a Date</h3>
             <p class="lead history-picker__lead">
-              Tap a played day to open your saved results page. Unplayed days with a question set update the week and leaderboard above.
+              Tap a played day to open your saved results page. Unplayed days with a question set update the leaderboard above.
             </p>
             <div
               class="calendar history-calendar"
               id="history-calendar"
-              aria-label="Score History Calendar"
+              aria-label="Stats Calendar"
             >
               <div class="calendar__nav">
                 <button
@@ -453,7 +453,7 @@
               <div class="calendar__grid" id="hist-cal-grid" role="grid"></div>
               <ul class="calendar__legend" aria-label="Legend">
                 <li><span class="cal-swatch cal-swatch--played"></span> Played</li>
-                <li><span class="cal-swatch cal-swatch--week"></span> Selected Week</li>
+                <li><span class="cal-swatch cal-swatch--week"></span> Past 7 Days</li>
                 <li><span class="cal-swatch cal-swatch--today"></span> Today</li>
                 <li><span class="cal-swatch cal-swatch--available"></span> Unplayed</li>
               </ul>
@@ -481,18 +481,18 @@
               Back to Menu
             </button>
           </div>
-          <h2 id="today-scores-heading" class="screen-title">Today’s High Scores</h2>
+          <h2 id="today-scores-heading" class="screen-title">High Scores</h2>
           <p class="lead">
-            Global top scores for today’s Daily Trivia set.
+            Global top scores for a Daily Trivia day. Defaults to today; pick another date below.
           </p>
           <div
             class="leaderboard"
             id="today-scores-leaderboard"
-            aria-labelledby="today-scores-heading"
+            aria-labelledby="today-scores-leaderboard-title"
           >
             <div class="leaderboard__head">
               <h3 class="leaderboard__title" id="today-scores-leaderboard-title">
-                Daily Leaderboard
+                Leaderboard
               </h3>
               <p class="leaderboard__date" id="today-scores-leaderboard-date"></p>
             </div>
@@ -501,6 +501,47 @@
               id="today-scores-leaderboard-body"
               aria-live="polite"
             ></div>
+          </div>
+          <div class="history-picker" id="today-scores-picker">
+            <h3 class="history-picker__title">Pick a Date</h3>
+            <p class="lead history-picker__lead">
+              Tap a past day with a question set to view that day’s leaderboard. Future dates stay locked.
+            </p>
+            <div
+              class="calendar history-calendar"
+              id="today-scores-calendar"
+              aria-label="High Scores Calendar"
+            >
+              <div class="calendar__nav">
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--icon"
+                  id="today-scores-cal-prev"
+                  aria-label="Previous Month"
+                >
+                  ‹
+                </button>
+                <p class="calendar__month" id="today-scores-cal-month" aria-live="polite"></p>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--icon"
+                  id="today-scores-cal-next"
+                  aria-label="Next Month"
+                >
+                  ›
+                </button>
+              </div>
+              <div class="calendar__weekdays" aria-hidden="true">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span
+                ><span>Thu</span><span>Fri</span><span>Sat</span>
+              </div>
+              <div class="calendar__grid" id="today-scores-cal-grid" role="grid"></div>
+              <ul class="calendar__legend" aria-label="Legend">
+                <li><span class="cal-swatch cal-swatch--today"></span> Today</li>
+                <li><span class="cal-swatch cal-swatch--available"></span> Available</li>
+                <li><span class="cal-swatch cal-swatch--week"></span> Selected</li>
+              </ul>
+            </div>
           </div>
           <div class="btn-row">
             <button type="button" class="btn btn--ghost" id="today-scores-back-btn">
@@ -524,7 +565,7 @@
               Back to Menu
             </button>
           </div>
-          <h2 id="calendar-heading" class="screen-title">Play Previous Days</h2>
+          <h2 id="calendar-heading" class="screen-title">Previous Days</h2>
           <p class="lead">
             Choose a date that has a question set. Future dates and empty days stay locked.
           </p>
@@ -700,6 +741,14 @@
             <button type="button" class="btn btn--ghost" id="results-menu-top-btn">
               Back to Menu
             </button>
+            <button
+              type="button"
+              class="btn btn--ghost screen-top-nav__end"
+              id="results-history-top-btn"
+              hidden
+            >
+              Back to Stats
+            </button>
           </div>
 
           <div class="results-hero">
@@ -760,7 +809,7 @@
               id="results-history-back-btn"
               hidden
             >
-              Back to Score History
+              Back to Stats
             </button>
             <button type="button" class="btn btn--ghost" id="results-menu-btn">
               Menu
