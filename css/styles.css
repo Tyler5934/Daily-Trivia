@@ -1484,6 +1484,10 @@ body.is-play-screen.keyboard-open .found__item {
   word-break: break-all;
 }
 
+.score-summary__link[hidden] {
+  display: none !important;
+}
+
 .category-results {
   display: flex;
   flex-direction: column;
@@ -1518,6 +1522,15 @@ body.is-play-screen.keyboard-open .found__item {
   font-weight: 700;
   color: var(--accent);
   white-space: nowrap;
+}
+
+.category-card__prompt {
+  margin: 0 0 0.7rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .answer-breakdown {
