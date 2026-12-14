@@ -2,8 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Daily Trivia" />
+    <meta name="theme-color" content="#0b1210" />
     <meta
       name="description"
       content="Daily Trivia: seven categories, thirty seconds. How many can you name?"
@@ -46,15 +54,12 @@
             Loading today’s questions…
           </p>
           <p class="lead">
-            One question each for History, Geography, Science &amp; Nature,
-            Sports, Entertainment, Arts &amp; Literature, and General Knowledge.
+            Type answers for points; close spellings still count.
           </p>
           <ul class="rules">
-            <li>Type answers into the text field and press Enter to submit.</li>
-            <li>Each unique correct answer scores 1 point; duplicates don’t count.</li>
-            <li>Close spellings still count: near-misses are autocorrected.</li>
-            <li>You have 30 seconds per question. Beat the clock.</li>
-            <li>Skip anytime with no penalty if you’re stuck.</li>
+            <li>30 seconds per question; the timer does not reset on correct answers.</li>
+            <li>Enter or Submit to answer. Skip, Escape, or Tab to skip.</li>
+            <li>Next Question pauses between rounds; End Run saves early.</li>
           </ul>
           <p class="load-error" id="load-error" hidden role="alert"></p>
           <div class="btn-row">
@@ -130,7 +135,6 @@
               class="menu-item"
               id="today-high-scores-btn"
               role="listitem"
-              hidden
             >
               <span class="menu-item__label">Today’s High Scores</span>
             </button>
@@ -565,70 +569,123 @@
 
         <section
           id="game-screen"
-          class="screen"
+          class="screen screen--game"
           hidden
           aria-labelledby="prompt"
         >
-          <div class="meta-bar">
-            <div class="meta-bar__left">
-              <span class="pill" id="progress">Question 1 of 7</span>
-            </div>
-            <div class="meta-bar__center">
-              <p class="score-live" id="live-score">
-                Score: <strong id="live-score-value">0</strong>
-              </p>
-            </div>
-            <div class="meta-bar__right">
-              <div
-                class="timer"
-                id="timer"
-                role="timer"
-                aria-live="off"
-                aria-atomic="true"
-              >
-                <span id="timer-value">30</span
-                ><span class="timer__unit">s</span>
+          <div class="game-sticky-top" id="game-sticky-top">
+            <div class="meta-bar">
+              <div class="meta-bar__left">
+                <span class="pill" id="progress">Question 1 of 7</span>
+              </div>
+              <div class="meta-bar__center">
+                <p class="score-live" id="live-score">
+                  Score: <strong id="live-score-value">0</strong>
+                </p>
+              </div>
+              <div class="meta-bar__right">
+                <div
+                  class="timer"
+                  id="timer"
+                  role="timer"
+                  aria-live="off"
+                  aria-atomic="true"
+                >
+                  <span id="timer-value">30</span
+                  ><span class="timer__unit">s</span>
+                </div>
               </div>
             </div>
+
+            <form class="answer-form" id="answer-form" autocomplete="off">
+              <label class="sr-only" for="answer-input">Your Answer</label>
+              <input
+                class="answer-input"
+                id="answer-input"
+                type="text"
+                name="answer"
+                placeholder="Type an answer…"
+                enterkeyhint="done"
+                autocapitalize="words"
+                spellcheck="true"
+              />
+              <div class="answer-actions" role="group" aria-label="Answer Actions">
+                <button type="button" class="btn btn--ghost btn--half" id="skip-btn">
+                  Skip
+                  <kbd class="hotkey-hint" aria-hidden="true">Esc / Tab</kbd>
+                </button>
+                <button type="submit" class="btn btn--primary btn--half btn--submit" id="submit-btn">
+                  Submit
+                </button>
+              </div>
+            </form>
           </div>
 
-          <p class="category" id="category">History</p>
-          <h2 class="prompt" id="prompt">Question Prompt</h2>
+          <div class="game-body" id="game-body">
+            <p class="category" id="category">History</p>
+            <h2 class="prompt" id="prompt">Question Prompt</h2>
 
-          <form class="answer-form" id="answer-form" autocomplete="off">
-            <label class="sr-only" for="answer-input">Your Answer</label>
-            <input
-              class="answer-input"
-              id="answer-input"
-              type="text"
-              name="answer"
-              placeholder="Type an answer…"
-              enterkeyhint="done"
-              autocapitalize="words"
-              spellcheck="true"
-            />
-            <button type="submit" class="btn btn--primary btn--submit">
-              Submit
+            <div class="end-run" id="end-run">
+              <button type="button" class="btn btn--ghost btn--block" id="end-run-btn">
+                End Run
+              </button>
+              <div class="end-run__confirm" id="end-run-confirm" hidden>
+                <p class="end-run__prompt">
+                  End this run and save your score so far?
+                </p>
+                <div class="answer-actions">
+                  <button
+                    type="button"
+                    class="btn btn--ghost btn--half"
+                    id="end-run-cancel-btn"
+                  >
+                    Keep Playing
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn--primary btn--half"
+                    id="end-run-confirm-btn"
+                  >
+                    End Run
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="wrong" id="wrong" hidden>
+              <h3 class="wrong__title">Wrong Answers</h3>
+              <ul class="wrong__list" id="wrong-list" aria-live="polite"></ul>
+            </div>
+
+            <p class="feedback" id="feedback" aria-live="polite"></p>
+
+            <div class="found">
+              <h3 class="found__title">Found Answers</h3>
+              <p class="found__empty" id="found-empty">None yet. Keep naming!</p>
+              <ul class="found__list" id="found-list" aria-live="polite"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="intermission-screen"
+          class="screen screen--intermission"
+          hidden
+          aria-labelledby="intermission-heading"
+        >
+          <h2 id="intermission-heading" class="screen-title">Ready for the Next Question?</h2>
+          <p class="lead" id="intermission-lead">
+            Take a breather. Your progress is saved on this device.
+          </p>
+          <p class="intermission-meta" id="intermission-meta" aria-live="polite">
+            Question 2 of 7 · Score: 0
+          </p>
+          <div class="btn-row btn-row--stack">
+            <button type="button" class="btn btn--primary btn--block" id="next-question-btn">
+              Next Question
             </button>
-          </form>
-
-          <div class="wrong" id="wrong" hidden>
-            <h3 class="wrong__title">Wrong Answers</h3>
-            <ul class="wrong__list" id="wrong-list" aria-live="polite"></ul>
-          </div>
-
-          <p class="feedback" id="feedback" aria-live="polite"></p>
-
-          <div class="found">
-            <h3 class="found__title">Found Answers</h3>
-            <p class="found__empty" id="found-empty">None yet. Keep naming!</p>
-            <ul class="found__list" id="found-list" aria-live="polite"></ul>
-          </div>
-
-          <div class="game-actions">
-            <button type="button" class="btn btn--ghost" id="skip-btn">
-              Skip Question
-              <kbd class="hotkey-hint" aria-hidden="true">Esc / Tab</kbd>
+            <button type="button" class="btn btn--ghost btn--block" id="intermission-menu-btn">
+              Back to Menu
             </button>
           </div>
         </section>
