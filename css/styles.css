@@ -810,6 +810,9 @@ body::before {
 .screen-top-nav {
   display: flex;
   justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin: -0.15rem 0 0.15rem;
 }
 
@@ -817,6 +820,10 @@ body::before {
   min-height: 2.25rem;
   padding: 0.4rem 0.85rem;
   font-size: 0.9rem;
+}
+
+.screen-top-nav__end {
+  margin-left: auto;
 }
 
 .calendar__nav {

@@ -11,7 +11,7 @@ This guide walks through creating a free Firebase project and wiring it to the G
 - A verification email sent on account creation (play can continue while it’s pending)
 - A **unique public username** chosen after first sign-up (the only public player info)
 - **Synced score history** across devices (first completed play per date)
-- **Daily global leaderboards** (username + score) on Score History and Play Previous Days
+- **Daily global leaderboards** (username + score) on Stats and High Scores
 
 ## How auth works (and a tradeoff)
 
@@ -123,9 +123,9 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 2. Open **Main Menu**: you should see **Sign In** and **Create Account** (not the “isn’t set up” note).
 3. **Create Account** with a real email + password (8+ characters) → choose a unique username on **Choose a Username**.
 4. Check that email for a verification message (optional to complete; play still works).
-5. Finish a day’s run → open **Score History** and confirm the score appears.
-6. On **Score History**, tap a day in the week bars or the month calendar and confirm that day’s leaderboard lists username + score (your row highlighted when applicable).
-7. Open **Play Previous Days** and confirm **Today’s Leaderboard** loads (readable while signed out).
+5. Finish a day’s run → open **Stats** and confirm the score appears.
+6. On **Stats**, tap a day in the week bars or the month calendar and confirm that day’s leaderboard lists username + score (your row highlighted when applicable).
+7. Open **High Scores** and confirm today’s leaderboard loads (readable while signed out); pick another past date and confirm that day’s board loads.
 8. On another browser/device, **Sign In** with the same email → history should sync.
 9. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
 10. **Sign Out** → the game still works; history falls back to this browser’s local scores; public leaderboards still load.
@@ -163,11 +163,11 @@ That starts the Firestore emulator, runs allow/deny cases from `rules-test/` (in
 | Scores don’t sync | Confirm you’re signed in (username shown on the menu) and rules are published |
 | Leaderboard query / index error | Deploy `firestore.indexes.json` (`firebase deploy --only firestore:indexes`) and wait until the index is Enabled |
 | Leaderboard empty after a scored run | Confirm rules include `leaderboards/{date}/entries` create-once; hard-refresh after Pages deploys |
-| Signed in but Score History stays empty after a run | See **Cloud score save checklist** below |
+| Signed in but Stats stays empty after a run | See **Cloud score save checklist** below |
 
 ## Cloud score save checklist
 
-If you finish a day while signed in and the results screen says the cloud save failed (or Score History stays empty):
+If you finish a day while signed in and the results screen says the cloud save failed (or Stats stays empty):
 
 1. **Browser console (F12 → Console)** while finishing a run: look for `Remote score save failed:` or `Leaderboard entry save failed:` and note the Firebase error **code** (e.g. `permission-denied`).
 2. **Results banner:** a successful account save shows “Score saved to your account.” A failure shows a clear message and still keeps the score in this browser.
