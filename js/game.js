@@ -3,8 +3,6 @@
 
   const BANK_URL = "data/question-bank.json";
   const TZ = "America/New_York";
-  /** Play URL appended to the copied score summary. */
-  const SHARE_SITE_URL = "https://tyler5934.github.io/Daily-Trivia/index.html";
   /** localStorage key for official daily scores (first completed play per date). */
   const HISTORY_KEY = "dailyTrivia.scoreHistory";
 
@@ -331,7 +329,6 @@
     summaryTitleLine: document.getElementById("summary-title-line"),
     summaryScoreLine: document.getElementById("summary-score-line"),
     summaryEmojiLine: document.getElementById("summary-emoji-line"),
-    summaryLinkLine: document.getElementById("summary-link-line"),
     categoryResults: document.getElementById("category-results"),
     liveRegion: document.getElementById("live-region"),
     dailyDate: document.getElementById("daily-date"),
@@ -2247,7 +2244,7 @@
    * Shared copy/share summary for a completed run.
    * dateIso is the question date of that run (YYYY-MM-DD), never "today",
    * so past-day result views keep the correct date in the template:
-   * Daily Trivia DATE / Daily Score: NUMBER / EMOJIS / LINK
+   * Daily Trivia DATE / Score: NUMBER / EMOJIS
    */
   function buildShareText(dateIso, totalScore, categoryResults) {
     const date = dateIso || ACTIVE_DATE;
@@ -2265,12 +2262,10 @@
       "Daily Trivia " +
       formatShareDate(date) +
       "\n" +
-      "Daily Score: " +
+      "Score: " +
       score +
       "\n" +
-      emojiLine +
-      "\n" +
-      SHARE_SITE_URL
+      emojiLine
     );
   }
 
@@ -2292,7 +2287,7 @@
     });
   }
 
-  /** Paint the four-line share preview from a built summary string. */
+  /** Paint the three-line share preview from a built summary string. */
   function paintShareSummary(shareText) {
     const lines = String(shareText || "").split("\n");
     if (els.summaryTitleLine) {
@@ -2302,10 +2297,6 @@
       els.summaryScoreLine.textContent = lines[1] || "";
     }
     paintEmojiLine(lines[2] || "");
-    if (els.summaryLinkLine) {
-      els.summaryLinkLine.textContent = lines[3] || "";
-      els.summaryLinkLine.classList.add("score-summary__link");
-    }
     if (els.copySummaryBtn) {
       els.copySummaryBtn.textContent = "Copy";
       els.copySummaryBtn.classList.remove("btn--copied");
