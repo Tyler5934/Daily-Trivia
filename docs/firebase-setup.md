@@ -75,6 +75,8 @@ Password-reset and verification emails link back through Firebase; keeping this 
 
 The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
+**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid higher scores with `permission-denied`.
+
 ### Option A: Console paste (rules) + CLI (indexes)
 
 1. In Firestore, open the **Rules** tab.
@@ -124,7 +126,7 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 3. **Create Account** with a real email + password (8+ characters) → choose a unique username on **Choose a Username**.
 4. Check that email for a verification message (optional to complete; play still works).
 5. Finish a day’s run → open **Stats** and confirm the score appears.
-6. On **Stats**, tap a day in the week bars or the month calendar and confirm that day’s leaderboard lists username + score (your row highlighted when applicable).
+6. On **Stats**, confirm the embedded leaderboard shows **today’s** board (username + score; your row highlighted when applicable). Tap a **played** day to open saved results. Prior days’ boards are on **High Scores**, not Stats.
 7. Open **High Scores** and confirm today’s leaderboard loads (readable while signed out); pick another past date and confirm that day’s board loads.
 8. On another browser/device, **Sign In** with the same email → history should sync.
 9. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
