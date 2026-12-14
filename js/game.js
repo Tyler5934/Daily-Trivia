@@ -7,6 +7,11 @@
   const SHARE_SITE_URL = "https://tyler5934.github.io/Daily-Trivia/index.html";
   /** localStorage key for official daily scores (first completed play per date). */
   const HISTORY_KEY = "dailyTrivia.scoreHistory";
+  /**
+   * localStorage key for unfinished run drafts, keyed by question date.
+   * Resume always lands on the intermission screen (never mid-timer).
+   */
+  const RUN_STATE_KEY = "dailyTrivia.runState";
 
   /** Active day's questions after bank load (or empty until ready). */
   let QUESTIONS = [];
@@ -255,6 +260,7 @@
     calendarScreen: document.getElementById("calendar-screen"),
     todayScoresScreen: document.getElementById("today-scores-screen"),
     gameScreen: document.getElementById("game-screen"),
+    intermissionScreen: document.getElementById("intermission-screen"),
     resultsScreen: document.getElementById("results-screen"),
     startBtn: document.getElementById("start-btn"),
     menuBtn: document.getElementById("menu-btn"),
@@ -296,6 +302,15 @@
     calMonth: document.getElementById("cal-month"),
     calGrid: document.getElementById("cal-grid"),
     skipBtn: document.getElementById("skip-btn"),
+    submitBtn: document.getElementById("submit-btn"),
+    endRunBtn: document.getElementById("end-run-btn"),
+    endRunConfirm: document.getElementById("end-run-confirm"),
+    endRunConfirmBtn: document.getElementById("end-run-confirm-btn"),
+    endRunCancelBtn: document.getElementById("end-run-cancel-btn"),
+    nextQuestionBtn: document.getElementById("next-question-btn"),
+    intermissionMenuBtn: document.getElementById("intermission-menu-btn"),
+    intermissionLead: document.getElementById("intermission-lead"),
+    intermissionMeta: document.getElementById("intermission-meta"),
     replayBtn: document.getElementById("replay-btn"),
     resultsHistoryBackBtn: document.getElementById("results-history-back-btn"),
     resultsHistoryNote: document.getElementById("results-history-note"),
@@ -391,6 +406,10 @@
     locked: false,
     shareText: "",
     ready: false,
+    /** True while a question is on screen and the timer may run. */
+    questionActive: false,
+    /** True while an unfinished run exists (paused at intermission or mid-question). */
+    runInProgress: false,
   };
 
   function announce(message) {
@@ -416,7 +435,17 @@
       els.todayScoresScreen.hidden = name !== "today-scores";
     }
     els.gameScreen.hidden = name !== "game";
+    if (els.intermissionScreen) {
+      els.intermissionScreen.hidden = name !== "intermission";
+    }
     els.resultsScreen.hidden = name !== "results";
+    document.body.classList.toggle(
+      "is-play-screen",
+      name === "game" || name === "intermission"
+    );
+    if (name !== "game") {
+      hideEndRunConfirm();
+    }
   }
 
   /** True when the player has an official completion for today’s NY date. */
@@ -429,9 +458,155 @@
     return !!(local && local[today]);
   }
 
+  /** Always show the menu item; leaderboard is viewable before play. */
   function updateTodayHighScoresVisibility() {
     if (!els.todayHighScoresBtn) return;
-    els.todayHighScoresBtn.hidden = !hasCompletedToday();
+    els.todayHighScoresBtn.hidden = false;
+  }
+
+  function prefersMobileKeyboard() {
+    try {
+      if (window.matchMedia("(pointer: coarse)").matches) return true;
+      if (window.matchMedia("(hover: none)").matches) return true;
+      if (window.matchMedia("(max-width: 520px)").matches) return true;
+    } catch (err) {
+      /* ignore */
+    }
+    return "ontouchstart" in window;
+  }
+
+  /**
+   * Focus the answer field. On phones, keep the OSK open across submits.
+   * Desktop keeps the existing focus-on-question / clear-input behavior.
+   */
+  function focusAnswerInput() {
+    if (!els.answerInput || els.answerInput.disabled) return;
+    const focusNow = function () {
+      try {
+        els.answerInput.focus({ preventScroll: true });
+      } catch (err) {
+        els.answerInput.focus();
+      }
+    };
+    focusNow();
+    window.requestAnimationFrame(focusNow);
+  }
+
+  function syncVisualViewport() {
+    const root = document.documentElement;
+    const vv = window.visualViewport;
+    if (!vv) {
+      root.style.setProperty("--vv-height", window.innerHeight + "px");
+      root.style.setProperty("--vv-keyboard-inset", "0px");
+      root.style.setProperty("--vv-offset-top", "0px");
+      return;
+    }
+    const keyboardInset = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+    root.style.setProperty("--vv-height", vv.height + "px");
+    root.style.setProperty("--vv-offset-top", vv.offsetTop + "px");
+    root.style.setProperty("--vv-keyboard-inset", keyboardInset + "px");
+  }
+
+  function readAllRunStates() {
+    try {
+      const raw = window.localStorage.getItem(RUN_STATE_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+        return {};
+      }
+      return parsed;
+    } catch (err) {
+      console.warn("Could not read run state:", err);
+      return {};
+    }
+  }
+
+  function writeAllRunStates(map) {
+    try {
+      window.localStorage.setItem(RUN_STATE_KEY, JSON.stringify(map));
+      return true;
+    } catch (err) {
+      console.warn("Could not save run state:", err);
+      return false;
+    }
+  }
+
+  function readRunState(dateIso) {
+    if (!dateIso) return null;
+    const all = readAllRunStates();
+    const entry = all[dateIso];
+    if (!entry || typeof entry !== "object") return null;
+    if (!Array.isArray(entry.results)) return null;
+    if (typeof entry.index !== "number" || entry.index < 0) return null;
+    return entry;
+  }
+
+  function clearRunState(dateIso) {
+    if (!dateIso) return;
+    const all = readAllRunStates();
+    if (!all[dateIso]) return;
+    delete all[dateIso];
+    writeAllRunStates(all);
+  }
+
+  /**
+   * Persist a paused/unfinished run for ACTIVE_DATE.
+   * Resume always opens the intermission for state.index (next question).
+   * Mid-question progress is not restored: leaving during a question returns
+   * you to that question's intermission with prior results only.
+   *
+   * Date rollover: drafts are keyed by question date, not "today". A stale
+   * unfinished run from a previous day stays in storage and is resumed when
+   * that date is selected again (Play Previous Days / archive start). If that
+   * date already has an official completed score, the draft is discarded.
+   */
+  function persistRunState() {
+    if (!ACTIVE_DATE || !state.runInProgress) return;
+    if (state.index >= QUESTIONS.length) {
+      clearRunState(ACTIVE_DATE);
+      return;
+    }
+    const all = readAllRunStates();
+    all[ACTIVE_DATE] = {
+      date: ACTIVE_DATE,
+      index: state.index,
+      totalScore: state.totalScore,
+      results: state.results.slice(),
+      archiveMode: !!ARCHIVE_MODE,
+      updatedAt: Date.now(),
+    };
+    writeAllRunStates(all);
+  }
+
+  function discardStaleRunIfCompleted(dateIso) {
+    if (!dateIso) return;
+    const history = getEffectiveHistory();
+    const local = readLocalHistory();
+    if ((history && history[dateIso]) || (local && local[dateIso])) {
+      clearRunState(dateIso);
+    }
+  }
+
+  function hasResumableRun(dateIso) {
+    discardStaleRunIfCompleted(dateIso);
+    const draft = readRunState(dateIso);
+    if (!draft) return false;
+    if (!QUESTIONS.length) return false;
+    if (draft.index < 0 || draft.index >= QUESTIONS.length) return false;
+    // Completed questions must match the next-question index.
+    if (draft.results.length !== draft.index) return false;
+    return true;
+  }
+
+  function hideEndRunConfirm() {
+    if (els.endRunConfirm) els.endRunConfirm.hidden = true;
+    if (els.endRunBtn) els.endRunBtn.hidden = false;
+  }
+
+  function showEndRunConfirm() {
+    if (els.endRunConfirm) els.endRunConfirm.hidden = false;
+    if (els.endRunBtn) els.endRunBtn.hidden = true;
   }
 
   function readLocalHistory() {
@@ -1236,6 +1411,10 @@
 
   function updateStartButtonLabel() {
     if (!els.startBtn) return;
+    if (ACTIVE_DATE && hasResumableRun(ACTIVE_DATE)) {
+      els.startBtn.textContent = "Resume Run";
+      return;
+    }
     const today = nyCalendarDate();
     if (ACTIVE_DATE && ACTIVE_DATE !== today) {
       els.startBtn.textContent = "Play This Day";
@@ -1939,10 +2118,12 @@
 
   function openMenu() {
     clearTimer();
+    state.questionActive = false;
     viewingHistoryDate = null;
     setResultsChrome({ fromHistory: false });
     updateAccountPanel();
     updateTodayHighScoresVisibility();
+    updateStartButtonLabel();
     showScreen("menu");
     announce("Main Menu.");
   }
@@ -1963,10 +2144,6 @@
   }
 
   function openTodayHighScores() {
-    if (!hasCompletedToday()) {
-      updateTodayHighScoresVisibility();
-      return;
-    }
     loadTodayScoresLeaderboard();
     showScreen("today-scores");
     announce("Today’s High Scores.");
@@ -2066,9 +2243,8 @@
 
   function clearAnswerInput() {
     els.answerInput.value = "";
-    window.requestAnimationFrame(() => {
-      els.answerInput.focus();
-    });
+    // Keep focus (and the on-screen keyboard on phones) after submit/wrong.
+    focusAnswerInput();
   }
 
   function setFeedback(message, kind) {
@@ -2101,6 +2277,9 @@
     state.wrongAnswers = new Map();
     state.matchIndex = buildMatchIndex(state.question.answers);
     state.locked = false;
+    state.questionActive = true;
+    state.runInProgress = true;
+    hideEndRunConfirm();
 
     els.category.textContent = state.question.category;
     els.prompt.textContent = state.question.prompt;
@@ -2110,15 +2289,18 @@
     els.answerInput.removeAttribute("aria-invalid");
     els.answerInput.disabled = false;
     els.skipBtn.disabled = false;
+    if (els.submitBtn) els.submitBtn.disabled = false;
     setFeedback("", null);
     renderFound();
     renderWrong();
     updateLiveScore();
+    // Timer starts only while the question is actively shown.
     startTimer();
+    // Persist a checkpoint so a mid-question close resumes at this intermission.
+    persistRunState();
 
-    window.requestAnimationFrame(() => {
-      els.answerInput.focus();
-    });
+    // Phones: open the OSK immediately. Desktop: same focus as before.
+    focusAnswerInput();
 
     announce(
       state.question.category +
@@ -2128,6 +2310,100 @@
         (state.question.timeLimit || 30) +
         " seconds."
     );
+  }
+
+  function updateIntermissionCopy() {
+    const nextNum = state.index + 1;
+    const total = QUESTIONS.length;
+    if (els.intermissionMeta) {
+      els.intermissionMeta.textContent =
+        "Up Next: Question " +
+        nextNum +
+        " of " +
+        total +
+        " · Score: " +
+        state.totalScore;
+    }
+    if (els.intermissionLead) {
+      if (state.index === 0) {
+        els.intermissionLead.textContent =
+          "Your progress is saved on this device. Start when you’re ready.";
+      } else {
+        els.intermissionLead.textContent =
+          "Take a breather. Your progress is saved on this device.";
+      }
+    }
+  }
+
+  function showIntermission() {
+    clearTimer();
+    state.questionActive = false;
+    state.locked = true;
+    state.runInProgress = true;
+    hideEndRunConfirm();
+    persistRunState();
+    updateIntermissionCopy();
+    updateStartButtonLabel();
+    showScreen("intermission");
+    announce(
+      "Intermission. Question " +
+        (state.index + 1) +
+        " of " +
+        QUESTIONS.length +
+        " is next."
+    );
+  }
+
+  function beginNextQuestion() {
+    if (!QUESTIONS.length || state.index >= QUESTIONS.length) {
+      showResults();
+      return;
+    }
+    showScreen("game");
+    loadQuestion();
+  }
+
+  /**
+   * Pad remaining questions as unanswered (score 0) so End Run uses the same
+   * save path as a normal finish.
+   */
+  function padUnansweredResults() {
+    while (state.results.length < QUESTIONS.length) {
+      const qIndex = state.results.length;
+      const question = QUESTIONS[qIndex];
+      if (!question) break;
+      const missed = (question.answers || []).map(function (answer) {
+        return answer.canonical;
+      });
+      state.results.push({
+        category: question.category,
+        prompt: question.prompt,
+        score: 0,
+        total: question.answers.length,
+        found: [],
+        missed: missed,
+        wrong: [],
+        reason: "ended",
+      });
+    }
+    state.index = QUESTIONS.length;
+  }
+
+  function endRunNow() {
+    if (!state.runInProgress) return;
+    clearTimer();
+    state.questionActive = false;
+    state.locked = true;
+    hideEndRunConfirm();
+    // Keep only fully finished questions. An open question counts as unanswered.
+    if (state.results.length > state.index) {
+      state.results = state.results.slice(0, state.index);
+    }
+    state.totalScore = state.results.reduce(function (sum, result) {
+      return sum + (Number(result.score) || 0);
+    }, 0);
+    padUnansweredResults();
+    showResults();
   }
 
   function submitAnswer(raw) {
@@ -2178,9 +2454,11 @@
   function finishQuestion(reason) {
     if (state.locked) return;
     state.locked = true;
+    state.questionActive = false;
     clearTimer();
     els.answerInput.disabled = true;
     els.skipBtn.disabled = true;
+    if (els.submitBtn) els.submitBtn.disabled = true;
 
     const foundIndexes = Array.from(state.found).sort((a, b) => a - b);
     const found = foundIndexes.map(
@@ -2209,7 +2487,8 @@
       if (state.index >= QUESTIONS.length) {
         showResults();
       } else {
-        loadQuestion();
+        // Pause between questions; timer starts only after Next Question.
+        showIntermission();
       }
     }, delay);
   }
@@ -2374,6 +2653,11 @@
 
   function showResults() {
     clearTimer();
+    state.questionActive = false;
+    state.runInProgress = false;
+    hideEndRunConfirm();
+    if (ACTIVE_DATE) clearRunState(ACTIVE_DATE);
+    updateStartButtonLabel();
     viewingHistoryDate = null;
     setResultsChrome({ fromHistory: false });
     showScreen("results");
@@ -2509,6 +2793,26 @@
       });
   }
 
+  function applyRunDraft(draft) {
+    state.index = draft.index;
+    state.totalScore = Number(draft.totalScore) || 0;
+    state.results = Array.isArray(draft.results) ? draft.results.slice() : [];
+    state.shareText = "";
+    state.runInProgress = true;
+    state.questionActive = false;
+    state.locked = true;
+  }
+
+  function startFreshRun() {
+    state.index = 0;
+    state.totalScore = 0;
+    state.results = [];
+    state.shareText = "";
+    state.runInProgress = true;
+    state.questionActive = false;
+    clearRunState(ACTIVE_DATE);
+  }
+
   function startGame() {
     if (!state.ready || !QUESTIONS.length) {
       announce("Questions are not ready yet.");
@@ -2516,10 +2820,17 @@
     }
     viewingHistoryDate = null;
     setResultsChrome({ fromHistory: false });
-    state.index = 0;
-    state.totalScore = 0;
-    state.results = [];
-    state.shareText = "";
+    discardStaleRunIfCompleted(ACTIVE_DATE);
+
+    const draft = readRunState(ACTIVE_DATE);
+    if (draft && hasResumableRun(ACTIVE_DATE)) {
+      applyRunDraft(draft);
+      showIntermission();
+      return;
+    }
+
+    startFreshRun();
+    // First question starts immediately; intermission appears between questions.
     showScreen("game");
     loadQuestion();
   }
@@ -2527,13 +2838,40 @@
   function onSubmit(event) {
     event.preventDefault();
     submitAnswer(els.answerInput.value);
+    // Do not blur after submit; keep the OSK open on phones.
+    focusAnswerInput();
   }
 
   function onSkip() {
-    if (state.locked) return;
+    if (state.locked || !state.questionActive) return;
     setFeedback("Skipped.", null);
     announce("Question skipped.");
     finishQuestion("skip");
+  }
+
+  function onEndRunClick() {
+    if (!state.runInProgress || !state.questionActive) return;
+    showEndRunConfirm();
+    announce("Confirm ending this run.");
+  }
+
+  function onEndRunConfirm() {
+    endRunNow();
+  }
+
+  function onEndRunCancel() {
+    hideEndRunConfirm();
+    focusAnswerInput();
+  }
+
+  function onIntermissionMenu() {
+    clearTimer();
+    state.questionActive = false;
+    state.runInProgress = true;
+    persistRunState();
+    updateStartButtonLabel();
+    openMenu();
+    announce("Run paused. Resume from the start screen when you’re ready.");
   }
 
   /**
@@ -2544,7 +2882,14 @@
     const isEscape = event.key === "Escape";
     const isTab = event.key === "Tab";
     if (!isEscape && !isTab) return;
-    if (els.gameScreen.hidden || state.locked || els.skipBtn.disabled) return;
+    if (
+      els.gameScreen.hidden ||
+      !state.questionActive ||
+      state.locked ||
+      els.skipBtn.disabled
+    ) {
+      return;
+    }
     event.preventDefault();
     onSkip();
   }
@@ -2672,9 +3017,11 @@
     readLocalHistory: readLocalHistory,
     getEffectiveHistory: getEffectiveHistory,
     HISTORY_KEY: HISTORY_KEY,
+    RUN_STATE_KEY: RUN_STATE_KEY,
     mondayOfWeek: mondayOfWeek,
     addDaysIso: addDaysIso,
     weekDatesFromMonday: weekDatesFromMonday,
+    prefersMobileKeyboard: prefersMobileKeyboard,
   };
 
   els.startBtn.addEventListener("click", startGame);
@@ -2698,6 +3045,28 @@
   els.skipBtn.addEventListener("click", onSkip);
   els.answerForm.addEventListener("submit", onSubmit);
   document.addEventListener("keydown", onKeyDown);
+  if (els.endRunBtn) {
+    els.endRunBtn.addEventListener("click", onEndRunClick);
+  }
+  if (els.endRunConfirmBtn) {
+    els.endRunConfirmBtn.addEventListener("click", onEndRunConfirm);
+  }
+  if (els.endRunCancelBtn) {
+    els.endRunCancelBtn.addEventListener("click", onEndRunCancel);
+  }
+  if (els.nextQuestionBtn) {
+    els.nextQuestionBtn.addEventListener("click", beginNextQuestion);
+  }
+  if (els.intermissionMenuBtn) {
+    els.intermissionMenuBtn.addEventListener("click", onIntermissionMenu);
+  }
+
+  syncVisualViewport();
+  window.addEventListener("resize", syncVisualViewport);
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", syncVisualViewport);
+    window.visualViewport.addEventListener("scroll", syncVisualViewport);
+  }
 
   els.menuBtn.addEventListener("click", openMenu);
   els.menuBackBtn.addEventListener("click", returnToStart);
