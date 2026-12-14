@@ -1223,6 +1223,521 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "questions": [
+        {
+          "id": "2026-12-14-history",
+          "category": "History",
+          "prompt": "List as many of the Seven Wonders of the Ancient World as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Great Pyramid of Giza",
+              "aliases": [
+                "great pyramid",
+                "the great pyramid",
+                "pyramid",
+                "pyramids",
+                "the pyramids",
+                "pyramid of giza",
+                "pyramids of giza",
+                "giza pyramid",
+                "pyramid of khufu",
+                "khufu",
+                "pyramid of cheops",
+                "cheops",
+                "keops",
+                "giza",
+                "gizeh"
+              ]
+            },
+            {
+              "canonical": "Hanging Gardens of Babylon",
+              "aliases": [
+                "hanging gardens",
+                "the hanging gardens",
+                "gardens of babylon",
+                "babylon",
+                "babilon"
+              ]
+            },
+            {
+              "canonical": "Statue of Zeus at Olympia",
+              "aliases": [
+                "statue of zeus",
+                "zeus",
+                "zeus at olympia",
+                "olympian zeus",
+                "statue of jupiter",
+                "olympia"
+              ]
+            },
+            {
+              "canonical": "Temple of Artemis at Ephesus",
+              "aliases": [
+                "temple of artemis",
+                "artemis",
+                "temple of diana",
+                "diana",
+                "artemision",
+                "ephesus",
+                "ephesos"
+              ]
+            },
+            {
+              "canonical": "Mausoleum at Halicarnassus",
+              "aliases": [
+                "mausoleum",
+                "mausoleum of halicarnassus",
+                "halicarnassus",
+                "halicarnasus",
+                "tomb of mausolus",
+                "mausolus"
+              ]
+            },
+            {
+              "canonical": "Colossus of Rhodes",
+              "aliases": [
+                "the colossus",
+                "the colossus of rhodes",
+                "colossus at rhodes",
+                "rhodes colossus",
+                "colosus",
+                "colossi",
+                "rhodes"
+              ]
+            },
+            {
+              "canonical": "Lighthouse of Alexandria",
+              "aliases": [
+                "lighthouse",
+                "pharos",
+                "pharos of alexandria",
+                "the pharos",
+                "pharos lighthouse",
+                "alexandria lighthouse"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-geography",
+          "category": "Geography",
+          "prompt": "List as many Canadian provinces and territories as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Alberta",
+              "aliases": [
+                "ab",
+                "a.b.",
+                "albertha"
+              ]
+            },
+            {
+              "canonical": "British Columbia",
+              "aliases": [
+                "bc",
+                "b.c.",
+                "british colombia",
+                "columbia"
+              ]
+            },
+            {
+              "canonical": "Manitoba",
+              "aliases": [
+                "mb",
+                "m.b.",
+                "manatoba"
+              ]
+            },
+            {
+              "canonical": "New Brunswick",
+              "aliases": [
+                "nb",
+                "n.b.",
+                "brunswick"
+              ]
+            },
+            {
+              "canonical": "Newfoundland and Labrador",
+              "aliases": [
+                "nl",
+                "n.l.",
+                "nf",
+                "n.f.",
+                "newfoundland",
+                "labrador",
+                "nfld",
+                "new foundland"
+              ]
+            },
+            {
+              "canonical": "Nova Scotia",
+              "aliases": [
+                "ns",
+                "n.s.",
+                "novascotia"
+              ]
+            },
+            {
+              "canonical": "Ontario",
+              "aliases": [
+                "on",
+                "o.n.",
+                "ont"
+              ]
+            },
+            {
+              "canonical": "Prince Edward Island",
+              "aliases": [
+                "pe",
+                "p.e.",
+                "pei",
+                "p.e.i.",
+                "prince edward isle"
+              ]
+            },
+            {
+              "canonical": "Quebec",
+              "aliases": [
+                "qc",
+                "q.c.",
+                "pq",
+                "p.q.",
+                "quebeck"
+              ]
+            },
+            {
+              "canonical": "Saskatchewan",
+              "aliases": [
+                "sk",
+                "s.k.",
+                "sask",
+                "saskatchewen",
+                "saskachewan"
+              ]
+            },
+            {
+              "canonical": "Northwest Territories",
+              "aliases": [
+                "nt",
+                "n.t.",
+                "nwt",
+                "n.w.t.",
+                "northwest territory",
+                "the northwest territories"
+              ]
+            },
+            {
+              "canonical": "Nunavut",
+              "aliases": [
+                "nu",
+                "n.u.",
+                "nunavit"
+              ]
+            },
+            {
+              "canonical": "Yukon",
+              "aliases": [
+                "yt",
+                "y.t.",
+                "the yukon",
+                "yukon territory"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many of the seven traditional colors of the rainbow as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Red",
+              "aliases": [
+                "redd"
+              ]
+            },
+            {
+              "canonical": "Orange",
+              "aliases": [
+                "ornage",
+                "oragne"
+              ]
+            },
+            {
+              "canonical": "Yellow",
+              "aliases": [
+                "yelow",
+                "yello"
+              ]
+            },
+            {
+              "canonical": "Green",
+              "aliases": [
+                "grean",
+                "grene"
+              ]
+            },
+            {
+              "canonical": "Blue",
+              "aliases": [
+                "bleu",
+                "blu"
+              ]
+            },
+            {
+              "canonical": "Indigo",
+              "aliases": [
+                "indego",
+                "indago"
+              ]
+            },
+            {
+              "canonical": "Violet",
+              "aliases": [
+                "purple",
+                "violett",
+                "purpal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-sports",
+          "category": "Sports",
+          "prompt": "Name as many standard ways to score in American football as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Touchdown",
+              "aliases": [
+                "td",
+                "t.d.",
+                "touch down"
+              ]
+            },
+            {
+              "canonical": "Field Goal",
+              "aliases": [
+                "fg",
+                "f.g.",
+                "fieldgoal",
+                "feild goal"
+              ]
+            },
+            {
+              "canonical": "Extra Point",
+              "aliases": [
+                "pat",
+                "p.a.t.",
+                "point after",
+                "point after touchdown",
+                "one point conversion"
+              ]
+            },
+            {
+              "canonical": "Two-Point Conversion",
+              "aliases": [
+                "2 point conversion",
+                "2pt conversion",
+                "two point try"
+              ]
+            },
+            {
+              "canonical": "Safety",
+              "aliases": [
+                "saftey",
+                "safty"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many of the six lead actors from the TV show Friends as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Jennifer Aniston",
+              "aliases": [
+                "aniston",
+                "anniston",
+                "jen aniston",
+                "jennifer anniston"
+              ]
+            },
+            {
+              "canonical": "Courteney Cox",
+              "aliases": [
+                "cox",
+                "courtney cox",
+                "courteney cox arquette",
+                "courtney"
+              ]
+            },
+            {
+              "canonical": "Lisa Kudrow",
+              "aliases": [
+                "kudrow",
+                "kudro"
+              ]
+            },
+            {
+              "canonical": "Matt LeBlanc",
+              "aliases": [
+                "leblanc",
+                "le blanc",
+                "matt le blanc"
+              ]
+            },
+            {
+              "canonical": "Matthew Perry",
+              "aliases": [
+                "perry",
+                "matt perry"
+              ]
+            },
+            {
+              "canonical": "David Schwimmer",
+              "aliases": [
+                "schwimmer",
+                "schwimer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many main characters from the original Winnie-the-Pooh books as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Winnie-the-Pooh",
+              "aliases": [
+                "pooh",
+                "pooh bear",
+                "winnie",
+                "winnie pooh"
+              ]
+            },
+            {
+              "canonical": "Piglet",
+              "aliases": [
+                "piglit",
+                "piglett"
+              ]
+            },
+            {
+              "canonical": "Tigger",
+              "aliases": [
+                "tiggr"
+              ]
+            },
+            {
+              "canonical": "Eeyore",
+              "aliases": [
+                "eyore",
+                "eeyor"
+              ]
+            },
+            {
+              "canonical": "Owl",
+              "aliases": [
+                "owle"
+              ]
+            },
+            {
+              "canonical": "Rabbit",
+              "aliases": [
+                "rabit"
+              ]
+            },
+            {
+              "canonical": "Kanga",
+              "aliases": [
+                "kanger"
+              ]
+            },
+            {
+              "canonical": "Roo",
+              "aliases": [
+                "rue"
+              ]
+            },
+            {
+              "canonical": "Christopher Robin",
+              "aliases": [
+                "chris robin",
+                "christopher",
+                "robin"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-general",
+          "category": "General Knowledge",
+          "prompt": "List as many of the seven deadly sins as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Pride",
+              "aliases": [
+                "pryde"
+              ]
+            },
+            {
+              "canonical": "Greed",
+              "aliases": [
+                "avarice",
+                "greediness"
+              ]
+            },
+            {
+              "canonical": "Lust",
+              "aliases": [
+                "lechery"
+              ]
+            },
+            {
+              "canonical": "Envy",
+              "aliases": [
+                "jealousy",
+                "envie"
+              ]
+            },
+            {
+              "canonical": "Gluttony",
+              "aliases": [
+                "glutton",
+                "glutony"
+              ]
+            },
+            {
+              "canonical": "Wrath",
+              "aliases": [
+                "anger",
+                "rage",
+                "ire"
+              ]
+            },
+            {
+              "canonical": "Sloth",
+              "aliases": [
+                "laziness",
+                "acedia"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
