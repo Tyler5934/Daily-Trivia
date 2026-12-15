@@ -1781,7 +1781,9 @@
               "aliases": [
                 "Grant",
                 "Ulysses Grant",
-                "Ulysses Simpson Grant"
+                "Ulysses Simpson Grant",
+                "U.S. Grant",
+                "US Grant"
               ]
             },
             {
@@ -1818,7 +1820,8 @@
               "canonical": "Harry S. Truman",
               "aliases": [
                 "Truman",
-                "Harry Truman"
+                "Harry Truman",
+                "Harry"
               ]
             },
             {
@@ -1853,7 +1856,8 @@
               "aliases": [
                 "Clinton",
                 "William Jefferson Clinton",
-                "William J. Clinton"
+                "William J. Clinton",
+                "Bill"
               ]
             },
             {
@@ -1877,7 +1881,8 @@
                 "Biden",
                 "Joseph Biden",
                 "Joseph R. Biden",
-                "Joseph Robinette Biden Jr."
+                "Joseph Robinette Biden Jr.",
+                "Joe"
               ]
             },
             {
@@ -1886,7 +1891,8 @@
                 "Carter",
                 "James Carter",
                 "James Earl Carter",
-                "James Earl Carter Jr."
+                "James Earl Carter Jr.",
+                "Jimmy"
               ]
             },
             {
@@ -1908,6 +1914,208 @@
               "aliases": [
                 "Jackson",
                 "Old Hickory"
+              ]
+            },
+            {
+              "canonical": "James Monroe",
+              "aliases": [
+                "Monroe"
+              ]
+            },
+            {
+              "canonical": "John Quincy Adams",
+              "aliases": [
+                "Quincy",
+                "Quincy Adams",
+                "John Q. Adams",
+                "J. Q. Adams",
+                "JQA",
+                "J.Q.A."
+              ]
+            },
+            {
+              "canonical": "Martin Van Buren",
+              "aliases": [
+                "Van Buren",
+                "VanBuren"
+              ]
+            },
+            {
+              "canonical": "William Henry Harrison",
+              "aliases": [
+                "William H. Harrison",
+                "William Harrison",
+                "Tippecanoe",
+                "Old Tippecanoe"
+              ]
+            },
+            {
+              "canonical": "John Tyler",
+              "aliases": [
+                "Tyler"
+              ]
+            },
+            {
+              "canonical": "James K. Polk",
+              "aliases": [
+                "Polk",
+                "James Polk",
+                "James Knox Polk"
+              ]
+            },
+            {
+              "canonical": "Zachary Taylor",
+              "aliases": [
+                "Taylor",
+                "Zachary",
+                "Zach Taylor",
+                "Old Rough and Ready"
+              ]
+            },
+            {
+              "canonical": "Millard Fillmore",
+              "aliases": [
+                "Fillmore",
+                "Millard"
+              ]
+            },
+            {
+              "canonical": "Franklin Pierce",
+              "aliases": [
+                "Pierce"
+              ]
+            },
+            {
+              "canonical": "James Buchanan",
+              "aliases": [
+                "Buchanan"
+              ]
+            },
+            {
+              "canonical": "Andrew Johnson",
+              "aliases": [
+                "A. Johnson"
+              ]
+            },
+            {
+              "canonical": "Rutherford B. Hayes",
+              "aliases": [
+                "Hayes",
+                "Rutherford",
+                "Rutherford Hayes",
+                "Rutherford Birchard Hayes"
+              ]
+            },
+            {
+              "canonical": "James A. Garfield",
+              "aliases": [
+                "Garfield",
+                "James Garfield",
+                "James Abram Garfield"
+              ]
+            },
+            {
+              "canonical": "Chester A. Arthur",
+              "aliases": [
+                "Arthur",
+                "Chester",
+                "Chester Arthur",
+                "Chester Alan Arthur"
+              ]
+            },
+            {
+              "canonical": "Grover Cleveland",
+              "aliases": [
+                "Cleveland",
+                "Grover",
+                "Stephen Grover Cleveland"
+              ]
+            },
+            {
+              "canonical": "Benjamin Harrison",
+              "aliases": [
+                "Benjamin",
+                "Ben",
+                "Ben Harrison"
+              ]
+            },
+            {
+              "canonical": "William McKinley",
+              "aliases": [
+                "McKinley"
+              ]
+            },
+            {
+              "canonical": "William Howard Taft",
+              "aliases": [
+                "Taft",
+                "William Taft",
+                "William H. Taft"
+              ]
+            },
+            {
+              "canonical": "Woodrow Wilson",
+              "aliases": [
+                "Wilson",
+                "Woodrow",
+                "Thomas Woodrow Wilson"
+              ]
+            },
+            {
+              "canonical": "Warren G. Harding",
+              "aliases": [
+                "Harding",
+                "Warren",
+                "Warren Harding",
+                "Warren Gamaliel Harding"
+              ]
+            },
+            {
+              "canonical": "Calvin Coolidge",
+              "aliases": [
+                "Coolidge",
+                "Calvin",
+                "Cal",
+                "Silent Cal",
+                "John Calvin Coolidge"
+              ]
+            },
+            {
+              "canonical": "Herbert Hoover",
+              "aliases": [
+                "Hoover",
+                "Herbert",
+                "Herbert Clark Hoover"
+              ]
+            },
+            {
+              "canonical": "Lyndon B. Johnson",
+              "aliases": [
+                "Lyndon",
+                "Lyndon Johnson",
+                "Lyndon Baines Johnson",
+                "LBJ",
+                "L.B.J."
+              ]
+            },
+            {
+              "canonical": "George H. W. Bush",
+              "aliases": [
+                "George Bush",
+                "Bush",
+                "George HW Bush",
+                "HW Bush",
+                "H.W. Bush",
+                "GHW Bush",
+                "George Herbert Walker Bush"
+              ]
+            },
+            {
+              "canonical": "George W. Bush",
+              "aliases": [
+                "W",
+                "Dubya",
+                "George Walker Bush"
               ]
             }
           ]
@@ -2057,7 +2265,8 @@
             {
               "canonical": "Mercury",
               "aliases": [
-                "Hg"
+                "Hg",
+                "Quicksilver"
               ]
             },
             {
@@ -2086,6 +2295,601 @@
               "aliases": [
                 "Pt",
                 "Platnum"
+              ]
+            },
+            {
+              "canonical": "Lithium",
+              "aliases": [
+                "Li"
+              ]
+            },
+            {
+              "canonical": "Beryllium",
+              "aliases": [
+                "Be"
+              ]
+            },
+            {
+              "canonical": "Boron",
+              "aliases": [
+                "B"
+              ]
+            },
+            {
+              "canonical": "Fluorine",
+              "aliases": [
+                "F"
+              ]
+            },
+            {
+              "canonical": "Magnesium",
+              "aliases": [
+                "Mg"
+              ]
+            },
+            {
+              "canonical": "Silicon",
+              "aliases": [
+                "Si"
+              ]
+            },
+            {
+              "canonical": "Phosphorus",
+              "aliases": [
+                "P"
+              ]
+            },
+            {
+              "canonical": "Sulfur",
+              "aliases": [
+                "Sulphur",
+                "S"
+              ]
+            },
+            {
+              "canonical": "Argon",
+              "aliases": [
+                "Ar"
+              ]
+            },
+            {
+              "canonical": "Potassium",
+              "aliases": [
+                "K"
+              ]
+            },
+            {
+              "canonical": "Scandium",
+              "aliases": [
+                "Sc"
+              ]
+            },
+            {
+              "canonical": "Titanium",
+              "aliases": [
+                "Ti"
+              ]
+            },
+            {
+              "canonical": "Vanadium",
+              "aliases": [
+                "V"
+              ]
+            },
+            {
+              "canonical": "Chromium",
+              "aliases": [
+                "Cr"
+              ]
+            },
+            {
+              "canonical": "Manganese",
+              "aliases": [
+                "Mn"
+              ]
+            },
+            {
+              "canonical": "Cobalt",
+              "aliases": [
+                "Co"
+              ]
+            },
+            {
+              "canonical": "Nickel",
+              "aliases": [
+                "Ni"
+              ]
+            },
+            {
+              "canonical": "Gallium",
+              "aliases": [
+                "Ga"
+              ]
+            },
+            {
+              "canonical": "Germanium",
+              "aliases": [
+                "Ge"
+              ]
+            },
+            {
+              "canonical": "Arsenic",
+              "aliases": [
+                "As"
+              ]
+            },
+            {
+              "canonical": "Selenium",
+              "aliases": [
+                "Se"
+              ]
+            },
+            {
+              "canonical": "Bromine",
+              "aliases": [
+                "Br"
+              ]
+            },
+            {
+              "canonical": "Krypton",
+              "aliases": [
+                "Kr"
+              ]
+            },
+            {
+              "canonical": "Rubidium",
+              "aliases": [
+                "Rb"
+              ]
+            },
+            {
+              "canonical": "Strontium",
+              "aliases": [
+                "Sr"
+              ]
+            },
+            {
+              "canonical": "Yttrium",
+              "aliases": [
+                "Y"
+              ]
+            },
+            {
+              "canonical": "Zirconium",
+              "aliases": [
+                "Zr"
+              ]
+            },
+            {
+              "canonical": "Niobium",
+              "aliases": [
+                "Columbium",
+                "Nb"
+              ]
+            },
+            {
+              "canonical": "Molybdenum",
+              "aliases": [
+                "Mo"
+              ]
+            },
+            {
+              "canonical": "Technetium",
+              "aliases": [
+                "Tc"
+              ]
+            },
+            {
+              "canonical": "Ruthenium",
+              "aliases": [
+                "Ru"
+              ]
+            },
+            {
+              "canonical": "Rhodium",
+              "aliases": [
+                "Rh"
+              ]
+            },
+            {
+              "canonical": "Palladium",
+              "aliases": [
+                "Pd"
+              ]
+            },
+            {
+              "canonical": "Cadmium",
+              "aliases": [
+                "Cd"
+              ]
+            },
+            {
+              "canonical": "Indium",
+              "aliases": [
+                "In"
+              ]
+            },
+            {
+              "canonical": "Antimony",
+              "aliases": [
+                "Sb"
+              ]
+            },
+            {
+              "canonical": "Tellurium",
+              "aliases": [
+                "Te"
+              ]
+            },
+            {
+              "canonical": "Iodine",
+              "aliases": [
+                "I"
+              ]
+            },
+            {
+              "canonical": "Xenon",
+              "aliases": [
+                "Xe"
+              ]
+            },
+            {
+              "canonical": "Cesium",
+              "aliases": [
+                "Caesium",
+                "Cs"
+              ]
+            },
+            {
+              "canonical": "Barium",
+              "aliases": [
+                "Ba"
+              ]
+            },
+            {
+              "canonical": "Lanthanum",
+              "aliases": [
+                "La"
+              ]
+            },
+            {
+              "canonical": "Cerium",
+              "aliases": [
+                "Ce"
+              ]
+            },
+            {
+              "canonical": "Praseodymium",
+              "aliases": [
+                "Pr"
+              ]
+            },
+            {
+              "canonical": "Neodymium",
+              "aliases": [
+                "Nd"
+              ]
+            },
+            {
+              "canonical": "Promethium",
+              "aliases": [
+                "Pm"
+              ]
+            },
+            {
+              "canonical": "Samarium",
+              "aliases": [
+                "Sm"
+              ]
+            },
+            {
+              "canonical": "Europium",
+              "aliases": [
+                "Eu"
+              ]
+            },
+            {
+              "canonical": "Gadolinium",
+              "aliases": [
+                "Gd"
+              ]
+            },
+            {
+              "canonical": "Terbium",
+              "aliases": [
+                "Tb"
+              ]
+            },
+            {
+              "canonical": "Dysprosium",
+              "aliases": [
+                "Dy"
+              ]
+            },
+            {
+              "canonical": "Holmium",
+              "aliases": [
+                "Ho"
+              ]
+            },
+            {
+              "canonical": "Erbium",
+              "aliases": [
+                "Er"
+              ]
+            },
+            {
+              "canonical": "Thulium",
+              "aliases": [
+                "Tm"
+              ]
+            },
+            {
+              "canonical": "Ytterbium",
+              "aliases": [
+                "Yb"
+              ]
+            },
+            {
+              "canonical": "Lutetium",
+              "aliases": [
+                "Lutecium",
+                "Lu"
+              ]
+            },
+            {
+              "canonical": "Hafnium",
+              "aliases": [
+                "Hf"
+              ]
+            },
+            {
+              "canonical": "Tantalum",
+              "aliases": [
+                "Ta"
+              ]
+            },
+            {
+              "canonical": "Tungsten",
+              "aliases": [
+                "Wolfram",
+                "W"
+              ]
+            },
+            {
+              "canonical": "Rhenium",
+              "aliases": [
+                "Re"
+              ]
+            },
+            {
+              "canonical": "Osmium",
+              "aliases": [
+                "Os"
+              ]
+            },
+            {
+              "canonical": "Iridium",
+              "aliases": [
+                "Ir"
+              ]
+            },
+            {
+              "canonical": "Thallium",
+              "aliases": [
+                "Tl"
+              ]
+            },
+            {
+              "canonical": "Bismuth",
+              "aliases": [
+                "Bi"
+              ]
+            },
+            {
+              "canonical": "Polonium",
+              "aliases": [
+                "Po"
+              ]
+            },
+            {
+              "canonical": "Astatine",
+              "aliases": [
+                "At"
+              ]
+            },
+            {
+              "canonical": "Radon",
+              "aliases": [
+                "Rn"
+              ]
+            },
+            {
+              "canonical": "Francium",
+              "aliases": [
+                "Fr"
+              ]
+            },
+            {
+              "canonical": "Radium",
+              "aliases": [
+                "Ra"
+              ]
+            },
+            {
+              "canonical": "Actinium",
+              "aliases": [
+                "Ac"
+              ]
+            },
+            {
+              "canonical": "Thorium",
+              "aliases": [
+                "Th"
+              ]
+            },
+            {
+              "canonical": "Protactinium",
+              "aliases": [
+                "Protoactinium",
+                "Pa"
+              ]
+            },
+            {
+              "canonical": "Neptunium",
+              "aliases": [
+                "Np"
+              ]
+            },
+            {
+              "canonical": "Plutonium",
+              "aliases": [
+                "Pu"
+              ]
+            },
+            {
+              "canonical": "Americium",
+              "aliases": [
+                "Am"
+              ]
+            },
+            {
+              "canonical": "Curium",
+              "aliases": [
+                "Cm"
+              ]
+            },
+            {
+              "canonical": "Berkelium",
+              "aliases": [
+                "Bk"
+              ]
+            },
+            {
+              "canonical": "Californium",
+              "aliases": [
+                "Cf"
+              ]
+            },
+            {
+              "canonical": "Einsteinium",
+              "aliases": [
+                "Es"
+              ]
+            },
+            {
+              "canonical": "Fermium",
+              "aliases": [
+                "Fm"
+              ]
+            },
+            {
+              "canonical": "Mendelevium",
+              "aliases": [
+                "Md"
+              ]
+            },
+            {
+              "canonical": "Nobelium",
+              "aliases": [
+                "No"
+              ]
+            },
+            {
+              "canonical": "Lawrencium",
+              "aliases": [
+                "Lr"
+              ]
+            },
+            {
+              "canonical": "Rutherfordium",
+              "aliases": [
+                "Rf"
+              ]
+            },
+            {
+              "canonical": "Dubnium",
+              "aliases": [
+                "Db"
+              ]
+            },
+            {
+              "canonical": "Seaborgium",
+              "aliases": [
+                "Sg"
+              ]
+            },
+            {
+              "canonical": "Bohrium",
+              "aliases": [
+                "Bh"
+              ]
+            },
+            {
+              "canonical": "Hassium",
+              "aliases": [
+                "Hs"
+              ]
+            },
+            {
+              "canonical": "Meitnerium",
+              "aliases": [
+                "Mt"
+              ]
+            },
+            {
+              "canonical": "Darmstadtium",
+              "aliases": [
+                "Ds"
+              ]
+            },
+            {
+              "canonical": "Roentgenium",
+              "aliases": [
+                "Röntgenium",
+                "Rg"
+              ]
+            },
+            {
+              "canonical": "Copernicium",
+              "aliases": [
+                "Cn"
+              ]
+            },
+            {
+              "canonical": "Nihonium",
+              "aliases": [
+                "Nh"
+              ]
+            },
+            {
+              "canonical": "Flerovium",
+              "aliases": [
+                "Fl"
+              ]
+            },
+            {
+              "canonical": "Moscovium",
+              "aliases": [
+                "Mc"
+              ]
+            },
+            {
+              "canonical": "Livermorium",
+              "aliases": [
+                "Lv"
+              ]
+            },
+            {
+              "canonical": "Tennessine",
+              "aliases": [
+                "Ts"
+              ]
+            },
+            {
+              "canonical": "Oganesson",
+              "aliases": [
+                "Og"
               ]
             }
           ]
@@ -2179,7 +2983,9 @@
             {
               "canonical": "Toy Story",
               "aliases": [
-                "ToyStory"
+                "ToyStory",
+                "Toy Story 1",
+                "Toy Story One"
               ]
             },
             {
@@ -2187,7 +2993,8 @@
               "aliases": [
                 "A Bugs Life",
                 "Bugs Life",
-                "Bug's Life"
+                "Bug's Life",
+                "ABugsLife"
               ]
             },
             {
@@ -2195,24 +3002,32 @@
               "aliases": [
                 "Monsters Incorporated",
                 "Monster Inc",
-                "Monster's Inc"
+                "Monster's Inc",
+                "MonstersInc"
               ]
             },
             {
               "canonical": "Finding Nemo",
               "aliases": [
-                "Nemo"
+                "Nemo",
+                "FindingNemo"
               ]
             },
             {
               "canonical": "The Incredibles",
               "aliases": [
-                "Incredibles"
+                "Incredibles",
+                "Incredibles 1",
+                "The Incredibles 1",
+                "TheIncredibles"
               ]
             },
             {
               "canonical": "Cars",
-              "aliases": []
+              "aliases": [
+                "Cars 1",
+                "Cars One"
+              ]
             },
             {
               "canonical": "Ratatouille",
@@ -2259,30 +3074,113 @@
             },
             {
               "canonical": "Turning Red",
-              "aliases": []
+              "aliases": [
+                "TurningRed"
+              ]
             },
             {
               "canonical": "Finding Dory",
               "aliases": [
-                "Dory"
+                "Dory",
+                "FindingDory"
               ]
             },
             {
               "canonical": "Monsters University",
               "aliases": [
-                "Monsters U"
+                "Monsters U",
+                "Monster University",
+                "MonstersUniversity"
               ]
             },
             {
               "canonical": "Toy Story 2",
               "aliases": [
-                "Toy Story Two"
+                "Toy Story Two",
+                "Toy Story II",
+                "ToyStory2"
               ]
             },
             {
               "canonical": "Toy Story 3",
               "aliases": [
-                "Toy Story Three"
+                "Toy Story Three",
+                "Toy Story III",
+                "ToyStory3"
+              ]
+            },
+            {
+              "canonical": "Cars 2",
+              "aliases": [
+                "Cars Two",
+                "Cars II",
+                "Cars2"
+              ]
+            },
+            {
+              "canonical": "The Good Dinosaur",
+              "aliases": [
+                "Good Dinosaur",
+                "TheGoodDinosaur"
+              ]
+            },
+            {
+              "canonical": "Cars 3",
+              "aliases": [
+                "Cars Three",
+                "Cars III",
+                "Cars3"
+              ]
+            },
+            {
+              "canonical": "Incredibles 2",
+              "aliases": [
+                "The Incredibles 2",
+                "Incredibles Two",
+                "Incredibles II",
+                "Incredibles2"
+              ]
+            },
+            {
+              "canonical": "Toy Story 4",
+              "aliases": [
+                "Toy Story Four",
+                "Toy Story IV",
+                "ToyStory4"
+              ]
+            },
+            {
+              "canonical": "Lightyear",
+              "aliases": [
+                "Light Year"
+              ]
+            },
+            {
+              "canonical": "Elemental",
+              "aliases": []
+            },
+            {
+              "canonical": "Inside Out 2",
+              "aliases": [
+                "Inside Out Two",
+                "Inside Out II",
+                "InsideOut2"
+              ]
+            },
+            {
+              "canonical": "Elio",
+              "aliases": []
+            },
+            {
+              "canonical": "Hoppers",
+              "aliases": []
+            },
+            {
+              "canonical": "Toy Story 5",
+              "aliases": [
+                "Toy Story Five",
+                "Toy Story V",
+                "ToyStory5"
               ]
             }
           ]
