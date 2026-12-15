@@ -1738,6 +1738,805 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "questions": [
+        {
+          "id": "2026-12-15-history",
+          "category": "History",
+          "prompt": "List as many US Presidents as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "George Washington",
+              "aliases": [
+                "Washington",
+                "Washinton"
+              ]
+            },
+            {
+              "canonical": "John Adams",
+              "aliases": []
+            },
+            {
+              "canonical": "Thomas Jefferson",
+              "aliases": [
+                "Jefferson",
+                "Jeffersen"
+              ]
+            },
+            {
+              "canonical": "Abraham Lincoln",
+              "aliases": [
+                "Lincoln",
+                "Abe Lincoln",
+                "Abe",
+                "Honest Abe",
+                "Lincon"
+              ]
+            },
+            {
+              "canonical": "Ulysses S. Grant",
+              "aliases": [
+                "Grant",
+                "Ulysses Grant",
+                "Ulysses Simpson Grant"
+              ]
+            },
+            {
+              "canonical": "Theodore Roosevelt",
+              "aliases": [
+                "Teddy Roosevelt",
+                "Teddy",
+                "TR",
+                "T.R.",
+                "Theodore"
+              ]
+            },
+            {
+              "canonical": "Franklin D. Roosevelt",
+              "aliases": [
+                "FDR",
+                "F.D.R.",
+                "Franklin Roosevelt",
+                "Franklin Delano Roosevelt"
+              ]
+            },
+            {
+              "canonical": "John F. Kennedy",
+              "aliases": [
+                "Kennedy",
+                "JFK",
+                "J.F.K.",
+                "John Kennedy",
+                "John Fitzgerald Kennedy",
+                "Jack Kennedy"
+              ]
+            },
+            {
+              "canonical": "Harry S. Truman",
+              "aliases": [
+                "Truman",
+                "Harry Truman"
+              ]
+            },
+            {
+              "canonical": "Dwight D. Eisenhower",
+              "aliases": [
+                "Eisenhower",
+                "Ike",
+                "Dwight Eisenhower",
+                "Dwight David Eisenhower",
+                "Eisenhauer"
+              ]
+            },
+            {
+              "canonical": "Richard Nixon",
+              "aliases": [
+                "Nixon",
+                "Richard M. Nixon",
+                "Richard Milhous Nixon"
+              ]
+            },
+            {
+              "canonical": "Ronald Reagan",
+              "aliases": [
+                "Reagan",
+                "Ronald Wilson Reagan",
+                "Regan",
+                "Ronald Regan"
+              ]
+            },
+            {
+              "canonical": "Bill Clinton",
+              "aliases": [
+                "Clinton",
+                "William Jefferson Clinton",
+                "William J. Clinton"
+              ]
+            },
+            {
+              "canonical": "Barack Obama",
+              "aliases": [
+                "Obama",
+                "Barack Hussein Obama"
+              ]
+            },
+            {
+              "canonical": "Donald Trump",
+              "aliases": [
+                "Trump",
+                "Donald J. Trump",
+                "Donald John Trump"
+              ]
+            },
+            {
+              "canonical": "Joe Biden",
+              "aliases": [
+                "Biden",
+                "Joseph Biden",
+                "Joseph R. Biden",
+                "Joseph Robinette Biden Jr."
+              ]
+            },
+            {
+              "canonical": "Jimmy Carter",
+              "aliases": [
+                "Carter",
+                "James Carter",
+                "James Earl Carter",
+                "James Earl Carter Jr."
+              ]
+            },
+            {
+              "canonical": "Gerald Ford",
+              "aliases": [
+                "Ford",
+                "Gerald R. Ford",
+                "Gerald Rudolph Ford"
+              ]
+            },
+            {
+              "canonical": "James Madison",
+              "aliases": [
+                "Madison"
+              ]
+            },
+            {
+              "canonical": "Andrew Jackson",
+              "aliases": [
+                "Jackson",
+                "Old Hickory"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-geography",
+          "category": "Geography",
+          "prompt": "List as many of the seven continents as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Africa",
+              "aliases": [
+                "Afrika"
+              ]
+            },
+            {
+              "canonical": "Antarctica",
+              "aliases": [
+                "Antartica"
+              ]
+            },
+            {
+              "canonical": "Asia",
+              "aliases": []
+            },
+            {
+              "canonical": "Australia",
+              "aliases": [
+                "Oceania",
+                "Australia/Oceania",
+                "Australasia"
+              ]
+            },
+            {
+              "canonical": "Europe",
+              "aliases": []
+            },
+            {
+              "canonical": "North America",
+              "aliases": []
+            },
+            {
+              "canonical": "South America",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many chemical elements as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Hydrogen",
+              "aliases": [
+                "H"
+              ]
+            },
+            {
+              "canonical": "Helium",
+              "aliases": [
+                "He"
+              ]
+            },
+            {
+              "canonical": "Oxygen",
+              "aliases": [
+                "O",
+                "Oxigen"
+              ]
+            },
+            {
+              "canonical": "Carbon",
+              "aliases": [
+                "C"
+              ]
+            },
+            {
+              "canonical": "Nitrogen",
+              "aliases": [
+                "N"
+              ]
+            },
+            {
+              "canonical": "Gold",
+              "aliases": [
+                "Au"
+              ]
+            },
+            {
+              "canonical": "Silver",
+              "aliases": [
+                "Ag"
+              ]
+            },
+            {
+              "canonical": "Iron",
+              "aliases": [
+                "Fe"
+              ]
+            },
+            {
+              "canonical": "Copper",
+              "aliases": [
+                "Cu"
+              ]
+            },
+            {
+              "canonical": "Sodium",
+              "aliases": [
+                "Na"
+              ]
+            },
+            {
+              "canonical": "Calcium",
+              "aliases": [
+                "Ca"
+              ]
+            },
+            {
+              "canonical": "Neon",
+              "aliases": [
+                "Ne"
+              ]
+            },
+            {
+              "canonical": "Lead",
+              "aliases": [
+                "Pb",
+                "Led"
+              ]
+            },
+            {
+              "canonical": "Zinc",
+              "aliases": [
+                "Zn"
+              ]
+            },
+            {
+              "canonical": "Uranium",
+              "aliases": [
+                "U"
+              ]
+            },
+            {
+              "canonical": "Mercury",
+              "aliases": [
+                "Hg"
+              ]
+            },
+            {
+              "canonical": "Aluminum",
+              "aliases": [
+                "Aluminium",
+                "Al",
+                "Alluminum"
+              ]
+            },
+            {
+              "canonical": "Chlorine",
+              "aliases": [
+                "Cl",
+                "Clorine"
+              ]
+            },
+            {
+              "canonical": "Tin",
+              "aliases": [
+                "Sn"
+              ]
+            },
+            {
+              "canonical": "Platinum",
+              "aliases": [
+                "Pt",
+                "Platnum"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-sports",
+          "category": "Sports",
+          "prompt": "Name as many positions on a baseball field as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Pitcher",
+              "aliases": [
+                "P"
+              ]
+            },
+            {
+              "canonical": "Catcher",
+              "aliases": [
+                "C"
+              ]
+            },
+            {
+              "canonical": "First Base",
+              "aliases": [
+                "1st Base",
+                "First Baseman",
+                "1st Baseman",
+                "1B"
+              ]
+            },
+            {
+              "canonical": "Second Base",
+              "aliases": [
+                "2nd Base",
+                "Second Baseman",
+                "2nd Baseman",
+                "2B"
+              ]
+            },
+            {
+              "canonical": "Third Base",
+              "aliases": [
+                "3rd Base",
+                "Third Baseman",
+                "3rd Baseman",
+                "3B"
+              ]
+            },
+            {
+              "canonical": "Shortstop",
+              "aliases": [
+                "Short Stop",
+                "SS"
+              ]
+            },
+            {
+              "canonical": "Left Field",
+              "aliases": [
+                "Left Fielder",
+                "Leftfield",
+                "LF"
+              ]
+            },
+            {
+              "canonical": "Center Field",
+              "aliases": [
+                "Center Fielder",
+                "Centre Field",
+                "Centre Fielder",
+                "Centerfield",
+                "CF"
+              ]
+            },
+            {
+              "canonical": "Right Field",
+              "aliases": [
+                "Right Fielder",
+                "Rightfield",
+                "RF"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many Pixar movies as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Toy Story",
+              "aliases": [
+                "ToyStory"
+              ]
+            },
+            {
+              "canonical": "A Bug's Life",
+              "aliases": [
+                "A Bugs Life",
+                "Bugs Life",
+                "Bug's Life"
+              ]
+            },
+            {
+              "canonical": "Monsters, Inc.",
+              "aliases": [
+                "Monsters Incorporated",
+                "Monster Inc",
+                "Monster's Inc"
+              ]
+            },
+            {
+              "canonical": "Finding Nemo",
+              "aliases": [
+                "Nemo"
+              ]
+            },
+            {
+              "canonical": "The Incredibles",
+              "aliases": [
+                "Incredibles"
+              ]
+            },
+            {
+              "canonical": "Cars",
+              "aliases": []
+            },
+            {
+              "canonical": "Ratatouille",
+              "aliases": [
+                "Ratatuille"
+              ]
+            },
+            {
+              "canonical": "WALL-E",
+              "aliases": [
+                "Walle",
+                "Wally"
+              ]
+            },
+            {
+              "canonical": "Up",
+              "aliases": []
+            },
+            {
+              "canonical": "Brave",
+              "aliases": []
+            },
+            {
+              "canonical": "Inside Out",
+              "aliases": [
+                "Insideout"
+              ]
+            },
+            {
+              "canonical": "Coco",
+              "aliases": []
+            },
+            {
+              "canonical": "Soul",
+              "aliases": []
+            },
+            {
+              "canonical": "Luca",
+              "aliases": []
+            },
+            {
+              "canonical": "Onward",
+              "aliases": []
+            },
+            {
+              "canonical": "Turning Red",
+              "aliases": []
+            },
+            {
+              "canonical": "Finding Dory",
+              "aliases": [
+                "Dory"
+              ]
+            },
+            {
+              "canonical": "Monsters University",
+              "aliases": [
+                "Monsters U"
+              ]
+            },
+            {
+              "canonical": "Toy Story 2",
+              "aliases": [
+                "Toy Story Two"
+              ]
+            },
+            {
+              "canonical": "Toy Story 3",
+              "aliases": [
+                "Toy Story Three"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many famous painters as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Leonardo da Vinci",
+              "aliases": [
+                "Leonardo",
+                "da Vinci",
+                "Davinci",
+                "Leonardo Di Vinci",
+                "Di Vinci"
+              ]
+            },
+            {
+              "canonical": "Michelangelo",
+              "aliases": [
+                "Michaelangelo",
+                "Michelangelo Buonarroti",
+                "Buonarroti"
+              ]
+            },
+            {
+              "canonical": "Pablo Picasso",
+              "aliases": [
+                "Picasso",
+                "Pablo Ruiz Picasso"
+              ]
+            },
+            {
+              "canonical": "Vincent van Gogh",
+              "aliases": [
+                "Van Gogh",
+                "Gogh",
+                "Van Gough",
+                "Vincent van Gough"
+              ]
+            },
+            {
+              "canonical": "Claude Monet",
+              "aliases": [
+                "Monet"
+              ]
+            },
+            {
+              "canonical": "Rembrandt",
+              "aliases": [
+                "Rembrandt van Rijn",
+                "Van Rijn"
+              ]
+            },
+            {
+              "canonical": "Salvador Dalí",
+              "aliases": [
+                "Dali"
+              ]
+            },
+            {
+              "canonical": "Andy Warhol",
+              "aliases": [
+                "Warhol",
+                "Andrew Warhola",
+                "Warhola"
+              ]
+            },
+            {
+              "canonical": "Frida Kahlo",
+              "aliases": [
+                "Kahlo",
+                "Frida"
+              ]
+            },
+            {
+              "canonical": "Henri Matisse",
+              "aliases": [
+                "Matisse",
+                "Henry Matisse"
+              ]
+            },
+            {
+              "canonical": "Edvard Munch",
+              "aliases": [
+                "Munch",
+                "Edward Munch"
+              ]
+            },
+            {
+              "canonical": "Jackson Pollock",
+              "aliases": [
+                "Pollock"
+              ]
+            },
+            {
+              "canonical": "Georgia O'Keeffe",
+              "aliases": [
+                "O'Keeffe",
+                "Okeeffe",
+                "O'Keefe",
+                "Georgia Okeeffe"
+              ]
+            },
+            {
+              "canonical": "Johannes Vermeer",
+              "aliases": [
+                "Vermeer",
+                "Jan Vermeer"
+              ]
+            },
+            {
+              "canonical": "Edgar Degas",
+              "aliases": [
+                "Degas"
+              ]
+            },
+            {
+              "canonical": "Paul Cézanne",
+              "aliases": [
+                "Cezanne",
+                "Cezzane"
+              ]
+            },
+            {
+              "canonical": "Gustav Klimt",
+              "aliases": [
+                "Klimt"
+              ]
+            },
+            {
+              "canonical": "Raphael",
+              "aliases": [
+                "Rafael",
+                "Raffaello",
+                "Raffaello Sanzio",
+                "Sanzio"
+              ]
+            },
+            {
+              "canonical": "Norman Rockwell",
+              "aliases": [
+                "Rockwell"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many common pizza toppings as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Pepperoni",
+              "aliases": [
+                "Pepperonis",
+                "Peperoni"
+              ]
+            },
+            {
+              "canonical": "Mushrooms",
+              "aliases": [
+                "Mushroom"
+              ]
+            },
+            {
+              "canonical": "Sausage",
+              "aliases": [
+                "Sausages",
+                "Italian Sausage"
+              ]
+            },
+            {
+              "canonical": "Onions",
+              "aliases": [
+                "Onion"
+              ]
+            },
+            {
+              "canonical": "Green Peppers",
+              "aliases": [
+                "Green Pepper",
+                "Peppers"
+              ]
+            },
+            {
+              "canonical": "Black Olives",
+              "aliases": [
+                "Black Olive",
+                "Olives",
+                "Olive"
+              ]
+            },
+            {
+              "canonical": "Bacon",
+              "aliases": []
+            },
+            {
+              "canonical": "Pineapple",
+              "aliases": [
+                "Pineapples",
+                "Pinapple"
+              ]
+            },
+            {
+              "canonical": "Ham",
+              "aliases": []
+            },
+            {
+              "canonical": "Extra Cheese",
+              "aliases": [
+                "Cheese"
+              ]
+            },
+            {
+              "canonical": "Anchovies",
+              "aliases": [
+                "Anchovy"
+              ]
+            },
+            {
+              "canonical": "Spinach",
+              "aliases": []
+            },
+            {
+              "canonical": "Chicken",
+              "aliases": [
+                "Grilled Chicken"
+              ]
+            },
+            {
+              "canonical": "Tomatoes",
+              "aliases": [
+                "Tomato"
+              ]
+            },
+            {
+              "canonical": "Jalapenos",
+              "aliases": [
+                "Jalapeno",
+                "Jalepenos"
+              ]
+            },
+            {
+              "canonical": "Basil",
+              "aliases": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
