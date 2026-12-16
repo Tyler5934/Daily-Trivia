@@ -3435,6 +3435,2001 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "questions": [
+        {
+          "id": "2026-12-16-history",
+          "category": "History",
+          "prompt": "Name as many famous explorers as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Christopher Columbus",
+              "aliases": [
+                "Columbus",
+                "Cristobal Colon",
+                "Cristoforo Colombo",
+                "Colombus",
+                "Christoper Columbus",
+                "Chris Columbus"
+              ]
+            },
+            {
+              "canonical": "Marco Polo",
+              "aliases": [
+                "Polo",
+                "Marko Polo"
+              ]
+            },
+            {
+              "canonical": "Ferdinand Magellan",
+              "aliases": [
+                "Magellan",
+                "Fernando Magellan",
+                "Fernao de Magalhaes",
+                "Magelan",
+                "Magallanes"
+              ]
+            },
+            {
+              "canonical": "Lewis and Clark",
+              "aliases": [
+                "Meriwether Lewis",
+                "William Clark",
+                "Lewis",
+                "Clark",
+                "Meriwether Lewis and William Clark",
+                "Lewis and Clarke"
+              ]
+            },
+            {
+              "canonical": "Vasco da Gama",
+              "aliases": [
+                "Da Gama",
+                "Vasco de Gama",
+                "Vasco da Gamma"
+              ]
+            },
+            {
+              "canonical": "Amerigo Vespucci",
+              "aliases": [
+                "Vespucci",
+                "Amerigo Vespuci",
+                "Americus Vespucius",
+                "Vespuchi"
+              ]
+            },
+            {
+              "canonical": "Hernán Cortés",
+              "aliases": [
+                "Cortes",
+                "Cortez",
+                "Hernan Cortez"
+              ]
+            },
+            {
+              "canonical": "Francisco Pizarro",
+              "aliases": [
+                "Pizarro",
+                "Pizzaro",
+                "Francisco Pizzaro"
+              ]
+            },
+            {
+              "canonical": "James Cook",
+              "aliases": [
+                "Captain Cook",
+                "Captain James Cook",
+                "Cook",
+                "Capt Cook"
+              ]
+            },
+            {
+              "canonical": "Leif Erikson",
+              "aliases": [
+                "Leif Eriksson",
+                "Leif Ericson",
+                "Leif Ericsson",
+                "Erikson",
+                "Eriksson",
+                "Ericson",
+                "Ericsson"
+              ]
+            },
+            {
+              "canonical": "Henry Hudson",
+              "aliases": [
+                "Hudson",
+                "Hendrick Hudson"
+              ]
+            },
+            {
+              "canonical": "Jacques Cartier",
+              "aliases": [
+                "Cartier",
+                "Jaques Cartier"
+              ]
+            },
+            {
+              "canonical": "Sir Francis Drake",
+              "aliases": [
+                "Francis Drake",
+                "Drake",
+                "Sir Frances Drake"
+              ]
+            },
+            {
+              "canonical": "Roald Amundsen",
+              "aliases": [
+                "Amundsen",
+                "Amundson",
+                "Roald Amundson"
+              ]
+            },
+            {
+              "canonical": "David Livingstone",
+              "aliases": [
+                "Livingstone",
+                "David Livingston",
+                "Livingston",
+                "Doctor Livingstone",
+                "Dr Livingstone"
+              ]
+            },
+            {
+              "canonical": "Ernest Shackleton",
+              "aliases": [
+                "Shackleton",
+                "Sir Ernest Shackleton",
+                "Ernest Shackelton"
+              ]
+            },
+            {
+              "canonical": "Samuel de Champlain",
+              "aliases": [
+                "Champlain",
+                "Samuel Champlain"
+              ]
+            },
+            {
+              "canonical": "John Cabot",
+              "aliases": [
+                "Cabot",
+                "Giovanni Caboto",
+                "Caboto"
+              ]
+            },
+            {
+              "canonical": "Ponce de León",
+              "aliases": [
+                "Juan Ponce de Leon",
+                "Ponce Deleon"
+              ]
+            },
+            {
+              "canonical": "Hernando de Soto",
+              "aliases": [
+                "De Soto",
+                "Hernando Desoto"
+              ]
+            },
+            {
+              "canonical": "Jacques Cousteau",
+              "aliases": [
+                "Cousteau",
+                "Jacques Yves Cousteau",
+                "Jacque Cousteau"
+              ]
+            },
+            {
+              "canonical": "Vasco Núñez de Balboa",
+              "aliases": [
+                "Balboa",
+                "Vasco Balboa",
+                "Nunez de Balboa"
+              ]
+            },
+            {
+              "canonical": "Sacagawea",
+              "aliases": [
+                "Sacajawea",
+                "Sakakawea"
+              ]
+            },
+            {
+              "canonical": "Edmund Hillary",
+              "aliases": [
+                "Sir Edmund Hillary",
+                "Hillary",
+                "Edmond Hillary"
+              ]
+            },
+            {
+              "canonical": "Tenzing Norgay",
+              "aliases": [
+                "Tenzing",
+                "Tenzin Norgay"
+              ]
+            },
+            {
+              "canonical": "Sir Walter Raleigh",
+              "aliases": [
+                "Walter Raleigh",
+                "Raleigh",
+                "Sir Walter Ralegh",
+                "Ralegh",
+                "Walter Ralegh"
+              ]
+            },
+            {
+              "canonical": "Francisco Vázquez de Coronado",
+              "aliases": [
+                "Coronado",
+                "Francisco Coronado"
+              ]
+            },
+            {
+              "canonical": "Robert Falcon Scott",
+              "aliases": [
+                "Robert Scott",
+                "Scott of the Antarctic",
+                "Falcon Scott"
+              ]
+            },
+            {
+              "canonical": "Henry Morton Stanley",
+              "aliases": [
+                "Stanley",
+                "Henry Stanley",
+                "HM Stanley"
+              ]
+            },
+            {
+              "canonical": "Zheng He",
+              "aliases": [
+                "Cheng Ho"
+              ]
+            },
+            {
+              "canonical": "Ibn Battuta",
+              "aliases": [
+                "Ibn Batuta",
+                "Ibn Battutah"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-geography",
+          "category": "Geography",
+          "prompt": "List as many countries in South America as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Argentina",
+              "aliases": [
+                "Argintina",
+                "Argetina"
+              ]
+            },
+            {
+              "canonical": "Bolivia",
+              "aliases": [
+                "Boliva"
+              ]
+            },
+            {
+              "canonical": "Brazil",
+              "aliases": [
+                "Brasil"
+              ]
+            },
+            {
+              "canonical": "Chile",
+              "aliases": [
+                "Chili",
+                "Chille"
+              ]
+            },
+            {
+              "canonical": "Colombia",
+              "aliases": [
+                "Columbia"
+              ]
+            },
+            {
+              "canonical": "Ecuador",
+              "aliases": [
+                "Equador"
+              ]
+            },
+            {
+              "canonical": "Guyana",
+              "aliases": [
+                "Guyanna",
+                "Guiana",
+                "British Guiana"
+              ]
+            },
+            {
+              "canonical": "Paraguay",
+              "aliases": [
+                "Paraguy",
+                "Paraguai"
+              ]
+            },
+            {
+              "canonical": "Peru",
+              "aliases": []
+            },
+            {
+              "canonical": "Suriname",
+              "aliases": [
+                "Surinam"
+              ]
+            },
+            {
+              "canonical": "Uruguay",
+              "aliases": [
+                "Uraguay",
+                "Urugay"
+              ]
+            },
+            {
+              "canonical": "Venezuela",
+              "aliases": [
+                "Venezuala",
+                "Venuzuela"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many organs of the human body as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Heart",
+              "aliases": []
+            },
+            {
+              "canonical": "Brain",
+              "aliases": [
+                "Brains"
+              ]
+            },
+            {
+              "canonical": "Lungs",
+              "aliases": [
+                "Lung"
+              ]
+            },
+            {
+              "canonical": "Liver",
+              "aliases": []
+            },
+            {
+              "canonical": "Kidneys",
+              "aliases": [
+                "Kidney"
+              ]
+            },
+            {
+              "canonical": "Stomach",
+              "aliases": []
+            },
+            {
+              "canonical": "Skin",
+              "aliases": []
+            },
+            {
+              "canonical": "Small Intestine",
+              "aliases": [
+                "Small Intestines",
+                "Small Bowel"
+              ]
+            },
+            {
+              "canonical": "Large Intestine",
+              "aliases": [
+                "Large Intestines",
+                "Colon",
+                "Large Bowel"
+              ]
+            },
+            {
+              "canonical": "Pancreas",
+              "aliases": []
+            },
+            {
+              "canonical": "Spleen",
+              "aliases": []
+            },
+            {
+              "canonical": "Gallbladder",
+              "aliases": [
+                "Gall Bladder"
+              ]
+            },
+            {
+              "canonical": "Bladder",
+              "aliases": [
+                "Urinary Bladder"
+              ]
+            },
+            {
+              "canonical": "Esophagus",
+              "aliases": [
+                "Oesophagus",
+                "Gullet",
+                "Food Pipe",
+                "Foodpipe"
+              ]
+            },
+            {
+              "canonical": "Thyroid",
+              "aliases": [
+                "Thyroid Gland"
+              ]
+            },
+            {
+              "canonical": "Appendix",
+              "aliases": [
+                "Vermiform Appendix"
+              ]
+            },
+            {
+              "canonical": "Diaphragm",
+              "aliases": []
+            },
+            {
+              "canonical": "Trachea",
+              "aliases": [
+                "Windpipe",
+                "Wind Pipe"
+              ]
+            },
+            {
+              "canonical": "Larynx",
+              "aliases": [
+                "Voice Box",
+                "Voicebox"
+              ]
+            },
+            {
+              "canonical": "Pharynx",
+              "aliases": [
+                "Throat"
+              ]
+            },
+            {
+              "canonical": "Uterus",
+              "aliases": [
+                "Womb"
+              ]
+            },
+            {
+              "canonical": "Ovaries",
+              "aliases": [
+                "Ovary"
+              ]
+            },
+            {
+              "canonical": "Testicles",
+              "aliases": [
+                "Testicle",
+                "Testes",
+                "Testis"
+              ]
+            },
+            {
+              "canonical": "Eyes",
+              "aliases": [
+                "Eye"
+              ]
+            },
+            {
+              "canonical": "Ears",
+              "aliases": [
+                "Ear"
+              ]
+            },
+            {
+              "canonical": "Tongue",
+              "aliases": []
+            },
+            {
+              "canonical": "Tonsils",
+              "aliases": [
+                "Tonsil"
+              ]
+            },
+            {
+              "canonical": "Prostate",
+              "aliases": [
+                "Prostate Gland"
+              ]
+            },
+            {
+              "canonical": "Adrenal Glands",
+              "aliases": [
+                "Adrenal Gland",
+                "Adrenals",
+                "Adrenal"
+              ]
+            },
+            {
+              "canonical": "Pituitary Gland",
+              "aliases": [
+                "Pituitary",
+                "Hypophysis"
+              ]
+            },
+            {
+              "canonical": "Pineal Gland",
+              "aliases": [
+                "Pineal"
+              ]
+            },
+            {
+              "canonical": "Parathyroid Gland",
+              "aliases": [
+                "Parathyroid",
+                "Parathyroid Glands"
+              ]
+            },
+            {
+              "canonical": "Hypothalamus",
+              "aliases": []
+            },
+            {
+              "canonical": "Thymus",
+              "aliases": []
+            },
+            {
+              "canonical": "Spinal Cord",
+              "aliases": []
+            },
+            {
+              "canonical": "Salivary Glands",
+              "aliases": [
+                "Salivary Gland"
+              ]
+            },
+            {
+              "canonical": "Bone Marrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Placenta",
+              "aliases": []
+            },
+            {
+              "canonical": "Penis",
+              "aliases": []
+            },
+            {
+              "canonical": "Vagina",
+              "aliases": []
+            },
+            {
+              "canonical": "Clitoris",
+              "aliases": []
+            },
+            {
+              "canonical": "Fallopian Tubes",
+              "aliases": [
+                "Fallopian Tube",
+                "Oviduct"
+              ]
+            },
+            {
+              "canonical": "Mammary Glands",
+              "aliases": [
+                "Mammary Gland",
+                "Breasts",
+                "Breast"
+              ]
+            },
+            {
+              "canonical": "Adenoids",
+              "aliases": [
+                "Adenoid"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-sports",
+          "category": "Sports",
+          "prompt": "List as many current NFL teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Arizona Cardinals",
+              "aliases": [
+                "Cardinals",
+                "Cardinal",
+                "Arizona",
+                "Phoenix",
+                "Cards"
+              ]
+            },
+            {
+              "canonical": "Atlanta Falcons",
+              "aliases": [
+                "Falcons",
+                "Falcon",
+                "Atlanta"
+              ]
+            },
+            {
+              "canonical": "Baltimore Ravens",
+              "aliases": [
+                "Ravens",
+                "Raven",
+                "Baltimore"
+              ]
+            },
+            {
+              "canonical": "Buffalo Bills",
+              "aliases": [
+                "Bills",
+                "Bill",
+                "Buffalo"
+              ]
+            },
+            {
+              "canonical": "Carolina Panthers",
+              "aliases": [
+                "Panthers",
+                "Panther",
+                "Carolina",
+                "Charlotte"
+              ]
+            },
+            {
+              "canonical": "Chicago Bears",
+              "aliases": [
+                "Bears",
+                "Bear",
+                "Chicago"
+              ]
+            },
+            {
+              "canonical": "Cincinnati Bengals",
+              "aliases": [
+                "Bengals",
+                "Bengal",
+                "Cincinnati",
+                "Cincy"
+              ]
+            },
+            {
+              "canonical": "Cleveland Browns",
+              "aliases": [
+                "Browns",
+                "Brown",
+                "Cleveland"
+              ]
+            },
+            {
+              "canonical": "Dallas Cowboys",
+              "aliases": [
+                "Cowboys",
+                "Cowboy",
+                "Dallas"
+              ]
+            },
+            {
+              "canonical": "Denver Broncos",
+              "aliases": [
+                "Broncos",
+                "Bronco",
+                "Denver"
+              ]
+            },
+            {
+              "canonical": "Detroit Lions",
+              "aliases": [
+                "Lions",
+                "Lion",
+                "Detroit"
+              ]
+            },
+            {
+              "canonical": "Green Bay Packers",
+              "aliases": [
+                "Packers",
+                "Packer",
+                "Green Bay",
+                "GB"
+              ]
+            },
+            {
+              "canonical": "Houston Texans",
+              "aliases": [
+                "Texans",
+                "Texan",
+                "Houston"
+              ]
+            },
+            {
+              "canonical": "Indianapolis Colts",
+              "aliases": [
+                "Colts",
+                "Colt",
+                "Indianapolis",
+                "Indy"
+              ]
+            },
+            {
+              "canonical": "Jacksonville Jaguars",
+              "aliases": [
+                "Jaguars",
+                "Jaguar",
+                "Jacksonville",
+                "Jags",
+                "Jax"
+              ]
+            },
+            {
+              "canonical": "Kansas City Chiefs",
+              "aliases": [
+                "Chiefs",
+                "Chief",
+                "Kansas City",
+                "KC"
+              ]
+            },
+            {
+              "canonical": "Las Vegas Raiders",
+              "aliases": [
+                "Raiders",
+                "Raider",
+                "Las Vegas",
+                "Vegas",
+                "LV"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Chargers",
+              "aliases": [
+                "Chargers",
+                "Charger",
+                "LA Chargers",
+                "Bolts"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Rams",
+              "aliases": [
+                "Rams",
+                "Ram",
+                "LA Rams"
+              ]
+            },
+            {
+              "canonical": "Miami Dolphins",
+              "aliases": [
+                "Dolphins",
+                "Dolphin",
+                "Miami",
+                "Fins"
+              ]
+            },
+            {
+              "canonical": "Minnesota Vikings",
+              "aliases": [
+                "Vikings",
+                "Viking",
+                "Minnesota",
+                "Minneapolis",
+                "Vikes"
+              ]
+            },
+            {
+              "canonical": "New England Patriots",
+              "aliases": [
+                "Patriots",
+                "Patriot",
+                "New England",
+                "Pats",
+                "NE"
+              ]
+            },
+            {
+              "canonical": "New Orleans Saints",
+              "aliases": [
+                "Saints",
+                "Saint",
+                "New Orleans",
+                "NOLA"
+              ]
+            },
+            {
+              "canonical": "New York Giants",
+              "aliases": [
+                "Giants",
+                "Giant",
+                "NY Giants"
+              ]
+            },
+            {
+              "canonical": "New York Jets",
+              "aliases": [
+                "Jets",
+                "Jet",
+                "NY Jets"
+              ]
+            },
+            {
+              "canonical": "Philadelphia Eagles",
+              "aliases": [
+                "Eagles",
+                "Eagle",
+                "Philadelphia",
+                "Philly"
+              ]
+            },
+            {
+              "canonical": "Pittsburgh Steelers",
+              "aliases": [
+                "Steelers",
+                "Steeler",
+                "Pittsburgh",
+                "Pitt",
+                "Stillers"
+              ]
+            },
+            {
+              "canonical": "San Francisco 49ers",
+              "aliases": [
+                "49ers",
+                "Niners",
+                "Niner",
+                "Forty Niners",
+                "San Francisco",
+                "SF",
+                "San Fran"
+              ]
+            },
+            {
+              "canonical": "Seattle Seahawks",
+              "aliases": [
+                "Seahawks",
+                "Seahawk",
+                "Seattle",
+                "Hawks",
+                "Sea Hawks"
+              ]
+            },
+            {
+              "canonical": "Tampa Bay Buccaneers",
+              "aliases": [
+                "Buccaneers",
+                "Buccaneer",
+                "Tampa Bay",
+                "Tampa",
+                "Bucs",
+                "TB",
+                "Bucaneers"
+              ]
+            },
+            {
+              "canonical": "Tennessee Titans",
+              "aliases": [
+                "Titans",
+                "Titan",
+                "Tennessee",
+                "Nashville"
+              ]
+            },
+            {
+              "canonical": "Washington Commanders",
+              "aliases": [
+                "Commanders",
+                "Commander",
+                "Washington"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many Marvel superheroes as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Spider-Man",
+              "aliases": [
+                "Spiderman",
+                "Spidey",
+                "Peter Parker"
+              ]
+            },
+            {
+              "canonical": "Iron Man",
+              "aliases": [
+                "Ironman",
+                "Tony Stark",
+                "Anthony Stark",
+                "Stark"
+              ]
+            },
+            {
+              "canonical": "Captain America",
+              "aliases": [
+                "Cap",
+                "Steve Rogers"
+              ]
+            },
+            {
+              "canonical": "Thor",
+              "aliases": [
+                "Mighty Thor",
+                "The Mighty Thor"
+              ]
+            },
+            {
+              "canonical": "Hulk",
+              "aliases": [
+                "The Hulk",
+                "Bruce Banner",
+                "David Banner",
+                "Incredible Hulk",
+                "Banner"
+              ]
+            },
+            {
+              "canonical": "Black Widow",
+              "aliases": [
+                "Blackwidow",
+                "Natasha Romanoff",
+                "Natasha Romanov",
+                "Natalia Romanova",
+                "Yelena Belova",
+                "Widow"
+              ]
+            },
+            {
+              "canonical": "Black Panther",
+              "aliases": [
+                "Blackpanther",
+                "T'Challa",
+                "Tchalla",
+                "Panther"
+              ]
+            },
+            {
+              "canonical": "Wolverine",
+              "aliases": [
+                "Logan",
+                "James Howlett"
+              ]
+            },
+            {
+              "canonical": "Doctor Strange",
+              "aliases": [
+                "Dr Strange",
+                "Stephen Strange",
+                "Steven Strange",
+                "Strange"
+              ]
+            },
+            {
+              "canonical": "Captain Marvel",
+              "aliases": [
+                "Carol Danvers"
+              ]
+            },
+            {
+              "canonical": "Ant-Man",
+              "aliases": [
+                "Antman",
+                "Scott Lang",
+                "Hank Pym"
+              ]
+            },
+            {
+              "canonical": "Hawkeye",
+              "aliases": [
+                "Hawk Eye",
+                "Clint Barton",
+                "Kate Bishop"
+              ]
+            },
+            {
+              "canonical": "Deadpool",
+              "aliases": [
+                "Dead Pool",
+                "Wade Wilson"
+              ]
+            },
+            {
+              "canonical": "Storm",
+              "aliases": [
+                "Ororo Munroe",
+                "Ororo Monroe"
+              ]
+            },
+            {
+              "canonical": "Scarlet Witch",
+              "aliases": [
+                "Scarletwitch",
+                "Wanda Maximoff",
+                "Wanda",
+                "Witch"
+              ]
+            },
+            {
+              "canonical": "Daredevil",
+              "aliases": [
+                "Dare Devil",
+                "Matt Murdock",
+                "Matthew Murdock"
+              ]
+            },
+            {
+              "canonical": "Star-Lord",
+              "aliases": [
+                "Starlord",
+                "Peter Quill"
+              ]
+            },
+            {
+              "canonical": "Groot",
+              "aliases": []
+            },
+            {
+              "canonical": "Rocket Raccoon",
+              "aliases": [
+                "Rocket",
+                "Rocket Racoon"
+              ]
+            },
+            {
+              "canonical": "Vision",
+              "aliases": [
+                "The Vision"
+              ]
+            },
+            {
+              "canonical": "Falcon",
+              "aliases": [
+                "Sam Wilson",
+                "The Falcon"
+              ]
+            },
+            {
+              "canonical": "Professor X",
+              "aliases": [
+                "Professor Xavier",
+                "Charles Xavier",
+                "Prof X",
+                "Xavier"
+              ]
+            },
+            {
+              "canonical": "Cyclops",
+              "aliases": [
+                "Scott Summers"
+              ]
+            },
+            {
+              "canonical": "Jean Grey",
+              "aliases": [
+                "Jean Gray",
+                "Phoenix",
+                "Dark Phoenix"
+              ]
+            },
+            {
+              "canonical": "Rogue",
+              "aliases": [
+                "Rouge"
+              ]
+            },
+            {
+              "canonical": "Gambit",
+              "aliases": [
+                "Remy LeBeau",
+                "Remy Le Beau"
+              ]
+            },
+            {
+              "canonical": "Nightcrawler",
+              "aliases": [
+                "Night Crawler",
+                "Kurt Wagner"
+              ]
+            },
+            {
+              "canonical": "Beast",
+              "aliases": [
+                "Hank McCoy"
+              ]
+            },
+            {
+              "canonical": "Iceman",
+              "aliases": [
+                "Ice Man",
+                "Bobby Drake"
+              ]
+            },
+            {
+              "canonical": "Colossus",
+              "aliases": [
+                "Piotr Rasputin",
+                "Peter Rasputin"
+              ]
+            },
+            {
+              "canonical": "The Thing",
+              "aliases": [
+                "Thing",
+                "Ben Grimm"
+              ]
+            },
+            {
+              "canonical": "Human Torch",
+              "aliases": [
+                "Johnny Storm",
+                "Jim Hammond"
+              ]
+            },
+            {
+              "canonical": "Invisible Woman",
+              "aliases": [
+                "Invisible Girl",
+                "Sue Storm",
+                "Susan Storm",
+                "Sue Richards",
+                "Susan Richards"
+              ]
+            },
+            {
+              "canonical": "Mr. Fantastic",
+              "aliases": [
+                "Mister Fantastic",
+                "Reed Richards"
+              ]
+            },
+            {
+              "canonical": "She-Hulk",
+              "aliases": [
+                "Shehulk",
+                "Jennifer Walters"
+              ]
+            },
+            {
+              "canonical": "War Machine",
+              "aliases": [
+                "Warmachine",
+                "James Rhodes",
+                "Rhodey"
+              ]
+            },
+            {
+              "canonical": "Wasp",
+              "aliases": [
+                "The Wasp",
+                "Hope Van Dyne",
+                "Janet Van Dyne"
+              ]
+            },
+            {
+              "canonical": "Quicksilver",
+              "aliases": [
+                "Pietro Maximoff"
+              ]
+            },
+            {
+              "canonical": "Ghost Rider",
+              "aliases": [
+                "Ghostrider",
+                "Johnny Blaze"
+              ]
+            },
+            {
+              "canonical": "Blade",
+              "aliases": [
+                "Eric Brooks"
+              ]
+            },
+            {
+              "canonical": "Moon Knight",
+              "aliases": [
+                "Moonknight",
+                "Marc Spector"
+              ]
+            },
+            {
+              "canonical": "Luke Cage",
+              "aliases": [
+                "Power Man",
+                "Carl Lucas"
+              ]
+            },
+            {
+              "canonical": "Jessica Jones",
+              "aliases": [
+                "Jewel"
+              ]
+            },
+            {
+              "canonical": "Iron Fist",
+              "aliases": [
+                "Ironfist",
+                "Danny Rand",
+                "Daniel Rand"
+              ]
+            },
+            {
+              "canonical": "Punisher",
+              "aliases": [
+                "The Punisher",
+                "Frank Castle"
+              ]
+            },
+            {
+              "canonical": "Ms. Marvel",
+              "aliases": [
+                "Kamala Khan",
+                "Miss Marvel"
+              ]
+            },
+            {
+              "canonical": "Spider-Woman",
+              "aliases": [
+                "Spiderwoman",
+                "Jessica Drew"
+              ]
+            },
+            {
+              "canonical": "Venom",
+              "aliases": [
+                "Eddie Brock"
+              ]
+            },
+            {
+              "canonical": "Miles Morales",
+              "aliases": [
+                "Miles"
+              ]
+            },
+            {
+              "canonical": "Winter Soldier",
+              "aliases": [
+                "Bucky",
+                "Bucky Barnes",
+                "The Winter Soldier"
+              ]
+            },
+            {
+              "canonical": "Silver Surfer",
+              "aliases": [
+                "Surfer",
+                "Norrin Radd"
+              ]
+            },
+            {
+              "canonical": "Namor",
+              "aliases": [
+                "Sub-Mariner",
+                "Submariner",
+                "Namor McKenzie"
+              ]
+            },
+            {
+              "canonical": "Nova",
+              "aliases": [
+                "Richard Rider"
+              ]
+            },
+            {
+              "canonical": "Gamora",
+              "aliases": []
+            },
+            {
+              "canonical": "Drax",
+              "aliases": [
+                "Drax the Destroyer"
+              ]
+            },
+            {
+              "canonical": "Mantis",
+              "aliases": []
+            },
+            {
+              "canonical": "Nebula",
+              "aliases": []
+            },
+            {
+              "canonical": "Photon",
+              "aliases": [
+                "Monica Rambeau",
+                "Spectrum"
+              ]
+            },
+            {
+              "canonical": "Shang-Chi",
+              "aliases": [
+                "Shangchi"
+              ]
+            },
+            {
+              "canonical": "Elektra",
+              "aliases": [
+                "Elektra Natchios"
+              ]
+            },
+            {
+              "canonical": "Valkyrie",
+              "aliases": [
+                "Brunnhilde",
+                "Brunhilde"
+              ]
+            },
+            {
+              "canonical": "Red Hulk",
+              "aliases": [
+                "Thunderbolt Ross",
+                "Thaddeus Ross"
+              ]
+            },
+            {
+              "canonical": "Kitty Pryde",
+              "aliases": [
+                "Kate Pryde",
+                "Shadowcat",
+                "Shadow Cat"
+              ]
+            },
+            {
+              "canonical": "Psylocke",
+              "aliases": [
+                "Betsy Braddock"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many musical instruments as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Piano",
+              "aliases": [
+                "Pianoforte",
+                "Grand Piano",
+                "Upright Piano"
+              ]
+            },
+            {
+              "canonical": "Guitar",
+              "aliases": [
+                "Acoustic Guitar",
+                "Electric Guitar",
+                "Classical Guitar"
+              ]
+            },
+            {
+              "canonical": "Violin",
+              "aliases": [
+                "Fiddle"
+              ]
+            },
+            {
+              "canonical": "Viola",
+              "aliases": []
+            },
+            {
+              "canonical": "Cello",
+              "aliases": [
+                "Violoncello"
+              ]
+            },
+            {
+              "canonical": "Bass",
+              "aliases": [
+                "Bass Guitar",
+                "Electric Bass",
+                "Double Bass",
+                "Upright Bass",
+                "String Bass",
+                "Stand Up Bass"
+              ]
+            },
+            {
+              "canonical": "Harp",
+              "aliases": []
+            },
+            {
+              "canonical": "Lyre",
+              "aliases": []
+            },
+            {
+              "canonical": "Ukulele",
+              "aliases": [
+                "Ukelele",
+                "Uke"
+              ]
+            },
+            {
+              "canonical": "Banjo",
+              "aliases": []
+            },
+            {
+              "canonical": "Mandolin",
+              "aliases": [
+                "Mandoline"
+              ]
+            },
+            {
+              "canonical": "Sitar",
+              "aliases": []
+            },
+            {
+              "canonical": "Lute",
+              "aliases": []
+            },
+            {
+              "canonical": "Zither",
+              "aliases": []
+            },
+            {
+              "canonical": "Dulcimer",
+              "aliases": [
+                "Hammered Dulcimer"
+              ]
+            },
+            {
+              "canonical": "Autoharp",
+              "aliases": []
+            },
+            {
+              "canonical": "Drums",
+              "aliases": [
+                "Drum",
+                "Drum Kit",
+                "Drum Set",
+                "Drumset",
+                "Snare Drum",
+                "Snare",
+                "Bass Drum",
+                "Tom Tom"
+              ]
+            },
+            {
+              "canonical": "Cymbals",
+              "aliases": [
+                "Cymbal",
+                "Hi Hat"
+              ]
+            },
+            {
+              "canonical": "Tambourine",
+              "aliases": [
+                "Tamborine"
+              ]
+            },
+            {
+              "canonical": "Bongos",
+              "aliases": [
+                "Bongo",
+                "Bongo Drums"
+              ]
+            },
+            {
+              "canonical": "Congas",
+              "aliases": [
+                "Conga",
+                "Conga Drum"
+              ]
+            },
+            {
+              "canonical": "Maracas",
+              "aliases": [
+                "Maraca"
+              ]
+            },
+            {
+              "canonical": "Triangle",
+              "aliases": []
+            },
+            {
+              "canonical": "Xylophone",
+              "aliases": [
+                "Xylaphone"
+              ]
+            },
+            {
+              "canonical": "Marimba",
+              "aliases": []
+            },
+            {
+              "canonical": "Vibraphone",
+              "aliases": [
+                "Vibes"
+              ]
+            },
+            {
+              "canonical": "Glockenspiel",
+              "aliases": []
+            },
+            {
+              "canonical": "Timpani",
+              "aliases": [
+                "Timpany",
+                "Kettledrum",
+                "Kettle Drum",
+                "Kettledrums"
+              ]
+            },
+            {
+              "canonical": "Gong",
+              "aliases": []
+            },
+            {
+              "canonical": "Cowbell",
+              "aliases": []
+            },
+            {
+              "canonical": "Castanets",
+              "aliases": [
+                "Castanet"
+              ]
+            },
+            {
+              "canonical": "Chimes",
+              "aliases": [
+                "Chime",
+                "Tubular Bells"
+              ]
+            },
+            {
+              "canonical": "Steel Drum",
+              "aliases": [
+                "Steel Drums",
+                "Steel Pan",
+                "Steelpan"
+              ]
+            },
+            {
+              "canonical": "Flute",
+              "aliases": []
+            },
+            {
+              "canonical": "Piccolo",
+              "aliases": []
+            },
+            {
+              "canonical": "Recorder",
+              "aliases": []
+            },
+            {
+              "canonical": "Oboe",
+              "aliases": []
+            },
+            {
+              "canonical": "Clarinet",
+              "aliases": []
+            },
+            {
+              "canonical": "Bassoon",
+              "aliases": []
+            },
+            {
+              "canonical": "Saxophone",
+              "aliases": [
+                "Sax",
+                "Saxaphone",
+                "Alto Sax",
+                "Tenor Sax"
+              ]
+            },
+            {
+              "canonical": "Trumpet",
+              "aliases": []
+            },
+            {
+              "canonical": "Trombone",
+              "aliases": []
+            },
+            {
+              "canonical": "Tuba",
+              "aliases": []
+            },
+            {
+              "canonical": "French Horn",
+              "aliases": [
+                "Horn"
+              ]
+            },
+            {
+              "canonical": "Bugle",
+              "aliases": []
+            },
+            {
+              "canonical": "Euphonium",
+              "aliases": []
+            },
+            {
+              "canonical": "Sousaphone",
+              "aliases": []
+            },
+            {
+              "canonical": "Cornet",
+              "aliases": []
+            },
+            {
+              "canonical": "Fife",
+              "aliases": []
+            },
+            {
+              "canonical": "Pan Flute",
+              "aliases": [
+                "Pan Pipes"
+              ]
+            },
+            {
+              "canonical": "Tin Whistle",
+              "aliases": [
+                "Penny Whistle",
+                "Pennywhistle"
+              ]
+            },
+            {
+              "canonical": "Harmonica",
+              "aliases": [
+                "Mouth Organ",
+                "Mouth Harp",
+                "Blues Harp"
+              ]
+            },
+            {
+              "canonical": "Harmonium",
+              "aliases": []
+            },
+            {
+              "canonical": "Accordion",
+              "aliases": [
+                "Accordian",
+                "Piano Accordion"
+              ]
+            },
+            {
+              "canonical": "Concertina",
+              "aliases": []
+            },
+            {
+              "canonical": "Organ",
+              "aliases": [
+                "Pipe Organ"
+              ]
+            },
+            {
+              "canonical": "Harpsichord",
+              "aliases": []
+            },
+            {
+              "canonical": "Celesta",
+              "aliases": [
+                "Celeste"
+              ]
+            },
+            {
+              "canonical": "Keyboard",
+              "aliases": [
+                "Electric Keyboard",
+                "Keys"
+              ]
+            },
+            {
+              "canonical": "Synthesizer",
+              "aliases": [
+                "Synth",
+                "Synthesiser"
+              ]
+            },
+            {
+              "canonical": "Bagpipes",
+              "aliases": [
+                "Bagpipe"
+              ]
+            },
+            {
+              "canonical": "Didgeridoo",
+              "aliases": [
+                "Didjeridoo",
+                "Didgeridu"
+              ]
+            },
+            {
+              "canonical": "Theremin",
+              "aliases": []
+            },
+            {
+              "canonical": "Kazoo",
+              "aliases": []
+            },
+            {
+              "canonical": "Ocarina",
+              "aliases": []
+            },
+            {
+              "canonical": "Kalimba",
+              "aliases": [
+                "Thumb Piano"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many classic board games as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Monopoly",
+              "aliases": [
+                "Monoply"
+              ]
+            },
+            {
+              "canonical": "Scrabble",
+              "aliases": [
+                "Scrable"
+              ]
+            },
+            {
+              "canonical": "Chess",
+              "aliases": [
+                "Chest"
+              ]
+            },
+            {
+              "canonical": "Checkers",
+              "aliases": [
+                "Draughts"
+              ]
+            },
+            {
+              "canonical": "Chinese Checkers",
+              "aliases": [
+                "Chinese Checker"
+              ]
+            },
+            {
+              "canonical": "Clue",
+              "aliases": [
+                "Cluedo"
+              ]
+            },
+            {
+              "canonical": "Risk",
+              "aliases": []
+            },
+            {
+              "canonical": "Battleship",
+              "aliases": [
+                "Battleships",
+                "Battle Ship"
+              ]
+            },
+            {
+              "canonical": "Sorry!",
+              "aliases": []
+            },
+            {
+              "canonical": "Candy Land",
+              "aliases": [
+                "Candyland"
+              ]
+            },
+            {
+              "canonical": "Chutes and Ladders",
+              "aliases": [
+                "Snakes and Ladders"
+              ]
+            },
+            {
+              "canonical": "Trouble",
+              "aliases": [
+                "Frustration"
+              ]
+            },
+            {
+              "canonical": "Operation",
+              "aliases": []
+            },
+            {
+              "canonical": "Connect Four",
+              "aliases": [
+                "Connect 4",
+                "Connect4"
+              ]
+            },
+            {
+              "canonical": "The Game of Life",
+              "aliases": [
+                "Life",
+                "Game of Life"
+              ]
+            },
+            {
+              "canonical": "Backgammon",
+              "aliases": [
+                "Back Gammon"
+              ]
+            },
+            {
+              "canonical": "Mouse Trap",
+              "aliases": [
+                "Mousetrap"
+              ]
+            },
+            {
+              "canonical": "Stratego",
+              "aliases": []
+            },
+            {
+              "canonical": "Trivial Pursuit",
+              "aliases": [
+                "Trivia Pursuit"
+              ]
+            },
+            {
+              "canonical": "Pictionary",
+              "aliases": []
+            },
+            {
+              "canonical": "Guess Who?",
+              "aliases": []
+            },
+            {
+              "canonical": "Hungry Hungry Hippos",
+              "aliases": [
+                "Hungry Hippos",
+                "Hungry Hungry Hippo"
+              ]
+            },
+            {
+              "canonical": "Mastermind",
+              "aliases": [
+                "Master Mind"
+              ]
+            },
+            {
+              "canonical": "Othello",
+              "aliases": [
+                "Reversi"
+              ]
+            },
+            {
+              "canonical": "Parcheesi",
+              "aliases": [
+                "Pachisi",
+                "Parchesi",
+                "Parchisi"
+              ]
+            },
+            {
+              "canonical": "Ludo",
+              "aliases": []
+            },
+            {
+              "canonical": "Mancala",
+              "aliases": []
+            },
+            {
+              "canonical": "Go",
+              "aliases": [
+                "Weiqi",
+                "Wei Chi",
+                "Baduk"
+              ]
+            },
+            {
+              "canonical": "Aggravation",
+              "aliases": []
+            },
+            {
+              "canonical": "Perfection",
+              "aliases": []
+            },
+            {
+              "canonical": "Hi Ho! Cherry-O",
+              "aliases": []
+            },
+            {
+              "canonical": "Cootie",
+              "aliases": [
+                "Cooties",
+                "The Game of Cootie"
+              ]
+            },
+            {
+              "canonical": "Don't Break the Ice",
+              "aliases": [
+                "Dont Break the Ice"
+              ]
+            },
+            {
+              "canonical": "Pay Day",
+              "aliases": [
+                "Payday"
+              ]
+            },
+            {
+              "canonical": "Careers",
+              "aliases": []
+            },
+            {
+              "canonical": "Mystery Date",
+              "aliases": []
+            },
+            {
+              "canonical": "Balderdash",
+              "aliases": []
+            },
+            {
+              "canonical": "Cranium",
+              "aliases": []
+            },
+            {
+              "canonical": "Sequence",
+              "aliases": []
+            },
+            {
+              "canonical": "Blokus",
+              "aliases": []
+            },
+            {
+              "canonical": "Ticket to Ride",
+              "aliases": []
+            },
+            {
+              "canonical": "Settlers of Catan",
+              "aliases": [
+                "Catan",
+                "The Settlers of Catan"
+              ]
+            },
+            {
+              "canonical": "Carcassonne",
+              "aliases": [
+                "Carcassone"
+              ]
+            },
+            {
+              "canonical": "Scotland Yard",
+              "aliases": []
+            },
+            {
+              "canonical": "Axis and Allies",
+              "aliases": []
+            },
+            {
+              "canonical": "Diplomacy",
+              "aliases": []
+            },
+            {
+              "canonical": "Pandemic",
+              "aliases": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
