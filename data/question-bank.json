@@ -5430,6 +5430,488 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "questions": [
+        {
+          "id": "2026-12-17-history",
+          "category": "History",
+          "prompt": "Name as many of the six wives of King Henry VIII as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Katherine of Aragon",
+              "aliases": [
+                "Catherine of Aragon",
+                "Katharine of Aragon",
+                "Catharine of Aragon",
+                "Katherine Aragon",
+                "Catherine Aragon",
+                "Aragon"
+              ]
+            },
+            {
+              "canonical": "Anne Boleyn",
+              "aliases": [
+                "Ann Boleyn",
+                "Anne Bullen",
+                "Ann Bullen",
+                "Boleyn",
+                "Bullen"
+              ]
+            },
+            {
+              "canonical": "Jane Seymour",
+              "aliases": [
+                "Seymour",
+                "Jane Seymore"
+              ]
+            },
+            {
+              "canonical": "Anne of Cleves",
+              "aliases": [
+                "Anne Cleves",
+                "Anna of Cleves",
+                "Anna Cleves",
+                "Anne of Cleaves",
+                "Cleves"
+              ]
+            },
+            {
+              "canonical": "Catherine Howard",
+              "aliases": [
+                "Katherine Howard",
+                "Kathryn Howard",
+                "Katharine Howard",
+                "Howard"
+              ]
+            },
+            {
+              "canonical": "Katherine Parr",
+              "aliases": [
+                "Catherine Parr",
+                "Kathryn Parr",
+                "Katharine Parr",
+                "Kateryn Parr",
+                "Parr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-geography",
+          "category": "Geography",
+          "prompt": "List as many of the five Great Lakes of North America as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Lake Superior",
+              "aliases": [
+                "Superior"
+              ]
+            },
+            {
+              "canonical": "Lake Michigan",
+              "aliases": [
+                "Michigan",
+                "Michagan",
+                "Michegan"
+              ]
+            },
+            {
+              "canonical": "Lake Huron",
+              "aliases": [
+                "Huron"
+              ]
+            },
+            {
+              "canonical": "Lake Erie",
+              "aliases": [
+                "Erie",
+                "Eerie"
+              ]
+            },
+            {
+              "canonical": "Lake Ontario",
+              "aliases": [
+                "Ontario",
+                "Ontairo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many dinosaurs as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Tyrannosaurus Rex",
+              "aliases": [
+                "Tyrannosaurus",
+                "T-Rex",
+                "Trex",
+                "Tyranosaurus Rex",
+                "Tyrannasaurus Rex"
+              ]
+            },
+            {
+              "canonical": "Triceratops",
+              "aliases": [
+                "Triceratop",
+                "Triceraptops",
+                "Tricertops"
+              ]
+            },
+            {
+              "canonical": "Stegosaurus",
+              "aliases": [
+                "Stegosaur",
+                "Stegasaurus"
+              ]
+            },
+            {
+              "canonical": "Velociraptor",
+              "aliases": [
+                "Velociraptors",
+                "Velocirapter"
+              ]
+            },
+            {
+              "canonical": "Brachiosaurus",
+              "aliases": [
+                "Brachiosaur",
+                "Brachiasaurus"
+              ]
+            },
+            {
+              "canonical": "Diplodocus",
+              "aliases": [
+                "Diplodicus",
+                "Diplodoccus"
+              ]
+            },
+            {
+              "canonical": "Brontosaurus",
+              "aliases": [
+                "Brontosaur",
+                "Brontosauras"
+              ]
+            },
+            {
+              "canonical": "Apatosaurus",
+              "aliases": [
+                "Apatasaurus",
+                "Apatosaur"
+              ]
+            },
+            {
+              "canonical": "Ankylosaurus",
+              "aliases": [
+                "Ankylosaur",
+                "Ankylosauras"
+              ]
+            },
+            {
+              "canonical": "Spinosaurus",
+              "aliases": [
+                "Spinosaur",
+                "Spinosauras"
+              ]
+            },
+            {
+              "canonical": "Allosaurus",
+              "aliases": [
+                "Allosaur",
+                "Allosauras"
+              ]
+            },
+            {
+              "canonical": "Archaeopteryx",
+              "aliases": [
+                "Archeopteryx",
+                "Archaeopterix"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-sports",
+          "category": "Sports",
+          "prompt": "List as many countries that have won the men's FIFA World Cup as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Brazil",
+              "aliases": [
+                "Brasil",
+                "Federative Republic of Brazil",
+                "BRA"
+              ]
+            },
+            {
+              "canonical": "Germany",
+              "aliases": [
+                "West Germany",
+                "Deutschland",
+                "Federal Republic of Germany",
+                "GER"
+              ]
+            },
+            {
+              "canonical": "Italy",
+              "aliases": [
+                "Italia",
+                "Italian Republic",
+                "ITA"
+              ]
+            },
+            {
+              "canonical": "Argentina",
+              "aliases": [
+                "Argentine Republic",
+                "Argentinian",
+                "Argentine",
+                "Argintina",
+                "ARG"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "French Republic",
+                "FRA"
+              ]
+            },
+            {
+              "canonical": "Uruguay",
+              "aliases": [
+                "Uraguay",
+                "Oriental Republic of Uruguay",
+                "URU"
+              ]
+            },
+            {
+              "canonical": "Spain",
+              "aliases": [
+                "Espana",
+                "Kingdom of Spain",
+                "ESP"
+              ]
+            },
+            {
+              "canonical": "England",
+              "aliases": [
+                "Engalnd",
+                "ENG"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many of the Seven Dwarfs from Snow White as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Doc",
+              "aliases": []
+            },
+            {
+              "canonical": "Grumpy",
+              "aliases": [
+                "Grumpie"
+              ]
+            },
+            {
+              "canonical": "Happy",
+              "aliases": []
+            },
+            {
+              "canonical": "Sleepy",
+              "aliases": [
+                "Sleepie"
+              ]
+            },
+            {
+              "canonical": "Bashful",
+              "aliases": [
+                "Bashfull"
+              ]
+            },
+            {
+              "canonical": "Sneezy",
+              "aliases": [
+                "Sneazy",
+                "Sneezie",
+                "Snezy"
+              ]
+            },
+            {
+              "canonical": "Dopey",
+              "aliases": [
+                "Dopy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many major gods of ancient Greek mythology as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Zeus",
+              "aliases": [
+                "Zues"
+              ]
+            },
+            {
+              "canonical": "Hera",
+              "aliases": []
+            },
+            {
+              "canonical": "Poseidon",
+              "aliases": [
+                "Posiedon",
+                "Poseiden"
+              ]
+            },
+            {
+              "canonical": "Demeter",
+              "aliases": [
+                "Demetre"
+              ]
+            },
+            {
+              "canonical": "Athena",
+              "aliases": [
+                "Athene",
+                "Pallas Athena"
+              ]
+            },
+            {
+              "canonical": "Apollo",
+              "aliases": [
+                "Appollo"
+              ]
+            },
+            {
+              "canonical": "Artemis",
+              "aliases": [
+                "Artemus"
+              ]
+            },
+            {
+              "canonical": "Ares",
+              "aliases": []
+            },
+            {
+              "canonical": "Aphrodite",
+              "aliases": [
+                "Afrodite",
+                "Aphrodyte"
+              ]
+            },
+            {
+              "canonical": "Hephaestus",
+              "aliases": [
+                "Hephaestos",
+                "Hephaistos",
+                "Hephestus"
+              ]
+            },
+            {
+              "canonical": "Hermes",
+              "aliases": []
+            },
+            {
+              "canonical": "Dionysus",
+              "aliases": [
+                "Dionysos",
+                "Dionysius",
+                "Dionysis"
+              ]
+            },
+            {
+              "canonical": "Hestia",
+              "aliases": []
+            },
+            {
+              "canonical": "Hades",
+              "aliases": []
+            },
+            {
+              "canonical": "Persephone",
+              "aliases": [
+                "Persefony",
+                "Persephonie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many of Santa's reindeer as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Dasher",
+              "aliases": []
+            },
+            {
+              "canonical": "Dancer",
+              "aliases": []
+            },
+            {
+              "canonical": "Prancer",
+              "aliases": []
+            },
+            {
+              "canonical": "Vixen",
+              "aliases": [
+                "Vixon"
+              ]
+            },
+            {
+              "canonical": "Comet",
+              "aliases": []
+            },
+            {
+              "canonical": "Cupid",
+              "aliases": []
+            },
+            {
+              "canonical": "Donner",
+              "aliases": [
+                "Donder",
+                "Dunder"
+              ]
+            },
+            {
+              "canonical": "Blitzen",
+              "aliases": [
+                "Blixem",
+                "Blixen",
+                "Blitsen"
+              ]
+            },
+            {
+              "canonical": "Rudolph",
+              "aliases": [
+                "Rudolf",
+                "Rudolph the Red-Nosed Reindeer",
+                "Rodolph"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
