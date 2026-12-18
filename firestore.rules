@@ -267,5 +267,89 @@ service cloud.firestore {
         allow update, delete: if false;
       }
     }
+
+    // --- public day comments (threaded replies + anonymous likes) ---
+    // Path: dayComments/{date}/comments/{commentId}
+    //        …/replies/{replyId}
+    //        …/likes/{clientLikeId} (and the same under replies)
+    // Public read. Comment/reply create requires a signed-in profile.
+    // Likes: create-once receipt docs keyed by a client token, plus a +1
+    // likeCount bump on the parent. Soft abuse mitigations only (see docs).
+
+    function isValidClientLikeId(value) {
+      return value is string
+        && value.matches('^[A-Za-z0-9_-]{16,64}$');
+    }
+
+    function isValidCommentText(value) {
+      return value is string
+        && value.size() >= 1
+        && value.size() <= 400;
+    }
+
+    function commentDocValid(dateId, data) {
+      return onlyKeys(data, [
+          'date', 'profileId', 'username', 'text', 'createdAt', 'likeCount'
+        ])
+        && data.date == dateId
+        && isValidDateId(data.date)
+        && dateNotFuture(data.date)
+        && isValidProfileId(data.profileId)
+        && ownsProfile(data.profileId)
+        && isValidUsername(data.username)
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.username
+          == data.username
+        && isValidCommentText(data.text)
+        && data.createdAt is timestamp
+        && data.likeCount == 0;
+    }
+
+    function likeCountBumpOnly() {
+      return request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['likeCount'])
+        && resource.data.likeCount is number
+        && request.resource.data.likeCount is number
+        && request.resource.data.likeCount == resource.data.likeCount + 1;
+    }
+
+    function likeReceiptValid(data) {
+      return onlyKeys(data, ['createdAt'])
+        && data.createdAt is timestamp;
+    }
+
+    match /dayComments/{dateId} {
+      allow read: if false;
+      allow write: if false;
+
+      match /comments/{commentId} {
+        allow read: if true;
+        allow create: if isValidDateId(dateId)
+          && commentDocValid(dateId, request.resource.data);
+        allow update: if likeCountBumpOnly();
+        allow delete: if false;
+
+        match /replies/{replyId} {
+          allow read: if true;
+          allow create: if isValidDateId(dateId)
+            && commentDocValid(dateId, request.resource.data);
+          allow update: if likeCountBumpOnly();
+          allow delete: if false;
+
+          match /likes/{clientLikeId} {
+            allow read: if true;
+            allow create: if isValidClientLikeId(clientLikeId)
+              && likeReceiptValid(request.resource.data);
+            allow update, delete: if false;
+          }
+        }
+
+        match /likes/{clientLikeId} {
+          allow read: if true;
+          allow create: if isValidClientLikeId(clientLikeId)
+            && likeReceiptValid(request.resource.data);
+          allow update, delete: if false;
+        }
+      }
+    }
   }
 }
