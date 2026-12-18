@@ -5912,6 +5912,2781 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "id": "2026-12-18-history",
+          "category": "History",
+          "prompt": "Name as many famous inventors in history as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Thomas Edison",
+              "aliases": [
+                "Edison",
+                "Thomas Alva Edison"
+              ]
+            },
+            {
+              "canonical": "Nikola Tesla",
+              "aliases": [
+                "Tesla",
+                "Nicola Tesla",
+                "Nikolai Tesla"
+              ]
+            },
+            {
+              "canonical": "Alexander Graham Bell",
+              "aliases": [
+                "Bell",
+                "Graham Bell",
+                "Alexander Bell",
+                "A. G. Bell",
+                "AG Bell"
+              ]
+            },
+            {
+              "canonical": "Benjamin Franklin",
+              "aliases": [
+                "Franklin",
+                "Ben Franklin",
+                "Benjamen Franklin"
+              ]
+            },
+            {
+              "canonical": "Wright Brothers",
+              "aliases": [
+                "Wright",
+                "The Wright Brothers",
+                "Orville Wright",
+                "Wilbur Wright",
+                "Orville and Wilbur Wright"
+              ]
+            },
+            {
+              "canonical": "Leonardo da Vinci",
+              "aliases": [
+                "da Vinci",
+                "Leonardo",
+                "Davinci"
+              ]
+            },
+            {
+              "canonical": "Henry Ford",
+              "aliases": [
+                "Ford"
+              ]
+            },
+            {
+              "canonical": "Johannes Gutenberg",
+              "aliases": [
+                "Gutenberg",
+                "Guttenberg",
+                "Gutenburg"
+              ]
+            },
+            {
+              "canonical": "Marie Curie",
+              "aliases": [
+                "Curie",
+                "Madame Curie",
+                "Madam Curie",
+                "Maria Curie",
+                "Marie Sklodowska Curie",
+                "Maria Sklodowska Curie"
+              ]
+            },
+            {
+              "canonical": "Albert Einstein",
+              "aliases": [
+                "Einstein"
+              ]
+            },
+            {
+              "canonical": "Isaac Newton",
+              "aliases": [
+                "Newton",
+                "Sir Isaac Newton"
+              ]
+            },
+            {
+              "canonical": "Galileo Galilei",
+              "aliases": [
+                "Galileo",
+                "Galilei"
+              ]
+            },
+            {
+              "canonical": "Eli Whitney",
+              "aliases": [
+                "Whitney"
+              ]
+            },
+            {
+              "canonical": "George Washington Carver",
+              "aliases": [
+                "Carver",
+                "George Carver",
+                "Washington Carver"
+              ]
+            },
+            {
+              "canonical": "James Watt",
+              "aliases": [
+                "Watt"
+              ]
+            },
+            {
+              "canonical": "Tim Berners-Lee",
+              "aliases": [
+                "Berners-Lee",
+                "Timothy Berners-Lee",
+                "Bernerslee"
+              ]
+            },
+            {
+              "canonical": "Alan Turing",
+              "aliases": [
+                "Turing",
+                "Alan Mathison Turing"
+              ]
+            },
+            {
+              "canonical": "Ada Lovelace",
+              "aliases": [
+                "Lovelace",
+                "Ada Byron",
+                "Augusta Ada Lovelace"
+              ]
+            },
+            {
+              "canonical": "Samuel Morse",
+              "aliases": [
+                "Morse",
+                "Samuel F. B. Morse"
+              ]
+            },
+            {
+              "canonical": "Louis Pasteur",
+              "aliases": [
+                "Pasteur"
+              ]
+            },
+            {
+              "canonical": "Steve Jobs",
+              "aliases": [
+                "Jobs",
+                "Steven Jobs",
+                "Steven Paul Jobs",
+                "Stephen Jobs"
+              ]
+            },
+            {
+              "canonical": "Guglielmo Marconi",
+              "aliases": [
+                "Marconi",
+                "Gugliemo Marconi"
+              ]
+            },
+            {
+              "canonical": "Archimedes",
+              "aliases": [
+                "Archimedies"
+              ]
+            },
+            {
+              "canonical": "Alexander Fleming",
+              "aliases": [
+                "Fleming"
+              ]
+            },
+            {
+              "canonical": "Robert Fulton",
+              "aliases": [
+                "Fulton"
+              ]
+            },
+            {
+              "canonical": "George Eastman",
+              "aliases": [
+                "Eastman"
+              ]
+            },
+            {
+              "canonical": "Louis Braille",
+              "aliases": [
+                "Braille"
+              ]
+            },
+            {
+              "canonical": "Alfred Nobel",
+              "aliases": [
+                "Nobel"
+              ]
+            },
+            {
+              "canonical": "Rudolf Diesel",
+              "aliases": [
+                "Diesel",
+                "Rudolph Diesel"
+              ]
+            },
+            {
+              "canonical": "Carl Benz",
+              "aliases": [
+                "Benz",
+                "Karl Benz"
+              ]
+            },
+            {
+              "canonical": "Alessandro Volta",
+              "aliases": [
+                "Volta"
+              ]
+            },
+            {
+              "canonical": "Michael Faraday",
+              "aliases": [
+                "Faraday"
+              ]
+            },
+            {
+              "canonical": "Charles Babbage",
+              "aliases": [
+                "Babbage"
+              ]
+            },
+            {
+              "canonical": "John Logie Baird",
+              "aliases": [
+                "Baird",
+                "Logie Baird"
+              ]
+            },
+            {
+              "canonical": "Philo Farnsworth",
+              "aliases": [
+                "Farnsworth"
+              ]
+            },
+            {
+              "canonical": "Elias Howe",
+              "aliases": [
+                "Howe"
+              ]
+            },
+            {
+              "canonical": "Isaac Singer",
+              "aliases": [
+                "Singer",
+                "Isaac Merritt Singer"
+              ]
+            },
+            {
+              "canonical": "Samuel Colt",
+              "aliases": [
+                "Colt"
+              ]
+            },
+            {
+              "canonical": "Cyrus McCormick",
+              "aliases": [
+                "McCormick"
+              ]
+            },
+            {
+              "canonical": "George Stephenson",
+              "aliases": [
+                "Stephenson"
+              ]
+            },
+            {
+              "canonical": "Grace Hopper",
+              "aliases": [
+                "Hopper"
+              ]
+            },
+            {
+              "canonical": "Steve Wozniak",
+              "aliases": [
+                "Wozniak",
+                "Woz",
+                "Stephen Wozniak"
+              ]
+            },
+            {
+              "canonical": "Elisha Otis",
+              "aliases": [
+                "Otis"
+              ]
+            },
+            {
+              "canonical": "Willis Carrier",
+              "aliases": [
+                "Carrier"
+              ]
+            },
+            {
+              "canonical": "Jonas Salk",
+              "aliases": [
+                "Salk"
+              ]
+            },
+            {
+              "canonical": "Edward Jenner",
+              "aliases": [
+                "Jenner"
+              ]
+            },
+            {
+              "canonical": "Lumière Brothers",
+              "aliases": [
+                "Lumiere",
+                "The Lumière Brothers",
+                "Auguste and Louis Lumière",
+                "Louis and Auguste Lumière"
+              ]
+            },
+            {
+              "canonical": "Hedy Lamarr",
+              "aliases": [
+                "Lamarr",
+                "Hedy Lamar"
+              ]
+            },
+            {
+              "canonical": "Garrett Morgan",
+              "aliases": [
+                "Morgan"
+              ]
+            },
+            {
+              "canonical": "Madam C. J. Walker",
+              "aliases": [
+                "Walker",
+                "Madame C. J. Walker",
+                "C. J. Walker",
+                "CJ Walker",
+                "Sarah Breedlove"
+              ]
+            },
+            {
+              "canonical": "Elijah McCoy",
+              "aliases": [
+                "McCoy"
+              ]
+            },
+            {
+              "canonical": "Lewis Latimer",
+              "aliases": [
+                "Latimer",
+                "Lewis Howard Latimer"
+              ]
+            },
+            {
+              "canonical": "Stephanie Kwolek",
+              "aliases": [
+                "Kwolek"
+              ]
+            },
+            {
+              "canonical": "Nikolaus Otto",
+              "aliases": [
+                "Otto",
+                "Nicholas Otto",
+                "Nicolaus Otto"
+              ]
+            },
+            {
+              "canonical": "Gottlieb Daimler",
+              "aliases": [
+                "Daimler"
+              ]
+            },
+            {
+              "canonical": "Ferdinand von Zeppelin",
+              "aliases": [
+                "Zeppelin",
+                "Von Zeppelin",
+                "Graf Zeppelin"
+              ]
+            },
+            {
+              "canonical": "Igor Sikorsky",
+              "aliases": [
+                "Sikorsky"
+              ]
+            },
+            {
+              "canonical": "Robert Goddard",
+              "aliases": [
+                "Goddard"
+              ]
+            },
+            {
+              "canonical": "John Deere",
+              "aliases": [
+                "Deere"
+              ]
+            },
+            {
+              "canonical": "James Naismith",
+              "aliases": [
+                "Naismith"
+              ]
+            },
+            {
+              "canonical": "Frank Whittle",
+              "aliases": [
+                "Whittle"
+              ]
+            },
+            {
+              "canonical": "Wernher von Braun",
+              "aliases": [
+                "Von Braun",
+                "Werner von Braun"
+              ]
+            },
+            {
+              "canonical": "Mary Anderson",
+              "aliases": [
+                "Anderson"
+              ]
+            },
+            {
+              "canonical": "Josephine Cochrane",
+              "aliases": [
+                "Cochrane",
+                "Josephine Cochran",
+                "Cochran"
+              ]
+            },
+            {
+              "canonical": "Lonnie Johnson",
+              "aliases": [
+                "Johnson"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-geography",
+          "category": "Geography",
+          "prompt": "List as many US state capitals as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Albany",
+              "aliases": []
+            },
+            {
+              "canonical": "Annapolis",
+              "aliases": [
+                "Anapolis"
+              ]
+            },
+            {
+              "canonical": "Atlanta",
+              "aliases": []
+            },
+            {
+              "canonical": "Augusta",
+              "aliases": []
+            },
+            {
+              "canonical": "Austin",
+              "aliases": []
+            },
+            {
+              "canonical": "Baton Rouge",
+              "aliases": []
+            },
+            {
+              "canonical": "Bismarck",
+              "aliases": [
+                "Bismark"
+              ]
+            },
+            {
+              "canonical": "Boise",
+              "aliases": []
+            },
+            {
+              "canonical": "Boston",
+              "aliases": []
+            },
+            {
+              "canonical": "Carson City",
+              "aliases": []
+            },
+            {
+              "canonical": "Charleston",
+              "aliases": []
+            },
+            {
+              "canonical": "Cheyenne",
+              "aliases": [
+                "Cheyene"
+              ]
+            },
+            {
+              "canonical": "Columbia",
+              "aliases": []
+            },
+            {
+              "canonical": "Columbus",
+              "aliases": []
+            },
+            {
+              "canonical": "Concord",
+              "aliases": []
+            },
+            {
+              "canonical": "Denver",
+              "aliases": []
+            },
+            {
+              "canonical": "Des Moines",
+              "aliases": [
+                "DesMoines"
+              ]
+            },
+            {
+              "canonical": "Dover",
+              "aliases": []
+            },
+            {
+              "canonical": "Frankfort",
+              "aliases": []
+            },
+            {
+              "canonical": "Harrisburg",
+              "aliases": [
+                "Harrisburgh"
+              ]
+            },
+            {
+              "canonical": "Hartford",
+              "aliases": []
+            },
+            {
+              "canonical": "Helena",
+              "aliases": []
+            },
+            {
+              "canonical": "Honolulu",
+              "aliases": [
+                "Honololu"
+              ]
+            },
+            {
+              "canonical": "Indianapolis",
+              "aliases": [
+                "Indy",
+                "Indianopolis"
+              ]
+            },
+            {
+              "canonical": "Jackson",
+              "aliases": []
+            },
+            {
+              "canonical": "Jefferson City",
+              "aliases": [
+                "Jeff City"
+              ]
+            },
+            {
+              "canonical": "Juneau",
+              "aliases": []
+            },
+            {
+              "canonical": "Lansing",
+              "aliases": []
+            },
+            {
+              "canonical": "Lincoln",
+              "aliases": []
+            },
+            {
+              "canonical": "Little Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Madison",
+              "aliases": []
+            },
+            {
+              "canonical": "Montgomery",
+              "aliases": []
+            },
+            {
+              "canonical": "Montpelier",
+              "aliases": []
+            },
+            {
+              "canonical": "Nashville",
+              "aliases": []
+            },
+            {
+              "canonical": "Oklahoma City",
+              "aliases": [
+                "OKC"
+              ]
+            },
+            {
+              "canonical": "Olympia",
+              "aliases": []
+            },
+            {
+              "canonical": "Phoenix",
+              "aliases": [
+                "Pheonix"
+              ]
+            },
+            {
+              "canonical": "Pierre",
+              "aliases": []
+            },
+            {
+              "canonical": "Providence",
+              "aliases": []
+            },
+            {
+              "canonical": "Raleigh",
+              "aliases": []
+            },
+            {
+              "canonical": "Richmond",
+              "aliases": []
+            },
+            {
+              "canonical": "Sacramento",
+              "aliases": [
+                "Sacremento"
+              ]
+            },
+            {
+              "canonical": "Saint Paul",
+              "aliases": [
+                "St. Paul"
+              ]
+            },
+            {
+              "canonical": "Salem",
+              "aliases": []
+            },
+            {
+              "canonical": "Salt Lake City",
+              "aliases": [
+                "Salt Lake",
+                "SLC"
+              ]
+            },
+            {
+              "canonical": "Santa Fe",
+              "aliases": [
+                "Sante Fe"
+              ]
+            },
+            {
+              "canonical": "Springfield",
+              "aliases": []
+            },
+            {
+              "canonical": "Tallahassee",
+              "aliases": [
+                "Tallahasse",
+                "Talahassee"
+              ]
+            },
+            {
+              "canonical": "Topeka",
+              "aliases": []
+            },
+            {
+              "canonical": "Trenton",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many breeds of dogs as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Labrador Retriever",
+              "aliases": [
+                "Lab",
+                "Labs",
+                "Labrador",
+                "Labradors",
+                "Labrador Retrievers"
+              ]
+            },
+            {
+              "canonical": "Golden Retriever",
+              "aliases": [
+                "Golden",
+                "Goldens",
+                "Golden Retrievers"
+              ]
+            },
+            {
+              "canonical": "German Shepherd",
+              "aliases": [
+                "German Shepherd Dog",
+                "GSD",
+                "Alsatian",
+                "Alsation"
+              ]
+            },
+            {
+              "canonical": "French Bulldog",
+              "aliases": [
+                "Frenchie",
+                "Frenchies",
+                "French Bulldogs"
+              ]
+            },
+            {
+              "canonical": "Bulldog",
+              "aliases": [
+                "English Bulldog",
+                "Bulldogs",
+                "English Bulldogs"
+              ]
+            },
+            {
+              "canonical": "Poodle",
+              "aliases": [
+                "Poodles",
+                "Toy Poodle",
+                "Miniature Poodle",
+                "Standard Poodle"
+              ]
+            },
+            {
+              "canonical": "Beagle",
+              "aliases": [
+                "Beagles"
+              ]
+            },
+            {
+              "canonical": "Rottweiler",
+              "aliases": [
+                "Rottie",
+                "Rotties",
+                "Rottweiller",
+                "Rotweiler",
+                "Rottweilers"
+              ]
+            },
+            {
+              "canonical": "Dachshund",
+              "aliases": [
+                "Wiener Dog",
+                "Weiner Dog",
+                "Doxie",
+                "Doxies",
+                "Sausage Dog",
+                "Daschund",
+                "Dashound",
+                "Dachsund",
+                "Dachshunds"
+              ]
+            },
+            {
+              "canonical": "Yorkshire Terrier",
+              "aliases": [
+                "Yorkie",
+                "Yorkies",
+                "Yorky"
+              ]
+            },
+            {
+              "canonical": "Boxer",
+              "aliases": [
+                "Boxers"
+              ]
+            },
+            {
+              "canonical": "Siberian Husky",
+              "aliases": [
+                "Husky",
+                "Huskies",
+                "Siberian Huskies"
+              ]
+            },
+            {
+              "canonical": "Great Dane",
+              "aliases": [
+                "Great Danes"
+              ]
+            },
+            {
+              "canonical": "Doberman Pinscher",
+              "aliases": [
+                "Doberman",
+                "Dobermann",
+                "Dobermann Pinscher",
+                "Doberman Pincher"
+              ]
+            },
+            {
+              "canonical": "Chihuahua",
+              "aliases": [
+                "Chihuahuas",
+                "Chiwawa",
+                "Chihuhua"
+              ]
+            },
+            {
+              "canonical": "Pug",
+              "aliases": [
+                "Pugs"
+              ]
+            },
+            {
+              "canonical": "Pomeranian",
+              "aliases": [
+                "Pom",
+                "Poms",
+                "Pomeranians"
+              ]
+            },
+            {
+              "canonical": "Border Collie",
+              "aliases": [
+                "Border Collies"
+              ]
+            },
+            {
+              "canonical": "Shih Tzu",
+              "aliases": [
+                "Shitzu",
+                "Shihtzu",
+                "Shih Tzus"
+              ]
+            },
+            {
+              "canonical": "Pembroke Welsh Corgi",
+              "aliases": [
+                "Corgi",
+                "Corgis",
+                "Pembroke",
+                "Pembroke Corgi",
+                "Welsh Corgi"
+              ]
+            },
+            {
+              "canonical": "Dalmatian",
+              "aliases": [
+                "Dalmation",
+                "Dalmatians"
+              ]
+            },
+            {
+              "canonical": "Greyhound",
+              "aliases": [
+                "Grayhound",
+                "Greyhounds"
+              ]
+            },
+            {
+              "canonical": "Saint Bernard",
+              "aliases": [
+                "St. Bernard",
+                "Saint Bernards"
+              ]
+            },
+            {
+              "canonical": "Cocker Spaniel",
+              "aliases": [
+                "Cocker",
+                "Cockers",
+                "American Cocker Spaniel",
+                "American Cocker"
+              ]
+            },
+            {
+              "canonical": "Australian Shepherd",
+              "aliases": [
+                "Aussie",
+                "Aussies"
+              ]
+            },
+            {
+              "canonical": "Jack Russell Terrier",
+              "aliases": [
+                "Jack Russell",
+                "JRT"
+              ]
+            },
+            {
+              "canonical": "Pit Bull",
+              "aliases": [
+                "Pitbull",
+                "Pitbulls",
+                "Pit Bulls",
+                "Pit Bull Terrier",
+                "American Pit Bull Terrier"
+              ]
+            },
+            {
+              "canonical": "Bernese Mountain Dog",
+              "aliases": [
+                "Bernese",
+                "Berner",
+                "Bernese Mountain Dogs"
+              ]
+            },
+            {
+              "canonical": "Shiba Inu",
+              "aliases": [
+                "Shiba",
+                "Shibas"
+              ]
+            },
+            {
+              "canonical": "Boston Terrier",
+              "aliases": [
+                "Boston"
+              ]
+            },
+            {
+              "canonical": "Cavalier King Charles Spaniel",
+              "aliases": [
+                "Cavalier",
+                "Cavaliers",
+                "Cavalier King Charles",
+                "Cav"
+              ]
+            },
+            {
+              "canonical": "Maltese",
+              "aliases": []
+            },
+            {
+              "canonical": "Havanese",
+              "aliases": []
+            },
+            {
+              "canonical": "Basset Hound",
+              "aliases": [
+                "Basset",
+                "Bassets",
+                "Basset Hounds"
+              ]
+            },
+            {
+              "canonical": "Bloodhound",
+              "aliases": [
+                "Bloodhounds",
+                "Blood Hound"
+              ]
+            },
+            {
+              "canonical": "Chow Chow",
+              "aliases": [
+                "Chow",
+                "Chows"
+              ]
+            },
+            {
+              "canonical": "Akita",
+              "aliases": [
+                "Akitas"
+              ]
+            },
+            {
+              "canonical": "Samoyed",
+              "aliases": [
+                "Samoyeds"
+              ]
+            },
+            {
+              "canonical": "Mastiff",
+              "aliases": [
+                "English Mastiff",
+                "Mastiffs"
+              ]
+            },
+            {
+              "canonical": "Newfoundland",
+              "aliases": [
+                "Newfie",
+                "Newf",
+                "Newfoundlands"
+              ]
+            },
+            {
+              "canonical": "Great Pyrenees",
+              "aliases": [
+                "Pyrenees"
+              ]
+            },
+            {
+              "canonical": "Collie",
+              "aliases": [
+                "Rough Collie",
+                "Smooth Collie"
+              ]
+            },
+            {
+              "canonical": "Shetland Sheepdog",
+              "aliases": [
+                "Sheltie",
+                "Shelties"
+              ]
+            },
+            {
+              "canonical": "Old English Sheepdog",
+              "aliases": [
+                "Old English"
+              ]
+            },
+            {
+              "canonical": "Papillon",
+              "aliases": [
+                "Papillons"
+              ]
+            },
+            {
+              "canonical": "West Highland White Terrier",
+              "aliases": [
+                "Westie",
+                "Westies",
+                "West Highland Terrier"
+              ]
+            },
+            {
+              "canonical": "Scottish Terrier",
+              "aliases": [
+                "Scottie",
+                "Scotty",
+                "Scotties"
+              ]
+            },
+            {
+              "canonical": "Airedale Terrier",
+              "aliases": [
+                "Airedale",
+                "Airedales"
+              ]
+            },
+            {
+              "canonical": "Belgian Malinois",
+              "aliases": [
+                "Malinois"
+              ]
+            },
+            {
+              "canonical": "Rhodesian Ridgeback",
+              "aliases": [
+                "Ridgeback",
+                "Ridgebacks",
+                "Rhodesian"
+              ]
+            },
+            {
+              "canonical": "Whippet",
+              "aliases": [
+                "Whippets"
+              ]
+            },
+            {
+              "canonical": "Weimaraner",
+              "aliases": [
+                "Weim",
+                "Weims",
+                "Weimaraners"
+              ]
+            },
+            {
+              "canonical": "Vizsla",
+              "aliases": [
+                "Vizslas",
+                "Hungarian Vizsla"
+              ]
+            },
+            {
+              "canonical": "English Springer Spaniel",
+              "aliases": [
+                "Springer",
+                "Springers",
+                "Springer Spaniel",
+                "English Springer"
+              ]
+            },
+            {
+              "canonical": "Miniature Schnauzer",
+              "aliases": [
+                "Schnauzer",
+                "Schnauzers",
+                "Mini Schnauzer"
+              ]
+            },
+            {
+              "canonical": "Pekingese",
+              "aliases": [
+                "Pekinese",
+                "Peke"
+              ]
+            },
+            {
+              "canonical": "Lhasa Apso",
+              "aliases": [
+                "Lhasa",
+                "Lhasas",
+                "Lhasa Apsos"
+              ]
+            },
+            {
+              "canonical": "Alaskan Malamute",
+              "aliases": [
+                "Malamute",
+                "Malamutes"
+              ]
+            },
+            {
+              "canonical": "Cane Corso",
+              "aliases": [
+                "Corso",
+                "Cane Corsos"
+              ]
+            },
+            {
+              "canonical": "Bull Terrier",
+              "aliases": [
+                "English Bull Terrier",
+                "Bull Terriers"
+              ]
+            },
+            {
+              "canonical": "Staffordshire Bull Terrier",
+              "aliases": [
+                "Staffy",
+                "Staffie",
+                "Staffordshire Bull"
+              ]
+            },
+            {
+              "canonical": "Bichon Frise",
+              "aliases": [
+                "Bichon",
+                "Bichons"
+              ]
+            },
+            {
+              "canonical": "Australian Cattle Dog",
+              "aliases": [
+                "Blue Heeler",
+                "Red Heeler",
+                "Heeler"
+              ]
+            },
+            {
+              "canonical": "Irish Setter",
+              "aliases": [
+                "Irish Setters"
+              ]
+            },
+            {
+              "canonical": "English Setter",
+              "aliases": [
+                "English Setters"
+              ]
+            },
+            {
+              "canonical": "Gordon Setter",
+              "aliases": [
+                "Gordon",
+                "Gordon Setters"
+              ]
+            },
+            {
+              "canonical": "Miniature Pinscher",
+              "aliases": [
+                "Min Pin",
+                "Minpin",
+                "Miniature Pincher"
+              ]
+            },
+            {
+              "canonical": "Pointer",
+              "aliases": [
+                "English Pointer",
+                "Pointers"
+              ]
+            },
+            {
+              "canonical": "German Shorthaired Pointer",
+              "aliases": [
+                "GSP",
+                "German Shorthair"
+              ]
+            },
+            {
+              "canonical": "German Wirehaired Pointer",
+              "aliases": [
+                "GWP",
+                "German Wirehair"
+              ]
+            },
+            {
+              "canonical": "Bullmastiff",
+              "aliases": [
+                "Bull Mastiff",
+                "Bullmastiffs"
+              ]
+            },
+            {
+              "canonical": "Portuguese Water Dog",
+              "aliases": [
+                "Portie",
+                "Portuguese Waterdog"
+              ]
+            },
+            {
+              "canonical": "Wire Fox Terrier",
+              "aliases": [
+                "Wire Fox",
+                "Wirehaired Fox Terrier"
+              ]
+            },
+            {
+              "canonical": "Smooth Fox Terrier",
+              "aliases": [
+                "Smooth Fox"
+              ]
+            },
+            {
+              "canonical": "Borzoi",
+              "aliases": [
+                "Borzois",
+                "Russian Wolfhound"
+              ]
+            },
+            {
+              "canonical": "Irish Wolfhound",
+              "aliases": [
+                "Wolfhound",
+                "Irish Wolfhounds"
+              ]
+            },
+            {
+              "canonical": "Chinese Crested",
+              "aliases": [
+                "Crested"
+              ]
+            },
+            {
+              "canonical": "Shar Pei",
+              "aliases": [
+                "Sharpei",
+                "Chinese Shar Pei"
+              ]
+            },
+            {
+              "canonical": "American Bulldog",
+              "aliases": [
+                "American Bulldogs"
+              ]
+            },
+            {
+              "canonical": "Brittany",
+              "aliases": [
+                "Brittany Spaniel",
+                "Brittanys"
+              ]
+            },
+            {
+              "canonical": "English Cocker Spaniel",
+              "aliases": [
+                "English Cocker"
+              ]
+            },
+            {
+              "canonical": "Basenji",
+              "aliases": [
+                "Basenjis"
+              ]
+            },
+            {
+              "canonical": "Xoloitzcuintli",
+              "aliases": [
+                "Xolo",
+                "Mexican Hairless",
+                "Xoloitzcuintle"
+              ]
+            },
+            {
+              "canonical": "Italian Greyhound",
+              "aliases": [
+                "Iggy",
+                "Italian Greyhounds"
+              ]
+            },
+            {
+              "canonical": "Saluki",
+              "aliases": [
+                "Salukis"
+              ]
+            },
+            {
+              "canonical": "Afghan Hound",
+              "aliases": [
+                "Afghan",
+                "Afghan Hounds"
+              ]
+            },
+            {
+              "canonical": "Parson Russell Terrier",
+              "aliases": [
+                "Parson Russell"
+              ]
+            },
+            {
+              "canonical": "Russell Terrier",
+              "aliases": []
+            },
+            {
+              "canonical": "Miniature American Shepherd",
+              "aliases": [
+                "Mini American Shepherd",
+                "Miniature Australian Shepherd"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-sports",
+          "category": "Sports",
+          "prompt": "List as many current NBA teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Atlanta Hawks",
+              "aliases": [
+                "Hawks",
+                "Hawk",
+                "Atlanta"
+              ]
+            },
+            {
+              "canonical": "Boston Celtics",
+              "aliases": [
+                "Celtics",
+                "Celtic",
+                "Boston"
+              ]
+            },
+            {
+              "canonical": "Brooklyn Nets",
+              "aliases": [
+                "Nets",
+                "Net",
+                "Brooklyn"
+              ]
+            },
+            {
+              "canonical": "Charlotte Hornets",
+              "aliases": [
+                "Hornets",
+                "Hornet",
+                "Charlotte"
+              ]
+            },
+            {
+              "canonical": "Chicago Bulls",
+              "aliases": [
+                "Bulls",
+                "Bull",
+                "Chicago"
+              ]
+            },
+            {
+              "canonical": "Cleveland Cavaliers",
+              "aliases": [
+                "Cavaliers",
+                "Cavalier",
+                "Cavs",
+                "Cleveland",
+                "Cleveland Cavs"
+              ]
+            },
+            {
+              "canonical": "Dallas Mavericks",
+              "aliases": [
+                "Mavericks",
+                "Maverick",
+                "Mavs",
+                "Dallas",
+                "Dallas Mavs"
+              ]
+            },
+            {
+              "canonical": "Denver Nuggets",
+              "aliases": [
+                "Nuggets",
+                "Nugget",
+                "Denver"
+              ]
+            },
+            {
+              "canonical": "Detroit Pistons",
+              "aliases": [
+                "Pistons",
+                "Piston",
+                "Detroit"
+              ]
+            },
+            {
+              "canonical": "Golden State Warriors",
+              "aliases": [
+                "Warriors",
+                "Warrior",
+                "Golden State",
+                "Dubs",
+                "GS Warriors",
+                "GSW"
+              ]
+            },
+            {
+              "canonical": "Houston Rockets",
+              "aliases": [
+                "Rockets",
+                "Rocket",
+                "Houston"
+              ]
+            },
+            {
+              "canonical": "Indiana Pacers",
+              "aliases": [
+                "Pacers",
+                "Pacer",
+                "Indiana",
+                "Indy"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Clippers",
+              "aliases": [
+                "Clippers",
+                "Clipper",
+                "LA Clippers",
+                "L.A. Clippers"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Lakers",
+              "aliases": [
+                "Lakers",
+                "Laker",
+                "LA Lakers",
+                "L.A. Lakers"
+              ]
+            },
+            {
+              "canonical": "Memphis Grizzlies",
+              "aliases": [
+                "Grizzlies",
+                "Grizzly",
+                "Grizz",
+                "Memphis"
+              ]
+            },
+            {
+              "canonical": "Miami Heat",
+              "aliases": [
+                "Heat",
+                "Miami"
+              ]
+            },
+            {
+              "canonical": "Milwaukee Bucks",
+              "aliases": [
+                "Bucks",
+                "Buck",
+                "Milwaukee"
+              ]
+            },
+            {
+              "canonical": "Minnesota Timberwolves",
+              "aliases": [
+                "Timberwolves",
+                "Timberwolf",
+                "Wolves",
+                "Wolf",
+                "T-Wolves",
+                "Minnesota"
+              ]
+            },
+            {
+              "canonical": "New Orleans Pelicans",
+              "aliases": [
+                "Pelicans",
+                "Pelican",
+                "Pels",
+                "New Orleans",
+                "NOLA"
+              ]
+            },
+            {
+              "canonical": "New York Knicks",
+              "aliases": [
+                "Knicks",
+                "Knick",
+                "NY Knicks",
+                "Knickerbockers",
+                "New York"
+              ]
+            },
+            {
+              "canonical": "Oklahoma City Thunder",
+              "aliases": [
+                "Thunder",
+                "OKC Thunder",
+                "OKC",
+                "Oklahoma City"
+              ]
+            },
+            {
+              "canonical": "Orlando Magic",
+              "aliases": [
+                "Magic",
+                "Orlando"
+              ]
+            },
+            {
+              "canonical": "Philadelphia 76ers",
+              "aliases": [
+                "76ers",
+                "76er",
+                "Sixers",
+                "Sixer",
+                "Philadelphia",
+                "Philly",
+                "Philadelphia Sixers"
+              ]
+            },
+            {
+              "canonical": "Phoenix Suns",
+              "aliases": [
+                "Suns",
+                "Sun",
+                "Phoenix"
+              ]
+            },
+            {
+              "canonical": "Portland Trail Blazers",
+              "aliases": [
+                "Trail Blazers",
+                "Trailblazers",
+                "Blazers",
+                "Blazer",
+                "Portland",
+                "Portland Blazers"
+              ]
+            },
+            {
+              "canonical": "Sacramento Kings",
+              "aliases": [
+                "Kings",
+                "King",
+                "Sacramento"
+              ]
+            },
+            {
+              "canonical": "San Antonio Spurs",
+              "aliases": [
+                "Spurs",
+                "Spur",
+                "San Antonio"
+              ]
+            },
+            {
+              "canonical": "Toronto Raptors",
+              "aliases": [
+                "Raptors",
+                "Raptor",
+                "Toronto"
+              ]
+            },
+            {
+              "canonical": "Utah Jazz",
+              "aliases": [
+                "Jazz",
+                "Utah"
+              ]
+            },
+            {
+              "canonical": "Washington Wizards",
+              "aliases": [
+                "Wizards",
+                "Wizard",
+                "Wiz",
+                "Washington"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from Star Wars as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Luke Skywalker",
+              "aliases": [
+                "Luke"
+              ]
+            },
+            {
+              "canonical": "Darth Vader",
+              "aliases": [
+                "Vader",
+                "Lord Vader"
+              ]
+            },
+            {
+              "canonical": "Princess Leia",
+              "aliases": [
+                "Leia",
+                "Leia Organa",
+                "General Leia"
+              ]
+            },
+            {
+              "canonical": "Han Solo",
+              "aliases": [
+                "Han",
+                "Solo"
+              ]
+            },
+            {
+              "canonical": "Yoda",
+              "aliases": []
+            },
+            {
+              "canonical": "Chewbacca",
+              "aliases": [
+                "Chewie",
+                "Chewy",
+                "Chewbaca"
+              ]
+            },
+            {
+              "canonical": "Obi-Wan Kenobi",
+              "aliases": [
+                "Obi-Wan",
+                "Obiwan",
+                "Ben Kenobi",
+                "Kenobi"
+              ]
+            },
+            {
+              "canonical": "R2-D2",
+              "aliases": [
+                "R2D2",
+                "Artoo",
+                "Artoo Detoo",
+                "R2"
+              ]
+            },
+            {
+              "canonical": "C-3PO",
+              "aliases": [
+                "C3PO",
+                "C3P0",
+                "Threepio",
+                "See Threepio"
+              ]
+            },
+            {
+              "canonical": "Emperor Palpatine",
+              "aliases": [
+                "Palpatine",
+                "Darth Sidious",
+                "Sidious",
+                "The Emperor",
+                "Emperor",
+                "Sheev Palpatine"
+              ]
+            },
+            {
+              "canonical": "Boba Fett",
+              "aliases": [
+                "Boba",
+                "Fett"
+              ]
+            },
+            {
+              "canonical": "Lando Calrissian",
+              "aliases": [
+                "Lando",
+                "Calrissian"
+              ]
+            },
+            {
+              "canonical": "Jabba the Hutt",
+              "aliases": [
+                "Jabba",
+                "Jabba the Hut"
+              ]
+            },
+            {
+              "canonical": "Anakin Skywalker",
+              "aliases": [
+                "Anakin"
+              ]
+            },
+            {
+              "canonical": "Padmé Amidala",
+              "aliases": [
+                "Padme",
+                "Amidala",
+                "Queen Amidala"
+              ]
+            },
+            {
+              "canonical": "Darth Maul",
+              "aliases": [
+                "Maul"
+              ]
+            },
+            {
+              "canonical": "Mace Windu",
+              "aliases": [
+                "Mace",
+                "Windu"
+              ]
+            },
+            {
+              "canonical": "Qui-Gon Jinn",
+              "aliases": [
+                "Qui-Gon",
+                "Quigon",
+                "Jinn"
+              ]
+            },
+            {
+              "canonical": "Rey",
+              "aliases": [
+                "Rey Skywalker"
+              ]
+            },
+            {
+              "canonical": "Kylo Ren",
+              "aliases": [
+                "Kylo",
+                "Ben Solo"
+              ]
+            },
+            {
+              "canonical": "Finn",
+              "aliases": [
+                "FN-2187"
+              ]
+            },
+            {
+              "canonical": "Poe Dameron",
+              "aliases": [
+                "Poe"
+              ]
+            },
+            {
+              "canonical": "BB-8",
+              "aliases": [
+                "BB8"
+              ]
+            },
+            {
+              "canonical": "Grogu",
+              "aliases": [
+                "Baby Yoda",
+                "The Child"
+              ]
+            },
+            {
+              "canonical": "Din Djarin",
+              "aliases": [
+                "Din",
+                "Mando",
+                "The Mandalorian",
+                "Djarin"
+              ]
+            },
+            {
+              "canonical": "Ahsoka Tano",
+              "aliases": [
+                "Ahsoka",
+                "Ashoka",
+                "Tano"
+              ]
+            },
+            {
+              "canonical": "Jar Jar Binks",
+              "aliases": [
+                "Jar Jar",
+                "Jarjar"
+              ]
+            },
+            {
+              "canonical": "General Grievous",
+              "aliases": [
+                "Grievous",
+                "Grevious",
+                "General Grevious"
+              ]
+            },
+            {
+              "canonical": "Count Dooku",
+              "aliases": [
+                "Dooku",
+                "Darth Tyranus",
+                "Tyranus"
+              ]
+            },
+            {
+              "canonical": "Admiral Ackbar",
+              "aliases": [
+                "Ackbar",
+                "Akbar",
+                "Admiral Akbar"
+              ]
+            },
+            {
+              "canonical": "Grand Moff Tarkin",
+              "aliases": [
+                "Tarkin",
+                "Moff Tarkin"
+              ]
+            },
+            {
+              "canonical": "Jango Fett",
+              "aliases": [
+                "Jango"
+              ]
+            },
+            {
+              "canonical": "Snoke",
+              "aliases": [
+                "Supreme Leader Snoke"
+              ]
+            },
+            {
+              "canonical": "Mon Mothma",
+              "aliases": [
+                "Mothma"
+              ]
+            },
+            {
+              "canonical": "Cassian Andor",
+              "aliases": [
+                "Cassian",
+                "Andor"
+              ]
+            },
+            {
+              "canonical": "Jyn Erso",
+              "aliases": [
+                "Jyn"
+              ]
+            },
+            {
+              "canonical": "Greedo",
+              "aliases": []
+            },
+            {
+              "canonical": "IG-88",
+              "aliases": [
+                "IG88"
+              ]
+            },
+            {
+              "canonical": "Moff Gideon",
+              "aliases": [
+                "Gideon"
+              ]
+            },
+            {
+              "canonical": "Captain Phasma",
+              "aliases": [
+                "Phasma"
+              ]
+            },
+            {
+              "canonical": "General Hux",
+              "aliases": [
+                "Hux",
+                "Armitage Hux"
+              ]
+            },
+            {
+              "canonical": "Wedge Antilles",
+              "aliases": [
+                "Wedge"
+              ]
+            },
+            {
+              "canonical": "Owen Lars",
+              "aliases": [
+                "Owen",
+                "Uncle Owen"
+              ]
+            },
+            {
+              "canonical": "Beru Lars",
+              "aliases": [
+                "Beru",
+                "Aunt Beru"
+              ]
+            },
+            {
+              "canonical": "Grand Admiral Thrawn",
+              "aliases": [
+                "Thrawn"
+              ]
+            },
+            {
+              "canonical": "Captain Rex",
+              "aliases": [
+                "Rex"
+              ]
+            },
+            {
+              "canonical": "Bo-Katan Kryze",
+              "aliases": [
+                "Bo-Katan",
+                "Kryze"
+              ]
+            },
+            {
+              "canonical": "Cad Bane",
+              "aliases": [
+                "Cad",
+                "Bane"
+              ]
+            },
+            {
+              "canonical": "Bail Organa",
+              "aliases": [
+                "Bail"
+              ]
+            },
+            {
+              "canonical": "Maz Kanata",
+              "aliases": [
+                "Maz"
+              ]
+            },
+            {
+              "canonical": "K-2SO",
+              "aliases": [
+                "K2SO"
+              ]
+            },
+            {
+              "canonical": "Director Krennic",
+              "aliases": [
+                "Krennic",
+                "Orson Krennic"
+              ]
+            },
+            {
+              "canonical": "Ezra Bridger",
+              "aliases": [
+                "Ezra"
+              ]
+            },
+            {
+              "canonical": "Kanan Jarrus",
+              "aliases": [
+                "Kanan"
+              ]
+            },
+            {
+              "canonical": "Sabine Wren",
+              "aliases": [
+                "Sabine"
+              ]
+            },
+            {
+              "canonical": "Hera Syndulla",
+              "aliases": [
+                "Hera"
+              ]
+            },
+            {
+              "canonical": "Chopper",
+              "aliases": [
+                "C1-10P"
+              ]
+            },
+            {
+              "canonical": "Cal Kestis",
+              "aliases": [
+                "Cal"
+              ]
+            },
+            {
+              "canonical": "BD-1",
+              "aliases": [
+                "BD1"
+              ]
+            },
+            {
+              "canonical": "Satine Kryze",
+              "aliases": [
+                "Satine",
+                "Duchess Satine"
+              ]
+            },
+            {
+              "canonical": "Asajj Ventress",
+              "aliases": [
+                "Asajj",
+                "Ventress"
+              ]
+            },
+            {
+              "canonical": "Commander Cody",
+              "aliases": [
+                "Cody"
+              ]
+            },
+            {
+              "canonical": "Bossk",
+              "aliases": []
+            },
+            {
+              "canonical": "Mara Jade",
+              "aliases": [
+                "Mara"
+              ]
+            },
+            {
+              "canonical": "Wicket Warrick",
+              "aliases": [
+                "Wicket"
+              ]
+            },
+            {
+              "canonical": "Fennec Shand",
+              "aliases": [
+                "Fennec"
+              ]
+            },
+            {
+              "canonical": "Qi'ra",
+              "aliases": [
+                "Qira"
+              ]
+            },
+            {
+              "canonical": "Saw Gerrera",
+              "aliases": [
+                "Saw"
+              ]
+            },
+            {
+              "canonical": "Rose Tico",
+              "aliases": [
+                "Rose"
+              ]
+            },
+            {
+              "canonical": "Amilyn Holdo",
+              "aliases": [
+                "Holdo",
+                "Vice Admiral Holdo"
+              ]
+            },
+            {
+              "canonical": "The Grand Inquisitor",
+              "aliases": [
+                "Grand Inquisitor"
+              ]
+            },
+            {
+              "canonical": "Ki-Adi-Mundi",
+              "aliases": [
+                "Mundi"
+              ]
+            },
+            {
+              "canonical": "Savage Opress",
+              "aliases": [
+                "Savage"
+              ]
+            },
+            {
+              "canonical": "Cara Dune",
+              "aliases": [
+                "Cara"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many music genres as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Rock",
+              "aliases": [
+                "Rock and Roll",
+                "Rock n Roll",
+                "Rock Music"
+              ]
+            },
+            {
+              "canonical": "Pop",
+              "aliases": [
+                "Pop Music"
+              ]
+            },
+            {
+              "canonical": "Jazz",
+              "aliases": [
+                "Jazz Music"
+              ]
+            },
+            {
+              "canonical": "Classical",
+              "aliases": [
+                "Classical Music"
+              ]
+            },
+            {
+              "canonical": "Hip-Hop",
+              "aliases": [
+                "Rap",
+                "Hiphop"
+              ]
+            },
+            {
+              "canonical": "Country",
+              "aliases": [
+                "Country Music",
+                "Country and Western"
+              ]
+            },
+            {
+              "canonical": "Blues",
+              "aliases": [
+                "Blues Music"
+              ]
+            },
+            {
+              "canonical": "R&B",
+              "aliases": [
+                "Rhythm and Blues",
+                "RnB"
+              ]
+            },
+            {
+              "canonical": "Reggae",
+              "aliases": [
+                "Reggae Music"
+              ]
+            },
+            {
+              "canonical": "Folk",
+              "aliases": [
+                "Folk Music"
+              ]
+            },
+            {
+              "canonical": "Electronic",
+              "aliases": [
+                "EDM",
+                "Electronica",
+                "Electronic Dance Music"
+              ]
+            },
+            {
+              "canonical": "Heavy Metal",
+              "aliases": [
+                "Metal"
+              ]
+            },
+            {
+              "canonical": "Punk",
+              "aliases": [
+                "Punk Rock",
+                "Punk Music"
+              ]
+            },
+            {
+              "canonical": "Soul",
+              "aliases": [
+                "Soul Music"
+              ]
+            },
+            {
+              "canonical": "Funk",
+              "aliases": [
+                "Funk Music"
+              ]
+            },
+            {
+              "canonical": "Disco",
+              "aliases": [
+                "Disco Music"
+              ]
+            },
+            {
+              "canonical": "Opera",
+              "aliases": []
+            },
+            {
+              "canonical": "Gospel",
+              "aliases": [
+                "Gospel Music"
+              ]
+            },
+            {
+              "canonical": "Latin",
+              "aliases": [
+                "Latin Music"
+              ]
+            },
+            {
+              "canonical": "Indie",
+              "aliases": [
+                "Indie Rock",
+                "Indie Music"
+              ]
+            },
+            {
+              "canonical": "K-Pop",
+              "aliases": [
+                "Kpop",
+                "Korean Pop"
+              ]
+            },
+            {
+              "canonical": "Techno",
+              "aliases": [
+                "Techno Music"
+              ]
+            },
+            {
+              "canonical": "House",
+              "aliases": [
+                "House Music",
+                "Deep House"
+              ]
+            },
+            {
+              "canonical": "Alternative",
+              "aliases": [
+                "Alt Rock",
+                "Alternative Rock"
+              ]
+            },
+            {
+              "canonical": "Bluegrass",
+              "aliases": [
+                "Blue Grass"
+              ]
+            },
+            {
+              "canonical": "Swing",
+              "aliases": [
+                "Swing Music"
+              ]
+            },
+            {
+              "canonical": "Ska",
+              "aliases": [
+                "Ska Music"
+              ]
+            },
+            {
+              "canonical": "Grunge",
+              "aliases": []
+            },
+            {
+              "canonical": "Ambient",
+              "aliases": [
+                "Ambient Music"
+              ]
+            },
+            {
+              "canonical": "Dubstep",
+              "aliases": [
+                "Dub Step"
+              ]
+            },
+            {
+              "canonical": "Reggaeton",
+              "aliases": [
+                "Regueton"
+              ]
+            },
+            {
+              "canonical": "Salsa",
+              "aliases": []
+            },
+            {
+              "canonical": "Trance",
+              "aliases": [
+                "Trance Music"
+              ]
+            },
+            {
+              "canonical": "Drum and Bass",
+              "aliases": [
+                "DnB",
+                "Drum n Bass"
+              ]
+            },
+            {
+              "canonical": "Emo",
+              "aliases": []
+            },
+            {
+              "canonical": "New Wave",
+              "aliases": []
+            },
+            {
+              "canonical": "Synth-Pop",
+              "aliases": [
+                "Synthpop"
+              ]
+            },
+            {
+              "canonical": "Afrobeats",
+              "aliases": [
+                "Afro Beats"
+              ]
+            },
+            {
+              "canonical": "Afrobeat",
+              "aliases": []
+            },
+            {
+              "canonical": "Dancehall",
+              "aliases": [
+                "Dance Hall"
+              ]
+            },
+            {
+              "canonical": "Trap",
+              "aliases": [
+                "Trap Music"
+              ]
+            },
+            {
+              "canonical": "Hard Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Progressive Rock",
+              "aliases": [
+                "Prog",
+                "Prog Rock"
+              ]
+            },
+            {
+              "canonical": "Pop Punk",
+              "aliases": [
+                "Poppunk"
+              ]
+            },
+            {
+              "canonical": "Lo-Fi",
+              "aliases": [
+                "Lofi"
+              ]
+            },
+            {
+              "canonical": "J-Pop",
+              "aliases": [
+                "Jpop",
+                "Japanese Pop"
+              ]
+            },
+            {
+              "canonical": "Bebop",
+              "aliases": [
+                "Be-Bop"
+              ]
+            },
+            {
+              "canonical": "Big Band",
+              "aliases": []
+            },
+            {
+              "canonical": "Doo-Wop",
+              "aliases": [
+                "Doowop"
+              ]
+            },
+            {
+              "canonical": "Ragtime",
+              "aliases": []
+            },
+            {
+              "canonical": "Industrial",
+              "aliases": [
+                "Industrial Music"
+              ]
+            },
+            {
+              "canonical": "Grime",
+              "aliases": []
+            },
+            {
+              "canonical": "Bachata",
+              "aliases": []
+            },
+            {
+              "canonical": "Samba",
+              "aliases": []
+            },
+            {
+              "canonical": "Bossa Nova",
+              "aliases": [
+                "Bossanova"
+              ]
+            },
+            {
+              "canonical": "Musical Theater",
+              "aliases": [
+                "Musical Theatre",
+                "Show Tunes",
+                "Musicals"
+              ]
+            },
+            {
+              "canonical": "Americana",
+              "aliases": []
+            },
+            {
+              "canonical": "Death Metal",
+              "aliases": []
+            },
+            {
+              "canonical": "Thrash Metal",
+              "aliases": [
+                "Thrash"
+              ]
+            },
+            {
+              "canonical": "Black Metal",
+              "aliases": []
+            },
+            {
+              "canonical": "Nu Metal",
+              "aliases": [
+                "Numetal"
+              ]
+            },
+            {
+              "canonical": "Blues Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Folk Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Garage Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Psychedelic Rock",
+              "aliases": [
+                "Psych Rock"
+              ]
+            },
+            {
+              "canonical": "Post-Punk",
+              "aliases": [
+                "Postpunk"
+              ]
+            },
+            {
+              "canonical": "Hardcore Punk",
+              "aliases": []
+            },
+            {
+              "canonical": "Shoegaze",
+              "aliases": [
+                "Shoe Gaze"
+              ]
+            },
+            {
+              "canonical": "Britpop",
+              "aliases": [
+                "Brit Pop"
+              ]
+            },
+            {
+              "canonical": "Hyperpop",
+              "aliases": []
+            },
+            {
+              "canonical": "Drill",
+              "aliases": []
+            },
+            {
+              "canonical": "Jungle",
+              "aliases": []
+            },
+            {
+              "canonical": "Soca",
+              "aliases": []
+            },
+            {
+              "canonical": "Calypso",
+              "aliases": []
+            },
+            {
+              "canonical": "Merengue",
+              "aliases": []
+            },
+            {
+              "canonical": "Cumbia",
+              "aliases": []
+            },
+            {
+              "canonical": "Tango",
+              "aliases": []
+            },
+            {
+              "canonical": "Flamenco",
+              "aliases": []
+            },
+            {
+              "canonical": "Rocksteady",
+              "aliases": []
+            },
+            {
+              "canonical": "Spirituals",
+              "aliases": [
+                "Spiritual"
+              ]
+            },
+            {
+              "canonical": "Chamber Music",
+              "aliases": []
+            },
+            {
+              "canonical": "Dance",
+              "aliases": [
+                "Dance Music"
+              ]
+            },
+            {
+              "canonical": "Honky-Tonk",
+              "aliases": [
+                "Honkytonk"
+              ]
+            },
+            {
+              "canonical": "Outlaw Country",
+              "aliases": []
+            },
+            {
+              "canonical": "Jazz Fusion",
+              "aliases": []
+            },
+            {
+              "canonical": "Indie Pop",
+              "aliases": []
+            },
+            {
+              "canonical": "Classic Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Soft Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Pop Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Southern Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Glam Rock",
+              "aliases": [
+                "Glam"
+              ]
+            },
+            {
+              "canonical": "Dub",
+              "aliases": []
+            },
+            {
+              "canonical": "A Cappella",
+              "aliases": [
+                "Acapella",
+                "Acappella"
+              ]
+            },
+            {
+              "canonical": "Barbershop",
+              "aliases": []
+            },
+            {
+              "canonical": "Screamo",
+              "aliases": []
+            },
+            {
+              "canonical": "Metalcore",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-general",
+          "category": "General Knowledge",
+          "prompt": "List as many traditional birthstones as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Garnet",
+              "aliases": [
+                "Garnets"
+              ]
+            },
+            {
+              "canonical": "Amethyst",
+              "aliases": [
+                "Amethysts"
+              ]
+            },
+            {
+              "canonical": "Aquamarine",
+              "aliases": [
+                "Aqua",
+                "Aqua Marine"
+              ]
+            },
+            {
+              "canonical": "Bloodstone",
+              "aliases": [
+                "Blood Stone",
+                "Heliotrope"
+              ]
+            },
+            {
+              "canonical": "Diamond",
+              "aliases": [
+                "Diamonds"
+              ]
+            },
+            {
+              "canonical": "Emerald",
+              "aliases": [
+                "Emeralds"
+              ]
+            },
+            {
+              "canonical": "Pearl",
+              "aliases": [
+                "Pearls"
+              ]
+            },
+            {
+              "canonical": "Alexandrite",
+              "aliases": []
+            },
+            {
+              "canonical": "Moonstone",
+              "aliases": [
+                "Moon Stone"
+              ]
+            },
+            {
+              "canonical": "Ruby",
+              "aliases": [
+                "Rubies"
+              ]
+            },
+            {
+              "canonical": "Peridot",
+              "aliases": [
+                "Peridote"
+              ]
+            },
+            {
+              "canonical": "Spinel",
+              "aliases": []
+            },
+            {
+              "canonical": "Sardonyx",
+              "aliases": []
+            },
+            {
+              "canonical": "Sapphire",
+              "aliases": [
+                "Saphire"
+              ]
+            },
+            {
+              "canonical": "Opal",
+              "aliases": [
+                "Opals"
+              ]
+            },
+            {
+              "canonical": "Tourmaline",
+              "aliases": []
+            },
+            {
+              "canonical": "Topaz",
+              "aliases": []
+            },
+            {
+              "canonical": "Citrine",
+              "aliases": []
+            },
+            {
+              "canonical": "Turquoise",
+              "aliases": [
+                "Turqoise"
+              ]
+            },
+            {
+              "canonical": "Tanzanite",
+              "aliases": [
+                "Tanzinite"
+              ]
+            },
+            {
+              "canonical": "Zircon",
+              "aliases": [
+                "Blue Zircon"
+              ]
+            },
+            {
+              "canonical": "Lapis Lazuli",
+              "aliases": [
+                "Lapis"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
