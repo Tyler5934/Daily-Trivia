@@ -43,6 +43,15 @@
   let historyLeaderboardRequestId = 0;
   let todayScoresLeaderboardRequestId = 0;
   let resultsPlaceRequestId = 0;
+  let todayScoresCommentsRequestId = 0;
+  let resultsCommentsRequestId = 0;
+  /** Expanded "all comments" state per surface (high-scores | results). */
+  const commentsExpanded = {
+    "high-scores": false,
+    results: false,
+  };
+  /** In-flight reply composer target: { surface, commentId } or null. */
+  let commentsReplyTarget = null;
   /**
    * When set, the results screen is showing a saved Stats run for this
    * YYYY-MM-DD (not a just-finished live play).
@@ -282,6 +291,16 @@
     todayScoresLeaderboardBody: document.getElementById(
       "today-scores-leaderboard-body"
     ),
+    todayScoresComments: document.getElementById("today-scores-comments"),
+    todayScoresCommentsDate: document.getElementById(
+      "today-scores-comments-date"
+    ),
+    todayScoresCommentsBody: document.getElementById(
+      "today-scores-comments-body"
+    ),
+    resultsComments: document.getElementById("results-comments"),
+    resultsCommentsDate: document.getElementById("results-comments-date"),
+    resultsCommentsBody: document.getElementById("results-comments-body"),
     todayScoresCalPrev: document.getElementById("today-scores-cal-prev"),
     todayScoresCalNext: document.getElementById("today-scores-cal-next"),
     todayScoresCalMonth: document.getElementById("today-scores-cal-month"),
@@ -1393,6 +1412,12 @@
     if (els.todayScoresScreen && !els.todayScoresScreen.hidden) {
       loadTodayScoresLeaderboard();
     }
+    if (els.resultsScreen && !els.resultsScreen.hidden) {
+      const commentsDate = viewingHistoryDate || ACTIVE_DATE;
+      if (commentsDate) {
+        loadDayCommentsPanel("results", commentsDate);
+      }
+    }
   }
 
   async function onSignInSubmit(event) {
@@ -1957,6 +1982,403 @@
     if (requestId !== todayScoresLeaderboardRequestId) return;
     els.todayScoresLeaderboardBody.innerHTML = "";
     els.todayScoresLeaderboardBody.appendChild(renderLeaderboardTable(result));
+    loadDayCommentsPanel("high-scores", selected);
+  }
+
+  function commentsSurfaceEls(surface) {
+    if (surface === "results") {
+      return {
+        root: els.resultsComments,
+        dateEl: els.resultsCommentsDate,
+        body: els.resultsCommentsBody,
+      };
+    }
+    return {
+      root: els.todayScoresComments,
+      dateEl: els.todayScoresCommentsDate,
+      body: els.todayScoresCommentsBody,
+    };
+  }
+
+  function formatCommentTime(ms) {
+    const value = Number(ms);
+    if (!Number.isFinite(value) || value <= 0) return "";
+    try {
+      return new Intl.DateTimeFormat("en-US", {
+        month: "short",
+        day: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+        timeZone: "America/New_York",
+      }).format(new Date(value));
+    } catch (err) {
+      return "";
+    }
+  }
+
+  function setCommentsBodyMessage(bodyEl, message) {
+    if (!bodyEl) return;
+    bodyEl.innerHTML = "";
+    const p = document.createElement("p");
+    p.className = "day-comments__message";
+    p.textContent = message;
+    bodyEl.appendChild(p);
+  }
+
+  function buildCommentNode(surface, dateIso, comment, options) {
+    const opts = options || {};
+    const article = document.createElement("article");
+    article.className =
+      "day-comments__item" + (opts.isReply ? " day-comments__item--reply" : "");
+    article.dataset.commentId = comment.id;
+
+    const meta = document.createElement("div");
+    meta.className = "day-comments__meta";
+    const user = document.createElement("p");
+    user.className = "day-comments__user";
+    user.textContent = comment.username || "Player";
+    meta.appendChild(user);
+    const timeLabel = formatCommentTime(comment.createdAt);
+    if (timeLabel) {
+      const time = document.createElement("p");
+      time.className = "day-comments__time";
+      time.textContent = timeLabel;
+      meta.appendChild(time);
+    }
+    article.appendChild(meta);
+
+    const text = document.createElement("p");
+    text.className = "day-comments__text";
+    text.textContent = comment.text || "";
+    article.appendChild(text);
+
+    const actions = document.createElement("div");
+    actions.className = "day-comments__actions";
+
+    const likeBtn = document.createElement("button");
+    likeBtn.type = "button";
+    likeBtn.className =
+      "day-comments__like" + (comment.likedByMe ? " is-liked" : "");
+    likeBtn.textContent =
+      (comment.likedByMe ? "Liked" : "Like") +
+      " · " +
+      String(Number(comment.likeCount) || 0);
+    likeBtn.setAttribute(
+      "aria-label",
+      (comment.likedByMe ? "Liked" : "Like") +
+        " comment by " +
+        (comment.username || "player") +
+        ", " +
+        String(Number(comment.likeCount) || 0) +
+        " likes"
+    );
+    likeBtn.disabled = !!comment.likedByMe;
+    likeBtn.addEventListener("click", function () {
+      onLikeCommentClick(surface, dateIso, comment, opts);
+    });
+    actions.appendChild(likeBtn);
+
+    if (!opts.isReply) {
+      const replyBtn = document.createElement("button");
+      replyBtn.type = "button";
+      replyBtn.className = "day-comments__reply-toggle";
+      const open =
+        commentsReplyTarget &&
+        commentsReplyTarget.surface === surface &&
+        commentsReplyTarget.commentId === comment.id;
+      replyBtn.textContent = open ? "Cancel Reply" : "Reply";
+      replyBtn.addEventListener("click", function () {
+        if (
+          commentsReplyTarget &&
+          commentsReplyTarget.surface === surface &&
+          commentsReplyTarget.commentId === comment.id
+        ) {
+          commentsReplyTarget = null;
+        } else {
+          commentsReplyTarget = { surface: surface, commentId: comment.id };
+        }
+        renderDayCommentsPanel(surface, dateIso, opts.panelResult || null);
+      });
+      actions.appendChild(replyBtn);
+    }
+
+    article.appendChild(actions);
+
+    if (
+      !opts.isReply &&
+      commentsReplyTarget &&
+      commentsReplyTarget.surface === surface &&
+      commentsReplyTarget.commentId === comment.id
+    ) {
+      article.appendChild(
+        buildReplyCompose(surface, dateIso, comment.id, opts.panelResult)
+      );
+    }
+
+    if (!opts.isReply && Array.isArray(comment.replies) && comment.replies.length) {
+      const repliesWrap = document.createElement("div");
+      repliesWrap.className = "day-comments__replies";
+      comment.replies.forEach(function (reply) {
+        repliesWrap.appendChild(
+          buildCommentNode(surface, dateIso, reply, {
+            isReply: true,
+            parentCommentId: comment.id,
+            panelResult: opts.panelResult,
+          })
+        );
+      });
+      article.appendChild(repliesWrap);
+    }
+
+    return article;
+  }
+
+  function buildReplyCompose(surface, dateIso, commentId, panelResult) {
+    const wrap = document.createElement("div");
+    wrap.className = "day-comments__reply-compose";
+    if (!isSignedInWithProfile()) {
+      const prompt = document.createElement("p");
+      prompt.className = "day-comments__signin-prompt";
+      prompt.textContent = "Sign in with an account to reply.";
+      wrap.appendChild(prompt);
+      return wrap;
+    }
+
+    const label = document.createElement("label");
+    label.className = "day-comments__compose-label";
+    label.setAttribute("for", surface + "-reply-" + commentId);
+    label.textContent = "Write a Reply";
+    const input = document.createElement("textarea");
+    input.id = surface + "-reply-" + commentId;
+    input.className = "day-comments__compose-input";
+    input.rows = 3;
+    input.maxLength = 400;
+    input.placeholder = "Share a reply for this day";
+    const actions = document.createElement("div");
+    actions.className = "day-comments__compose-actions";
+    const postBtn = document.createElement("button");
+    postBtn.type = "button";
+    postBtn.className = "btn btn--primary";
+    postBtn.textContent = "Post Reply";
+    const err = document.createElement("p");
+    err.className = "day-comments__compose-error";
+    err.hidden = true;
+    postBtn.addEventListener("click", async function () {
+      err.hidden = true;
+      err.textContent = "";
+      postBtn.disabled = true;
+      const account = getAccount();
+      if (!account || typeof account.postDayReply !== "function") {
+        err.textContent = "Cloud comments aren’t ready yet.";
+        err.hidden = false;
+        postBtn.disabled = false;
+        return;
+      }
+      const result = await account.postDayReply(dateIso, commentId, input.value);
+      postBtn.disabled = false;
+      if (!result || !result.ok) {
+        err.textContent =
+          (result && result.message) || "Couldn’t post that reply. Try again.";
+        err.hidden = false;
+        return;
+      }
+      commentsReplyTarget = null;
+      announce("Reply posted.");
+      await loadDayCommentsPanel(surface, dateIso, { forceExpand: true });
+    });
+    actions.appendChild(postBtn);
+    wrap.appendChild(label);
+    wrap.appendChild(input);
+    wrap.appendChild(actions);
+    wrap.appendChild(err);
+    return wrap;
+  }
+
+  function buildComposeBlock(surface, dateIso) {
+    if (isSignedInWithProfile()) {
+      const wrap = document.createElement("div");
+      wrap.className = "day-comments__compose";
+      const label = document.createElement("label");
+      label.className = "day-comments__compose-label";
+      label.setAttribute("for", surface + "-comment-input");
+      label.textContent = "Add a Comment";
+      const input = document.createElement("textarea");
+      input.id = surface + "-comment-input";
+      input.className = "day-comments__compose-input";
+      input.rows = 3;
+      input.maxLength = 400;
+      input.placeholder = "Say something about this day’s trivia";
+      const actions = document.createElement("div");
+      actions.className = "day-comments__compose-actions";
+      const postBtn = document.createElement("button");
+      postBtn.type = "button";
+      postBtn.className = "btn btn--primary";
+      postBtn.textContent = "Post Comment";
+      const err = document.createElement("p");
+      err.className = "day-comments__compose-error";
+      err.hidden = true;
+      postBtn.addEventListener("click", async function () {
+        err.hidden = true;
+        err.textContent = "";
+        postBtn.disabled = true;
+        const account = getAccount();
+        if (!account || typeof account.postDayComment !== "function") {
+          err.textContent = "Cloud comments aren’t ready yet.";
+          err.hidden = false;
+          postBtn.disabled = false;
+          return;
+        }
+        const result = await account.postDayComment(dateIso, input.value);
+        postBtn.disabled = false;
+        if (!result || !result.ok) {
+          err.textContent =
+            (result && result.message) ||
+            "Couldn’t post that comment. Try again.";
+          err.hidden = false;
+          return;
+        }
+        input.value = "";
+        announce("Comment posted.");
+        await loadDayCommentsPanel(surface, dateIso, { forceExpand: true });
+      });
+      actions.appendChild(postBtn);
+      wrap.appendChild(label);
+      wrap.appendChild(input);
+      wrap.appendChild(actions);
+      wrap.appendChild(err);
+      return wrap;
+    }
+
+    const prompt = document.createElement("p");
+    prompt.className = "day-comments__signin-prompt";
+    prompt.textContent = "Sign in with an account to leave a comment.";
+    return prompt;
+  }
+
+  async function onLikeCommentClick(surface, dateIso, comment, options) {
+    const opts = options || {};
+    const account = getAccount();
+    if (!account) return;
+    let result;
+    if (opts.isReply && opts.parentCommentId) {
+      if (typeof account.likeDayReply !== "function") return;
+      result = await account.likeDayReply(
+        dateIso,
+        opts.parentCommentId,
+        comment.id
+      );
+    } else {
+      if (typeof account.likeDayComment !== "function") return;
+      result = await account.likeDayComment(dateIso, comment.id);
+    }
+    if (!result || !result.ok) {
+      announce(
+        (result && result.message) || "Couldn’t register that like. Try again."
+      );
+      return;
+    }
+    await loadDayCommentsPanel(surface, dateIso);
+  }
+
+  function renderDayCommentsPanel(surface, dateIso, result) {
+    const parts = commentsSurfaceEls(surface);
+    if (!parts.body) return;
+    if (parts.dateEl) {
+      parts.dateEl.textContent = formatShortDate(dateIso);
+    }
+
+    parts.body.innerHTML = "";
+    if (!result) {
+      setCommentsBodyMessage(parts.body, "Loading comments…");
+      return;
+    }
+
+    const comments = Array.isArray(result.comments) ? result.comments : [];
+    const expanded = !!commentsExpanded[surface];
+    const topId = result.topCommentId || (comments[0] && comments[0].id) || null;
+    let visible = comments;
+    if (!expanded && comments.length > 0 && topId) {
+      visible = comments.filter(function (row) {
+        return row.id === topId;
+      });
+      if (visible.length === 0) visible = comments.slice(0, 1);
+    }
+
+    if (comments.length === 0) {
+      const msg = document.createElement("p");
+      msg.className = "day-comments__message";
+      msg.textContent =
+        result.message ||
+        (result.ok
+          ? "No comments for this day yet."
+          : "Couldn’t load comments. Try again in a moment.");
+      parts.body.appendChild(msg);
+    } else {
+      const thread = document.createElement("div");
+      thread.className = "day-comments__thread";
+      visible.forEach(function (comment) {
+        thread.appendChild(
+          buildCommentNode(surface, dateIso, comment, {
+            panelResult: result,
+          })
+        );
+      });
+      parts.body.appendChild(thread);
+
+      if (comments.length > 1) {
+        const expandBtn = document.createElement("button");
+        expandBtn.type = "button";
+        expandBtn.className = "day-comments__expand";
+        expandBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+        expandBtn.textContent = expanded
+          ? "Show Top Comment"
+          : "Show All Comments (" + comments.length + ")";
+        expandBtn.addEventListener("click", function () {
+          commentsExpanded[surface] = !expanded;
+          renderDayCommentsPanel(surface, dateIso, result);
+        });
+        parts.body.appendChild(expandBtn);
+      }
+    }
+
+    parts.body.appendChild(buildComposeBlock(surface, dateIso));
+  }
+
+  async function loadDayCommentsPanel(surface, dateIso, options) {
+    const parts = commentsSurfaceEls(surface);
+    if (!parts.body || !dateIso) return;
+    const opts = options || {};
+    if (opts.forceExpand) commentsExpanded[surface] = true;
+    if (opts.resetExpand) commentsExpanded[surface] = false;
+
+    const requestId =
+      surface === "results"
+        ? ++resultsCommentsRequestId
+        : ++todayScoresCommentsRequestId;
+    renderDayCommentsPanel(surface, dateIso, null);
+
+    const account = getAccount();
+    let result;
+    if (account && typeof account.getDayComments === "function") {
+      result = await account.getDayComments(dateIso);
+    } else {
+      result = {
+        ok: false,
+        reason: "not-ready",
+        date: dateIso,
+        comments: [],
+        topCommentId: null,
+        message:
+          "Cloud comments aren’t ready yet. Scores and play still work as usual.",
+      };
+    }
+
+    if (surface === "results") {
+      if (requestId !== resultsCommentsRequestId) return;
+    } else if (requestId !== todayScoresCommentsRequestId) {
+      return;
+    }
+    renderDayCommentsPanel(surface, dateIso, result);
   }
 
   function renderHistoryWeekBars(history) {
@@ -2291,6 +2713,8 @@
     todayScoresDate = clamped;
     const parts = parseIsoDate(clamped);
     todayScoresCalView = { year: parts.year, monthIndex: parts.monthIndex };
+    commentsExpanded["high-scores"] = false;
+    commentsReplyTarget = null;
     renderTodayScoresCalendar();
     loadTodayScoresLeaderboard(clamped);
     announce("Leaderboard for " + formatDisplayDate(clamped) + ".");
@@ -2577,6 +3001,8 @@
     todayScoresDate = nyCalendarDate();
     const parts = parseIsoDate(todayScoresDate);
     todayScoresCalView = { year: parts.year, monthIndex: parts.monthIndex };
+    commentsExpanded["high-scores"] = false;
+    commentsReplyTarget = null;
     renderTodayScoresCalendar();
     loadTodayScoresLeaderboard(todayScoresDate);
     showScreen("today-scores");
@@ -3237,6 +3663,12 @@
       dateIso: ACTIVE_DATE,
     });
 
+    commentsExpanded.results = false;
+    commentsReplyTarget = null;
+    if (ACTIVE_DATE) {
+      loadDayCommentsPanel("results", ACTIVE_DATE, { resetExpand: true });
+    }
+
     announce(
       "Game over. Your daily score is " + state.totalScore + " points."
     );
@@ -3292,6 +3724,10 @@
       showAnswerDetails: hasDetails,
       dateIso: dateIso,
     });
+
+    commentsExpanded.results = false;
+    commentsReplyTarget = null;
+    loadDayCommentsPanel("results", dateIso, { resetExpand: true });
 
     announce(
       "Saved results for " +

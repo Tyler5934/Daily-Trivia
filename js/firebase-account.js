@@ -412,14 +412,38 @@ function createDisabledApi(reason) {
           "Cloud leaderboards aren’t set up yet. The game still works with local scores.",
       };
     },
+    getDayComments: async function (dateId) {
+      if (shouldUseMockComments()) {
+        return buildMockDayComments(dateId);
+      }
+      return emptyDayCommentsResult(dateId, "not-configured", {
+        message:
+          "Cloud comments aren’t set up yet. Scores and play still work as usual.",
+      });
+    },
+    postDayComment: async function () {
+      return { ok: false, reason: "not-configured", message: "Cloud comments aren’t set up yet." };
+    },
+    postDayReply: async function () {
+      return { ok: false, reason: "not-configured", message: "Cloud comments aren’t set up yet." };
+    },
+    likeDayComment: async function () {
+      return { ok: false, reason: "not-configured", message: "Cloud comments aren’t set up yet." };
+    },
+    likeDayReply: async function () {
+      return { ok: false, reason: "not-configured", message: "Cloud comments aren’t set up yet." };
+    },
     validateEmail: validateEmail,
     validatePassword: validatePassword,
     validateUsername: validateUsername,
+    validateCommentText: validateCommentText,
   };
   return api;
 }
 
 const LEADERBOARD_TOP_LIMIT = 10;
+const COMMENT_TEXT_MAX = 400;
+const LIKE_CLIENT_STORAGE_KEY = "dailyTrivia.likeClientId";
 
 function shouldUseMockLeaderboard() {
   try {
@@ -429,6 +453,137 @@ function shouldUseMockLeaderboard() {
   } catch (err) {
     return false;
   }
+}
+
+function validateCommentText(raw) {
+  const text = String(raw || "").trim();
+  if (!text) {
+    return { ok: false, error: "Write a short comment before posting." };
+  }
+  if (text.length > COMMENT_TEXT_MAX) {
+    return {
+      ok: false,
+      error: "Comments must be " + COMMENT_TEXT_MAX + " characters or fewer.",
+    };
+  }
+  return { ok: true, text: text };
+}
+
+function isValidDateIdString(value) {
+  return typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value);
+}
+
+function emptyDayCommentsResult(dateId, reason, extras) {
+  const extra = extras || {};
+  return {
+    ok: false,
+    reason: reason || "error",
+    date: dateId || null,
+    comments: [],
+    topCommentId: null,
+    message:
+      extra.message || "Couldn’t load comments. Try again in a moment.",
+  };
+}
+
+function shouldUseMockComments() {
+  try {
+    if (window.DAILY_TRIVIA_MOCK_COMMENTS === true) return true;
+    const params = new URLSearchParams(window.location.search);
+    return params.get("mockComments") === "1";
+  } catch (err) {
+    return false;
+  }
+}
+
+function getOrCreateLikeClientId() {
+  try {
+    let id = window.localStorage.getItem(LIKE_CLIENT_STORAGE_KEY);
+    if (id && /^[A-Za-z0-9_-]{16,64}$/.test(id)) return id;
+    id = makeProfileId();
+    window.localStorage.setItem(LIKE_CLIENT_STORAGE_KEY, id);
+    return id;
+  } catch (err) {
+    return makeProfileId();
+  }
+}
+
+function createdAtToMs(value) {
+  if (!value) return 0;
+  if (typeof value.toMillis === "function") return value.toMillis();
+  if (typeof value.toDate === "function") {
+    const d = value.toDate();
+    return d instanceof Date ? d.getTime() : 0;
+  }
+  if (value instanceof Date) return value.getTime();
+  if (typeof value === "number" && Number.isFinite(value)) return value;
+  return 0;
+}
+
+/**
+ * Top comment = highest likeCount; ties go to the newest createdAt.
+ */
+function pickTopCommentId(comments) {
+  if (!Array.isArray(comments) || comments.length === 0) return null;
+  let best = comments[0];
+  for (let i = 1; i < comments.length; i += 1) {
+    const row = comments[i];
+    if (row.likeCount > best.likeCount) {
+      best = row;
+      continue;
+    }
+    if (
+      row.likeCount === best.likeCount &&
+      createdAtToMs(row.createdAt) > createdAtToMs(best.createdAt)
+    ) {
+      best = row;
+    }
+  }
+  return best.id;
+}
+
+function buildMockDayComments(dateId) {
+  const date = isValidDateIdString(dateId) ? dateId : "2026-12-13";
+  const comments = [
+    {
+      id: "mockcomment00000001",
+      profileId: "mockprofile00000001",
+      username: "TriviaFox",
+      text: "That geography question was rough today.",
+      createdAt: Date.now() - 3600000,
+      likeCount: 4,
+      likedByMe: false,
+      replies: [
+        {
+          id: "mockreply000000001",
+          profileId: "mockprofile00000002",
+          username: "QuizOtter",
+          text: "Agreed. I blanked on the river.",
+          createdAt: Date.now() - 1800000,
+          likeCount: 1,
+          likedByMe: false,
+        },
+      ],
+    },
+    {
+      id: "mockcomment00000002",
+      profileId: "mockprofile00000003",
+      username: "DailySage",
+      text: "Perfect category on sports felt great.",
+      createdAt: Date.now() - 7200000,
+      likeCount: 2,
+      likedByMe: false,
+      replies: [],
+    },
+  ];
+  return {
+    ok: true,
+    reason: "mock",
+    date: date,
+    comments: comments,
+    topCommentId: pickTopCommentId(comments),
+    message: null,
+  };
 }
 
 function buildMockLeaderboard(dateId, options) {
@@ -519,6 +674,8 @@ async function createEnabledApi(config) {
       where,
       getCountFromServer,
       runTransaction,
+      writeBatch,
+      increment,
       connectFirestoreEmulator,
     },
   ] = await Promise.all([
@@ -1206,6 +1363,327 @@ async function createEnabledApi(config) {
     }
   }
 
+  function mapCommentDoc(snap, likedByMe) {
+    const data = snap.data() || {};
+    return {
+      id: snap.id,
+      profileId: typeof data.profileId === "string" ? data.profileId : "",
+      username: typeof data.username === "string" ? data.username : "",
+      text: typeof data.text === "string" ? data.text : "",
+      createdAt: createdAtToMs(data.createdAt),
+      likeCount:
+        typeof data.likeCount === "number" && data.likeCount >= 0
+          ? Math.floor(data.likeCount)
+          : 0,
+      likedByMe: !!likedByMe,
+      replies: [],
+    };
+  }
+
+  async function getDayComments(dateId) {
+    if (shouldUseMockComments()) {
+      return buildMockDayComments(dateId);
+    }
+    if (!isValidDateIdString(dateId)) {
+      return emptyDayCommentsResult(dateId, "invalid-date", {
+        message: "Pick a valid date to view comments.",
+      });
+    }
+    const date = dateId;
+    const clientLikeId = getOrCreateLikeClientId();
+    try {
+      const commentsSnap = await getDocs(
+        collection(db, "dayComments", date, "comments")
+      );
+      const comments = [];
+      const commentDocs = [];
+      commentsSnap.forEach(function (commentSnap) {
+        commentDocs.push(commentSnap);
+      });
+
+      for (let i = 0; i < commentDocs.length; i += 1) {
+        const commentSnap = commentDocs[i];
+        const likeRef = doc(
+          db,
+          "dayComments",
+          date,
+          "comments",
+          commentSnap.id,
+          "likes",
+          clientLikeId
+        );
+        let likedByMe = false;
+        try {
+          const likeSnap = await getDoc(likeRef);
+          likedByMe = likeSnap.exists();
+        } catch (likeErr) {
+          likedByMe = false;
+        }
+
+        const comment = mapCommentDoc(commentSnap, likedByMe);
+        const repliesSnap = await getDocs(
+          collection(
+            db,
+            "dayComments",
+            date,
+            "comments",
+            commentSnap.id,
+            "replies"
+          )
+        );
+        const replies = [];
+        const replyDocs = [];
+        repliesSnap.forEach(function (replySnap) {
+          replyDocs.push(replySnap);
+        });
+        for (let r = 0; r < replyDocs.length; r += 1) {
+          const replySnap = replyDocs[r];
+          const replyLikeRef = doc(
+            db,
+            "dayComments",
+            date,
+            "comments",
+            commentSnap.id,
+            "replies",
+            replySnap.id,
+            "likes",
+            clientLikeId
+          );
+          let replyLiked = false;
+          try {
+            const replyLikeSnap = await getDoc(replyLikeRef);
+            replyLiked = replyLikeSnap.exists();
+          } catch (replyLikeErr) {
+            replyLiked = false;
+          }
+          const reply = mapCommentDoc(replySnap, replyLiked);
+          delete reply.replies;
+          replies.push(reply);
+        }
+        replies.sort(function (a, b) {
+          return a.createdAt - b.createdAt;
+        });
+        comment.replies = replies;
+        comments.push(comment);
+      }
+
+      comments.sort(function (a, b) {
+        if (b.likeCount !== a.likeCount) return b.likeCount - a.likeCount;
+        return b.createdAt - a.createdAt;
+      });
+
+      return {
+        ok: true,
+        reason: null,
+        date: date,
+        comments: comments,
+        topCommentId: pickTopCommentId(comments),
+        message:
+          comments.length === 0 ? "No comments for this day yet." : null,
+      };
+    } catch (err) {
+      console.warn("Day comments fetch failed:", err);
+      return emptyDayCommentsResult(date, "error");
+    }
+  }
+
+  function commentCreatePayload(date, text) {
+    return {
+      date: date,
+      profileId: state.profileId,
+      username: state.username,
+      text: text,
+      createdAt: new Date(),
+      likeCount: 0,
+    };
+  }
+
+  async function postDayComment(dateId, rawText) {
+    if (state.status !== "signed_in" || !state.profileId || !state.username) {
+      return {
+        ok: false,
+        reason: "not-signed-in",
+        message: "Sign in with an account to post a comment.",
+      };
+    }
+    if (!isValidDateIdString(dateId)) {
+      return {
+        ok: false,
+        reason: "invalid-date",
+        message: "Pick a valid date before commenting.",
+      };
+    }
+    const checked = validateCommentText(rawText);
+    if (!checked.ok) {
+      return { ok: false, reason: "invalid", message: checked.error };
+    }
+    try {
+      const ref = doc(collection(db, "dayComments", dateId, "comments"));
+      const payload = commentCreatePayload(dateId, checked.text);
+      await setDoc(ref, payload);
+      return {
+        ok: true,
+        comment: {
+          id: ref.id,
+          profileId: payload.profileId,
+          username: payload.username,
+          text: payload.text,
+          createdAt: Date.now(),
+          likeCount: 0,
+          likedByMe: false,
+          replies: [],
+        },
+      };
+    } catch (err) {
+      console.warn("Post comment failed:", err);
+      return {
+        ok: false,
+        reason: "error",
+        message: "Couldn’t post that comment. Try again.",
+        code: firebaseErrorCode(err) || null,
+      };
+    }
+  }
+
+  async function postDayReply(dateId, commentId, rawText) {
+    if (state.status !== "signed_in" || !state.profileId || !state.username) {
+      return {
+        ok: false,
+        reason: "not-signed-in",
+        message: "Sign in with an account to reply.",
+      };
+    }
+    if (!isValidDateIdString(dateId) || typeof commentId !== "string" || !commentId) {
+      return {
+        ok: false,
+        reason: "invalid",
+        message: "Couldn’t find that comment.",
+      };
+    }
+    const checked = validateCommentText(rawText);
+    if (!checked.ok) {
+      return { ok: false, reason: "invalid", message: checked.error };
+    }
+    try {
+      const parentRef = doc(db, "dayComments", dateId, "comments", commentId);
+      const parentSnap = await getDoc(parentRef);
+      if (!parentSnap.exists()) {
+        return {
+          ok: false,
+          reason: "missing",
+          message: "That comment is no longer available.",
+        };
+      }
+      const ref = doc(
+        collection(db, "dayComments", dateId, "comments", commentId, "replies")
+      );
+      const payload = commentCreatePayload(dateId, checked.text);
+      await setDoc(ref, payload);
+      return {
+        ok: true,
+        reply: {
+          id: ref.id,
+          profileId: payload.profileId,
+          username: payload.username,
+          text: payload.text,
+          createdAt: Date.now(),
+          likeCount: 0,
+          likedByMe: false,
+        },
+      };
+    } catch (err) {
+      console.warn("Post reply failed:", err);
+      return {
+        ok: false,
+        reason: "error",
+        message: "Couldn’t post that reply. Try again.",
+        code: firebaseErrorCode(err) || null,
+      };
+    }
+  }
+
+  async function likeTarget(parentRef, likesCollectionPath) {
+    const clientLikeId = getOrCreateLikeClientId();
+    const likeRef = doc(
+      db,
+      ...likesCollectionPath.concat([clientLikeId])
+    );
+    try {
+      const existing = await getDoc(likeRef);
+      if (existing.exists()) {
+        return { ok: true, alreadyLiked: true };
+      }
+      const batch = writeBatch(db);
+      batch.set(likeRef, { createdAt: new Date() });
+      batch.update(parentRef, { likeCount: increment(1) });
+      await batch.commit();
+      return { ok: true, alreadyLiked: false };
+    } catch (err) {
+      const code = firebaseErrorCode(err);
+      if (code === "already-exists" || code === "permission-denied") {
+        try {
+          const again = await getDoc(likeRef);
+          if (again.exists()) {
+            return { ok: true, alreadyLiked: true };
+          }
+        } catch (ignore) {
+          /* fall through */
+        }
+      }
+      console.warn("Like failed:", err);
+      return {
+        ok: false,
+        reason: "error",
+        message: "Couldn’t register that like. Try again.",
+        code: code || null,
+      };
+    }
+  }
+
+  async function likeDayComment(dateId, commentId) {
+    if (!isValidDateIdString(dateId) || typeof commentId !== "string" || !commentId) {
+      return { ok: false, reason: "invalid", message: "Couldn’t like that comment." };
+    }
+    const parentRef = doc(db, "dayComments", dateId, "comments", commentId);
+    return likeTarget(parentRef, [
+      "dayComments",
+      dateId,
+      "comments",
+      commentId,
+      "likes",
+    ]);
+  }
+
+  async function likeDayReply(dateId, commentId, replyId) {
+    if (
+      !isValidDateIdString(dateId) ||
+      typeof commentId !== "string" ||
+      !commentId ||
+      typeof replyId !== "string" ||
+      !replyId
+    ) {
+      return { ok: false, reason: "invalid", message: "Couldn’t like that reply." };
+    }
+    const parentRef = doc(
+      db,
+      "dayComments",
+      dateId,
+      "comments",
+      commentId,
+      "replies",
+      replyId
+    );
+    return likeTarget(parentRef, [
+      "dayComments",
+      dateId,
+      "comments",
+      commentId,
+      "replies",
+      replyId,
+      "likes",
+    ]);
+  }
+
   return {
     configured: true,
     ready: true,
@@ -1238,9 +1716,15 @@ async function createEnabledApi(config) {
     enrichScoreDetails: enrichScoreDetails,
     getHistoryMap: getHistoryMap,
     getDailyLeaderboard: getDailyLeaderboard,
+    getDayComments: getDayComments,
+    postDayComment: postDayComment,
+    postDayReply: postDayReply,
+    likeDayComment: likeDayComment,
+    likeDayReply: likeDayReply,
     validateEmail: validateEmail,
     validatePassword: validatePassword,
     validateUsername: validateUsername,
+    validateCommentText: validateCommentText,
   };
 }
 

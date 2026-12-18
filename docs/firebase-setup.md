@@ -12,6 +12,7 @@ This guide walks through creating a free Firebase project and wiring it to the G
 - A **unique public username** chosen after first sign-up (the only public player info)
 - **Synced score history** across devices (first completed play per date)
 - **Daily global leaderboards** (username + score) on Stats and High Scores
+- **Day comments** on High Scores and the post-run results page (threaded replies; likes work signed out)
 
 ## How auth works (and a tradeoff)
 
@@ -23,9 +24,24 @@ Accounts use Firebase Authentication’s **Email/Password** provider with the pl
 | Username | Firestore `usernames/…` and `profiles/…` | Yes (username only) |
 | Daily scores | `profiles/{id}/scores/{date}` | **No**: only the signed-in owner (may include per-question answer details) |
 | Daily leaderboard rows | `leaderboards/{date}/entries/{profileId}` | Yes (username + score only) |
+| Day comments + replies | `dayComments/{date}/comments/…` (+ `replies`) | Yes (username + text + likeCount) |
+| Comment/reply likes | `…/likes/{clientLikeId}` | Yes (receipt timestamp only) |
 | Auth uid → internal profile id | `users/{uid}` | **No**: only that signed-in user |
 
 **Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, Auth uid, or answer-by-answer details. Private score docs may include a `detailsJson` blob (prompt plus found, missed, and wrong-guess lists) for Stats sync across devices; category maps stay score-only.
+
+### Day comments (data model)
+
+| Path | Who can write | Notes |
+| --- | --- | --- |
+| `dayComments/{date}/comments/{commentId}` | Signed-in profile owner (create) | `date`, `profileId`, `username`, `text` (1–400 chars), `createdAt`, `likeCount` (must start at 0) |
+| `…/replies/{replyId}` | Signed-in profile owner (create) | Same fields as a top-level comment |
+| `…/likes/{clientLikeId}` | Anyone, create-once | Browser token in `localStorage`; only `{ createdAt }` |
+| Parent `likeCount` | Anyone, `+1` only | Updated in the same client batch as the like receipt |
+
+**Top comment** on High Scores / results: highest `likeCount`, newest `createdAt` on ties.
+
+**Like abuse tradeoff:** without App Check or Cloud Functions, a determined client can mint many like tokens or bump `likeCount` without a matching receipt. Soft defenses in rules: create-once likes, `likeCount` may rise by exactly 1 per write, no deletes/edits of text, no email/uid fields. That is enough for casual play; it is not a hard anti-spam guarantee.
 
 Because email is real, **Forgot Password** and verification emails work. There is no anonymous / username-only Auth path in this build.
 
@@ -75,7 +91,7 @@ Password-reset and verification emails link back through Firebase; keeping this 
 
 The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
-**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example private score docs with optional `detailsJson`, one-time detail enrichment updates, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new runs that store answer details, or repairs that add `detailsJson` to an older lean score doc).
+**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example day comments under `dayComments/{date}/…`, private score docs with optional `detailsJson`, one-time detail enrichment updates, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new comments/replies/likes, new runs that store answer details, or repairs that add `detailsJson` to an older lean score doc). **After merging day-comments changes, Tyler must republish rules before comments work on the live site.**
 
 ### Option A: Console paste (rules) + CLI (indexes)
 
@@ -128,9 +144,11 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 5. Finish a day’s run → open **Stats** and confirm the score appears.
 6. On **Stats**, confirm the embedded leaderboard shows **today’s** board (username + score; your row highlighted when applicable). Tap a **played** day to open saved results. Prior days’ boards are on **High Scores**, not Stats.
 7. Open **High Scores** and confirm today’s leaderboard loads (readable while signed out); pick another past date and confirm that day’s board loads.
-8. On another browser/device, **Sign In** with the same email → history should sync.
-9. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
-10. **Sign Out** → the game still works; history falls back to this browser’s local scores; public leaderboards still load.
+8. On **High Scores**, confirm the **Comments** section shows the top comment (or an empty state), expands to all comments, and that likes work while signed out. Signed out, the compose area is a greyed-out sign-in prompt; signed in, you can post a comment or reply.
+9. Finish a day while signed in and confirm the results page shows the same comments UI near the top (under the score), with a visible compose box.
+10. On another browser/device, **Sign In** with the same email → history should sync.
+11. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
+12. **Sign Out** → the game still works; history falls back to this browser’s local scores; public leaderboards and comments still load.
 
 ### Local check without real credentials
 

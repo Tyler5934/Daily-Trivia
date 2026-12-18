@@ -652,6 +652,302 @@ describe("daily leaderboards", () => {
   });
 });
 
+function validComment(date, username, profileId) {
+  return {
+    date,
+    profileId: profileId || PROFILE_A,
+    username: username || "Alpha_One",
+    text: "That sports category was tough.",
+    createdAt: Timestamp.now(),
+    likeCount: 0,
+  };
+}
+
+const CLIENT_LIKE_A = "clientlikeaaaaaaaaaa";
+const CLIENT_LIKE_B = "clientlikebbbbbbbbbb";
+const COMMENT_A = "commentaaaaaaaaaaaaaa";
+const REPLY_A = "replyaaaaaaaaaaaaaaaa";
+
+describe("day comments", () => {
+  const date = pastDate();
+
+  beforeEach(async () => {
+    await seedOwnerA();
+  });
+
+  it("allows a signed-in profile owner to create a comment", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      )
+    );
+  });
+
+  it("allows public reads of comments and replies", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A, "replies", REPLY_A),
+        validComment(date)
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertSucceeds(
+      getDoc(doc(db, "dayComments", date, "comments", COMMENT_A))
+    );
+    await assertSucceeds(
+      getDocs(collection(db, "dayComments", date, "comments"))
+    );
+    await assertSucceeds(
+      getDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A, "replies", REPLY_A)
+      )
+    );
+  });
+
+  it("denies unauthenticated comment creates", async () => {
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      )
+    );
+  });
+
+  it("denies comments that include email or auth uid fields", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      setDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        ...validComment(date),
+        email: "leak@example.com",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        ...validComment(date),
+        uid: USER_A,
+      })
+    );
+  });
+
+  it("denies comments with empty or oversized text", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      setDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        ...validComment(date),
+        text: "",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        ...validComment(date),
+        text: "x".repeat(401),
+      })
+    );
+  });
+
+  it("denies creating a comment with a non-zero likeCount", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      setDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        ...validComment(date),
+        likeCount: 3,
+      })
+    );
+  });
+
+  it("allows a signed-in user to reply under a comment", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+    });
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A, "replies", REPLY_A),
+        validComment(date)
+      )
+    );
+  });
+
+  it("allows anonymous like receipt + likeCount bump together", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    const commentRef = doc(db, "dayComments", date, "comments", COMMENT_A);
+    const likeRef = doc(
+      db,
+      "dayComments",
+      date,
+      "comments",
+      COMMENT_A,
+      "likes",
+      CLIENT_LIKE_A
+    );
+    const batch = writeBatch(db);
+    batch.set(likeRef, { createdAt: Timestamp.now() });
+    batch.update(commentRef, { likeCount: 1 });
+    await assertSucceeds(batch.commit());
+  });
+
+  it("denies reusing the same client like id on a comment", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A, "likes", CLIENT_LIKE_A),
+        { createdAt: Timestamp.now() }
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(
+      setDoc(
+        doc(
+          db,
+          "dayComments",
+          date,
+          "comments",
+          COMMENT_A,
+          "likes",
+          CLIENT_LIKE_A
+        ),
+        { createdAt: Timestamp.now() }
+      )
+    );
+  });
+
+  it("denies likeCount jumps greater than +1", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(
+      updateDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        likeCount: 5,
+      })
+    );
+  });
+
+  it("denies editing comment text after create", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+    });
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      updateDoc(doc(db, "dayComments", date, "comments", COMMENT_A), {
+        text: "Edited after the fact",
+      })
+    );
+  });
+
+  it("denies deleting comments or likes", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A, "likes", CLIENT_LIKE_A),
+        { createdAt: Timestamp.now() }
+      );
+    });
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      deleteDoc(doc(db, "dayComments", date, "comments", COMMENT_A))
+    );
+    await assertFails(
+      deleteDoc(
+        doc(
+          db,
+          "dayComments",
+          date,
+          "comments",
+          COMMENT_A,
+          "likes",
+          CLIENT_LIKE_A
+        )
+      )
+    );
+  });
+
+  it("allows anonymous like bump on a reply", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A),
+        validComment(date)
+      );
+      await setDoc(
+        doc(db, "dayComments", date, "comments", COMMENT_A, "replies", REPLY_A),
+        validComment(date)
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    const replyRef = doc(
+      db,
+      "dayComments",
+      date,
+      "comments",
+      COMMENT_A,
+      "replies",
+      REPLY_A
+    );
+    const likeRef = doc(
+      db,
+      "dayComments",
+      date,
+      "comments",
+      COMMENT_A,
+      "replies",
+      REPLY_A,
+      "likes",
+      CLIENT_LIKE_B
+    );
+    const batch = writeBatch(db);
+    batch.set(likeRef, { createdAt: Timestamp.now() });
+    batch.update(replyRef, { likeCount: 1 });
+    await assertSucceeds(batch.commit());
+  });
+
+  it("denies future comment dates", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const bad = futureDate();
+    await assertFails(
+      setDoc(
+        doc(db, "dayComments", bad, "comments", COMMENT_A),
+        validComment(bad)
+      )
+    );
+  });
+});
+
 describe("smoke", () => {
   it("loads non-empty rules", () => {
     assert.ok(RULES.includes("rules_version"));
@@ -659,5 +955,6 @@ describe("smoke", () => {
     assert.ok(RULES.includes("match /usernames/{nameKey}"));
     assert.ok(RULES.includes("match /scores/{dateId}"));
     assert.ok(RULES.includes("match /leaderboards/{dateId}"));
+    assert.ok(RULES.includes("match /dayComments/{dateId}"));
   });
 });
