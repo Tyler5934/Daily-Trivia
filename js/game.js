@@ -42,6 +42,8 @@
   /** Monotonic token so stale leaderboard fetches don’t paint over newer ones. */
   let historyLeaderboardRequestId = 0;
   let todayScoresLeaderboardRequestId = 0;
+  /** Last High Scores board paint, so dropdown toggles can redraw without refetching. */
+  let todayScoresLeaderboardPaint = null;
   let resultsPlaceRequestId = 0;
   let todayScoresCommentsRequestId = 0;
   let resultsCommentsRequestId = 0;
@@ -50,6 +52,16 @@
     "high-scores": false,
     results: false,
   };
+  /**
+   * Per-comment reply threads start collapsed. Keys are comment ids,
+   * grouped by surface (high-scores | results).
+   */
+  const commentsRepliesExpanded = {
+    "high-scores": {},
+    results: {},
+  };
+  /** High Scores dropdown open state keyed by date + profileId. */
+  const highScoresAnswersExpanded = {};
   /** In-flight reply composer target: { surface, commentId } or null. */
   let commentsReplyTarget = null;
   /**
@@ -1823,7 +1835,133 @@
     );
   }
 
-  function renderLeaderboardTable(result) {
+  function highScoresExpandKey(dateIso, profileId) {
+    return String(dateIso || "") + ":" + String(profileId || "");
+  }
+
+  function appendLeaderboardPlayerRow(tbody, row, options) {
+    const opts = options || {};
+    const expandable = !!opts.expandable;
+    const dateIso = opts.dateIso || "";
+    const colspan = expandable ? 4 : 3;
+    const expandKey = highScoresExpandKey(dateIso, row.profileId);
+    const expanded = expandable && !!highScoresAnswersExpanded[expandKey];
+
+    const tr = document.createElement("tr");
+    tr.className = "leaderboard__row";
+    if (row.isYou) tr.classList.add("leaderboard__row--you");
+    if (expandable) tr.classList.add("leaderboard__row--expandable");
+
+    const rankTd = document.createElement("td");
+    rankTd.textContent = String(row.rank);
+    const nameTd = document.createElement("td");
+    nameTd.textContent = row.isYou
+      ? row.username + " (You)"
+      : row.username;
+    const scoreTd = document.createElement("td");
+    scoreTd.className = "leaderboard__score";
+    scoreTd.textContent = String(row.score);
+    tr.appendChild(rankTd);
+    tr.appendChild(nameTd);
+    tr.appendChild(scoreTd);
+
+    if (expandable) {
+      const toggleTd = document.createElement("td");
+      toggleTd.className = "leaderboard__toggle-cell";
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "leaderboard__toggle";
+      toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      toggle.setAttribute(
+        "aria-label",
+        (expanded ? "Hide Answers for " : "Show Answers for ") +
+          (row.username || "player")
+      );
+      toggle.textContent = expanded ? "Hide Answers" : "Show Answers";
+      toggle.addEventListener("click", function (event) {
+        event.stopPropagation();
+        highScoresAnswersExpanded[expandKey] = !expanded;
+        if (typeof opts.onToggle === "function") opts.onToggle();
+      });
+      toggleTd.appendChild(toggle);
+      tr.appendChild(toggleTd);
+      tr.addEventListener("click", function () {
+        highScoresAnswersExpanded[expandKey] = !expanded;
+        if (typeof opts.onToggle === "function") opts.onToggle();
+      });
+    }
+
+    tbody.appendChild(tr);
+
+    if (expandable && expanded) {
+      const detailsTr = document.createElement("tr");
+      detailsTr.className = "leaderboard__details-row";
+      if (row.isYou) detailsTr.classList.add("leaderboard__row--you");
+      const detailsTd = document.createElement("td");
+      detailsTd.colSpan = colspan;
+      detailsTd.appendChild(buildLeaderboardAnswerDetails(row));
+      detailsTr.appendChild(detailsTd);
+      tbody.appendChild(detailsTr);
+    }
+  }
+
+  function buildLeaderboardAnswerDetails(row) {
+    const wrap = document.createElement("div");
+    wrap.className = "leaderboard__details";
+    if (!row || !row.hasAnswers || !Array.isArray(row.answers) || !row.answers.length) {
+      const note = document.createElement("p");
+      note.className = "leaderboard__answers-note";
+      note.textContent =
+        "Answer details were not saved for this play.";
+      wrap.appendChild(note);
+      return wrap;
+    }
+
+    row.answers.forEach(function (block) {
+      const item = document.createElement("div");
+      item.className = "leaderboard__answer-block";
+      const found = Array.isArray(block.found) ? block.found : [];
+      const heading = document.createElement("p");
+      heading.className = "leaderboard__answer-head";
+      const category = block.category || "Question";
+      heading.textContent =
+        category +
+        ": " +
+        found.length +
+        (found.length === 1 ? " Answer" : " Answers");
+      item.appendChild(heading);
+      if (block.prompt) {
+        const prompt = document.createElement("p");
+        prompt.className = "leaderboard__answer-prompt";
+        prompt.textContent = block.prompt;
+        item.appendChild(prompt);
+      }
+      const foundLabel = document.createElement("p");
+      foundLabel.className = "leaderboard__answer-found-label";
+      foundLabel.textContent = "Correct Answers Found";
+      item.appendChild(foundLabel);
+      if (found.length === 0) {
+        const empty = document.createElement("p");
+        empty.className = "leaderboard__answers-note";
+        empty.textContent = "None found this round.";
+        item.appendChild(empty);
+      } else {
+        const list = document.createElement("ul");
+        list.className = "leaderboard__answer-found";
+        found.forEach(function (answer) {
+          const li = document.createElement("li");
+          li.textContent = answer;
+          list.appendChild(li);
+        });
+        item.appendChild(list);
+      }
+      wrap.appendChild(item);
+    });
+    return wrap;
+  }
+
+  function renderLeaderboardTable(result, options) {
+    const opts = options || {};
     const wrap = document.createElement("div");
     if (!result || !result.ok) {
       const msg = document.createElement("p");
@@ -1848,25 +1986,13 @@
     table.className = "leaderboard__table";
     table.setAttribute("aria-label", "Top Scores");
     const thead = document.createElement("thead");
-    thead.innerHTML =
-      "<tr><th scope=\"col\">Rank</th><th scope=\"col\">Username</th><th scope=\"col\">Score</th></tr>";
+    thead.innerHTML = opts.expandable
+      ? "<tr><th scope=\"col\">Rank</th><th scope=\"col\">Username</th><th scope=\"col\">Score</th><th scope=\"col\">Answers</th></tr>"
+      : "<tr><th scope=\"col\">Rank</th><th scope=\"col\">Username</th><th scope=\"col\">Score</th></tr>";
     table.appendChild(thead);
     const tbody = document.createElement("tbody");
     result.top.forEach(function (row) {
-      const tr = document.createElement("tr");
-      if (row.isYou) tr.className = "leaderboard__row--you";
-      const rankTd = document.createElement("td");
-      rankTd.textContent = String(row.rank);
-      const nameTd = document.createElement("td");
-      nameTd.textContent = row.isYou
-        ? row.username + " (You)"
-        : row.username;
-      const scoreTd = document.createElement("td");
-      scoreTd.textContent = String(row.score);
-      tr.appendChild(rankTd);
-      tr.appendChild(nameTd);
-      tr.appendChild(scoreTd);
-      tbody.appendChild(tr);
+      appendLeaderboardPlayerRow(tbody, row, opts);
     });
     table.appendChild(tbody);
     wrap.appendChild(table);
@@ -1881,19 +2007,14 @@
       const youTable = document.createElement("table");
       youTable.className = "leaderboard__table";
       youTable.setAttribute("aria-label", "Your Rank");
+      const youHead = document.createElement("thead");
+      if (opts.expandable) {
+        youHead.innerHTML =
+          "<tr><th scope=\"col\">Rank</th><th scope=\"col\">Username</th><th scope=\"col\">Score</th><th scope=\"col\">Answers</th></tr>";
+        youTable.appendChild(youHead);
+      }
       const youBody = document.createElement("tbody");
-      const tr = document.createElement("tr");
-      tr.className = "leaderboard__row--you";
-      const rankTd = document.createElement("td");
-      rankTd.textContent = String(result.you.rank);
-      const nameTd = document.createElement("td");
-      nameTd.textContent = result.you.username + " (You)";
-      const scoreTd = document.createElement("td");
-      scoreTd.textContent = String(result.you.score);
-      tr.appendChild(rankTd);
-      tr.appendChild(nameTd);
-      tr.appendChild(scoreTd);
-      youBody.appendChild(tr);
+      appendLeaderboardPlayerRow(youBody, result.you, opts);
       youTable.appendChild(youBody);
       block.appendChild(youTable);
       wrap.appendChild(block);
@@ -1967,7 +2088,9 @@
     const account = getAccount();
     let result;
     if (account && typeof account.getDailyLeaderboard === "function") {
-      result = await account.getDailyLeaderboard(selected);
+      result = await account.getDailyLeaderboard(selected, {
+        includeAnswers: true,
+      });
     } else {
       result = {
         ok: false,
@@ -1980,9 +2103,23 @@
       };
     }
     if (requestId !== todayScoresLeaderboardRequestId) return;
-    els.todayScoresLeaderboardBody.innerHTML = "";
-    els.todayScoresLeaderboardBody.appendChild(renderLeaderboardTable(result));
+    todayScoresLeaderboardPaint = { dateIso: selected, result: result };
+    paintTodayScoresLeaderboard();
     loadDayCommentsPanel("high-scores", selected);
+  }
+
+  function paintTodayScoresLeaderboard() {
+    if (!els.todayScoresLeaderboardBody || !todayScoresLeaderboardPaint) return;
+    const result = todayScoresLeaderboardPaint.result;
+    const dateIso = todayScoresLeaderboardPaint.dateIso;
+    els.todayScoresLeaderboardBody.innerHTML = "";
+    els.todayScoresLeaderboardBody.appendChild(
+      renderLeaderboardTable(result, {
+        expandable: true,
+        dateIso: dateIso,
+        onToggle: paintTodayScoresLeaderboard,
+      })
+    );
   }
 
   function commentsSurfaceEls(surface) {
@@ -2116,18 +2253,40 @@
     }
 
     if (!opts.isReply && Array.isArray(comment.replies) && comment.replies.length) {
-      const repliesWrap = document.createElement("div");
-      repliesWrap.className = "day-comments__replies";
-      comment.replies.forEach(function (reply) {
-        repliesWrap.appendChild(
-          buildCommentNode(surface, dateIso, reply, {
-            isReply: true,
-            parentCommentId: comment.id,
-            panelResult: opts.panelResult,
-          })
-        );
+      const repliesOpen = !!(
+        commentsRepliesExpanded[surface] &&
+        commentsRepliesExpanded[surface][comment.id]
+      );
+      const repliesToggle = document.createElement("button");
+      repliesToggle.type = "button";
+      repliesToggle.className = "day-comments__replies-toggle";
+      repliesToggle.setAttribute("aria-expanded", repliesOpen ? "true" : "false");
+      repliesToggle.textContent = repliesOpen
+        ? "Hide Replies"
+        : "Show Replies (" + comment.replies.length + ")";
+      repliesToggle.addEventListener("click", function () {
+        if (!commentsRepliesExpanded[surface]) {
+          commentsRepliesExpanded[surface] = {};
+        }
+        commentsRepliesExpanded[surface][comment.id] = !repliesOpen;
+        renderDayCommentsPanel(surface, dateIso, opts.panelResult || null);
       });
-      article.appendChild(repliesWrap);
+      article.appendChild(repliesToggle);
+
+      if (repliesOpen) {
+        const repliesWrap = document.createElement("div");
+        repliesWrap.className = "day-comments__replies";
+        comment.replies.forEach(function (reply) {
+          repliesWrap.appendChild(
+            buildCommentNode(surface, dateIso, reply, {
+              isReply: true,
+              parentCommentId: comment.id,
+              panelResult: opts.panelResult,
+            })
+          );
+        });
+        article.appendChild(repliesWrap);
+      }
     }
 
     return article;
@@ -2183,6 +2342,10 @@
         return;
       }
       commentsReplyTarget = null;
+      if (!commentsRepliesExpanded[surface]) {
+        commentsRepliesExpanded[surface] = {};
+      }
+      commentsRepliesExpanded[surface][commentId] = true;
       announce("Reply posted.");
       await loadDayCommentsPanel(surface, dateIso, { forceExpand: true });
     });
@@ -2349,7 +2512,10 @@
     if (!parts.body || !dateIso) return;
     const opts = options || {};
     if (opts.forceExpand) commentsExpanded[surface] = true;
-    if (opts.resetExpand) commentsExpanded[surface] = false;
+    if (opts.resetExpand) {
+      commentsExpanded[surface] = false;
+      commentsRepliesExpanded[surface] = {};
+    }
 
     const requestId =
       surface === "results"
@@ -2714,6 +2880,7 @@
     const parts = parseIsoDate(clamped);
     todayScoresCalView = { year: parts.year, monthIndex: parts.monthIndex };
     commentsExpanded["high-scores"] = false;
+    commentsRepliesExpanded["high-scores"] = {};
     commentsReplyTarget = null;
     renderTodayScoresCalendar();
     loadTodayScoresLeaderboard(clamped);
@@ -3002,6 +3169,7 @@
     const parts = parseIsoDate(todayScoresDate);
     todayScoresCalView = { year: parts.year, monthIndex: parts.monthIndex };
     commentsExpanded["high-scores"] = false;
+    commentsRepliesExpanded["high-scores"] = {};
     commentsReplyTarget = null;
     renderTodayScoresCalendar();
     loadTodayScoresLeaderboard(todayScoresDate);
@@ -3664,6 +3832,7 @@
     });
 
     commentsExpanded.results = false;
+    commentsRepliesExpanded.results = {};
     commentsReplyTarget = null;
     if (ACTIVE_DATE) {
       loadDayCommentsPanel("results", ACTIVE_DATE, { resetExpand: true });
@@ -3726,6 +3895,7 @@
     });
 
     commentsExpanded.results = false;
+    commentsRepliesExpanded.results = {};
     commentsReplyTarget = null;
     loadDayCommentsPanel("results", dateIso, { resetExpand: true });
 

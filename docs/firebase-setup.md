@@ -12,7 +12,8 @@ This guide walks through creating a free Firebase project and wiring it to the G
 - A **unique public username** chosen after first sign-up (the only public player info)
 - **Synced score history** across devices (first completed play per date)
 - **Daily global leaderboards** (username + score) on Stats and High Scores
-- **Day comments** on High Scores and the post-run results page (threaded replies; likes work signed out)
+- **Public found-answer lists** for each High Scores player row (category, prompt, and correct answers found)
+- **Day comments** on High Scores and the post-run results page (threaded replies start collapsed; likes work signed out)
 
 ## How auth works (and a tradeoff)
 
@@ -24,11 +25,12 @@ Accounts use Firebase Authentication’s **Email/Password** provider with the pl
 | Username | Firestore `usernames/…` and `profiles/…` | Yes (username only) |
 | Daily scores | `profiles/{id}/scores/{date}` | **No**: only the signed-in owner (may include per-question answer details) |
 | Daily leaderboard rows | `leaderboards/{date}/entries/{profileId}` | Yes (username + score only) |
+| Daily found-answer lists | `leaderboards/{date}/answers/{profileId}` | Yes (category, prompt, found answers; no email, missed, or wrong guesses) |
 | Day comments + replies | `dayComments/{date}/comments/…` (+ `replies`) | Yes (username + text + likeCount) |
 | Comment/reply likes | `…/likes/{clientLikeId}` | Yes (receipt timestamp only) |
 | Auth uid → internal profile id | `users/{uid}` | **No**: only that signed-in user |
 
-**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, Auth uid, or answer-by-answer details. Private score docs may include a `detailsJson` blob (prompt plus found, missed, and wrong-guess lists) for Stats sync across devices; category maps stay score-only.
+**Never written to Firestore:** the player’s email (or any other Auth profile fields). Public docs are keyed by a random internal profile id, not the Auth uid. Leaderboard rows never store email, display name, or Auth uid. Private score docs may include a `detailsJson` blob (prompt plus found, missed, and wrong-guess lists) for Stats sync across devices; category maps stay score-only. On first signed-in finish (and as a create-only backfill when the owner next signs in), a public `answersJson` doc stores category, prompt, and found answers so High Scores can show a per-player dropdown. Plays saved before answer details existed have no public answers doc; the dropdown shows a short note instead of empty lists.
 
 ### Day comments (data model)
 
@@ -91,7 +93,7 @@ Password-reset and verification emails link back through Firebase; keeping this 
 
 The repo includes `firestore.rules` and `firestore.indexes.json`. Rules must be live before anyone signs in. Indexes are required for ordered daily leaderboard queries (`score` desc, then `username`).
 
-**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example day comments under `dayComments/{date}/…`, private score docs with optional `detailsJson`, one-time detail enrichment updates, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new comments/replies/likes, new runs that store answer details, or repairs that add `detailsJson` to an older lean score doc). **After merging day-comments changes, Tyler must republish rules before comments work on the live site.**
+**Republish when rules change:** after pulling a commit that edits `firestore.rules` (for example day comments under `dayComments/{date}/…`, private score docs with optional `detailsJson`, public High Scores answer docs under `leaderboards/{date}/answers/{profileId}`, one-time detail enrichment updates, or the perfect-category bonus allowing category `score` up to `total + 2`), publish the new rules in Firebase Console → Firestore → **Rules** (or `firebase deploy --only firestore:rules`). Stale rules reject valid saves with `permission-denied` (including new comments/replies/likes, new runs that store answer details, repairs that add `detailsJson` to an older lean score doc, or first-play public answer lists). **After merging this High Scores dropdown change, Tyler must republish rules before live answer dropdowns and public answer writes work.**
 
 ### Option A: Console paste (rules) + CLI (indexes)
 
@@ -143,8 +145,8 @@ Until placeholders are replaced, the main menu shows a friendly “cloud save is
 4. Check that email for a verification message (optional to complete; play still works).
 5. Finish a day’s run → open **Stats** and confirm the score appears.
 6. On **Stats**, confirm the embedded leaderboard shows **today’s** board (username + score; your row highlighted when applicable). Tap a **played** day to open saved results. Prior days’ boards are on **High Scores**, not Stats.
-7. Open **High Scores** and confirm today’s leaderboard loads (readable while signed out); pick another past date and confirm that day’s board loads.
-8. On **High Scores**, confirm the **Comments** section shows the top comment (or an empty state), expands to all comments, and that likes work while signed out. Signed out, the compose area is a greyed-out sign-in prompt; signed in, you can post a comment or reply.
+7. Open **High Scores** and confirm today’s leaderboard loads (readable while signed out); pick another past date and confirm that day’s board loads. Tap a player row: newer plays show answers per question; older plays without saved details show a short note.
+8. On **High Scores**, confirm the **Comments** section shows the top comment (or an empty state), expands to all comments, and that likes work while signed out. Replies start collapsed behind **Show Replies**. Signed out, the compose area is a greyed-out sign-in prompt; signed in, you can post a comment or reply.
 9. Finish a day while signed in and confirm the results page shows the same comments UI near the top (under the score), with a visible compose box.
 10. On another browser/device, **Sign In** with the same email → history should sync.
 11. From **Sign In**, try **Forgot Password** and confirm a reset email arrives.
@@ -194,7 +196,7 @@ If you finish a day while signed in and the results screen says the cloud save f
 3. **Firestore rules:** in Firebase Console → Firestore → **Rules**, confirm the published rules include both `match /profiles/{profileId}/scores/{dateId}` and `match /leaderboards/{dateId}/entries/{profileId}`. If you only published the older (pre-leaderboard) rules, re-publish from this repo (`firebase deploy --only firestore:rules` or paste `firestore.rules`).
 4. **Indexes:** deploy `firestore.indexes.json` and wait until the composite index on `entries` (`score` DESC, `username` ASC) shows **Enabled**. Missing indexes break leaderboard *reads*, not score writes.
 5. **Auth mapping:** Firestore → `users/{yourAuthUid}` should exist with `profileId` + `username` only (no email). Without that doc you’ll be stuck on **Choose a Username**.
-6. **Data check:** after a successful save, `profiles/{profileId}/scores/{YYYY-MM-DD}` should exist. Leaderboard row (optional for history): `leaderboards/{date}/entries/{profileId}`.
+6. **Data check:** after a successful save, `profiles/{profileId}/scores/{YYYY-MM-DD}` should exist. Leaderboard row (optional for history): `leaderboards/{date}/entries/{profileId}`. Public found answers (when details were saved): `leaderboards/{date}/answers/{profileId}`.
 7. Hard-refresh the live site after deploying rules/Pages so you’re not on a cached `js/firebase-account.js`.
 
 ## Out of scope
