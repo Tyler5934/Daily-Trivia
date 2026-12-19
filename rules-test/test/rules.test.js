@@ -652,6 +652,180 @@ describe("daily leaderboards", () => {
   });
 });
 
+function validPublicAnswers(date) {
+  return {
+    date,
+    answersJson: JSON.stringify([
+      {
+        category: "History",
+        prompt: "Sample prompt for History",
+        found: ["Answer A", "Answer B"],
+      },
+      { category: "Geography", found: [] },
+    ]),
+  };
+}
+
+describe("public high scores answers", () => {
+  const date = pastDate();
+
+  beforeEach(async () => {
+    await seedOwnerA();
+  });
+
+  it("allows the owner to create public answers after the score exists", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScoreWithDetails(date, [2, 1, 0, 0, 0, 0, 0])
+      )
+    );
+    await assertSucceeds(
+      setDoc(
+        doc(db, "leaderboards", date, "answers", PROFILE_A),
+        validPublicAnswers(date)
+      )
+    );
+  });
+
+  it("allows public (signed-out) reads of answer details", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "leaderboards", date, "answers", PROFILE_A),
+        validPublicAnswers(date)
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertSucceeds(
+      getDoc(doc(db, "leaderboards", date, "answers", PROFILE_A))
+    );
+    await assertSucceeds(
+      getDocs(collection(db, "leaderboards", date, "answers"))
+    );
+  });
+
+  it("denies overwriting or deleting public answers", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScoreWithDetails(date, [1, 0, 0, 0, 0, 0, 0])
+      )
+    );
+    const ref = doc(db, "leaderboards", date, "answers", PROFILE_A);
+    await assertSucceeds(setDoc(ref, validPublicAnswers(date)));
+    await assertFails(setDoc(ref, validPublicAnswers(date)));
+    await assertFails(updateDoc(ref, { answersJson: "[]" }));
+    await assertFails(deleteDoc(ref));
+  });
+
+  it("denies public answers that include email or auth uid fields", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      )
+    );
+    await assertFails(
+      setDoc(doc(db, "leaderboards", date, "answers", PROFILE_A), {
+        ...validPublicAnswers(date),
+        email: "leak@example.com",
+      })
+    );
+    await assertFails(
+      setDoc(doc(db, "leaderboards", date, "answers", PROFILE_A), {
+        ...validPublicAnswers(date),
+        uid: USER_A,
+      })
+    );
+  });
+
+  it("denies public answers without a matching score doc", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "leaderboards", date, "answers", PROFILE_A),
+        validPublicAnswers(date)
+      )
+    );
+  });
+
+  it("denies oversized answersJson", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    await assertSucceeds(
+      setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      )
+    );
+    await assertFails(
+      setDoc(doc(db, "leaderboards", date, "answers", PROFILE_A), {
+        date,
+        answersJson: "x".repeat(12001),
+      })
+    );
+  });
+
+  it("denies another user writing under this profile’s answers path", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(doc(db, "users", USER_B), {
+        profileId: PROFILE_B,
+        username: "Beta_Two",
+      });
+      await setDoc(doc(db, "profiles", PROFILE_B), {
+        username: "Beta_Two",
+        createdAt: Timestamp.now(),
+      });
+      await setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      );
+    });
+    const db = testEnv.authenticatedContext(USER_B).firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "leaderboards", date, "answers", PROFILE_A),
+        validPublicAnswers(date)
+      )
+    );
+  });
+
+  it("denies unauthenticated public answer creates", async () => {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(
+        doc(db, "profiles", PROFILE_A, "scores", date),
+        validScore(date, [1, 0, 0, 0, 0, 0, 0])
+      );
+    });
+    const db = testEnv.unauthenticatedContext().firestore();
+    await assertFails(
+      setDoc(
+        doc(db, "leaderboards", date, "answers", PROFILE_A),
+        validPublicAnswers(date)
+      )
+    );
+  });
+
+  it("still denies stuffing answersJson onto the leaderboard entry", async () => {
+    const db = testEnv.authenticatedContext(USER_A).firestore();
+    const scorePayload = validScore(date, [1, 0, 0, 0, 0, 0, 0]);
+    await assertSucceeds(
+      setDoc(doc(db, "profiles", PROFILE_A, "scores", date), scorePayload)
+    );
+    await assertFails(
+      setDoc(doc(db, "leaderboards", date, "entries", PROFILE_A), {
+        ...validLeaderboardEntry(date, scorePayload.totalScore),
+        answersJson: validPublicAnswers(date).answersJson,
+      })
+    );
+  });
+});
+
 function validComment(date, username, profileId) {
   return {
     date,
@@ -955,6 +1129,7 @@ describe("smoke", () => {
     assert.ok(RULES.includes("match /usernames/{nameKey}"));
     assert.ok(RULES.includes("match /scores/{dateId}"));
     assert.ok(RULES.includes("match /leaderboards/{dateId}"));
+    assert.ok(RULES.includes("match /answers/{profileId}"));
     assert.ok(RULES.includes("match /dayComments/{dateId}"));
   });
 });

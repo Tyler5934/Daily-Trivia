@@ -721,6 +721,12 @@ body::before {
 .leaderboard__table td:last-child,
 .leaderboard__table th:last-child {
   text-align: right;
+  white-space: nowrap;
+}
+
+.leaderboard__table .leaderboard__score,
+.leaderboard__table th:nth-child(3) {
+  text-align: right;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
   white-space: nowrap;
@@ -733,6 +739,10 @@ body::before {
 .leaderboard__row--you td {
   color: var(--ink);
   font-weight: 700;
+}
+
+.leaderboard__table .leaderboard__details-row.leaderboard__row--you td {
+  font-weight: 400;
 }
 
 .leaderboard__you-block {
@@ -748,6 +758,97 @@ body::before {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--accent);
+}
+
+.leaderboard__row--expandable {
+  cursor: pointer;
+}
+
+.leaderboard__toggle-cell {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.leaderboard__toggle {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0;
+  cursor: pointer;
+}
+
+.leaderboard__toggle:hover {
+  color: var(--ink);
+}
+
+.leaderboard__toggle:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: 0.25rem;
+}
+
+.leaderboard__table .leaderboard__details-row td,
+.leaderboard__table .leaderboard__details-row td:last-child {
+  padding: 0.35rem 0.35rem 0.75rem;
+  border-bottom: 1px solid rgba(232, 239, 235, 0.08);
+  font-weight: 400;
+  text-align: left;
+  white-space: normal;
+}
+
+.leaderboard__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.leaderboard__answer-block {
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.7rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.leaderboard__answer-head {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.leaderboard__answer-prompt,
+.leaderboard__answers-note {
+  margin: 0.3rem 0 0;
+  color: var(--ink-muted);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.leaderboard__details > .leaderboard__answers-note {
+  margin: 0;
+  padding: 0.55rem 0.65rem;
+}
+
+.leaderboard__answer-found-label {
+  margin: 0.45rem 0 0.2rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.leaderboard__answer-found {
+  margin: 0;
+  padding: 0 0 0 1.1rem;
+}
+
+.leaderboard__answer-found li {
+  margin: 0.12rem 0;
+  font-size: 0.88rem;
 }
 
 .day-comments {
@@ -836,6 +937,7 @@ body::before {
 
 .day-comments__like,
 .day-comments__reply-toggle,
+.day-comments__replies-toggle,
 .day-comments__expand {
   appearance: none;
   border: 0;
@@ -850,12 +952,14 @@ body::before {
 
 .day-comments__like:hover,
 .day-comments__reply-toggle:hover,
+.day-comments__replies-toggle:hover,
 .day-comments__expand:hover {
   color: var(--ink);
 }
 
 .day-comments__like:focus-visible,
 .day-comments__reply-toggle:focus-visible,
+.day-comments__replies-toggle:focus-visible,
 .day-comments__expand:focus-visible {
   outline: none;
   box-shadow: var(--focus);
@@ -868,6 +972,7 @@ body::before {
 
 .day-comments__like:disabled,
 .day-comments__reply-toggle:disabled,
+.day-comments__replies-toggle:disabled,
 .day-comments__expand:disabled {
   opacity: 0.55;
   cursor: default;
@@ -875,6 +980,11 @@ body::before {
 
 .day-comments__expand {
   margin-top: 0.55rem;
+}
+
+.day-comments__replies-toggle {
+  display: inline-block;
+  margin-top: 0.4rem;
 }
 
 .day-comments__replies {

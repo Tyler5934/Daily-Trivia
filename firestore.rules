@@ -154,6 +154,7 @@ service cloud.firestore {
      * Public daily leaderboard row: username + score only (no email, name, or uid).
      * Score must match the player's create-only score doc for that date (written
      * together from the client). First entry per profile/date only.
+     * Per-question found answers live on a separate public answers doc.
      */
     function leaderboardEntryValid(dateId, profileId, data) {
       return onlyKeys(data, ['username', 'score', 'date'])
@@ -168,6 +169,24 @@ service cloud.firestore {
         && existsAfter(/databases/$(database)/documents/profiles/$(profileId)/scores/$(dateId))
         && getAfter(/databases/$(database)/documents/profiles/$(profileId)/scores/$(dateId)).data.totalScore
           == data.score;
+    }
+
+    /**
+     * Public High Scores dropdown payload: packed found answers per question.
+     * No email, uid, missed lists, or wrong guesses. Create-once after the
+     * private score exists. First-play write, or a later create-only backfill
+     * from already-saved private details (never a score overwrite).
+     */
+    function leaderboardAnswersValid(dateId, profileId, data) {
+      return onlyKeys(data, ['date', 'answersJson'])
+        && data.date == dateId
+        && isValidDateId(data.date)
+        && dateNotFuture(data.date)
+        && data.answersJson is string
+        && data.answersJson.size() > 0
+        && data.answersJson.size() <= 12000
+        && ownsProfile(profileId)
+        && exists(/databases/$(database)/documents/profiles/$(profileId)/scores/$(dateId));
     }
 
     function ownsProfile(profileId) {
@@ -254,6 +273,10 @@ service cloud.firestore {
     // --- public daily leaderboards (username + score only) ---
     // Path: leaderboards/{date}/entries/{profileId}
     // Readable by anyone (including signed out). Create-once by the profile owner.
+    //
+    // Public found-answer lists for the High Scores dropdown:
+    // Path: leaderboards/{date}/answers/{profileId}
+    // Readable by anyone. Create-once. Does not replace private score docs.
 
     match /leaderboards/{dateId} {
       allow read: if false;
@@ -264,6 +287,14 @@ service cloud.firestore {
         allow create: if isValidDateId(dateId)
           && isValidProfileId(profileId)
           && leaderboardEntryValid(dateId, profileId, request.resource.data);
+        allow update, delete: if false;
+      }
+
+      match /answers/{profileId} {
+        allow read: if true;
+        allow create: if isValidDateId(dateId)
+          && isValidProfileId(profileId)
+          && leaderboardAnswersValid(dateId, profileId, request.resource.data);
         allow update, delete: if false;
       }
     }

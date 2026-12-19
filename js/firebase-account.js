@@ -201,6 +201,70 @@ function extractDetailsList(categories) {
   return any ? list : null;
 }
 
+/**
+ * Public High Scores payload: category, prompt, and found answers only.
+ * Missed lists and wrong guesses stay on the private score doc.
+ */
+function extractPublicAnswersList(categories) {
+  if (!extractDetailsList(categories)) return null;
+  return categories.map(function (cat) {
+    const block = sanitizeDetailBlock(cat);
+    const row = {
+      category: clampDetailString(
+        cat && typeof cat.category === "string" ? cat.category : "",
+        40
+      ),
+      found: block.found,
+    };
+    if (block.prompt) row.prompt = block.prompt;
+    return row;
+  });
+}
+
+function parsePublicAnswersJson(raw) {
+  if (typeof raw !== "string" || !raw) return null;
+  try {
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed) || parsed.length === 0) return null;
+    return parsed.map(function (block) {
+      const row = {
+        category: clampDetailString(
+          block && typeof block.category === "string" ? block.category : "",
+          40
+        ),
+        found: normalizeAnswerList(
+          block && block.found,
+          SCORE_DETAIL_FOUND_MAX
+        ),
+      };
+      if (block && typeof block.prompt === "string" && block.prompt) {
+        row.prompt = clampDetailString(block.prompt, SCORE_DETAIL_PROMPT_MAX);
+      }
+      return row;
+    });
+  } catch (err) {
+    console.warn("Could not parse public answersJson:", err);
+    return null;
+  }
+}
+
+function firestorePublicAnswersPayload(normalized) {
+  if (!normalized) return null;
+  const list = extractPublicAnswersList(normalized.categories);
+  if (!list) return null;
+  const json = JSON.stringify(list);
+  if (json.length > SCORE_DETAILS_JSON_MAX) {
+    console.warn(
+      "Public answersJson too large; skipping High Scores answer details."
+    );
+    return null;
+  }
+  return {
+    date: normalized.date,
+    answersJson: json,
+  };
+}
+
 function parseDetailsJson(raw) {
   if (typeof raw !== "string" || !raw) return null;
   try {
@@ -563,6 +627,15 @@ function buildMockDayComments(dateId) {
           likeCount: 1,
           likedByMe: false,
         },
+        {
+          id: "mockreply000000002",
+          profileId: "mockprofile00000004",
+          username: "MapWhiz",
+          text: "Same here. The second clue helped.",
+          createdAt: Date.now() - 900000,
+          likeCount: 0,
+          likedByMe: false,
+        },
       ],
     },
     {
@@ -573,7 +646,17 @@ function buildMockDayComments(dateId) {
       createdAt: Date.now() - 7200000,
       likeCount: 2,
       likedByMe: false,
-      replies: [],
+      replies: [
+        {
+          id: "mockreply000000003",
+          profileId: "mockprofile00000005",
+          username: "SportsBee",
+          text: "I missed the last one by a letter.",
+          createdAt: Date.now() - 5400000,
+          likeCount: 0,
+          likedByMe: false,
+        },
+      ],
     },
   ];
   return {
@@ -608,16 +691,49 @@ function buildMockLeaderboard(dateId, options) {
     { username: "PlainJane", score: 9, profileId: "mockprofile00000010" },
     { username: "LateBird", score: 6, profileId: "mockprofile00000011" },
   ];
+  const mockAnswers = {
+    mockprofile00000001: [
+      {
+        category: "History",
+        prompt: "Name these events.",
+        found: ["Moon Landing", "Printing Press"],
+      },
+      {
+        category: "Geography",
+        prompt: "Name these rivers.",
+        found: ["Nile", "Amazon", "Danube"],
+      },
+    ],
+    mockprofile00000002: [
+      {
+        category: "History",
+        prompt: "Name these events.",
+        found: ["Moon Landing"],
+      },
+      {
+        category: "Geography",
+        prompt: "Name these rivers.",
+        found: ["Nile"],
+      },
+    ],
+  };
+  const includeAnswers = !!(options && options.includeAnswers);
   const youProfile = "mockprofile00000011";
   const youName = "LateBird";
   const top = seed.slice(0, limit).map(function (row, index) {
-    return {
+    const next = {
       rank: index + 1,
       username: row.username,
       score: row.score,
       profileId: row.profileId,
       isYou: row.profileId === youProfile,
     };
+    if (includeAnswers) {
+      const answers = mockAnswers[row.profileId] || null;
+      next.answers = answers;
+      next.hasAnswers = !!answers;
+    }
+    return next;
   });
   const inTop = top.some(function (row) {
     return row.isYou;
@@ -631,13 +747,23 @@ function buildMockLeaderboard(dateId, options) {
     top: top,
     you: inTop
       ? null
-      : {
-          rank: mockRank,
-          username: youName,
-          score: 6,
-          profileId: youProfile,
-          isYou: true,
-        },
+      : includeAnswers
+        ? {
+            rank: mockRank,
+            username: youName,
+            score: 6,
+            profileId: youProfile,
+            isYou: true,
+            answers: null,
+            hasAnswers: false,
+          }
+        : {
+            rank: mockRank,
+            username: youName,
+            score: 6,
+            profileId: youProfile,
+            isYou: true,
+          },
     total: mockTotal,
     place: {
       rank: mockRank,
@@ -749,6 +875,34 @@ async function createEnabledApi(config) {
     };
   }
 
+  /**
+   * Create-once public found-answer list for High Scores. Skips when this
+   * first play has no saved details. Never overwrites an existing doc.
+   */
+  async function writePublicAnswersIfPresent(profileId, normalized) {
+    const payload = firestorePublicAnswersPayload(normalized);
+    if (!payload || !profileId) return { answersSaved: false, reason: "no-details" };
+    try {
+      await setDoc(
+        doc(db, "leaderboards", payload.date, "answers", profileId),
+        payload
+      );
+      return { answersSaved: true };
+    } catch (err) {
+      const code = firebaseErrorCode(err);
+      if (code === "already-exists" || code === "permission-denied") {
+        /* already published, or rules not republished yet */
+      } else {
+        console.warn(
+          "Public answer details save failed:",
+          code || err,
+          err
+        );
+      }
+      return { answersSaved: false, reason: "error", error: err };
+    }
+  }
+
   function firebaseErrorCode(err) {
     if (!err) return "";
     if (typeof err.code === "string") return err.code;
@@ -778,6 +932,7 @@ async function createEnabledApi(config) {
         doc(db, "leaderboards", normalized.date, "entries", profileId),
         leaderboardEntryPayload(normalized)
       );
+      await writePublicAnswersIfPresent(profileId, normalized);
       return { scoreSaved: true, leaderboardSaved: true };
     } catch (lbErr) {
       console.error(
@@ -785,6 +940,7 @@ async function createEnabledApi(config) {
         firebaseErrorCode(lbErr) || lbErr,
         lbErr
       );
+      await writePublicAnswersIfPresent(profileId, normalized);
       return {
         scoreSaved: true,
         leaderboardSaved: false,
@@ -884,6 +1040,7 @@ async function createEnabledApi(config) {
       if (merged) {
         state.scores[merged.date] = merged;
         emit();
+        await writePublicAnswersIfPresent(state.profileId, merged);
       }
       return { enriched: true };
     } catch (err) {
@@ -950,6 +1107,7 @@ async function createEnabledApi(config) {
       typeof localHistoryReader === "function" ? localHistoryReader() : {};
     await mergeLocalHistory(state.profileId, localMap);
     await backfillLeaderboardEntries(state.profileId);
+    await backfillPublicAnswers(state.profileId);
 
     state.status = "signed_in";
     emit();
@@ -973,6 +1131,20 @@ async function createEnabledApi(config) {
       } catch (err) {
         /* already exists or denied; leave as-is */
       }
+    }
+  }
+
+  /**
+   * Publish already-saved private answer details for High Scores.
+   * Create-only: never changes the official score or an existing public doc.
+   */
+  async function backfillPublicAnswers(profileId) {
+    if (!state.username || !profileId) return;
+    const dates = Object.keys(state.scores);
+    for (let i = 0; i < dates.length; i += 1) {
+      const normalized = state.scores[dates[i]];
+      if (!normalized || !entryHasAnswerDetails(normalized)) continue;
+      await writePublicAnswersIfPresent(profileId, normalized);
     }
   }
 
@@ -1221,6 +1393,9 @@ async function createEnabledApi(config) {
    * (rank = higher scores + 1). Readable while signed out.
    */
   async function getDailyLeaderboard(dateId, options) {
+    if (shouldUseMockLeaderboard()) {
+      return buildMockLeaderboard(dateId, options);
+    }
     const date =
       typeof dateId === "string" && /^\d{4}-\d{2}-\d{2}$/.test(dateId)
         ? dateId
@@ -1258,6 +1433,34 @@ async function createEnabledApi(config) {
         query(entriesRef, orderBy("score", "desc"), orderBy("username"), limit(topLimit))
       );
 
+      const includeAnswers = !!(options && options.includeAnswers);
+      const answersByProfile = {};
+      if (includeAnswers) {
+        try {
+          const answersSnap = await getDocs(
+            collection(db, "leaderboards", date, "answers")
+          );
+          answersSnap.forEach(function (answerDoc) {
+            const parsed = parsePublicAnswersJson(
+              (answerDoc.data() || {}).answersJson
+            );
+            if (parsed) answersByProfile[answerDoc.id] = parsed;
+          });
+        } catch (answersErr) {
+          if (firebaseErrorCode(answersErr) !== "permission-denied") {
+            console.warn("Could not load public answer details:", answersErr);
+          }
+        }
+      }
+
+      function attachAnswers(row) {
+        if (!includeAnswers || !row) return row;
+        const answers = answersByProfile[row.profileId] || null;
+        row.answers = answers;
+        row.hasAnswers = !!answers;
+        return row;
+      }
+
       const top = [];
       let youInTop = false;
       let myScore = null;
@@ -1276,13 +1479,15 @@ async function createEnabledApi(config) {
           myScore = score;
           myUsername = username;
         }
-        top.push({
-          rank: top.length + 1,
-          username: username,
-          score: score,
-          profileId: entryDoc.id,
-          isYou: !!isYou,
-        });
+        top.push(
+          attachAnswers({
+            rank: top.length + 1,
+            username: username,
+            score: score,
+            profileId: entryDoc.id,
+            isYou: !!isYou,
+          })
+        );
       });
 
       let you = null;
@@ -1329,13 +1534,13 @@ async function createEnabledApi(config) {
         !youInTop &&
         myScore !== null
       ) {
-        you = {
+        you = attachAnswers({
           rank: placeRank != null ? placeRank : top.length + 1,
           username: myUsername || state.username || "You",
           score: myScore,
           profileId: state.profileId,
           isYou: true,
-        };
+        });
       }
 
       return {
