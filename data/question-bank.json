@@ -8687,6 +8687,1060 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "id": "2026-12-19-history",
+          "category": "History",
+          "prompt": "List as many of the New 7 Wonders of the World as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Great Wall of China",
+              "aliases": [
+                "Great Wall",
+                "The Great Wall",
+                "China Great Wall"
+              ]
+            },
+            {
+              "canonical": "Petra",
+              "aliases": [
+                "Petra Jordan"
+              ]
+            },
+            {
+              "canonical": "Christ the Redeemer",
+              "aliases": [
+                "Cristo Redentor",
+                "Christ Redeemer",
+                "Statue of Christ Redeemer",
+                "Christ the Redeemer Statue",
+                "Corcovado Christ"
+              ]
+            },
+            {
+              "canonical": "Machu Picchu",
+              "aliases": [
+                "Machu Pichu",
+                "Machu Picchu Peru"
+              ]
+            },
+            {
+              "canonical": "Chichen Itza",
+              "aliases": [
+                "Chichen Itza Mexico",
+                "Chichen",
+                "Chichen Itza Pyramid"
+              ]
+            },
+            {
+              "canonical": "Colosseum",
+              "aliases": [
+                "Coliseum",
+                "Roman Colosseum",
+                "The Colosseum",
+                "Flavian Amphitheatre",
+                "Flavian Amphitheater"
+              ]
+            },
+            {
+              "canonical": "Taj Mahal",
+              "aliases": [
+                "The Taj Mahal",
+                "Taj",
+                "Tadj Mahal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-geography",
+          "category": "Geography",
+          "prompt": "List as many countries in Central America as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Belize",
+              "aliases": [
+                "BZ",
+                "British Honduras"
+              ]
+            },
+            {
+              "canonical": "Costa Rica",
+              "aliases": [
+                "CR",
+                "Republic of Costa Rica"
+              ]
+            },
+            {
+              "canonical": "El Salvador",
+              "aliases": [
+                "SV",
+                "Salvador",
+                "Republic of El Salvador"
+              ]
+            },
+            {
+              "canonical": "Guatemala",
+              "aliases": [
+                "GT",
+                "Republic of Guatemala"
+              ]
+            },
+            {
+              "canonical": "Honduras",
+              "aliases": [
+                "HN",
+                "Republic of Honduras"
+              ]
+            },
+            {
+              "canonical": "Nicaragua",
+              "aliases": [
+                "NI",
+                "Republic of Nicaragua"
+              ]
+            },
+            {
+              "canonical": "Panama",
+              "aliases": [
+                "PA",
+                "Republic of Panama"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many living species of bears as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Giant Panda",
+              "aliases": [
+                "Panda",
+                "Panda Bear",
+                "Giant Panda Bear"
+              ]
+            },
+            {
+              "canonical": "Spectacled Bear",
+              "aliases": [
+                "Andean Bear",
+                "Andean Spectacled Bear",
+                "Spectacled Andean Bear"
+              ]
+            },
+            {
+              "canonical": "Sun Bear",
+              "aliases": [
+                "Malayan Sun Bear",
+                "Honey Bear"
+              ]
+            },
+            {
+              "canonical": "Sloth Bear",
+              "aliases": [
+                "Labiated Bear"
+              ]
+            },
+            {
+              "canonical": "American Black Bear",
+              "aliases": [
+                "Black Bear",
+                "North American Black Bear"
+              ]
+            },
+            {
+              "canonical": "Asiatic Black Bear",
+              "aliases": [
+                "Asian Black Bear",
+                "Moon Bear",
+                "Tibetan Black Bear",
+                "Himalayan Black Bear"
+              ]
+            },
+            {
+              "canonical": "Brown Bear",
+              "aliases": [
+                "Grizzly",
+                "Grizzly Bear",
+                "Kodiak",
+                "Kodiak Bear",
+                "Alaskan Brown Bear",
+                "Eurasian Brown Bear"
+              ]
+            },
+            {
+              "canonical": "Polar Bear",
+              "aliases": [
+                "Ice Bear",
+                "White Bear",
+                "Nanook"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-sports",
+          "category": "Sports",
+          "prompt": "Name as many sports contested at the Winter Olympics as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Alpine Skiing",
+              "aliases": [
+                "Alpine",
+                "Downhill Skiing",
+                "Alpine Ski"
+              ]
+            },
+            {
+              "canonical": "Biathlon",
+              "aliases": [
+                "Biathalon"
+              ]
+            },
+            {
+              "canonical": "Bobsled",
+              "aliases": [
+                "Bobsleigh",
+                "Bobsledding",
+                "Bobsleighing"
+              ]
+            },
+            {
+              "canonical": "Cross-Country Skiing",
+              "aliases": [
+                "Cross Country",
+                "XC Skiing",
+                "Nordic Skiing"
+              ]
+            },
+            {
+              "canonical": "Curling",
+              "aliases": [
+                "Curling Sport"
+              ]
+            },
+            {
+              "canonical": "Figure Skating",
+              "aliases": [
+                "Figure Ice Skating"
+              ]
+            },
+            {
+              "canonical": "Freestyle Skiing",
+              "aliases": [
+                "Freestyle Ski",
+                "Freeskiing",
+                "Free Skiing"
+              ]
+            },
+            {
+              "canonical": "Ice Hockey",
+              "aliases": [
+                "Hockey"
+              ]
+            },
+            {
+              "canonical": "Luge",
+              "aliases": [
+                "Luge Racing"
+              ]
+            },
+            {
+              "canonical": "Nordic Combined",
+              "aliases": [
+                "Nordic Combination"
+              ]
+            },
+            {
+              "canonical": "Short Track Speed Skating",
+              "aliases": [
+                "Short Track",
+                "Short Track Skating",
+                "Shorttrack"
+              ]
+            },
+            {
+              "canonical": "Skeleton",
+              "aliases": [
+                "Skeleton Racing",
+                "Skeleton Sled"
+              ]
+            },
+            {
+              "canonical": "Ski Jumping",
+              "aliases": [
+                "Ski Jump"
+              ]
+            },
+            {
+              "canonical": "Ski Mountaineering",
+              "aliases": [
+                "Skimo",
+                "Ski Mo",
+                "Ski Mountaineering Racing"
+              ]
+            },
+            {
+              "canonical": "Snowboarding",
+              "aliases": [
+                "Snowboard",
+                "Snow Boarding",
+                "Snow Board"
+              ]
+            },
+            {
+              "canonical": "Speed Skating",
+              "aliases": [
+                "Speedskating",
+                "Long Track Speed Skating",
+                "Long Track"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many actors who have been cast as James Bond in the official movies as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Sean Connery",
+              "aliases": [
+                "Connery",
+                "Sean Connery Bond"
+              ]
+            },
+            {
+              "canonical": "George Lazenby",
+              "aliases": [
+                "Lazenby",
+                "George Lazenby Bond"
+              ]
+            },
+            {
+              "canonical": "Roger Moore",
+              "aliases": [
+                "Moore",
+                "Roger Moore Bond"
+              ]
+            },
+            {
+              "canonical": "Timothy Dalton",
+              "aliases": [
+                "Dalton",
+                "Tim Dalton"
+              ]
+            },
+            {
+              "canonical": "Pierce Brosnan",
+              "aliases": [
+                "Brosnan",
+                "Pierce Brosnan Bond"
+              ]
+            },
+            {
+              "canonical": "Daniel Craig",
+              "aliases": [
+                "Craig",
+                "Daniel Craig Bond"
+              ]
+            },
+            {
+              "canonical": "Robert Pattinson",
+              "aliases": [
+                "Pattinson",
+                "Rob Pattinson",
+                "R Pattinson"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many plays written by William Shakespeare as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "The Tempest",
+              "aliases": [
+                "Tempest"
+              ]
+            },
+            {
+              "canonical": "The Two Gentlemen of Verona",
+              "aliases": [
+                "Two Gentlemen of Verona",
+                "Two Gentlemen"
+              ]
+            },
+            {
+              "canonical": "The Merry Wives of Windsor",
+              "aliases": [
+                "Merry Wives of Windsor",
+                "Merry Wives",
+                "Wives of Windsor"
+              ]
+            },
+            {
+              "canonical": "Measure for Measure",
+              "aliases": []
+            },
+            {
+              "canonical": "The Comedy of Errors",
+              "aliases": [
+                "Comedy of Errors"
+              ]
+            },
+            {
+              "canonical": "Much Ado About Nothing",
+              "aliases": [
+                "Much Ado",
+                "Much Ado About Nothing Play"
+              ]
+            },
+            {
+              "canonical": "Love's Labour's Lost",
+              "aliases": [
+                "Love's Labor's Lost",
+                "Loves Labours Lost",
+                "Loves Labors Lost",
+                "Love Labours Lost"
+              ]
+            },
+            {
+              "canonical": "A Midsummer Night's Dream",
+              "aliases": [
+                "Midsummer Night's Dream",
+                "Midsummer Nights Dream",
+                "Midsummer Night Dream",
+                "Midsummer"
+              ]
+            },
+            {
+              "canonical": "The Merchant of Venice",
+              "aliases": [
+                "Merchant of Venice"
+              ]
+            },
+            {
+              "canonical": "As You Like It",
+              "aliases": [
+                "As You Like It Play"
+              ]
+            },
+            {
+              "canonical": "The Taming of the Shrew",
+              "aliases": [
+                "Taming of the Shrew",
+                "Taming of the Shrew Play"
+              ]
+            },
+            {
+              "canonical": "All's Well That Ends Well",
+              "aliases": [
+                "Alls Well That Ends Well",
+                "All's Well",
+                "Alls Well"
+              ]
+            },
+            {
+              "canonical": "Twelfth Night",
+              "aliases": [
+                "Twelfth Night or What You Will",
+                "12th Night"
+              ]
+            },
+            {
+              "canonical": "The Winter's Tale",
+              "aliases": [
+                "Winter's Tale",
+                "Winters Tale"
+              ]
+            },
+            {
+              "canonical": "Pericles, Prince of Tyre",
+              "aliases": [
+                "Pericles"
+              ]
+            },
+            {
+              "canonical": "The Two Noble Kinsmen",
+              "aliases": [
+                "Two Noble Kinsmen"
+              ]
+            },
+            {
+              "canonical": "King John",
+              "aliases": [
+                "The Life and Death of King John"
+              ]
+            },
+            {
+              "canonical": "Richard II",
+              "aliases": [
+                "King Richard II",
+                "Richard the Second",
+                "Richard the 2nd"
+              ]
+            },
+            {
+              "canonical": "Henry IV, Part 1",
+              "aliases": [
+                "Henry IV Pt 1",
+                "1 Henry IV",
+                "Henry IV Part One",
+                "First Part of Henry IV",
+                "Henry the Fourth Part 1"
+              ]
+            },
+            {
+              "canonical": "Henry IV, Part 2",
+              "aliases": [
+                "Henry IV Pt 2",
+                "2 Henry IV",
+                "Henry IV Part Two",
+                "Second Part of Henry IV",
+                "Henry the Fourth Part 2"
+              ]
+            },
+            {
+              "canonical": "Henry V",
+              "aliases": [
+                "King Henry V",
+                "Henry the Fifth",
+                "Henry the 5th"
+              ]
+            },
+            {
+              "canonical": "Henry VI, Part 1",
+              "aliases": [
+                "Henry VI Pt 1",
+                "1 Henry VI",
+                "Henry VI Part One",
+                "First Part of Henry VI",
+                "Henry the Sixth Part 1"
+              ]
+            },
+            {
+              "canonical": "Henry VI, Part 2",
+              "aliases": [
+                "Henry VI Pt 2",
+                "2 Henry VI",
+                "Henry VI Part Two",
+                "Second Part of Henry VI",
+                "Henry the Sixth Part 2"
+              ]
+            },
+            {
+              "canonical": "Henry VI, Part 3",
+              "aliases": [
+                "Henry VI Pt 3",
+                "3 Henry VI",
+                "Henry VI Part Three",
+                "Third Part of Henry VI",
+                "Henry the Sixth Part 3"
+              ]
+            },
+            {
+              "canonical": "Richard III",
+              "aliases": [
+                "King Richard III",
+                "Richard the Third",
+                "Richard the 3rd"
+              ]
+            },
+            {
+              "canonical": "Henry VIII",
+              "aliases": [
+                "King Henry VIII",
+                "Henry the Eighth",
+                "Henry the 8th",
+                "All Is True"
+              ]
+            },
+            {
+              "canonical": "Edward III",
+              "aliases": [
+                "King Edward III",
+                "Edward the Third",
+                "Edward the 3rd"
+              ]
+            },
+            {
+              "canonical": "Troilus and Cressida",
+              "aliases": [
+                "Troilus Cressida"
+              ]
+            },
+            {
+              "canonical": "Coriolanus",
+              "aliases": [
+                "The Tragedy of Coriolanus"
+              ]
+            },
+            {
+              "canonical": "Titus Andronicus",
+              "aliases": [
+                "Titus"
+              ]
+            },
+            {
+              "canonical": "Romeo and Juliet",
+              "aliases": [
+                "Romeo Juliet"
+              ]
+            },
+            {
+              "canonical": "Timon of Athens",
+              "aliases": [
+                "Timon"
+              ]
+            },
+            {
+              "canonical": "Julius Caesar",
+              "aliases": [
+                "Julius Caesar Play",
+                "The Tragedy of Julius Caesar"
+              ]
+            },
+            {
+              "canonical": "Macbeth",
+              "aliases": [
+                "The Tragedy of Macbeth",
+                "The Scottish Play"
+              ]
+            },
+            {
+              "canonical": "Hamlet",
+              "aliases": [
+                "Hamlet Prince of Denmark",
+                "The Tragedy of Hamlet"
+              ]
+            },
+            {
+              "canonical": "King Lear",
+              "aliases": [
+                "Lear",
+                "The Tragedy of King Lear"
+              ]
+            },
+            {
+              "canonical": "Othello",
+              "aliases": [
+                "Othello the Moor of Venice",
+                "The Tragedy of Othello"
+              ]
+            },
+            {
+              "canonical": "Antony and Cleopatra",
+              "aliases": [
+                "Anthony and Cleopatra"
+              ]
+            },
+            {
+              "canonical": "Cymbeline",
+              "aliases": [
+                "Cymbeline King of Britain"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many world currencies as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Dollar",
+              "aliases": [
+                "US Dollar",
+                "USD",
+                "American Dollar",
+                "Canadian Dollar",
+                "Australian Dollar",
+                "New Zealand Dollar",
+                "Singapore Dollar",
+                "Hong Kong Dollar",
+                "Buck"
+              ]
+            },
+            {
+              "canonical": "Euro",
+              "aliases": [
+                "EUR"
+              ]
+            },
+            {
+              "canonical": "Pound",
+              "aliases": [
+                "Pound Sterling",
+                "British Pound",
+                "GBP",
+                "Sterling",
+                "Egyptian Pound"
+              ]
+            },
+            {
+              "canonical": "Yen",
+              "aliases": [
+                "Japanese Yen",
+                "JPY"
+              ]
+            },
+            {
+              "canonical": "Yuan",
+              "aliases": [
+                "Chinese Yuan",
+                "Renminbi",
+                "RMB",
+                "CNY"
+              ]
+            },
+            {
+              "canonical": "Peso",
+              "aliases": [
+                "Mexican Peso",
+                "Philippine Peso",
+                "Argentine Peso",
+                "Chilean Peso",
+                "Colombian Peso",
+                "Cuban Peso"
+              ]
+            },
+            {
+              "canonical": "Rupee",
+              "aliases": [
+                "Indian Rupee",
+                "Pakistani Rupee",
+                "Sri Lankan Rupee",
+                "Nepalese Rupee"
+              ]
+            },
+            {
+              "canonical": "Franc",
+              "aliases": [
+                "Swiss Franc",
+                "CHF",
+                "French Franc"
+              ]
+            },
+            {
+              "canonical": "Real",
+              "aliases": [
+                "Brazilian Real",
+                "BRL"
+              ]
+            },
+            {
+              "canonical": "Won",
+              "aliases": [
+                "Korean Won",
+                "South Korean Won",
+                "KRW"
+              ]
+            },
+            {
+              "canonical": "Rand",
+              "aliases": [
+                "South African Rand",
+                "ZAR"
+              ]
+            },
+            {
+              "canonical": "Ruble",
+              "aliases": [
+                "Rouble",
+                "Russian Ruble",
+                "Russian Rouble",
+                "RUB"
+              ]
+            },
+            {
+              "canonical": "Krona",
+              "aliases": [
+                "Swedish Krona",
+                "Icelandic Krona",
+                "SEK"
+              ]
+            },
+            {
+              "canonical": "Krone",
+              "aliases": [
+                "Norwegian Krone",
+                "Danish Krone",
+                "NOK",
+                "DKK"
+              ]
+            },
+            {
+              "canonical": "Lira",
+              "aliases": [
+                "Turkish Lira",
+                "TRY"
+              ]
+            },
+            {
+              "canonical": "Dirham",
+              "aliases": [
+                "UAE Dirham",
+                "Moroccan Dirham",
+                "AED"
+              ]
+            },
+            {
+              "canonical": "Riyal",
+              "aliases": [
+                "Rial",
+                "Saudi Riyal",
+                "Qatari Riyal",
+                "Iranian Rial",
+                "SAR"
+              ]
+            },
+            {
+              "canonical": "Baht",
+              "aliases": [
+                "Thai Baht",
+                "THB"
+              ]
+            },
+            {
+              "canonical": "Ringgit",
+              "aliases": [
+                "Malaysian Ringgit",
+                "MYR"
+              ]
+            },
+            {
+              "canonical": "Dong",
+              "aliases": [
+                "Vietnamese Dong",
+                "VND"
+              ]
+            },
+            {
+              "canonical": "Shekel",
+              "aliases": [
+                "Israeli Shekel",
+                "ILS",
+                "New Shekel"
+              ]
+            },
+            {
+              "canonical": "Zloty",
+              "aliases": [
+                "Polish Zloty",
+                "PLN"
+              ]
+            },
+            {
+              "canonical": "Forint",
+              "aliases": [
+                "Hungarian Forint",
+                "HUF"
+              ]
+            },
+            {
+              "canonical": "Koruna",
+              "aliases": [
+                "Czech Koruna",
+                "CZK"
+              ]
+            },
+            {
+              "canonical": "Rupiah",
+              "aliases": [
+                "Indonesian Rupiah",
+                "IDR"
+              ]
+            },
+            {
+              "canonical": "Naira",
+              "aliases": [
+                "Nigerian Naira",
+                "NGN"
+              ]
+            },
+            {
+              "canonical": "Shilling",
+              "aliases": [
+                "Kenyan Shilling",
+                "Ugandan Shilling",
+                "Tanzanian Shilling",
+                "Somali Shilling"
+              ]
+            },
+            {
+              "canonical": "Dinar",
+              "aliases": [
+                "Kuwaiti Dinar",
+                "Iraqi Dinar",
+                "Jordanian Dinar",
+                "Bahraini Dinar",
+                "Serbian Dinar"
+              ]
+            },
+            {
+              "canonical": "Taka",
+              "aliases": [
+                "Bangladeshi Taka",
+                "BDT"
+              ]
+            },
+            {
+              "canonical": "Hryvnia",
+              "aliases": [
+                "Ukrainian Hryvnia",
+                "Hryvna",
+                "UAH"
+              ]
+            },
+            {
+              "canonical": "Tenge",
+              "aliases": [
+                "Kazakhstani Tenge",
+                "Kazakh Tenge",
+                "KZT"
+              ]
+            },
+            {
+              "canonical": "Leu",
+              "aliases": [
+                "Romanian Leu",
+                "Moldovan Leu",
+                "RON"
+              ]
+            },
+            {
+              "canonical": "Lev",
+              "aliases": [
+                "Bulgarian Lev",
+                "BGN"
+              ]
+            },
+            {
+              "canonical": "Sol",
+              "aliases": [
+                "Peruvian Sol",
+                "Nuevo Sol",
+                "PEN"
+              ]
+            },
+            {
+              "canonical": "Quetzal",
+              "aliases": [
+                "Guatemalan Quetzal",
+                "GTQ"
+              ]
+            },
+            {
+              "canonical": "Guarani",
+              "aliases": [
+                "Paraguayan Guarani",
+                "PYG"
+              ]
+            },
+            {
+              "canonical": "Bolivar",
+              "aliases": [
+                "Venezuelan Bolivar",
+                "VES"
+              ]
+            },
+            {
+              "canonical": "Colon",
+              "aliases": [
+                "Costa Rican Colon",
+                "Salvadoran Colon"
+              ]
+            },
+            {
+              "canonical": "Kyat",
+              "aliases": [
+                "Myanmar Kyat",
+                "Burmese Kyat",
+                "MMK"
+              ]
+            },
+            {
+              "canonical": "Riel",
+              "aliases": [
+                "Cambodian Riel",
+                "KHR"
+              ]
+            },
+            {
+              "canonical": "Tugrik",
+              "aliases": [
+                "Tugrug",
+                "Mongolian Tugrik",
+                "MNT"
+              ]
+            },
+            {
+              "canonical": "Manat",
+              "aliases": [
+                "Azerbaijani Manat",
+                "Turkmen Manat"
+              ]
+            },
+            {
+              "canonical": "Dram",
+              "aliases": [
+                "Armenian Dram",
+                "AMD"
+              ]
+            },
+            {
+              "canonical": "Lari",
+              "aliases": [
+                "Georgian Lari",
+                "GEL"
+              ]
+            },
+            {
+              "canonical": "Afghani",
+              "aliases": [
+                "Afghan Afghani",
+                "AFN"
+              ]
+            },
+            {
+              "canonical": "Kwacha",
+              "aliases": [
+                "Zambian Kwacha",
+                "Malawian Kwacha"
+              ]
+            },
+            {
+              "canonical": "Cedi",
+              "aliases": [
+                "Ghanaian Cedi",
+                "GHS"
+              ]
+            },
+            {
+              "canonical": "Birr",
+              "aliases": [
+                "Ethiopian Birr",
+                "ETB"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
