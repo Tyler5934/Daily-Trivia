@@ -9741,6 +9741,854 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "id": "2026-12-20-history",
+          "category": "History",
+          "prompt": "List as many member countries of the G7 as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Canada",
+              "aliases": [
+                "CA",
+                "CAN",
+                "Dominion of Canada"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "FR",
+                "FRA",
+                "French Republic",
+                "Republique Francaise"
+              ]
+            },
+            {
+              "canonical": "Germany",
+              "aliases": [
+                "DE",
+                "GER",
+                "Deutschland",
+                "Federal Republic of Germany"
+              ]
+            },
+            {
+              "canonical": "Italy",
+              "aliases": [
+                "IT",
+                "ITA",
+                "Italian Republic",
+                "Italia"
+              ]
+            },
+            {
+              "canonical": "Japan",
+              "aliases": [
+                "JP",
+                "JPN",
+                "Nippon",
+                "Nihon"
+              ]
+            },
+            {
+              "canonical": "United Kingdom",
+              "aliases": [
+                "UK",
+                "U.K.",
+                "GB",
+                "Britain",
+                "Great Britain",
+                "United Kingdom of Great Britain and Northern Ireland"
+              ]
+            },
+            {
+              "canonical": "United States",
+              "aliases": [
+                "US",
+                "U.S.",
+                "USA",
+                "U.S.A.",
+                "America",
+                "United States of America",
+                "The United States",
+                "The United States of America"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-geography",
+          "category": "Geography",
+          "prompt": "List as many of the five Nordic countries as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Denmark",
+              "aliases": [
+                "DK",
+                "DEN",
+                "Danmark",
+                "Kingdom of Denmark"
+              ]
+            },
+            {
+              "canonical": "Finland",
+              "aliases": [
+                "FI",
+                "FIN",
+                "Suomi",
+                "Republic of Finland"
+              ]
+            },
+            {
+              "canonical": "Iceland",
+              "aliases": [
+                "IS",
+                "ISL",
+                "Republic of Iceland",
+                "Lydveldid Island"
+              ]
+            },
+            {
+              "canonical": "Norway",
+              "aliases": [
+                "NO",
+                "NOR",
+                "Norge",
+                "Kingdom of Norway"
+              ]
+            },
+            {
+              "canonical": "Sweden",
+              "aliases": [
+                "SE",
+                "SWE",
+                "Sverige",
+                "Kingdom of Sweden"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many of the eight phases of the Moon as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "New Moon",
+              "aliases": [
+                "New",
+                "Dark Moon",
+                "New Moon Phase"
+              ]
+            },
+            {
+              "canonical": "Waxing Crescent",
+              "aliases": [
+                "Waxing Crescent Moon",
+                "Waxing Crescent Phase"
+              ]
+            },
+            {
+              "canonical": "First Quarter",
+              "aliases": [
+                "First Quarter Moon",
+                "Waxing Half Moon",
+                "First Quarter Phase"
+              ]
+            },
+            {
+              "canonical": "Waxing Gibbous",
+              "aliases": [
+                "Waxing Gibbous Moon",
+                "Waxing Gibbous Phase"
+              ]
+            },
+            {
+              "canonical": "Full Moon",
+              "aliases": [
+                "Full",
+                "Full Moon Phase"
+              ]
+            },
+            {
+              "canonical": "Waning Gibbous",
+              "aliases": [
+                "Waning Gibbous Moon",
+                "Waning Gibbous Phase"
+              ]
+            },
+            {
+              "canonical": "Third Quarter",
+              "aliases": [
+                "Last Quarter",
+                "Third Quarter Moon",
+                "Last Quarter Moon",
+                "Waning Half Moon",
+                "Third Quarter Phase",
+                "Last Quarter Phase"
+              ]
+            },
+            {
+              "canonical": "Waning Crescent",
+              "aliases": [
+                "Waning Crescent Moon",
+                "Waning Crescent Phase"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-sports",
+          "category": "Sports",
+          "prompt": "Name as many martial arts as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Karate",
+              "aliases": [
+                "Karate Do",
+                "Karatedo"
+              ]
+            },
+            {
+              "canonical": "Judo",
+              "aliases": []
+            },
+            {
+              "canonical": "Taekwondo",
+              "aliases": [
+                "Tae Kwon Do",
+                "TKD",
+                "Taekwon-Do"
+              ]
+            },
+            {
+              "canonical": "Kung Fu",
+              "aliases": [
+                "Kungfu",
+                "Gung Fu",
+                "Gong Fu",
+                "Chinese Kung Fu"
+              ]
+            },
+            {
+              "canonical": "Jiu-Jitsu",
+              "aliases": [
+                "Jujitsu",
+                "Ju Jitsu",
+                "Jujutsu"
+              ]
+            },
+            {
+              "canonical": "Brazilian Jiu-Jitsu",
+              "aliases": [
+                "BJJ",
+                "Brazilian Jujitsu",
+                "Brazilian Ju Jitsu",
+                "Gracie Jiu Jitsu"
+              ]
+            },
+            {
+              "canonical": "Muay Thai",
+              "aliases": [
+                "Thai Boxing",
+                "Muaythai"
+              ]
+            },
+            {
+              "canonical": "Kickboxing",
+              "aliases": [
+                "Kick Boxing"
+              ]
+            },
+            {
+              "canonical": "Boxing",
+              "aliases": [
+                "Western Boxing",
+                "English Boxing"
+              ]
+            },
+            {
+              "canonical": "Wrestling",
+              "aliases": [
+                "Freestyle Wrestling",
+                "Greco-Roman Wrestling",
+                "Folkstyle Wrestling"
+              ]
+            },
+            {
+              "canonical": "Aikido",
+              "aliases": [
+                "Ai Ki Do"
+              ]
+            },
+            {
+              "canonical": "Krav Maga",
+              "aliases": [
+                "Kravmaga"
+              ]
+            },
+            {
+              "canonical": "Capoeira",
+              "aliases": []
+            },
+            {
+              "canonical": "Kendo",
+              "aliases": []
+            },
+            {
+              "canonical": "Tai Chi",
+              "aliases": [
+                "Tai Chi Chuan",
+                "Taiji",
+                "Taijiquan",
+                "T'ai Chi",
+                "Tai Chi Quan"
+              ]
+            },
+            {
+              "canonical": "Mixed Martial Arts",
+              "aliases": [
+                "MMA",
+                "Mixed Martial Art"
+              ]
+            },
+            {
+              "canonical": "Sumo",
+              "aliases": [
+                "Sumo Wrestling"
+              ]
+            },
+            {
+              "canonical": "Hapkido",
+              "aliases": [
+                "Hap Ki Do"
+              ]
+            },
+            {
+              "canonical": "Wing Chun",
+              "aliases": [
+                "Wing Tsun",
+                "Ving Tsun",
+                "Wing Tsun Kung Fu"
+              ]
+            },
+            {
+              "canonical": "Jeet Kune Do",
+              "aliases": [
+                "JKD",
+                "Jeet Kun Do"
+              ]
+            },
+            {
+              "canonical": "Wushu",
+              "aliases": [
+                "Wu Shu",
+                "Chinese Wushu"
+              ]
+            },
+            {
+              "canonical": "Sambo",
+              "aliases": [
+                "Sombo"
+              ]
+            },
+            {
+              "canonical": "Ninjutsu",
+              "aliases": [
+                "Ninjitsu",
+                "Ninpo",
+                "Nin-Jutsu"
+              ]
+            },
+            {
+              "canonical": "Savate",
+              "aliases": [
+                "French Boxing",
+                "Boxe Francaise"
+              ]
+            },
+            {
+              "canonical": "Eskrima",
+              "aliases": [
+                "Kali",
+                "Arnis",
+                "Escrima",
+                "Filipino Martial Arts"
+              ]
+            },
+            {
+              "canonical": "Pencak Silat",
+              "aliases": [
+                "Silat"
+              ]
+            },
+            {
+              "canonical": "Taekkyon",
+              "aliases": [
+                "Taekkyeon",
+                "Taekyon"
+              ]
+            },
+            {
+              "canonical": "Lethwei",
+              "aliases": [
+                "Burmese Boxing"
+              ]
+            },
+            {
+              "canonical": "Sanda",
+              "aliases": [
+                "Sanshou",
+                "San Shou",
+                "Chinese Kickboxing"
+              ]
+            },
+            {
+              "canonical": "Systema",
+              "aliases": [
+                "Russian Systema"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many members of the Fellowship of the Ring as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Frodo Baggins",
+              "aliases": [
+                "Frodo",
+                "Mr. Frodo"
+              ]
+            },
+            {
+              "canonical": "Samwise Gamgee",
+              "aliases": [
+                "Sam",
+                "Samwise",
+                "Sam Gamgee"
+              ]
+            },
+            {
+              "canonical": "Meriadoc Brandybuck",
+              "aliases": [
+                "Merry",
+                "Merry Brandybuck",
+                "Meriadoc",
+                "Merriadoc"
+              ]
+            },
+            {
+              "canonical": "Peregrin Took",
+              "aliases": [
+                "Pippin",
+                "Pippin Took",
+                "Peregrin",
+                "Pip"
+              ]
+            },
+            {
+              "canonical": "Gandalf",
+              "aliases": [
+                "Gandalf the Grey",
+                "Gandalf the Gray",
+                "Mithrandir",
+                "Olorin"
+              ]
+            },
+            {
+              "canonical": "Aragorn",
+              "aliases": [
+                "Strider",
+                "Elessar",
+                "Aragorn son of Arathorn",
+                "King Elessar"
+              ]
+            },
+            {
+              "canonical": "Legolas",
+              "aliases": [
+                "Legolas Greenleaf",
+                "Legolas of Mirkwood"
+              ]
+            },
+            {
+              "canonical": "Gimli",
+              "aliases": [
+                "Gimli son of Gloin"
+              ]
+            },
+            {
+              "canonical": "Boromir",
+              "aliases": [
+                "Boromir of Gondor",
+                "Boromir son of Denethor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many classic fairy tales as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Cinderella",
+              "aliases": [
+                "Cinderela",
+                "The Glass Slipper",
+                "Cinderella Story"
+              ]
+            },
+            {
+              "canonical": "Snow White",
+              "aliases": [
+                "Snow White and the Seven Dwarfs",
+                "Snowwhite"
+              ]
+            },
+            {
+              "canonical": "Sleeping Beauty",
+              "aliases": [
+                "Briar Rose",
+                "The Sleeping Beauty"
+              ]
+            },
+            {
+              "canonical": "Little Red Riding Hood",
+              "aliases": [
+                "Little Red Ridinghood",
+                "Red Riding Hood",
+                "Little Red Cap",
+                "Little Red"
+              ]
+            },
+            {
+              "canonical": "Hansel and Gretel",
+              "aliases": [
+                "Hansel Gretel",
+                "Hansel and Grettel",
+                "Hansel und Gretel"
+              ]
+            },
+            {
+              "canonical": "Rapunzel",
+              "aliases": [
+                "Rapunsel"
+              ]
+            },
+            {
+              "canonical": "Beauty and the Beast",
+              "aliases": [
+                "Beauty and Beast"
+              ]
+            },
+            {
+              "canonical": "Jack and the Beanstalk",
+              "aliases": [
+                "Jack and the Bean Stalk",
+                "Jack and the Beanstalks"
+              ]
+            },
+            {
+              "canonical": "Goldilocks and the Three Bears",
+              "aliases": [
+                "Goldilocks",
+                "The Three Bears",
+                "Goldilocks and the 3 Bears"
+              ]
+            },
+            {
+              "canonical": "The Three Little Pigs",
+              "aliases": [
+                "Three Little Pigs",
+                "3 Little Pigs"
+              ]
+            },
+            {
+              "canonical": "Rumpelstiltskin",
+              "aliases": [
+                "Rumpelstilskin",
+                "Rumplestiltskin",
+                "Rumpelstiltskin Fairy Tale"
+              ]
+            },
+            {
+              "canonical": "The Little Mermaid",
+              "aliases": [
+                "Little Mermaid"
+              ]
+            },
+            {
+              "canonical": "Aladdin",
+              "aliases": [
+                "Alladin",
+                "Aladdin and the Magic Lamp",
+                "Aladin"
+              ]
+            },
+            {
+              "canonical": "Pinocchio",
+              "aliases": [
+                "Pinnochio",
+                "Pinocio",
+                "The Adventures of Pinocchio"
+              ]
+            },
+            {
+              "canonical": "The Emperor's New Clothes",
+              "aliases": [
+                "Emperors New Clothes",
+                "The Emperors New Clothes",
+                "Emperor's New Clothes"
+              ]
+            },
+            {
+              "canonical": "The Ugly Duckling",
+              "aliases": [
+                "Ugly Duckling"
+              ]
+            },
+            {
+              "canonical": "Thumbelina",
+              "aliases": [
+                "Thumbellina"
+              ]
+            },
+            {
+              "canonical": "Puss in Boots",
+              "aliases": [
+                "Puss N Boots",
+                "Puss in Boot"
+              ]
+            },
+            {
+              "canonical": "The Frog Prince",
+              "aliases": [
+                "Frog Prince",
+                "The Frog King",
+                "Frog King",
+                "The Princess and the Frog"
+              ]
+            },
+            {
+              "canonical": "The Princess and the Pea",
+              "aliases": [
+                "Princess and the Pea",
+                "Princess and Pea"
+              ]
+            },
+            {
+              "canonical": "The Pied Piper",
+              "aliases": [
+                "Pied Piper",
+                "Pied Piper of Hamelin",
+                "The Pied Piper of Hamelin"
+              ]
+            },
+            {
+              "canonical": "The Gingerbread Man",
+              "aliases": [
+                "Gingerbread Man",
+                "The Gingerbread Boy",
+                "Gingerbread Boy"
+              ]
+            },
+            {
+              "canonical": "Chicken Little",
+              "aliases": [
+                "Henny Penny",
+                "Chicken Licken"
+              ]
+            },
+            {
+              "canonical": "The Snow Queen",
+              "aliases": [
+                "Snow Queen"
+              ]
+            },
+            {
+              "canonical": "The Little Match Girl",
+              "aliases": [
+                "Little Match Girl",
+                "Match Girl"
+              ]
+            },
+            {
+              "canonical": "Ali Baba and the Forty Thieves",
+              "aliases": [
+                "Ali Baba",
+                "Alibaba",
+                "Ali Baba and the 40 Thieves",
+                "Forty Thieves"
+              ]
+            },
+            {
+              "canonical": "The Elves and the Shoemaker",
+              "aliases": [
+                "Elves and the Shoemaker",
+                "The Shoemaker and the Elves"
+              ]
+            },
+            {
+              "canonical": "The Bremen Town Musicians",
+              "aliases": [
+                "Bremen Town Musicians",
+                "Town Musicians of Bremen",
+                "The Town Musicians of Bremen"
+              ]
+            },
+            {
+              "canonical": "Tom Thumb",
+              "aliases": []
+            },
+            {
+              "canonical": "The Twelve Dancing Princesses",
+              "aliases": [
+                "Twelve Dancing Princesses",
+                "The Worn-Out Dancing Shoes"
+              ]
+            },
+            {
+              "canonical": "Snow White and Rose Red",
+              "aliases": [
+                "Snow White Rose Red"
+              ]
+            },
+            {
+              "canonical": "The Steadfast Tin Soldier",
+              "aliases": [
+                "Steadfast Tin Soldier",
+                "The Tin Soldier",
+                "Tin Soldier"
+              ]
+            },
+            {
+              "canonical": "The Nightingale",
+              "aliases": [
+                "Nightingale"
+              ]
+            },
+            {
+              "canonical": "Jack the Giant Killer",
+              "aliases": [
+                "Jack Giant Killer"
+              ]
+            },
+            {
+              "canonical": "The Golden Goose",
+              "aliases": [
+                "Golden Goose"
+              ]
+            },
+            {
+              "canonical": "The Brave Little Tailor",
+              "aliases": [
+                "Brave Little Tailor",
+                "The Valiant Little Tailor",
+                "Seven at One Blow"
+              ]
+            },
+            {
+              "canonical": "The Fisherman and His Wife",
+              "aliases": [
+                "Fisherman and His Wife"
+              ]
+            },
+            {
+              "canonical": "The Six Swans",
+              "aliases": [
+                "Six Swans"
+              ]
+            },
+            {
+              "canonical": "The Wild Swans",
+              "aliases": [
+                "Wild Swans"
+              ]
+            },
+            {
+              "canonical": "The Goose Girl",
+              "aliases": [
+                "Goose Girl"
+              ]
+            },
+            {
+              "canonical": "East of the Sun and West of the Moon",
+              "aliases": [
+                "East of the Sun",
+                "East of the Sun West of the Moon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many chess pieces as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "King",
+              "aliases": [
+                "K",
+                "The King"
+              ]
+            },
+            {
+              "canonical": "Queen",
+              "aliases": [
+                "Q",
+                "The Queen"
+              ]
+            },
+            {
+              "canonical": "Rook",
+              "aliases": [
+                "R",
+                "Castle",
+                "The Rook",
+                "The Castle"
+              ]
+            },
+            {
+              "canonical": "Bishop",
+              "aliases": [
+                "B",
+                "The Bishop"
+              ]
+            },
+            {
+              "canonical": "Knight",
+              "aliases": [
+                "N",
+                "Horse",
+                "The Knight",
+                "The Horse"
+              ]
+            },
+            {
+              "canonical": "Pawn",
+              "aliases": [
+                "P",
+                "The Pawn"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
