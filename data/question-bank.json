@@ -10589,6 +10589,1835 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "id": "2026-12-21-history",
+          "category": "History",
+          "prompt": "Name as many ancient civilizations as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Ancient Egypt",
+              "aliases": [
+                "Egypt",
+                "Egyptian",
+                "Egyptians",
+                "Ancient Egyptians",
+                "Egyptian Civilization"
+              ]
+            },
+            {
+              "canonical": "Ancient Greece",
+              "aliases": [
+                "Greece",
+                "Greek",
+                "Greeks",
+                "Ancient Greeks",
+                "Hellenic",
+                "Hellenic Civilization"
+              ]
+            },
+            {
+              "canonical": "Ancient Rome",
+              "aliases": [
+                "Rome",
+                "Roman",
+                "Romans",
+                "Roman Empire",
+                "Ancient Romans",
+                "Roman Civilization"
+              ]
+            },
+            {
+              "canonical": "Maya",
+              "aliases": [
+                "Mayan",
+                "Mayans",
+                "Maya Civilization",
+                "Mayan Civilization",
+                "Mayan Empire"
+              ]
+            },
+            {
+              "canonical": "Aztec",
+              "aliases": [
+                "Aztecs",
+                "Aztec Empire",
+                "Aztec Civilization",
+                "Mexica"
+              ]
+            },
+            {
+              "canonical": "Inca",
+              "aliases": [
+                "Incas",
+                "Incan",
+                "Inca Empire",
+                "Inca Civilization",
+                "Incan Empire"
+              ]
+            },
+            {
+              "canonical": "Mesopotamia",
+              "aliases": [
+                "Mesopotamian",
+                "Mesopotamians",
+                "Mesopotamian Civilization"
+              ]
+            },
+            {
+              "canonical": "Ancient China",
+              "aliases": [
+                "China",
+                "Chinese",
+                "Ancient Chinese",
+                "Chinese Civilization"
+              ]
+            },
+            {
+              "canonical": "Persia",
+              "aliases": [
+                "Persian",
+                "Persians",
+                "Persian Empire",
+                "Ancient Persia",
+                "Achaemenid Empire",
+                "Achaemenid"
+              ]
+            },
+            {
+              "canonical": "Indus Valley",
+              "aliases": [
+                "Indus Valley Civilization",
+                "Harappa",
+                "Harappan",
+                "Harappan Civilization",
+                "Indus"
+              ]
+            },
+            {
+              "canonical": "Babylon",
+              "aliases": [
+                "Babylonian",
+                "Babylonians",
+                "Babylonian Empire",
+                "Babylonia"
+              ]
+            },
+            {
+              "canonical": "Assyria",
+              "aliases": [
+                "Assyrian",
+                "Assyrians",
+                "Assyrian Empire"
+              ]
+            },
+            {
+              "canonical": "Phoenicia",
+              "aliases": [
+                "Phoenician",
+                "Phoenicians",
+                "Phoenician Civilization"
+              ]
+            },
+            {
+              "canonical": "Olmec",
+              "aliases": [
+                "Olmecs",
+                "Olmec Civilization"
+              ]
+            },
+            {
+              "canonical": "Carthage",
+              "aliases": [
+                "Carthaginian",
+                "Carthaginians",
+                "Carthaginian Empire",
+                "Punic"
+              ]
+            },
+            {
+              "canonical": "Sumer",
+              "aliases": [
+                "Sumerian",
+                "Sumerians",
+                "Sumeria",
+                "Sumerian Civilization"
+              ]
+            },
+            {
+              "canonical": "Minoan Civilization",
+              "aliases": [
+                "Minoan",
+                "Minoans",
+                "Minoan Crete"
+              ]
+            },
+            {
+              "canonical": "Mycenaean Greece",
+              "aliases": [
+                "Mycenaean",
+                "Mycenaeans",
+                "Mycenae",
+                "Mycenaean Civilization"
+              ]
+            },
+            {
+              "canonical": "Hittites",
+              "aliases": [
+                "Hittite",
+                "Hittite Empire",
+                "Hittite Civilization"
+              ]
+            },
+            {
+              "canonical": "Nubia",
+              "aliases": [
+                "Nubian",
+                "Nubians",
+                "Kush",
+                "Kingdom of Kush",
+                "Kushite",
+                "Kushites"
+              ]
+            },
+            {
+              "canonical": "Khmer Empire",
+              "aliases": [
+                "Khmer",
+                "Khmers",
+                "Angkor Empire"
+              ]
+            },
+            {
+              "canonical": "Etruscans",
+              "aliases": [
+                "Etruscan",
+                "Etruria",
+                "Etruscan Civilization"
+              ]
+            },
+            {
+              "canonical": "Ancient India",
+              "aliases": [
+                "India",
+                "Indian",
+                "Maurya",
+                "Mauryan Empire",
+                "Maurya Empire",
+                "Gupta Empire"
+              ]
+            },
+            {
+              "canonical": "Aksum",
+              "aliases": [
+                "Axum",
+                "Aksumite",
+                "Aksumite Empire",
+                "Axumite"
+              ]
+            },
+            {
+              "canonical": "Byzantine Empire",
+              "aliases": [
+                "Byzantine",
+                "Byzantium",
+                "Byzantines",
+                "Eastern Roman Empire"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-geography",
+          "category": "Geography",
+          "prompt": "List as many of the world's oceans as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Pacific Ocean",
+              "aliases": [
+                "Pacific",
+                "The Pacific",
+                "The Pacific Ocean",
+                "Pacifc Ocean",
+                "Pacifc"
+              ]
+            },
+            {
+              "canonical": "Atlantic Ocean",
+              "aliases": [
+                "Atlantic",
+                "The Atlantic",
+                "The Atlantic Ocean",
+                "Atlantc Ocean",
+                "Atlantc"
+              ]
+            },
+            {
+              "canonical": "Indian Ocean",
+              "aliases": [
+                "Indian",
+                "The Indian",
+                "The Indian Ocean"
+              ]
+            },
+            {
+              "canonical": "Arctic Ocean",
+              "aliases": [
+                "Arctic",
+                "The Arctic",
+                "The Arctic Ocean",
+                "Artic Ocean",
+                "Artic"
+              ]
+            },
+            {
+              "canonical": "Southern Ocean",
+              "aliases": [
+                "Southern",
+                "The Southern Ocean",
+                "Antarctic Ocean",
+                "Antarctic",
+                "The Antarctic Ocean"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many farm animals as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Cow",
+              "aliases": [
+                "Cows",
+                "Cattle",
+                "Bull",
+                "Bulls",
+                "Calf",
+                "Calves",
+                "Heifer",
+                "Dairy Cow",
+                "Beef Cow"
+              ]
+            },
+            {
+              "canonical": "Pig",
+              "aliases": [
+                "Pigs",
+                "Hog",
+                "Hogs",
+                "Swine",
+                "Sow",
+                "Boar",
+                "Piglet",
+                "Piglets"
+              ]
+            },
+            {
+              "canonical": "Chicken",
+              "aliases": [
+                "Chickens",
+                "Hen",
+                "Hens",
+                "Rooster",
+                "Roosters",
+                "Chick",
+                "Chicks"
+              ]
+            },
+            {
+              "canonical": "Horse",
+              "aliases": [
+                "Horses",
+                "Pony",
+                "Ponies",
+                "Mare",
+                "Stallion",
+                "Foal",
+                "Foals"
+              ]
+            },
+            {
+              "canonical": "Sheep",
+              "aliases": [
+                "Lamb",
+                "Lambs",
+                "Ewe",
+                "Ewes",
+                "Ram",
+                "Rams"
+              ]
+            },
+            {
+              "canonical": "Goat",
+              "aliases": [
+                "Goats",
+                "Kid",
+                "Kids",
+                "Billy Goat",
+                "Nanny Goat"
+              ]
+            },
+            {
+              "canonical": "Duck",
+              "aliases": [
+                "Ducks",
+                "Duckling",
+                "Ducklings"
+              ]
+            },
+            {
+              "canonical": "Turkey",
+              "aliases": [
+                "Turkeys"
+              ]
+            },
+            {
+              "canonical": "Donkey",
+              "aliases": [
+                "Donkeys",
+                "Burro",
+                "Burros"
+              ]
+            },
+            {
+              "canonical": "Mule",
+              "aliases": [
+                "Mules"
+              ]
+            },
+            {
+              "canonical": "Goose",
+              "aliases": [
+                "Geese",
+                "Gosling",
+                "Goslings"
+              ]
+            },
+            {
+              "canonical": "Llama",
+              "aliases": [
+                "Llamas"
+              ]
+            },
+            {
+              "canonical": "Alpaca",
+              "aliases": [
+                "Alpacas"
+              ]
+            },
+            {
+              "canonical": "Rabbit",
+              "aliases": [
+                "Rabbits",
+                "Bunny",
+                "Bunnies"
+              ]
+            },
+            {
+              "canonical": "Water Buffalo",
+              "aliases": [
+                "Water Buffaloes",
+                "Water Buffalos"
+              ]
+            },
+            {
+              "canonical": "Yak",
+              "aliases": [
+                "Yaks"
+              ]
+            },
+            {
+              "canonical": "Camel",
+              "aliases": [
+                "Camels",
+                "Dromedary",
+                "Bactrian Camel"
+              ]
+            },
+            {
+              "canonical": "Bee",
+              "aliases": [
+                "Bees",
+                "Honeybee",
+                "Honeybees",
+                "Honey Bee",
+                "Honey Bees"
+              ]
+            },
+            {
+              "canonical": "Bison",
+              "aliases": [
+                "Buffalo",
+                "American Bison",
+                "Buffaloes",
+                "Buffalos"
+              ]
+            },
+            {
+              "canonical": "Guinea Fowl",
+              "aliases": [
+                "Guinea Hen",
+                "Guinea Fowls"
+              ]
+            },
+            {
+              "canonical": "Ostrich",
+              "aliases": [
+                "Ostriches"
+              ]
+            },
+            {
+              "canonical": "Emu",
+              "aliases": [
+                "Emus"
+              ]
+            },
+            {
+              "canonical": "Dog",
+              "aliases": [
+                "Dogs",
+                "Farm Dog",
+                "Sheepdog",
+                "Sheep Dog"
+              ]
+            },
+            {
+              "canonical": "Cat",
+              "aliases": [
+                "Cats",
+                "Barn Cat",
+                "Farm Cat"
+              ]
+            },
+            {
+              "canonical": "Ox",
+              "aliases": [
+                "Oxen"
+              ]
+            },
+            {
+              "canonical": "Peacock",
+              "aliases": [
+                "Peacocks",
+                "Peafowl",
+                "Peahen"
+              ]
+            },
+            {
+              "canonical": "Quail",
+              "aliases": [
+                "Quails"
+              ]
+            },
+            {
+              "canonical": "Pigeon",
+              "aliases": [
+                "Pigeons",
+                "Dove",
+                "Doves"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-sports",
+          "category": "Sports",
+          "prompt": "Name as many track and field events as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "100 Meters",
+              "aliases": [
+                "100m",
+                "100 m",
+                "100 Meter",
+                "100 Metres",
+                "100 Meter Dash",
+                "100 Metre Dash",
+                "Hundred Meters",
+                "100 Meter Sprint"
+              ]
+            },
+            {
+              "canonical": "200 Meters",
+              "aliases": [
+                "200m",
+                "200 m",
+                "200 Meter",
+                "200 Metres",
+                "200 Meter Dash",
+                "200 Metre Dash"
+              ]
+            },
+            {
+              "canonical": "400 Meters",
+              "aliases": [
+                "400m",
+                "400 m",
+                "400 Meter",
+                "400 Metres",
+                "400 Meter Dash",
+                "Quarter Mile"
+              ]
+            },
+            {
+              "canonical": "800 Meters",
+              "aliases": [
+                "800m",
+                "800 m",
+                "800 Meter",
+                "800 Metres",
+                "Half Mile"
+              ]
+            },
+            {
+              "canonical": "1500 Meters",
+              "aliases": [
+                "1500m",
+                "1500 m",
+                "1500 Meter",
+                "1500 Metres",
+                "Metric Mile"
+              ]
+            },
+            {
+              "canonical": "Mile",
+              "aliases": [
+                "Mile Run",
+                "1 Mile",
+                "One Mile",
+                "1600 Meters",
+                "1600m"
+              ]
+            },
+            {
+              "canonical": "5000 Meters",
+              "aliases": [
+                "5000m",
+                "5000 m",
+                "5k",
+                "5 k",
+                "5 Kilometers",
+                "5 Kilometres",
+                "5000 Meter",
+                "5K Run"
+              ]
+            },
+            {
+              "canonical": "10000 Meters",
+              "aliases": [
+                "10000m",
+                "10000 m",
+                "10k",
+                "10 k",
+                "10 Kilometers",
+                "10 Kilometres",
+                "10000 Meter",
+                "10K Run"
+              ]
+            },
+            {
+              "canonical": "Hurdles",
+              "aliases": [
+                "100 Meter Hurdles",
+                "110 Meter Hurdles",
+                "100m Hurdles",
+                "110m Hurdles",
+                "High Hurdles",
+                "100 Metres Hurdles",
+                "110 Metres Hurdles"
+              ]
+            },
+            {
+              "canonical": "400 Meter Hurdles",
+              "aliases": [
+                "400m Hurdles",
+                "400 m Hurdles",
+                "400 Metres Hurdles",
+                "Intermediate Hurdles"
+              ]
+            },
+            {
+              "canonical": "Steeplechase",
+              "aliases": [
+                "3000 Meter Steeplechase",
+                "3000m Steeplechase",
+                "3k Steeplechase",
+                "3000 Metres Steeplechase"
+              ]
+            },
+            {
+              "canonical": "4x100 Meter Relay",
+              "aliases": [
+                "4x100",
+                "4 x 100",
+                "4x100m",
+                "4 x 100m",
+                "4x100 Relay",
+                "4x100 Metres Relay",
+                "400 Meter Relay",
+                "4 by 100 Relay"
+              ]
+            },
+            {
+              "canonical": "4x400 Meter Relay",
+              "aliases": [
+                "4x400",
+                "4 x 400",
+                "4x400m",
+                "4 x 400m",
+                "4x400 Relay",
+                "4x400 Metres Relay",
+                "Mile Relay",
+                "1600 Meter Relay",
+                "4 by 400 Relay"
+              ]
+            },
+            {
+              "canonical": "Marathon",
+              "aliases": [
+                "Marathon Run",
+                "26.2 Miles"
+              ]
+            },
+            {
+              "canonical": "Race Walk",
+              "aliases": [
+                "Race Walking",
+                "Racewalk",
+                "Racewalking",
+                "20km Race Walk",
+                "20 km Race Walk"
+              ]
+            },
+            {
+              "canonical": "High Jump",
+              "aliases": [
+                "Highjump"
+              ]
+            },
+            {
+              "canonical": "Pole Vault",
+              "aliases": [
+                "Polevault",
+                "Pole Vaulting"
+              ]
+            },
+            {
+              "canonical": "Long Jump",
+              "aliases": [
+                "Longjump",
+                "Broad Jump"
+              ]
+            },
+            {
+              "canonical": "Triple Jump",
+              "aliases": [
+                "Triplejump",
+                "Hop Step Jump",
+                "Hop Skip Jump"
+              ]
+            },
+            {
+              "canonical": "Shot Put",
+              "aliases": [
+                "Shotput",
+                "Shot Put Throw",
+                "Putting the Shot"
+              ]
+            },
+            {
+              "canonical": "Discus Throw",
+              "aliases": [
+                "Discus",
+                "Throwing the Discus"
+              ]
+            },
+            {
+              "canonical": "Hammer Throw",
+              "aliases": [
+                "Hammer",
+                "Throwing the Hammer"
+              ]
+            },
+            {
+              "canonical": "Javelin Throw",
+              "aliases": [
+                "Javelin",
+                "Throwing the Javelin"
+              ]
+            },
+            {
+              "canonical": "Decathlon",
+              "aliases": [
+                "Mens Decathlon"
+              ]
+            },
+            {
+              "canonical": "Heptathlon",
+              "aliases": [
+                "Womens Heptathlon"
+              ]
+            },
+            {
+              "canonical": "Cross Country",
+              "aliases": [
+                "Cross Country Running",
+                "XC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from SpongeBob SquarePants as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "SpongeBob SquarePants",
+              "aliases": [
+                "SpongeBob",
+                "Sponge Bob",
+                "Spongbob",
+                "SpongeBob Square Pants"
+              ]
+            },
+            {
+              "canonical": "Patrick Star",
+              "aliases": [
+                "Patrick",
+                "Pat",
+                "Patrick Starfish"
+              ]
+            },
+            {
+              "canonical": "Squidward Tentacles",
+              "aliases": [
+                "Squidward",
+                "Squidward Tenticles",
+                "Squidward Tentacle"
+              ]
+            },
+            {
+              "canonical": "Mr. Krabs",
+              "aliases": [
+                "Krabs",
+                "Eugene Krabs",
+                "Eugene H Krabs",
+                "Eugene Harold Krabs",
+                "Mister Krabs"
+              ]
+            },
+            {
+              "canonical": "Plankton",
+              "aliases": [
+                "Sheldon Plankton",
+                "Sheldon J Plankton",
+                "Sheldon"
+              ]
+            },
+            {
+              "canonical": "Karen Plankton",
+              "aliases": [
+                "Karen",
+                "Karen the Computer"
+              ]
+            },
+            {
+              "canonical": "Sandy Cheeks",
+              "aliases": [
+                "Sandy",
+                "Sandy the Squirrel"
+              ]
+            },
+            {
+              "canonical": "Mrs. Puff",
+              "aliases": [
+                "Puff",
+                "Misses Puff",
+                "Poppy Puff"
+              ]
+            },
+            {
+              "canonical": "Pearl Krabs",
+              "aliases": [
+                "Pearl",
+                "Pearl the Whale"
+              ]
+            },
+            {
+              "canonical": "Gary the Snail",
+              "aliases": [
+                "Gary",
+                "Gary Snail"
+              ]
+            },
+            {
+              "canonical": "Patchy the Pirate",
+              "aliases": [
+                "Patchy",
+                "Patchy Pirate"
+              ]
+            },
+            {
+              "canonical": "Potty the Parrot",
+              "aliases": [
+                "Potty",
+                "Potty Parrot"
+              ]
+            },
+            {
+              "canonical": "French Narrator",
+              "aliases": [
+                "The French Narrator",
+                "Narrator"
+              ]
+            },
+            {
+              "canonical": "Mermaid Man",
+              "aliases": [
+                "Mermaidman"
+              ]
+            },
+            {
+              "canonical": "Barnacle Boy",
+              "aliases": [
+                "Barnacleboy"
+              ]
+            },
+            {
+              "canonical": "Flying Dutchman",
+              "aliases": [
+                "The Flying Dutchman"
+              ]
+            },
+            {
+              "canonical": "King Neptune",
+              "aliases": [
+                "Neptune",
+                "King Neptune XIV"
+              ]
+            },
+            {
+              "canonical": "Larry the Lobster",
+              "aliases": [
+                "Larry",
+                "Larry Lobster"
+              ]
+            },
+            {
+              "canonical": "Harold SquarePants",
+              "aliases": [
+                "Harold",
+                "SpongeBobs Dad",
+                "Mr SquarePants"
+              ]
+            },
+            {
+              "canonical": "Margaret SquarePants",
+              "aliases": [
+                "Margaret",
+                "SpongeBobs Mom",
+                "Mrs SquarePants"
+              ]
+            },
+            {
+              "canonical": "Grandma SquarePants",
+              "aliases": [
+                "Grandma Square Pants",
+                "SpongeBobs Grandma"
+              ]
+            },
+            {
+              "canonical": "Squilliam Fancyson",
+              "aliases": [
+                "Squilliam",
+                "Squilliam Fancy Son"
+              ]
+            },
+            {
+              "canonical": "Bubble Bass",
+              "aliases": [
+                "Bubblebass"
+              ]
+            },
+            {
+              "canonical": "Old Man Jenkins",
+              "aliases": [
+                "Jenkins"
+              ]
+            },
+            {
+              "canonical": "Realistic Fish Head",
+              "aliases": [
+                "Fish Head",
+                "Realistic Fishhead"
+              ]
+            },
+            {
+              "canonical": "Perch Perkins",
+              "aliases": [
+                "Perch"
+              ]
+            },
+            {
+              "canonical": "Man Ray",
+              "aliases": [
+                "Manray"
+              ]
+            },
+            {
+              "canonical": "Dirty Bubble",
+              "aliases": [
+                "The Dirty Bubble"
+              ]
+            },
+            {
+              "canonical": "DoodleBob",
+              "aliases": [
+                "Doodle Bob"
+              ]
+            },
+            {
+              "canonical": "Bubble Buddy",
+              "aliases": [
+                "Bubblebuddy"
+              ]
+            },
+            {
+              "canonical": "Mrs. Tentacles",
+              "aliases": [
+                "Squidwards Mom"
+              ]
+            },
+            {
+              "canonical": "Betsy Krabs",
+              "aliases": [
+                "Mama Krabs",
+                "Mrs Krabs"
+              ]
+            },
+            {
+              "canonical": "Spot",
+              "aliases": [
+                "Spot the Amoeba",
+                "Planktons Pet"
+              ]
+            },
+            {
+              "canonical": "Princess Mindy",
+              "aliases": [
+                "Mindy"
+              ]
+            },
+            {
+              "canonical": "Triton",
+              "aliases": [
+                "King Neptune's Son",
+                "Prince Triton"
+              ]
+            },
+            {
+              "canonical": "Stanley SquarePants",
+              "aliases": [
+                "Stanley",
+                "SpongeBobs Cousin"
+              ]
+            },
+            {
+              "canonical": "Lady Upturn",
+              "aliases": [
+                "Upturn"
+              ]
+            },
+            {
+              "canonical": "Nosferatu",
+              "aliases": []
+            },
+            {
+              "canonical": "Atomic Flounder",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many nursery rhymes as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Humpty Dumpty",
+              "aliases": [
+                "Humpty",
+                "Humpty Dumpty Sat on a Wall"
+              ]
+            },
+            {
+              "canonical": "Twinkle Twinkle Little Star",
+              "aliases": [
+                "Twinkle Twinkle",
+                "Twinkle Little Star"
+              ]
+            },
+            {
+              "canonical": "Mary Had a Little Lamb",
+              "aliases": [
+                "Marys Little Lamb"
+              ]
+            },
+            {
+              "canonical": "Jack and Jill",
+              "aliases": [
+                "Jack and Jill Went Up the Hill"
+              ]
+            },
+            {
+              "canonical": "Hickory Dickory Dock",
+              "aliases": [
+                "Hickory Dickory",
+                "Dickory Dickory Dock"
+              ]
+            },
+            {
+              "canonical": "Baa Baa Black Sheep",
+              "aliases": [
+                "Bah Bah Black Sheep",
+                "Black Sheep"
+              ]
+            },
+            {
+              "canonical": "Hey Diddle Diddle",
+              "aliases": [
+                "The Cat and the Fiddle",
+                "Cat and the Fiddle"
+              ]
+            },
+            {
+              "canonical": "Little Bo Peep",
+              "aliases": [
+                "Bo Peep",
+                "Little Bopeep"
+              ]
+            },
+            {
+              "canonical": "Jack Be Nimble",
+              "aliases": [
+                "Jack Jump Over the Candlestick"
+              ]
+            },
+            {
+              "canonical": "Little Miss Muffet",
+              "aliases": [
+                "Miss Muffet",
+                "Little Miss Muffett"
+              ]
+            },
+            {
+              "canonical": "Itsy Bitsy Spider",
+              "aliases": [
+                "Incy Wincy Spider",
+                "Eency Weency Spider",
+                "Itsy Bitsy",
+                "Incy Wincy"
+              ]
+            },
+            {
+              "canonical": "Row Row Row Your Boat",
+              "aliases": [
+                "Row Your Boat"
+              ]
+            },
+            {
+              "canonical": "Ring Around the Rosie",
+              "aliases": [
+                "Ring a Ring o Roses",
+                "Ring Around the Rosy",
+                "Ring a Ring of Roses"
+              ]
+            },
+            {
+              "canonical": "London Bridge Is Falling Down",
+              "aliases": [
+                "London Bridge"
+              ]
+            },
+            {
+              "canonical": "Old MacDonald Had a Farm",
+              "aliases": [
+                "Old MacDonald",
+                "Old McDonald",
+                "Old McDonald Had a Farm",
+                "E I E I O"
+              ]
+            },
+            {
+              "canonical": "Three Blind Mice",
+              "aliases": [
+                "3 Blind Mice"
+              ]
+            },
+            {
+              "canonical": "Yankee Doodle",
+              "aliases": [
+                "Yankee Doodle Went to Town",
+                "Yankee Doodle Dandy"
+              ]
+            },
+            {
+              "canonical": "Pat-a-Cake",
+              "aliases": [
+                "Patty Cake",
+                "Pattycake",
+                "Patacake"
+              ]
+            },
+            {
+              "canonical": "Rock-a-Bye Baby",
+              "aliases": [
+                "Rockabye Baby",
+                "Rockabye"
+              ]
+            },
+            {
+              "canonical": "This Little Piggy",
+              "aliases": [
+                "This Little Piggy Went to Market",
+                "This Little Pig"
+              ]
+            },
+            {
+              "canonical": "I'm a Little Teapot",
+              "aliases": [
+                "Im a Little Teapot",
+                "Little Teapot",
+                "I am a Little Teapot"
+              ]
+            },
+            {
+              "canonical": "The Wheels on the Bus",
+              "aliases": [
+                "Wheels on the Bus",
+                "The Wheels on the Bus Go Round and Round"
+              ]
+            },
+            {
+              "canonical": "Five Little Monkeys",
+              "aliases": [
+                "Five Little Monkeys Jumping on the Bed",
+                "5 Little Monkeys"
+              ]
+            },
+            {
+              "canonical": "Pop Goes the Weasel",
+              "aliases": [
+                "Pop Goes the Weazel"
+              ]
+            },
+            {
+              "canonical": "Georgie Porgie",
+              "aliases": [
+                "Georgie Porgie Pudding and Pie",
+                "Georgy Porgy"
+              ]
+            },
+            {
+              "canonical": "Little Jack Horner",
+              "aliases": [
+                "Little Jack Horner Sat in a Corner",
+                "Jack Horner"
+              ]
+            },
+            {
+              "canonical": "There Was an Old Woman Who Lived in a Shoe",
+              "aliases": [
+                "Old Woman Who Lived in a Shoe",
+                "There Was an Old Woman",
+                "Old Woman in a Shoe"
+              ]
+            },
+            {
+              "canonical": "Sing a Song of Sixpence",
+              "aliases": [
+                "Song of Sixpence"
+              ]
+            },
+            {
+              "canonical": "Rub-a-Dub-Dub",
+              "aliases": [
+                "Rubadubdub",
+                "Rub a Dub Dub Three Men in a Tub"
+              ]
+            },
+            {
+              "canonical": "Hot Cross Buns",
+              "aliases": [
+                "Hot Cross Bun"
+              ]
+            },
+            {
+              "canonical": "The Muffin Man",
+              "aliases": [
+                "Muffin Man",
+                "Do You Know the Muffin Man"
+              ]
+            },
+            {
+              "canonical": "Hush Little Baby",
+              "aliases": [
+                "Hush Little Baby Dont You Cry",
+                "Mockingbird Song"
+              ]
+            },
+            {
+              "canonical": "Star Light Star Bright",
+              "aliases": [
+                "Starlight Star Bright"
+              ]
+            },
+            {
+              "canonical": "Peter Peter Pumpkin Eater",
+              "aliases": [
+                "Peter Pumpkin Eater"
+              ]
+            },
+            {
+              "canonical": "Simple Simon",
+              "aliases": [
+                "Simple Simon Met a Pieman"
+              ]
+            },
+            {
+              "canonical": "Little Boy Blue",
+              "aliases": [
+                "Little Boy Blue Come Blow Your Horn"
+              ]
+            },
+            {
+              "canonical": "Mary Mary Quite Contrary",
+              "aliases": [
+                "Mary Quite Contrary"
+              ]
+            },
+            {
+              "canonical": "One Two Buckle My Shoe",
+              "aliases": [
+                "1 2 Buckle My Shoe"
+              ]
+            },
+            {
+              "canonical": "This Old Man",
+              "aliases": [
+                "This Old Man He Played One",
+                "Knick Knack Paddy Whack"
+              ]
+            },
+            {
+              "canonical": "If You're Happy and You Know It",
+              "aliases": [
+                "If Youre Happy and You Know It",
+                "If You're Happy"
+              ]
+            },
+            {
+              "canonical": "Head Shoulders Knees and Toes",
+              "aliases": [
+                "Head and Shoulders Knees and Toes"
+              ]
+            },
+            {
+              "canonical": "The ABC Song",
+              "aliases": [
+                "ABC Song",
+                "Alphabet Song",
+                "ABCs"
+              ]
+            },
+            {
+              "canonical": "Frere Jacques",
+              "aliases": [
+                "Are You Sleeping",
+                "Brother John"
+              ]
+            },
+            {
+              "canonical": "Here We Go Round the Mulberry Bush",
+              "aliases": [
+                "Mulberry Bush"
+              ]
+            },
+            {
+              "canonical": "The Farmer in the Dell",
+              "aliases": [
+                "Farmer in the Dell"
+              ]
+            },
+            {
+              "canonical": "Bingo",
+              "aliases": [
+                "Bingo Was His Name",
+                "There Was a Farmer Had a Dog"
+              ]
+            },
+            {
+              "canonical": "Old King Cole",
+              "aliases": [
+                "Old King Cole Was a Merry Old Soul"
+              ]
+            },
+            {
+              "canonical": "Old Mother Hubbard",
+              "aliases": [
+                "Old Mother Hubbard Went to the Cupboard",
+                "Mother Hubbard"
+              ]
+            },
+            {
+              "canonical": "Three Little Kittens",
+              "aliases": [
+                "3 Little Kittens",
+                "Three Little Kittens Lost Their Mittens"
+              ]
+            },
+            {
+              "canonical": "Five Little Ducks",
+              "aliases": [
+                "5 Little Ducks",
+                "Five Little Ducks Went Out One Day"
+              ]
+            },
+            {
+              "canonical": "The Grand Old Duke of York",
+              "aliases": [
+                "Grand Old Duke of York",
+                "Duke of York"
+              ]
+            },
+            {
+              "canonical": "Goosey Goosey Gander",
+              "aliases": [
+                "Goosy Goosy Gander"
+              ]
+            },
+            {
+              "canonical": "Jack Sprat",
+              "aliases": [
+                "Jack Sprat Could Eat No Fat"
+              ]
+            },
+            {
+              "canonical": "Little Tommy Tucker",
+              "aliases": [
+                "Tommy Tucker",
+                "Little Tommy Tucker Sings for His Supper"
+              ]
+            },
+            {
+              "canonical": "Polly Put the Kettle On",
+              "aliases": [
+                "Polly Put the Kettle"
+              ]
+            },
+            {
+              "canonical": "See Saw Margery Daw",
+              "aliases": [
+                "See Saw Marjorie Daw"
+              ]
+            },
+            {
+              "canonical": "Wee Willie Winkie",
+              "aliases": [
+                "Willie Winkie"
+              ]
+            },
+            {
+              "canonical": "Lavender's Blue",
+              "aliases": [
+                "Lavenders Blue",
+                "Lavender Blue"
+              ]
+            },
+            {
+              "canonical": "Oranges and Lemons",
+              "aliases": [
+                "Oranges and Lemons Say the Bells of St Clements"
+              ]
+            },
+            {
+              "canonical": "Rain Rain Go Away",
+              "aliases": [
+                "Rain Rain"
+              ]
+            },
+            {
+              "canonical": "It's Raining It's Pouring",
+              "aliases": [
+                "Its Raining Its Pouring",
+                "Its Raining"
+              ]
+            },
+            {
+              "canonical": "Teddy Bear Teddy Bear",
+              "aliases": [
+                "Teddy Bear Teddy Bear Turn Around"
+              ]
+            },
+            {
+              "canonical": "Where Is Thumbkin",
+              "aliases": [
+                "Thumbkin"
+              ]
+            },
+            {
+              "canonical": "The Queen of Hearts",
+              "aliases": [
+                "Queen of Hearts",
+                "The Queen of Hearts She Made Some Tarts"
+              ]
+            },
+            {
+              "canonical": "Pussy Cat Pussy Cat",
+              "aliases": [
+                "Pussycat Pussycat",
+                "Pussy Cat Where Have You Been"
+              ]
+            },
+            {
+              "canonical": "One Two Three Four Five Once I Caught a Fish Alive",
+              "aliases": [
+                "Once I Caught a Fish Alive",
+                "12345 Once I Caught a Fish Alive"
+              ]
+            },
+            {
+              "canonical": "A Sailor Went to Sea",
+              "aliases": []
+            },
+            {
+              "canonical": "Alice the Camel",
+              "aliases": [
+                "Alice the Camel Has Five Humps"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many kitchen appliances as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Refrigerator",
+              "aliases": [
+                "Fridge",
+                "Refridgerator",
+                "Icebox",
+                "Ice Box",
+                "Mini Fridge",
+                "Mini Refrigerator"
+              ]
+            },
+            {
+              "canonical": "Freezer",
+              "aliases": [
+                "Deep Freeze",
+                "Chest Freezer",
+                "Upright Freezer"
+              ]
+            },
+            {
+              "canonical": "Oven",
+              "aliases": [
+                "Baking Oven",
+                "Wall Oven",
+                "Conventional Oven"
+              ]
+            },
+            {
+              "canonical": "Stove",
+              "aliases": [
+                "Range",
+                "Stovetop",
+                "Cooktop",
+                "Cook Top",
+                "Cooker",
+                "Gas Range",
+                "Electric Range",
+                "Gas Stove",
+                "Electric Stove",
+                "Induction Cooktop"
+              ]
+            },
+            {
+              "canonical": "Microwave",
+              "aliases": [
+                "Microwave Oven",
+                "Micro Wave"
+              ]
+            },
+            {
+              "canonical": "Toaster",
+              "aliases": [
+                "Bread Toaster"
+              ]
+            },
+            {
+              "canonical": "Toaster Oven",
+              "aliases": [
+                "Countertop Oven",
+                "Toast Oven"
+              ]
+            },
+            {
+              "canonical": "Blender",
+              "aliases": [
+                "Countertop Blender"
+              ]
+            },
+            {
+              "canonical": "Immersion Blender",
+              "aliases": [
+                "Stick Blender",
+                "Hand Blender"
+              ]
+            },
+            {
+              "canonical": "Dishwasher",
+              "aliases": [
+                "Dish Washer"
+              ]
+            },
+            {
+              "canonical": "Mixer",
+              "aliases": [
+                "Stand Mixer",
+                "Hand Mixer",
+                "Electric Mixer",
+                "Kitchen Mixer"
+              ]
+            },
+            {
+              "canonical": "Coffee Maker",
+              "aliases": [
+                "Coffee Machine",
+                "Coffeemaker",
+                "Drip Coffee Maker",
+                "Coffee Pot",
+                "Keurig"
+              ]
+            },
+            {
+              "canonical": "Espresso Machine",
+              "aliases": [
+                "Espresso Maker",
+                "Cappuccino Machine"
+              ]
+            },
+            {
+              "canonical": "Coffee Grinder",
+              "aliases": [
+                "Burr Grinder",
+                "Bean Grinder"
+              ]
+            },
+            {
+              "canonical": "Electric Kettle",
+              "aliases": [
+                "Kettle",
+                "Tea Kettle",
+                "Hot Water Kettle"
+              ]
+            },
+            {
+              "canonical": "Air Fryer",
+              "aliases": [
+                "Airfryer"
+              ]
+            },
+            {
+              "canonical": "Food Processor",
+              "aliases": [
+                "Foodprocessor"
+              ]
+            },
+            {
+              "canonical": "Slow Cooker",
+              "aliases": [
+                "Crock Pot",
+                "Crockpot"
+              ]
+            },
+            {
+              "canonical": "Pressure Cooker",
+              "aliases": [
+                "Instant Pot",
+                "Instapot",
+                "Instantpot"
+              ]
+            },
+            {
+              "canonical": "Rice Cooker",
+              "aliases": [
+                "Rice Steamer"
+              ]
+            },
+            {
+              "canonical": "Waffle Iron",
+              "aliases": [
+                "Waffle Maker"
+              ]
+            },
+            {
+              "canonical": "Deep Fryer",
+              "aliases": [
+                "Fryer"
+              ]
+            },
+            {
+              "canonical": "Juicer",
+              "aliases": [
+                "Juice Maker"
+              ]
+            },
+            {
+              "canonical": "Ice Cream Maker",
+              "aliases": [
+                "Ice Cream Machine"
+              ]
+            },
+            {
+              "canonical": "Bread Maker",
+              "aliases": [
+                "Bread Machine"
+              ]
+            },
+            {
+              "canonical": "Garbage Disposal",
+              "aliases": [
+                "Disposal",
+                "Garburator",
+                "Waste Disposal"
+              ]
+            },
+            {
+              "canonical": "Range Hood",
+              "aliases": [
+                "Exhaust Hood",
+                "Vent Hood",
+                "Cooker Hood",
+                "Kitchen Hood"
+              ]
+            },
+            {
+              "canonical": "Ice Maker",
+              "aliases": [
+                "Ice Machine"
+              ]
+            },
+            {
+              "canonical": "Hot Plate",
+              "aliases": [
+                "Hotplate"
+              ]
+            },
+            {
+              "canonical": "Griddle",
+              "aliases": [
+                "Electric Griddle"
+              ]
+            },
+            {
+              "canonical": "Panini Press",
+              "aliases": [
+                "Sandwich Press",
+                "Panini Maker"
+              ]
+            },
+            {
+              "canonical": "Sandwich Maker",
+              "aliases": [
+                "Toasted Sandwich Maker"
+              ]
+            },
+            {
+              "canonical": "Popcorn Maker",
+              "aliases": [
+                "Popcorn Popper",
+                "Popcorn Machine"
+              ]
+            },
+            {
+              "canonical": "Electric Can Opener",
+              "aliases": [
+                "Can Opener"
+              ]
+            },
+            {
+              "canonical": "Food Dehydrator",
+              "aliases": [
+                "Dehydrator"
+              ]
+            },
+            {
+              "canonical": "Wine Fridge",
+              "aliases": [
+                "Wine Cooler",
+                "Wine Refrigerator"
+              ]
+            },
+            {
+              "canonical": "Trash Compactor",
+              "aliases": [
+                "Compactor"
+              ]
+            },
+            {
+              "canonical": "Indoor Grill",
+              "aliases": [
+                "Electric Grill",
+                "George Foreman Grill",
+                "Foreman Grill"
+              ]
+            },
+            {
+              "canonical": "Meat Slicer",
+              "aliases": [
+                "Deli Slicer"
+              ]
+            },
+            {
+              "canonical": "Vacuum Sealer",
+              "aliases": [
+                "Food Saver",
+                "FoodSaver"
+              ]
+            },
+            {
+              "canonical": "Electric Skillet",
+              "aliases": [
+                "Electric Frying Pan"
+              ]
+            },
+            {
+              "canonical": "Sous Vide",
+              "aliases": [
+                "Sous Vide Machine",
+                "Immersion Circulator"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
