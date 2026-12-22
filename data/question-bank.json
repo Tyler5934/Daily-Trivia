@@ -12418,6 +12418,2625 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "id": "2026-12-22-history",
+          "category": "History",
+          "prompt": "Name as many famous pirates as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Blackbeard",
+              "aliases": [
+                "Edward Teach",
+                "Edward Thatch",
+                "Edward Tache"
+              ]
+            },
+            {
+              "canonical": "Captain Kidd",
+              "aliases": [
+                "William Kidd",
+                "Kidd"
+              ]
+            },
+            {
+              "canonical": "Anne Bonny",
+              "aliases": [
+                "Ann Bonny",
+                "Anne Bonney"
+              ]
+            },
+            {
+              "canonical": "Mary Read",
+              "aliases": [
+                "Mary Reade"
+              ]
+            },
+            {
+              "canonical": "Calico Jack",
+              "aliases": [
+                "Jack Rackham",
+                "John Rackham",
+                "Calico Jack Rackham"
+              ]
+            },
+            {
+              "canonical": "Henry Morgan",
+              "aliases": [
+                "Sir Henry Morgan",
+                "Captain Morgan"
+              ]
+            },
+            {
+              "canonical": "Bartholomew Roberts",
+              "aliases": [
+                "Black Bart",
+                "Bart Roberts"
+              ]
+            },
+            {
+              "canonical": "Jean Lafitte",
+              "aliases": [
+                "Jean Laffite",
+                "Lafitte",
+                "Laffite"
+              ]
+            },
+            {
+              "canonical": "Stede Bonnet",
+              "aliases": [
+                "The Gentleman Pirate",
+                "Bonnet"
+              ]
+            },
+            {
+              "canonical": "Charles Vane",
+              "aliases": [
+                "Charles Vane the Pirate"
+              ]
+            },
+            {
+              "canonical": "Edward Low",
+              "aliases": [
+                "Edward Lowe",
+                "Ned Low"
+              ]
+            },
+            {
+              "canonical": "Ching Shih",
+              "aliases": [
+                "Zheng Yi Sao",
+                "Cheng I Sao",
+                "Ching Yi Sao"
+              ]
+            },
+            {
+              "canonical": "Grace O'Malley",
+              "aliases": [
+                "Grainne O'Malley",
+                "Granuaile"
+              ]
+            },
+            {
+              "canonical": "Francis Drake",
+              "aliases": [
+                "Sir Francis Drake"
+              ]
+            },
+            {
+              "canonical": "Henry Every",
+              "aliases": [
+                "Henry Avery",
+                "Long Ben"
+              ]
+            },
+            {
+              "canonical": "Howell Davis",
+              "aliases": [
+                "Howel Davis"
+              ]
+            },
+            {
+              "canonical": "Samuel Bellamy",
+              "aliases": [
+                "Black Sam",
+                "Black Sam Bellamy",
+                "Sam Bellamy"
+              ]
+            },
+            {
+              "canonical": "Captain Hook",
+              "aliases": [
+                "Hook",
+                "James Hook"
+              ]
+            },
+            {
+              "canonical": "Captain Jack Sparrow",
+              "aliases": [
+                "Jack Sparrow",
+                "Sparrow"
+              ]
+            },
+            {
+              "canonical": "Long John Silver",
+              "aliases": [
+                "John Silver"
+              ]
+            },
+            {
+              "canonical": "Davy Jones",
+              "aliases": [
+                "Davey Jones"
+              ]
+            },
+            {
+              "canonical": "Hector Barbossa",
+              "aliases": [
+                "Captain Barbossa",
+                "Barbossa"
+              ]
+            },
+            {
+              "canonical": "Captain Flint",
+              "aliases": [
+                "Flint"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-geography",
+          "category": "Geography",
+          "prompt": "Name as many capital cities of countries as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Washington, D.C.",
+              "aliases": [
+                "Washington DC",
+                "Washington",
+                "DC",
+                "D.C.",
+                "District of Columbia"
+              ]
+            },
+            {
+              "canonical": "London",
+              "aliases": []
+            },
+            {
+              "canonical": "Paris",
+              "aliases": []
+            },
+            {
+              "canonical": "Rome",
+              "aliases": [
+                "Roma"
+              ]
+            },
+            {
+              "canonical": "Berlin",
+              "aliases": []
+            },
+            {
+              "canonical": "Madrid",
+              "aliases": []
+            },
+            {
+              "canonical": "Lisbon",
+              "aliases": [
+                "Lisboa"
+              ]
+            },
+            {
+              "canonical": "Dublin",
+              "aliases": []
+            },
+            {
+              "canonical": "Ottawa",
+              "aliases": []
+            },
+            {
+              "canonical": "Mexico City",
+              "aliases": [
+                "Ciudad de Mexico",
+                "CDMX"
+              ]
+            },
+            {
+              "canonical": "Tokyo",
+              "aliases": []
+            },
+            {
+              "canonical": "Beijing",
+              "aliases": [
+                "Peking"
+              ]
+            },
+            {
+              "canonical": "Seoul",
+              "aliases": []
+            },
+            {
+              "canonical": "Moscow",
+              "aliases": [
+                "Moskva"
+              ]
+            },
+            {
+              "canonical": "Cairo",
+              "aliases": []
+            },
+            {
+              "canonical": "Canberra",
+              "aliases": []
+            },
+            {
+              "canonical": "Wellington",
+              "aliases": []
+            },
+            {
+              "canonical": "Athens",
+              "aliases": [
+                "Athina"
+              ]
+            },
+            {
+              "canonical": "Vienna",
+              "aliases": [
+                "Wien"
+              ]
+            },
+            {
+              "canonical": "Prague",
+              "aliases": [
+                "Praha"
+              ]
+            },
+            {
+              "canonical": "Warsaw",
+              "aliases": [
+                "Warszawa"
+              ]
+            },
+            {
+              "canonical": "Budapest",
+              "aliases": []
+            },
+            {
+              "canonical": "Amsterdam",
+              "aliases": []
+            },
+            {
+              "canonical": "Brussels",
+              "aliases": [
+                "Bruxelles",
+                "Brussel"
+              ]
+            },
+            {
+              "canonical": "Bern",
+              "aliases": [
+                "Berne"
+              ]
+            },
+            {
+              "canonical": "Stockholm",
+              "aliases": []
+            },
+            {
+              "canonical": "Oslo",
+              "aliases": []
+            },
+            {
+              "canonical": "Copenhagen",
+              "aliases": [
+                "Kobenhavn",
+                "København"
+              ]
+            },
+            {
+              "canonical": "Helsinki",
+              "aliases": [
+                "Helsingfors"
+              ]
+            },
+            {
+              "canonical": "Reykjavik",
+              "aliases": []
+            },
+            {
+              "canonical": "Kyiv",
+              "aliases": [
+                "Kiev"
+              ]
+            },
+            {
+              "canonical": "Bucharest",
+              "aliases": [
+                "Bucuresti"
+              ]
+            },
+            {
+              "canonical": "Sofia",
+              "aliases": []
+            },
+            {
+              "canonical": "Belgrade",
+              "aliases": [
+                "Beograd"
+              ]
+            },
+            {
+              "canonical": "Zagreb",
+              "aliases": []
+            },
+            {
+              "canonical": "Bratislava",
+              "aliases": []
+            },
+            {
+              "canonical": "Ljubljana",
+              "aliases": []
+            },
+            {
+              "canonical": "Sarajevo",
+              "aliases": []
+            },
+            {
+              "canonical": "Tirana",
+              "aliases": []
+            },
+            {
+              "canonical": "Skopje",
+              "aliases": []
+            },
+            {
+              "canonical": "Tallinn",
+              "aliases": [
+                "Tallin"
+              ]
+            },
+            {
+              "canonical": "Riga",
+              "aliases": []
+            },
+            {
+              "canonical": "Vilnius",
+              "aliases": []
+            },
+            {
+              "canonical": "New Delhi",
+              "aliases": [
+                "Delhi"
+              ]
+            },
+            {
+              "canonical": "Islamabad",
+              "aliases": []
+            },
+            {
+              "canonical": "Dhaka",
+              "aliases": [
+                "Dacca"
+              ]
+            },
+            {
+              "canonical": "Bangkok",
+              "aliases": [
+                "Krung Thep"
+              ]
+            },
+            {
+              "canonical": "Hanoi",
+              "aliases": [
+                "Ha Noi"
+              ]
+            },
+            {
+              "canonical": "Jakarta",
+              "aliases": []
+            },
+            {
+              "canonical": "Manila",
+              "aliases": []
+            },
+            {
+              "canonical": "Kuala Lumpur",
+              "aliases": [
+                "KL"
+              ]
+            },
+            {
+              "canonical": "Singapore",
+              "aliases": []
+            },
+            {
+              "canonical": "Taipei",
+              "aliases": [
+                "Taipeh"
+              ]
+            },
+            {
+              "canonical": "Kathmandu",
+              "aliases": []
+            },
+            {
+              "canonical": "Colombo",
+              "aliases": [
+                "Sri Jayawardenepura Kotte",
+                "Kotte"
+              ]
+            },
+            {
+              "canonical": "Tehran",
+              "aliases": [
+                "Teheran"
+              ]
+            },
+            {
+              "canonical": "Baghdad",
+              "aliases": []
+            },
+            {
+              "canonical": "Riyadh",
+              "aliases": [
+                "Riyad"
+              ]
+            },
+            {
+              "canonical": "Ankara",
+              "aliases": []
+            },
+            {
+              "canonical": "Jerusalem",
+              "aliases": []
+            },
+            {
+              "canonical": "Amman",
+              "aliases": []
+            },
+            {
+              "canonical": "Beirut",
+              "aliases": []
+            },
+            {
+              "canonical": "Damascus",
+              "aliases": []
+            },
+            {
+              "canonical": "Abu Dhabi",
+              "aliases": []
+            },
+            {
+              "canonical": "Doha",
+              "aliases": []
+            },
+            {
+              "canonical": "Kuwait City",
+              "aliases": [
+                "Kuwait"
+              ]
+            },
+            {
+              "canonical": "Buenos Aires",
+              "aliases": []
+            },
+            {
+              "canonical": "Brasilia",
+              "aliases": []
+            },
+            {
+              "canonical": "Santiago",
+              "aliases": [
+                "Santiago de Chile"
+              ]
+            },
+            {
+              "canonical": "Lima",
+              "aliases": []
+            },
+            {
+              "canonical": "Bogota",
+              "aliases": []
+            },
+            {
+              "canonical": "Quito",
+              "aliases": []
+            },
+            {
+              "canonical": "Caracas",
+              "aliases": []
+            },
+            {
+              "canonical": "Montevideo",
+              "aliases": []
+            },
+            {
+              "canonical": "Asuncion",
+              "aliases": []
+            },
+            {
+              "canonical": "La Paz",
+              "aliases": []
+            },
+            {
+              "canonical": "Havana",
+              "aliases": [
+                "La Habana"
+              ]
+            },
+            {
+              "canonical": "Kingston",
+              "aliases": []
+            },
+            {
+              "canonical": "Nairobi",
+              "aliases": []
+            },
+            {
+              "canonical": "Addis Ababa",
+              "aliases": [
+                "Addis"
+              ]
+            },
+            {
+              "canonical": "Pretoria",
+              "aliases": [
+                "Tshwane",
+                "Cape Town",
+                "Bloemfontein"
+              ]
+            },
+            {
+              "canonical": "Abuja",
+              "aliases": []
+            },
+            {
+              "canonical": "Accra",
+              "aliases": []
+            },
+            {
+              "canonical": "Rabat",
+              "aliases": []
+            },
+            {
+              "canonical": "Algiers",
+              "aliases": [
+                "Alger"
+              ]
+            },
+            {
+              "canonical": "Tunis",
+              "aliases": []
+            },
+            {
+              "canonical": "Tripoli",
+              "aliases": []
+            },
+            {
+              "canonical": "Khartoum",
+              "aliases": []
+            },
+            {
+              "canonical": "Kampala",
+              "aliases": []
+            },
+            {
+              "canonical": "Dodoma",
+              "aliases": [
+                "Dar es Salaam"
+              ]
+            },
+            {
+              "canonical": "Kinshasa",
+              "aliases": []
+            },
+            {
+              "canonical": "Luanda",
+              "aliases": []
+            },
+            {
+              "canonical": "Harare",
+              "aliases": []
+            },
+            {
+              "canonical": "Lusaka",
+              "aliases": []
+            },
+            {
+              "canonical": "Maputo",
+              "aliases": []
+            },
+            {
+              "canonical": "Antananarivo",
+              "aliases": []
+            },
+            {
+              "canonical": "Dakar",
+              "aliases": []
+            },
+            {
+              "canonical": "Yamoussoukro",
+              "aliases": [
+                "Abidjan"
+              ]
+            },
+            {
+              "canonical": "Kabul",
+              "aliases": []
+            },
+            {
+              "canonical": "Tashkent",
+              "aliases": []
+            },
+            {
+              "canonical": "Astana",
+              "aliases": [
+                "Nur-Sultan",
+                "Nursultan"
+              ]
+            },
+            {
+              "canonical": "Ulaanbaatar",
+              "aliases": [
+                "Ulan Bator",
+                "Ulaan Bataar"
+              ]
+            },
+            {
+              "canonical": "Pyongyang",
+              "aliases": []
+            },
+            {
+              "canonical": "Vatican City",
+              "aliases": [
+                "Vatican"
+              ]
+            },
+            {
+              "canonical": "Monaco",
+              "aliases": [
+                "Monaco City"
+              ]
+            },
+            {
+              "canonical": "Luxembourg",
+              "aliases": [
+                "Luxembourg City"
+              ]
+            },
+            {
+              "canonical": "Valletta",
+              "aliases": []
+            },
+            {
+              "canonical": "Nicosia",
+              "aliases": []
+            },
+            {
+              "canonical": "Andorra la Vella",
+              "aliases": [
+                "Andorra"
+              ]
+            },
+            {
+              "canonical": "San Marino",
+              "aliases": []
+            },
+            {
+              "canonical": "Vaduz",
+              "aliases": []
+            },
+            {
+              "canonical": "Podgorica",
+              "aliases": []
+            },
+            {
+              "canonical": "Pristina",
+              "aliases": []
+            },
+            {
+              "canonical": "Chisinau",
+              "aliases": [
+                "Kishinev"
+              ]
+            },
+            {
+              "canonical": "Minsk",
+              "aliases": []
+            },
+            {
+              "canonical": "Guatemala City",
+              "aliases": [
+                "Guatemala"
+              ]
+            },
+            {
+              "canonical": "San Salvador",
+              "aliases": []
+            },
+            {
+              "canonical": "Tegucigalpa",
+              "aliases": []
+            },
+            {
+              "canonical": "Managua",
+              "aliases": []
+            },
+            {
+              "canonical": "San Jose",
+              "aliases": []
+            },
+            {
+              "canonical": "Panama City",
+              "aliases": [
+                "Panama"
+              ]
+            },
+            {
+              "canonical": "Belmopan",
+              "aliases": []
+            },
+            {
+              "canonical": "Port-au-Prince",
+              "aliases": []
+            },
+            {
+              "canonical": "Santo Domingo",
+              "aliases": []
+            },
+            {
+              "canonical": "Nassau",
+              "aliases": []
+            },
+            {
+              "canonical": "Port of Spain",
+              "aliases": []
+            },
+            {
+              "canonical": "Georgetown",
+              "aliases": []
+            },
+            {
+              "canonical": "Paramaribo",
+              "aliases": []
+            },
+            {
+              "canonical": "Kigali",
+              "aliases": []
+            },
+            {
+              "canonical": "Gaborone",
+              "aliases": []
+            },
+            {
+              "canonical": "Windhoek",
+              "aliases": []
+            },
+            {
+              "canonical": "Lilongwe",
+              "aliases": []
+            },
+            {
+              "canonical": "Yaounde",
+              "aliases": []
+            },
+            {
+              "canonical": "Libreville",
+              "aliases": []
+            },
+            {
+              "canonical": "Brazzaville",
+              "aliases": []
+            },
+            {
+              "canonical": "Bangui",
+              "aliases": []
+            },
+            {
+              "canonical": "N'Djamena",
+              "aliases": [
+                "Ndjamena"
+              ]
+            },
+            {
+              "canonical": "Niamey",
+              "aliases": []
+            },
+            {
+              "canonical": "Bamako",
+              "aliases": []
+            },
+            {
+              "canonical": "Ouagadougou",
+              "aliases": []
+            },
+            {
+              "canonical": "Conakry",
+              "aliases": []
+            },
+            {
+              "canonical": "Freetown",
+              "aliases": []
+            },
+            {
+              "canonical": "Monrovia",
+              "aliases": []
+            },
+            {
+              "canonical": "Lome",
+              "aliases": []
+            },
+            {
+              "canonical": "Porto-Novo",
+              "aliases": [
+                "Cotonou"
+              ]
+            },
+            {
+              "canonical": "Banjul",
+              "aliases": []
+            },
+            {
+              "canonical": "Bissau",
+              "aliases": []
+            },
+            {
+              "canonical": "Praia",
+              "aliases": []
+            },
+            {
+              "canonical": "Sao Tome",
+              "aliases": []
+            },
+            {
+              "canonical": "Moroni",
+              "aliases": []
+            },
+            {
+              "canonical": "Victoria",
+              "aliases": []
+            },
+            {
+              "canonical": "Port Louis",
+              "aliases": []
+            },
+            {
+              "canonical": "Djibouti",
+              "aliases": [
+                "Djibouti City"
+              ]
+            },
+            {
+              "canonical": "Asmara",
+              "aliases": [
+                "Asmera"
+              ]
+            },
+            {
+              "canonical": "Mogadishu",
+              "aliases": []
+            },
+            {
+              "canonical": "Juba",
+              "aliases": []
+            },
+            {
+              "canonical": "Ciudad de la Paz",
+              "aliases": [
+                "Malabo",
+                "Oyala",
+                "City of Peace",
+                "Ciudad de La Paz"
+              ]
+            },
+            {
+              "canonical": "Maseru",
+              "aliases": []
+            },
+            {
+              "canonical": "Mbabane",
+              "aliases": [
+                "Lobamba"
+              ]
+            },
+            {
+              "canonical": "Gitega",
+              "aliases": [
+                "Bujumbura"
+              ]
+            },
+            {
+              "canonical": "Suva",
+              "aliases": []
+            },
+            {
+              "canonical": "Port Moresby",
+              "aliases": []
+            },
+            {
+              "canonical": "Muscat",
+              "aliases": []
+            },
+            {
+              "canonical": "Sanaa",
+              "aliases": [
+                "Sana'a",
+                "Sana"
+              ]
+            },
+            {
+              "canonical": "Manama",
+              "aliases": []
+            },
+            {
+              "canonical": "Ashgabat",
+              "aliases": []
+            },
+            {
+              "canonical": "Bishkek",
+              "aliases": []
+            },
+            {
+              "canonical": "Dushanbe",
+              "aliases": []
+            },
+            {
+              "canonical": "Tbilisi",
+              "aliases": []
+            },
+            {
+              "canonical": "Yerevan",
+              "aliases": []
+            },
+            {
+              "canonical": "Baku",
+              "aliases": []
+            },
+            {
+              "canonical": "Saint John's",
+              "aliases": [
+                "St. John's",
+                "St Johns",
+                "Saint Johns"
+              ]
+            },
+            {
+              "canonical": "Bridgetown",
+              "aliases": []
+            },
+            {
+              "canonical": "Thimphu",
+              "aliases": [
+                "Thimpu"
+              ]
+            },
+            {
+              "canonical": "Bandar Seri Begawan",
+              "aliases": [
+                "BSB"
+              ]
+            },
+            {
+              "canonical": "Roseau",
+              "aliases": []
+            },
+            {
+              "canonical": "Saint George's",
+              "aliases": [
+                "St. George's",
+                "St Georges",
+                "Saint Georges"
+              ]
+            },
+            {
+              "canonical": "Phnom Penh",
+              "aliases": [
+                "Phnompenh"
+              ]
+            },
+            {
+              "canonical": "Male",
+              "aliases": [
+                "Malé"
+              ]
+            },
+            {
+              "canonical": "Majuro",
+              "aliases": []
+            },
+            {
+              "canonical": "Palikir",
+              "aliases": []
+            },
+            {
+              "canonical": "Ngerulmud",
+              "aliases": []
+            },
+            {
+              "canonical": "Naypyidaw",
+              "aliases": [
+                "Nay Pyi Taw",
+                "Naypyitaw",
+                "Nay Pyi Daw"
+              ]
+            },
+            {
+              "canonical": "Yaren",
+              "aliases": [
+                "Yaren District"
+              ]
+            },
+            {
+              "canonical": "Funafuti",
+              "aliases": []
+            },
+            {
+              "canonical": "Port Vila",
+              "aliases": []
+            },
+            {
+              "canonical": "Dili",
+              "aliases": [
+                "Díli"
+              ]
+            },
+            {
+              "canonical": "Nuku'alofa",
+              "aliases": [
+                "Nukualofa",
+                "Nuku alofa"
+              ]
+            },
+            {
+              "canonical": "Honiara",
+              "aliases": []
+            },
+            {
+              "canonical": "Apia",
+              "aliases": []
+            },
+            {
+              "canonical": "Basseterre",
+              "aliases": []
+            },
+            {
+              "canonical": "Castries",
+              "aliases": []
+            },
+            {
+              "canonical": "Kingstown",
+              "aliases": []
+            },
+            {
+              "canonical": "Tarawa",
+              "aliases": [
+                "South Tarawa"
+              ]
+            },
+            {
+              "canonical": "Vientiane",
+              "aliases": [
+                "Viangchan"
+              ]
+            },
+            {
+              "canonical": "Nouakchott",
+              "aliases": []
+            },
+            {
+              "canonical": "Ramallah",
+              "aliases": []
+            },
+            {
+              "canonical": "Sucre",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of fruit as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Apple",
+              "aliases": [
+                "Apples"
+              ]
+            },
+            {
+              "canonical": "Banana",
+              "aliases": [
+                "Bananas"
+              ]
+            },
+            {
+              "canonical": "Orange",
+              "aliases": [
+                "Oranges"
+              ]
+            },
+            {
+              "canonical": "Grape",
+              "aliases": [
+                "Grapes"
+              ]
+            },
+            {
+              "canonical": "Strawberry",
+              "aliases": [
+                "Strawberries"
+              ]
+            },
+            {
+              "canonical": "Blueberry",
+              "aliases": [
+                "Blueberries"
+              ]
+            },
+            {
+              "canonical": "Raspberry",
+              "aliases": [
+                "Raspberries"
+              ]
+            },
+            {
+              "canonical": "Blackberry",
+              "aliases": [
+                "Blackberries"
+              ]
+            },
+            {
+              "canonical": "Watermelon",
+              "aliases": [
+                "Watermelons"
+              ]
+            },
+            {
+              "canonical": "Cantaloupe",
+              "aliases": [
+                "Cantalope",
+                "Cantaloupes",
+                "Rockmelon",
+                "Muskmelon"
+              ]
+            },
+            {
+              "canonical": "Honeydew",
+              "aliases": [
+                "Honeydew Melon",
+                "Honeydew Melons"
+              ]
+            },
+            {
+              "canonical": "Pineapple",
+              "aliases": [
+                "Pineapples"
+              ]
+            },
+            {
+              "canonical": "Mango",
+              "aliases": [
+                "Mangoes",
+                "Mangos"
+              ]
+            },
+            {
+              "canonical": "Peach",
+              "aliases": [
+                "Peaches"
+              ]
+            },
+            {
+              "canonical": "Pear",
+              "aliases": [
+                "Pears"
+              ]
+            },
+            {
+              "canonical": "Plum",
+              "aliases": [
+                "Plums"
+              ]
+            },
+            {
+              "canonical": "Cherry",
+              "aliases": [
+                "Cherries"
+              ]
+            },
+            {
+              "canonical": "Lemon",
+              "aliases": [
+                "Lemons"
+              ]
+            },
+            {
+              "canonical": "Lime",
+              "aliases": [
+                "Limes"
+              ]
+            },
+            {
+              "canonical": "Grapefruit",
+              "aliases": [
+                "Grapefruits"
+              ]
+            },
+            {
+              "canonical": "Kiwi",
+              "aliases": [
+                "Kiwi Fruit",
+                "Kiwifruit",
+                "Kiwis"
+              ]
+            },
+            {
+              "canonical": "Papaya",
+              "aliases": [
+                "Papayas",
+                "Papaw"
+              ]
+            },
+            {
+              "canonical": "Coconut",
+              "aliases": [
+                "Coconuts"
+              ]
+            },
+            {
+              "canonical": "Avocado",
+              "aliases": [
+                "Avocados"
+              ]
+            },
+            {
+              "canonical": "Pomegranate",
+              "aliases": [
+                "Pomegranates"
+              ]
+            },
+            {
+              "canonical": "Apricot",
+              "aliases": [
+                "Apricots"
+              ]
+            },
+            {
+              "canonical": "Fig",
+              "aliases": [
+                "Figs"
+              ]
+            },
+            {
+              "canonical": "Date",
+              "aliases": [
+                "Dates"
+              ]
+            },
+            {
+              "canonical": "Guava",
+              "aliases": [
+                "Guavas"
+              ]
+            },
+            {
+              "canonical": "Passion Fruit",
+              "aliases": [
+                "Passionfruit",
+                "Passion Fruits",
+                "Lilikoi"
+              ]
+            },
+            {
+              "canonical": "Dragon Fruit",
+              "aliases": [
+                "Dragonfruit",
+                "Pitaya",
+                "Pitahaya"
+              ]
+            },
+            {
+              "canonical": "Cranberry",
+              "aliases": [
+                "Cranberries"
+              ]
+            },
+            {
+              "canonical": "Tangerine",
+              "aliases": [
+                "Tangerines",
+                "Mandarin",
+                "Mandarin Orange",
+                "Mandarins"
+              ]
+            },
+            {
+              "canonical": "Clementine",
+              "aliases": [
+                "Clementines"
+              ]
+            },
+            {
+              "canonical": "Nectarine",
+              "aliases": [
+                "Nectarines"
+              ]
+            },
+            {
+              "canonical": "Persimmon",
+              "aliases": [
+                "Persimmons"
+              ]
+            },
+            {
+              "canonical": "Lychee",
+              "aliases": [
+                "Litchi",
+                "Lychees",
+                "Lichee"
+              ]
+            },
+            {
+              "canonical": "Starfruit",
+              "aliases": [
+                "Star Fruit",
+                "Carambola"
+              ]
+            },
+            {
+              "canonical": "Jackfruit",
+              "aliases": [
+                "Jack Fruit",
+                "Jackfruits"
+              ]
+            },
+            {
+              "canonical": "Plantain",
+              "aliases": [
+                "Plantains"
+              ]
+            },
+            {
+              "canonical": "Boysenberry",
+              "aliases": [
+                "Boysenberries"
+              ]
+            },
+            {
+              "canonical": "Gooseberry",
+              "aliases": [
+                "Gooseberries"
+              ]
+            },
+            {
+              "canonical": "Currant",
+              "aliases": [
+                "Currants",
+                "Blackcurrant",
+                "Redcurrant"
+              ]
+            },
+            {
+              "canonical": "Elderberry",
+              "aliases": [
+                "Elderberries"
+              ]
+            },
+            {
+              "canonical": "Mulberry",
+              "aliases": [
+                "Mulberries"
+              ]
+            },
+            {
+              "canonical": "Kumquat",
+              "aliases": [
+                "Kumquats"
+              ]
+            },
+            {
+              "canonical": "Pomelo",
+              "aliases": [
+                "Pummelo",
+                "Shaddock"
+              ]
+            },
+            {
+              "canonical": "Quince",
+              "aliases": [
+                "Quinces"
+              ]
+            },
+            {
+              "canonical": "Olive",
+              "aliases": [
+                "Olives"
+              ]
+            },
+            {
+              "canonical": "Tomato",
+              "aliases": [
+                "Tomatoes"
+              ]
+            },
+            {
+              "canonical": "Melon",
+              "aliases": [
+                "Melons"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-sports",
+          "category": "Sports",
+          "prompt": "Name as many swimming strokes as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Freestyle",
+              "aliases": [
+                "Front Crawl",
+                "Crawl",
+                "Frontcrawl",
+                "Free Style"
+              ]
+            },
+            {
+              "canonical": "Backstroke",
+              "aliases": [
+                "Back Stroke",
+                "Back Crawl",
+                "Backcrawl"
+              ]
+            },
+            {
+              "canonical": "Breaststroke",
+              "aliases": [
+                "Breast Stroke"
+              ]
+            },
+            {
+              "canonical": "Butterfly",
+              "aliases": [
+                "Butterfly Stroke",
+                "Fly",
+                "Fly Stroke"
+              ]
+            },
+            {
+              "canonical": "Sidestroke",
+              "aliases": [
+                "Side Stroke"
+              ]
+            },
+            {
+              "canonical": "Elementary Backstroke",
+              "aliases": [
+                "Elementary Back Stroke"
+              ]
+            },
+            {
+              "canonical": "Dog Paddle",
+              "aliases": [
+                "Doggie Paddle",
+                "Puppy Paddle",
+                "Doggy Paddle"
+              ]
+            },
+            {
+              "canonical": "Trudgen",
+              "aliases": [
+                "Trudgen Stroke",
+                "Double Overarm"
+              ]
+            },
+            {
+              "canonical": "Survival Backstroke",
+              "aliases": [
+                "Survival Back Stroke",
+                "Survival Stroke"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from The Simpsons as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Homer Simpson",
+              "aliases": [
+                "Homer",
+                "Homer J. Simpson"
+              ]
+            },
+            {
+              "canonical": "Marge Simpson",
+              "aliases": [
+                "Marge",
+                "Marjorie Simpson",
+                "Marjorie Bouvier"
+              ]
+            },
+            {
+              "canonical": "Bart Simpson",
+              "aliases": [
+                "Bart",
+                "Bartholomew Simpson"
+              ]
+            },
+            {
+              "canonical": "Lisa Simpson",
+              "aliases": [
+                "Lisa",
+                "Lisa Marie Simpson"
+              ]
+            },
+            {
+              "canonical": "Maggie Simpson",
+              "aliases": [
+                "Maggie",
+                "Margaret Simpson"
+              ]
+            },
+            {
+              "canonical": "Grampa Simpson",
+              "aliases": [
+                "Grandpa Simpson",
+                "Abraham Simpson",
+                "Abe Simpson",
+                "Grampa",
+                "Grandpa",
+                "Abe"
+              ]
+            },
+            {
+              "canonical": "Ned Flanders",
+              "aliases": [
+                "Ned",
+                "Flanders",
+                "Nedward Flanders"
+              ]
+            },
+            {
+              "canonical": "Moe Szyslak",
+              "aliases": [
+                "Moe",
+                "Moe Syzlak"
+              ]
+            },
+            {
+              "canonical": "Barney Gumble",
+              "aliases": [
+                "Barney"
+              ]
+            },
+            {
+              "canonical": "Krusty the Clown",
+              "aliases": [
+                "Krusty",
+                "Herschel Krustofski"
+              ]
+            },
+            {
+              "canonical": "Mr. Burns",
+              "aliases": [
+                "Montgomery Burns",
+                "C. Montgomery Burns",
+                "Burns",
+                "Monty Burns"
+              ]
+            },
+            {
+              "canonical": "Waylon Smithers",
+              "aliases": [
+                "Smithers",
+                "Mr. Smithers",
+                "Waylon"
+              ]
+            },
+            {
+              "canonical": "Milhouse Van Houten",
+              "aliases": [
+                "Milhouse",
+                "Van Houten"
+              ]
+            },
+            {
+              "canonical": "Nelson Muntz",
+              "aliases": [
+                "Nelson"
+              ]
+            },
+            {
+              "canonical": "Ralph Wiggum",
+              "aliases": [
+                "Ralph"
+              ]
+            },
+            {
+              "canonical": "Chief Wiggum",
+              "aliases": [
+                "Clancy Wiggum",
+                "Chief Clancy Wiggum",
+                "Police Chief Wiggum"
+              ]
+            },
+            {
+              "canonical": "Apu Nahasapeemapetilon",
+              "aliases": [
+                "Apu"
+              ]
+            },
+            {
+              "canonical": "Comic Book Guy",
+              "aliases": [
+                "Jeff Albertson"
+              ]
+            },
+            {
+              "canonical": "Sideshow Bob",
+              "aliases": [
+                "Bob Terwilliger",
+                "Robert Terwilliger"
+              ]
+            },
+            {
+              "canonical": "Sideshow Mel",
+              "aliases": []
+            },
+            {
+              "canonical": "Principal Skinner",
+              "aliases": [
+                "Seymour Skinner",
+                "Armin Tamzarian",
+                "Skinner"
+              ]
+            },
+            {
+              "canonical": "Groundskeeper Willie",
+              "aliases": [
+                "Willie",
+                "Grounds Keeper Willie"
+              ]
+            },
+            {
+              "canonical": "Otto Mann",
+              "aliases": [
+                "Otto",
+                "Otto the Bus Driver"
+              ]
+            },
+            {
+              "canonical": "Patty Bouvier",
+              "aliases": [
+                "Patty"
+              ]
+            },
+            {
+              "canonical": "Selma Bouvier",
+              "aliases": [
+                "Selma"
+              ]
+            },
+            {
+              "canonical": "Santa's Little Helper",
+              "aliases": [
+                "Santas Little Helper"
+              ]
+            },
+            {
+              "canonical": "Snowball",
+              "aliases": [
+                "Snowball II",
+                "Snowball V",
+                "Snowball 2"
+              ]
+            },
+            {
+              "canonical": "Mayor Quimby",
+              "aliases": [
+                "Joe Quimby",
+                "Diamond Joe Quimby",
+                "Quimby"
+              ]
+            },
+            {
+              "canonical": "Reverend Lovejoy",
+              "aliases": [
+                "Lovejoy",
+                "Reverend Timothy Lovejoy"
+              ]
+            },
+            {
+              "canonical": "Helen Lovejoy",
+              "aliases": [
+                "Helen"
+              ]
+            },
+            {
+              "canonical": "Dr. Hibbert",
+              "aliases": [
+                "Julius Hibbert",
+                "Doctor Hibbert",
+                "Hibbert"
+              ]
+            },
+            {
+              "canonical": "Dr. Nick",
+              "aliases": [
+                "Nick Riviera",
+                "Doctor Nick"
+              ]
+            },
+            {
+              "canonical": "Professor Frink",
+              "aliases": [
+                "Frink",
+                "Prof Frink"
+              ]
+            },
+            {
+              "canonical": "Hans Moleman",
+              "aliases": [
+                "Moleman"
+              ]
+            },
+            {
+              "canonical": "Cletus Spuckler",
+              "aliases": [
+                "Cletus",
+                "Cletus the Slack-Jawed Yokel"
+              ]
+            },
+            {
+              "canonical": "Snake Jailbird",
+              "aliases": [
+                "Snake"
+              ]
+            },
+            {
+              "canonical": "Carl Carlson",
+              "aliases": [
+                "Carl"
+              ]
+            },
+            {
+              "canonical": "Lenny Leonard",
+              "aliases": [
+                "Lenny",
+                "Lenford Leonard"
+              ]
+            },
+            {
+              "canonical": "Disco Stu",
+              "aliases": []
+            },
+            {
+              "canonical": "Duffman",
+              "aliases": []
+            },
+            {
+              "canonical": "Rainier Wolfcastle",
+              "aliases": [
+                "McBain",
+                "Rainier"
+              ]
+            },
+            {
+              "canonical": "Troy McClure",
+              "aliases": [
+                "McClure"
+              ]
+            },
+            {
+              "canonical": "Lionel Hutz",
+              "aliases": [
+                "Hutz"
+              ]
+            },
+            {
+              "canonical": "Fat Tony",
+              "aliases": [
+                "Anthony D'Amico"
+              ]
+            },
+            {
+              "canonical": "Edna Krabappel",
+              "aliases": [
+                "Mrs. Krabappel",
+                "Krabappel",
+                "Edna"
+              ]
+            },
+            {
+              "canonical": "Martin Prince",
+              "aliases": [
+                "Martin"
+              ]
+            },
+            {
+              "canonical": "Jimbo Jones",
+              "aliases": [
+                "Jimbo"
+              ]
+            },
+            {
+              "canonical": "Kearney Zzyzwicz",
+              "aliases": [
+                "Kearney"
+              ]
+            },
+            {
+              "canonical": "Dolph Starbeam",
+              "aliases": [
+                "Dolph"
+              ]
+            },
+            {
+              "canonical": "Kent Brockman",
+              "aliases": [
+                "Brockman"
+              ]
+            },
+            {
+              "canonical": "Cecil Terwilliger",
+              "aliases": [
+                "Cecil"
+              ]
+            },
+            {
+              "canonical": "Herb Powell",
+              "aliases": [
+                "Herb"
+              ]
+            },
+            {
+              "canonical": "Mona Simpson",
+              "aliases": [
+                "Mona"
+              ]
+            },
+            {
+              "canonical": "Jacqueline Bouvier",
+              "aliases": [
+                "Jackie Bouvier"
+              ]
+            },
+            {
+              "canonical": "Mr. Teeny",
+              "aliases": [
+                "Teeny"
+              ]
+            },
+            {
+              "canonical": "Bumblebee Man",
+              "aliases": [
+                "Pedro Chespirito"
+              ]
+            },
+            {
+              "canonical": "Crazy Cat Lady",
+              "aliases": [
+                "Eleanor Abernathy",
+                "Cat Lady"
+              ]
+            },
+            {
+              "canonical": "Sea Captain",
+              "aliases": [
+                "Horatio McCallister",
+                "Captain McCallister",
+                "The Sea Captain"
+              ]
+            },
+            {
+              "canonical": "Jasper Beardly",
+              "aliases": [
+                "Jasper"
+              ]
+            },
+            {
+              "canonical": "Lunchlady Doris",
+              "aliases": [
+                "Doris",
+                "Lunch Lady Doris"
+              ]
+            },
+            {
+              "canonical": "Rod Flanders",
+              "aliases": [
+                "Rod"
+              ]
+            },
+            {
+              "canonical": "Todd Flanders",
+              "aliases": [
+                "Todd"
+              ]
+            },
+            {
+              "canonical": "Maude Flanders",
+              "aliases": [
+                "Maude"
+              ]
+            },
+            {
+              "canonical": "Itchy",
+              "aliases": []
+            },
+            {
+              "canonical": "Scratchy",
+              "aliases": []
+            },
+            {
+              "canonical": "Poochie",
+              "aliases": []
+            },
+            {
+              "canonical": "Kang",
+              "aliases": []
+            },
+            {
+              "canonical": "Kodos",
+              "aliases": []
+            },
+            {
+              "canonical": "Blinky",
+              "aliases": [
+                "Blinky the Three-Eyed Fish",
+                "Three Eyed Fish"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many famous composers as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Johann Sebastian Bach",
+              "aliases": [
+                "Bach",
+                "J.S. Bach",
+                "JS Bach",
+                "Johann Bach"
+              ]
+            },
+            {
+              "canonical": "Wolfgang Amadeus Mozart",
+              "aliases": [
+                "Mozart",
+                "Wolfgang Mozart"
+              ]
+            },
+            {
+              "canonical": "Ludwig van Beethoven",
+              "aliases": [
+                "Beethoven",
+                "Ludwig Beethoven"
+              ]
+            },
+            {
+              "canonical": "Frederic Chopin",
+              "aliases": [
+                "Chopin",
+                "Fryderyk Chopin"
+              ]
+            },
+            {
+              "canonical": "Pyotr Ilyich Tchaikovsky",
+              "aliases": [
+                "Tchaikovsky",
+                "Tschaikovsky",
+                "Tchaikovski",
+                "Peter Tchaikovsky"
+              ]
+            },
+            {
+              "canonical": "George Frideric Handel",
+              "aliases": [
+                "Handel",
+                "George Frederick Handel"
+              ]
+            },
+            {
+              "canonical": "Antonio Vivaldi",
+              "aliases": [
+                "Vivaldi"
+              ]
+            },
+            {
+              "canonical": "Johannes Brahms",
+              "aliases": [
+                "Brahms"
+              ]
+            },
+            {
+              "canonical": "Franz Schubert",
+              "aliases": [
+                "Schubert"
+              ]
+            },
+            {
+              "canonical": "Robert Schumann",
+              "aliases": [
+                "Schumann"
+              ]
+            },
+            {
+              "canonical": "Franz Liszt",
+              "aliases": [
+                "Liszt"
+              ]
+            },
+            {
+              "canonical": "Richard Wagner",
+              "aliases": [
+                "Wagner"
+              ]
+            },
+            {
+              "canonical": "Giuseppe Verdi",
+              "aliases": [
+                "Verdi"
+              ]
+            },
+            {
+              "canonical": "Claude Debussy",
+              "aliases": [
+                "Debussy"
+              ]
+            },
+            {
+              "canonical": "Joseph Haydn",
+              "aliases": [
+                "Haydn",
+                "Franz Joseph Haydn"
+              ]
+            },
+            {
+              "canonical": "Johann Strauss II",
+              "aliases": [
+                "Johann Strauss",
+                "Strauss II",
+                "The Waltz King"
+              ]
+            },
+            {
+              "canonical": "Richard Strauss",
+              "aliases": []
+            },
+            {
+              "canonical": "Sergei Rachmaninoff",
+              "aliases": [
+                "Rachmaninoff",
+                "Rachmaninov",
+                "Sergei Rachmaninov"
+              ]
+            },
+            {
+              "canonical": "Gustav Mahler",
+              "aliases": [
+                "Mahler"
+              ]
+            },
+            {
+              "canonical": "Felix Mendelssohn",
+              "aliases": [
+                "Mendelssohn",
+                "Felix Mendelssohn Bartholdy"
+              ]
+            },
+            {
+              "canonical": "Giacomo Puccini",
+              "aliases": [
+                "Puccini"
+              ]
+            },
+            {
+              "canonical": "Gioachino Rossini",
+              "aliases": [
+                "Rossini"
+              ]
+            },
+            {
+              "canonical": "Georges Bizet",
+              "aliases": [
+                "Bizet"
+              ]
+            },
+            {
+              "canonical": "Antonin Dvorak",
+              "aliases": [
+                "Dvorak"
+              ]
+            },
+            {
+              "canonical": "Edvard Grieg",
+              "aliases": [
+                "Grieg"
+              ]
+            },
+            {
+              "canonical": "Gustav Holst",
+              "aliases": [
+                "Holst"
+              ]
+            },
+            {
+              "canonical": "Edward Elgar",
+              "aliases": [
+                "Elgar"
+              ]
+            },
+            {
+              "canonical": "Aaron Copland",
+              "aliases": [
+                "Copland"
+              ]
+            },
+            {
+              "canonical": "George Gershwin",
+              "aliases": [
+                "Gershwin"
+              ]
+            },
+            {
+              "canonical": "Leonard Bernstein",
+              "aliases": [
+                "Bernstein"
+              ]
+            },
+            {
+              "canonical": "John Williams",
+              "aliases": [
+                "John T. Williams"
+              ]
+            },
+            {
+              "canonical": "Hans Zimmer",
+              "aliases": [
+                "Zimmer"
+              ]
+            },
+            {
+              "canonical": "Andrew Lloyd Webber",
+              "aliases": [
+                "Lloyd Webber"
+              ]
+            },
+            {
+              "canonical": "Igor Stravinsky",
+              "aliases": [
+                "Stravinsky"
+              ]
+            },
+            {
+              "canonical": "Sergei Prokofiev",
+              "aliases": [
+                "Prokofiev"
+              ]
+            },
+            {
+              "canonical": "Dmitri Shostakovich",
+              "aliases": [
+                "Shostakovich"
+              ]
+            },
+            {
+              "canonical": "Maurice Ravel",
+              "aliases": [
+                "Ravel"
+              ]
+            },
+            {
+              "canonical": "Camille Saint-Saens",
+              "aliases": [
+                "Saint-Saens"
+              ]
+            },
+            {
+              "canonical": "Niccolo Paganini",
+              "aliases": [
+                "Paganini"
+              ]
+            },
+            {
+              "canonical": "Erik Satie",
+              "aliases": [
+                "Satie"
+              ]
+            },
+            {
+              "canonical": "Philip Glass",
+              "aliases": []
+            },
+            {
+              "canonical": "John Philip Sousa",
+              "aliases": [
+                "Sousa",
+                "John Sousa"
+              ]
+            },
+            {
+              "canonical": "Scott Joplin",
+              "aliases": [
+                "Joplin"
+              ]
+            },
+            {
+              "canonical": "Duke Ellington",
+              "aliases": [
+                "Ellington"
+              ]
+            },
+            {
+              "canonical": "Ennio Morricone",
+              "aliases": [
+                "Morricone"
+              ]
+            },
+            {
+              "canonical": "Howard Shore",
+              "aliases": []
+            },
+            {
+              "canonical": "Danny Elfman",
+              "aliases": [
+                "Elfman"
+              ]
+            },
+            {
+              "canonical": "Alan Menken",
+              "aliases": [
+                "Menken"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many ice cream flavors as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Vanilla",
+              "aliases": [
+                "Vanilla Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Chocolate",
+              "aliases": [
+                "Chocolate Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Strawberry",
+              "aliases": [
+                "Strawberry Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Mint Chocolate Chip",
+              "aliases": [
+                "Mint Chip",
+                "Mint Choc Chip",
+                "Mint Chocolate"
+              ]
+            },
+            {
+              "canonical": "Cookies and Cream",
+              "aliases": [
+                "Cookies n Cream",
+                "Cookie and Cream",
+                "Oreo"
+              ]
+            },
+            {
+              "canonical": "Cookie Dough",
+              "aliases": [
+                "Chocolate Chip Cookie Dough",
+                "Cookie Dough Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Rocky Road",
+              "aliases": []
+            },
+            {
+              "canonical": "Butter Pecan",
+              "aliases": []
+            },
+            {
+              "canonical": "Neapolitan",
+              "aliases": []
+            },
+            {
+              "canonical": "Coffee",
+              "aliases": [
+                "Coffee Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Mocha",
+              "aliases": [
+                "Mocha Ice Cream",
+                "Coffee Mocha"
+              ]
+            },
+            {
+              "canonical": "Pistachio",
+              "aliases": [
+                "Pistachio Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Chocolate Chip",
+              "aliases": [
+                "Chocolate Chip Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Mint",
+              "aliases": [
+                "Mint Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Moose Tracks",
+              "aliases": [
+                "Moose Track"
+              ]
+            },
+            {
+              "canonical": "Birthday Cake",
+              "aliases": [
+                "Birthday Cake Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Cake Batter",
+              "aliases": [
+                "Cake Batter Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Salted Caramel",
+              "aliases": [
+                "Salted Caramel Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Caramel",
+              "aliases": [
+                "Caramel Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Mango",
+              "aliases": [
+                "Mango Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Coconut",
+              "aliases": [
+                "Coconut Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Lemon",
+              "aliases": [
+                "Lemon Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Orange Sherbet",
+              "aliases": [
+                "Orange Sherbert"
+              ]
+            },
+            {
+              "canonical": "Rainbow Sherbet",
+              "aliases": [
+                "Rainbow Sherbert"
+              ]
+            },
+            {
+              "canonical": "Sherbet",
+              "aliases": [
+                "Sherbert"
+              ]
+            },
+            {
+              "canonical": "Spumoni",
+              "aliases": [
+                "Spumone"
+              ]
+            },
+            {
+              "canonical": "Rum Raisin",
+              "aliases": [
+                "Rum and Raisin"
+              ]
+            },
+            {
+              "canonical": "Maple Walnut",
+              "aliases": []
+            },
+            {
+              "canonical": "Black Cherry",
+              "aliases": []
+            },
+            {
+              "canonical": "Cherry",
+              "aliases": [
+                "Cherry Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Peach",
+              "aliases": [
+                "Peach Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Banana",
+              "aliases": [
+                "Banana Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Green Tea",
+              "aliases": [
+                "Matcha",
+                "Green Tea Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Red Velvet",
+              "aliases": []
+            },
+            {
+              "canonical": "Cotton Candy",
+              "aliases": [
+                "Candy Floss"
+              ]
+            },
+            {
+              "canonical": "Bubble Gum",
+              "aliases": [
+                "Bubblegum",
+                "Bubble Gum Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Chocolate Fudge",
+              "aliases": [
+                "Fudge"
+              ]
+            },
+            {
+              "canonical": "French Vanilla",
+              "aliases": []
+            },
+            {
+              "canonical": "Vanilla Bean",
+              "aliases": []
+            },
+            {
+              "canonical": "Dulce de Leche",
+              "aliases": []
+            },
+            {
+              "canonical": "Tiramisu",
+              "aliases": []
+            },
+            {
+              "canonical": "Hazelnut",
+              "aliases": [
+                "Hazelnut Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Peanut Butter",
+              "aliases": [
+                "Peanut Butter Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Peanut Butter Cup",
+              "aliases": [
+                "Reese's",
+                "Reeses",
+                "Peanut Butter Cups"
+              ]
+            },
+            {
+              "canonical": "Brownie",
+              "aliases": [
+                "Chocolate Brownie"
+              ]
+            },
+            {
+              "canonical": "Cheesecake",
+              "aliases": [
+                "Cheese Cake"
+              ]
+            },
+            {
+              "canonical": "Key Lime",
+              "aliases": [
+                "Key Lime Pie"
+              ]
+            },
+            {
+              "canonical": "S'mores",
+              "aliases": [
+                "Smores"
+              ]
+            },
+            {
+              "canonical": "Pumpkin",
+              "aliases": [
+                "Pumpkin Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Peppermint",
+              "aliases": [
+                "Candy Cane",
+                "Peppermint Ice Cream"
+              ]
+            },
+            {
+              "canonical": "Eggnog",
+              "aliases": []
+            },
+            {
+              "canonical": "Gingerbread",
+              "aliases": []
+            },
+            {
+              "canonical": "Ube",
+              "aliases": []
+            },
+            {
+              "canonical": "Butterscotch",
+              "aliases": []
+            },
+            {
+              "canonical": "Cherry Garcia",
+              "aliases": []
+            },
+            {
+              "canonical": "Half Baked",
+              "aliases": []
+            },
+            {
+              "canonical": "Chunky Monkey",
+              "aliases": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
