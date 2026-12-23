@@ -15037,6 +15037,1874 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "id": "2026-12-23-history",
+          "category": "History",
+          "prompt": "Name as many famous American landmarks as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Statue of Liberty",
+              "aliases": [
+                "Lady Liberty",
+                "Liberty Island Statue"
+              ]
+            },
+            {
+              "canonical": "Golden Gate Bridge",
+              "aliases": [
+                "Golden Gate"
+              ]
+            },
+            {
+              "canonical": "Mount Rushmore",
+              "aliases": [
+                "Rushmore",
+                "Mt Rushmore"
+              ]
+            },
+            {
+              "canonical": "White House",
+              "aliases": [
+                "The White House"
+              ]
+            },
+            {
+              "canonical": "Empire State Building",
+              "aliases": [
+                "Empire State"
+              ]
+            },
+            {
+              "canonical": "Grand Canyon",
+              "aliases": [
+                "The Grand Canyon"
+              ]
+            },
+            {
+              "canonical": "Hollywood Sign",
+              "aliases": [
+                "Hollywoodland Sign"
+              ]
+            },
+            {
+              "canonical": "Times Square",
+              "aliases": []
+            },
+            {
+              "canonical": "Lincoln Memorial",
+              "aliases": []
+            },
+            {
+              "canonical": "Washington Monument",
+              "aliases": []
+            },
+            {
+              "canonical": "Brooklyn Bridge",
+              "aliases": []
+            },
+            {
+              "canonical": "Niagara Falls",
+              "aliases": []
+            },
+            {
+              "canonical": "Yellowstone",
+              "aliases": [
+                "Yellowstone National Park"
+              ]
+            },
+            {
+              "canonical": "Gateway Arch",
+              "aliases": [
+                "St Louis Arch",
+                "Saint Louis Arch",
+                "The Arch"
+              ]
+            },
+            {
+              "canonical": "Space Needle",
+              "aliases": []
+            },
+            {
+              "canonical": "Independence Hall",
+              "aliases": []
+            },
+            {
+              "canonical": "Liberty Bell",
+              "aliases": []
+            },
+            {
+              "canonical": "Alcatraz",
+              "aliases": [
+                "Alcatraz Island",
+                "The Rock"
+              ]
+            },
+            {
+              "canonical": "United States Capitol",
+              "aliases": [
+                "US Capitol",
+                "U.S. Capitol",
+                "Capitol Building",
+                "The Capitol"
+              ]
+            },
+            {
+              "canonical": "Central Park",
+              "aliases": []
+            },
+            {
+              "canonical": "Walt Disney World",
+              "aliases": [
+                "Disney World",
+                "DisneyWorld"
+              ]
+            },
+            {
+              "canonical": "Disneyland",
+              "aliases": [
+                "Disneyland Park"
+              ]
+            },
+            {
+              "canonical": "Jefferson Memorial",
+              "aliases": [
+                "Thomas Jefferson Memorial"
+              ]
+            },
+            {
+              "canonical": "Vietnam Veterans Memorial",
+              "aliases": [
+                "Vietnam Memorial",
+                "The Wall",
+                "Vietnam Wall"
+              ]
+            },
+            {
+              "canonical": "One World Trade Center",
+              "aliases": [
+                "Freedom Tower",
+                "1 World Trade Center",
+                "1 WTC"
+              ]
+            },
+            {
+              "canonical": "National September 11 Memorial",
+              "aliases": [
+                "9/11 Memorial",
+                "911 Memorial",
+                "September 11 Memorial"
+              ]
+            },
+            {
+              "canonical": "Rockefeller Center",
+              "aliases": []
+            },
+            {
+              "canonical": "Hollywood Walk of Fame",
+              "aliases": [
+                "Walk of Fame"
+              ]
+            },
+            {
+              "canonical": "Graceland",
+              "aliases": [
+                "Elvis Presley Graceland"
+              ]
+            },
+            {
+              "canonical": "French Quarter",
+              "aliases": [
+                "New Orleans French Quarter",
+                "Vieux Carre"
+              ]
+            },
+            {
+              "canonical": "Las Vegas Strip",
+              "aliases": [
+                "The Strip",
+                "Vegas Strip"
+              ]
+            },
+            {
+              "canonical": "Mount Vernon",
+              "aliases": [
+                "Mt Vernon"
+              ]
+            },
+            {
+              "canonical": "Monticello",
+              "aliases": [
+                "Jefferson Monticello"
+              ]
+            },
+            {
+              "canonical": "Pearl Harbor",
+              "aliases": [
+                "Pearl Harbour"
+              ]
+            },
+            {
+              "canonical": "Gettysburg",
+              "aliases": [
+                "Gettysburg Battlefield"
+              ]
+            },
+            {
+              "canonical": "Ellis Island",
+              "aliases": []
+            },
+            {
+              "canonical": "Plymouth Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Hoover Dam",
+              "aliases": []
+            },
+            {
+              "canonical": "Kennedy Space Center",
+              "aliases": [
+                "Cape Canaveral",
+                "KSC"
+              ]
+            },
+            {
+              "canonical": "Willis Tower",
+              "aliases": [
+                "Sears Tower"
+              ]
+            },
+            {
+              "canonical": "Cloud Gate",
+              "aliases": [
+                "The Bean",
+                "Chicago Bean"
+              ]
+            },
+            {
+              "canonical": "Pike Place Market",
+              "aliases": [
+                "Pike Place"
+              ]
+            },
+            {
+              "canonical": "Yosemite",
+              "aliases": [
+                "Yosemite National Park"
+              ]
+            },
+            {
+              "canonical": "Crazy Horse Memorial",
+              "aliases": [
+                "Crazy Horse"
+              ]
+            },
+            {
+              "canonical": "Route 66",
+              "aliases": [
+                "Route Sixty Six",
+                "Historic Route 66"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-geography",
+          "category": "Geography",
+          "prompt": "Name as many famous rivers as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Nile",
+              "aliases": [
+                "Nile River",
+                "River Nile"
+              ]
+            },
+            {
+              "canonical": "Amazon",
+              "aliases": [
+                "Amazon River",
+                "River Amazon"
+              ]
+            },
+            {
+              "canonical": "Mississippi",
+              "aliases": [
+                "Mississippi River"
+              ]
+            },
+            {
+              "canonical": "Yangtze",
+              "aliases": [
+                "Yangtze River",
+                "Chang Jiang",
+                "Changjiang"
+              ]
+            },
+            {
+              "canonical": "Yellow River",
+              "aliases": [
+                "Huang He",
+                "Huanghe"
+              ]
+            },
+            {
+              "canonical": "Thames",
+              "aliases": [
+                "River Thames",
+                "Thames River"
+              ]
+            },
+            {
+              "canonical": "Seine",
+              "aliases": [
+                "River Seine",
+                "Seine River"
+              ]
+            },
+            {
+              "canonical": "Danube",
+              "aliases": [
+                "Danube River",
+                "River Danube"
+              ]
+            },
+            {
+              "canonical": "Rhine",
+              "aliases": [
+                "Rhine River",
+                "River Rhine"
+              ]
+            },
+            {
+              "canonical": "Volga",
+              "aliases": [
+                "Volga River"
+              ]
+            },
+            {
+              "canonical": "Ganges",
+              "aliases": [
+                "Ganges River",
+                "Ganga",
+                "River Ganges"
+              ]
+            },
+            {
+              "canonical": "Congo",
+              "aliases": [
+                "Congo River",
+                "Zaire River"
+              ]
+            },
+            {
+              "canonical": "Niger River",
+              "aliases": [
+                "Niger"
+              ]
+            },
+            {
+              "canonical": "Zambezi",
+              "aliases": [
+                "Zambezi River"
+              ]
+            },
+            {
+              "canonical": "Mekong",
+              "aliases": [
+                "Mekong River"
+              ]
+            },
+            {
+              "canonical": "Colorado River",
+              "aliases": [
+                "Colorado"
+              ]
+            },
+            {
+              "canonical": "Rio Grande",
+              "aliases": [
+                "Rio Grande River"
+              ]
+            },
+            {
+              "canonical": "Missouri",
+              "aliases": [
+                "Missouri River"
+              ]
+            },
+            {
+              "canonical": "Ohio River",
+              "aliases": [
+                "Ohio"
+              ]
+            },
+            {
+              "canonical": "Hudson",
+              "aliases": [
+                "Hudson River"
+              ]
+            },
+            {
+              "canonical": "Potomac",
+              "aliases": [
+                "Potomac River"
+              ]
+            },
+            {
+              "canonical": "Columbia River",
+              "aliases": [
+                "Columbia"
+              ]
+            },
+            {
+              "canonical": "Yukon",
+              "aliases": [
+                "Yukon River"
+              ]
+            },
+            {
+              "canonical": "St. Lawrence",
+              "aliases": [
+                "Saint Lawrence",
+                "St. Lawrence River",
+                "Saint Lawrence River"
+              ]
+            },
+            {
+              "canonical": "Tigris",
+              "aliases": [
+                "Tigris River"
+              ]
+            },
+            {
+              "canonical": "Euphrates",
+              "aliases": [
+                "Euphrates River"
+              ]
+            },
+            {
+              "canonical": "Indus",
+              "aliases": [
+                "Indus River"
+              ]
+            },
+            {
+              "canonical": "Jordan River",
+              "aliases": [
+                "Jordan"
+              ]
+            },
+            {
+              "canonical": "Tiber",
+              "aliases": [
+                "Tiber River",
+                "River Tiber"
+              ]
+            },
+            {
+              "canonical": "Loire",
+              "aliases": [
+                "Loire River"
+              ]
+            },
+            {
+              "canonical": "Shannon",
+              "aliases": [
+                "River Shannon",
+                "Shannon River"
+              ]
+            },
+            {
+              "canonical": "Murray",
+              "aliases": [
+                "Murray River"
+              ]
+            },
+            {
+              "canonical": "Orinoco",
+              "aliases": [
+                "Orinoco River"
+              ]
+            },
+            {
+              "canonical": "Parana",
+              "aliases": [
+                "Parana River"
+              ]
+            },
+            {
+              "canonical": "Limpopo",
+              "aliases": [
+                "Limpopo River"
+              ]
+            },
+            {
+              "canonical": "Orange River",
+              "aliases": [
+                "Orange"
+              ]
+            },
+            {
+              "canonical": "Snake River",
+              "aliases": [
+                "Snake"
+              ]
+            },
+            {
+              "canonical": "Mackenzie",
+              "aliases": [
+                "Mackenzie River"
+              ]
+            },
+            {
+              "canonical": "Dnieper",
+              "aliases": [
+                "Dnieper River",
+                "Dnipro"
+              ]
+            },
+            {
+              "canonical": "Brahmaputra",
+              "aliases": [
+                "Brahmaputra River"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of vegetables as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Carrot",
+              "aliases": [
+                "Carrots"
+              ]
+            },
+            {
+              "canonical": "Broccoli",
+              "aliases": []
+            },
+            {
+              "canonical": "Potato",
+              "aliases": [
+                "Potatoes",
+                "White Potato"
+              ]
+            },
+            {
+              "canonical": "Tomato",
+              "aliases": [
+                "Tomatoes"
+              ]
+            },
+            {
+              "canonical": "Onion",
+              "aliases": [
+                "Onions"
+              ]
+            },
+            {
+              "canonical": "Lettuce",
+              "aliases": []
+            },
+            {
+              "canonical": "Spinach",
+              "aliases": []
+            },
+            {
+              "canonical": "Cucumber",
+              "aliases": [
+                "Cucumbers"
+              ]
+            },
+            {
+              "canonical": "Bell Pepper",
+              "aliases": [
+                "Bell Peppers",
+                "Capsicum",
+                "Sweet Pepper"
+              ]
+            },
+            {
+              "canonical": "Corn",
+              "aliases": [
+                "Maize",
+                "Sweet Corn"
+              ]
+            },
+            {
+              "canonical": "Peas",
+              "aliases": [
+                "Pea",
+                "Green Peas"
+              ]
+            },
+            {
+              "canonical": "Green Beans",
+              "aliases": [
+                "Green Bean",
+                "String Beans",
+                "Snap Beans"
+              ]
+            },
+            {
+              "canonical": "Celery",
+              "aliases": []
+            },
+            {
+              "canonical": "Cabbage",
+              "aliases": []
+            },
+            {
+              "canonical": "Kale",
+              "aliases": []
+            },
+            {
+              "canonical": "Zucchini",
+              "aliases": [
+                "Courgette",
+                "Zuchini"
+              ]
+            },
+            {
+              "canonical": "Eggplant",
+              "aliases": [
+                "Aubergine"
+              ]
+            },
+            {
+              "canonical": "Asparagus",
+              "aliases": []
+            },
+            {
+              "canonical": "Brussels Sprouts",
+              "aliases": [
+                "Brussel Sprouts",
+                "Brussels Sprout"
+              ]
+            },
+            {
+              "canonical": "Sweet Potato",
+              "aliases": [
+                "Sweet Potatoes",
+                "Yam"
+              ]
+            },
+            {
+              "canonical": "Garlic",
+              "aliases": []
+            },
+            {
+              "canonical": "Radish",
+              "aliases": [
+                "Radishes"
+              ]
+            },
+            {
+              "canonical": "Beet",
+              "aliases": [
+                "Beets",
+                "Beetroot"
+              ]
+            },
+            {
+              "canonical": "Turnip",
+              "aliases": [
+                "Turnips"
+              ]
+            },
+            {
+              "canonical": "Pumpkin",
+              "aliases": [
+                "Pumpkins"
+              ]
+            },
+            {
+              "canonical": "Squash",
+              "aliases": []
+            },
+            {
+              "canonical": "Artichoke",
+              "aliases": [
+                "Artichokes"
+              ]
+            },
+            {
+              "canonical": "Leek",
+              "aliases": [
+                "Leeks"
+              ]
+            },
+            {
+              "canonical": "Green Onion",
+              "aliases": [
+                "Scallion",
+                "Scallions",
+                "Spring Onion",
+                "Spring Onions"
+              ]
+            },
+            {
+              "canonical": "Okra",
+              "aliases": []
+            },
+            {
+              "canonical": "Bok Choy",
+              "aliases": [
+                "Pak Choi",
+                "Bok Choi"
+              ]
+            },
+            {
+              "canonical": "Arugula",
+              "aliases": [
+                "Rocket"
+              ]
+            },
+            {
+              "canonical": "Mushroom",
+              "aliases": [
+                "Mushrooms"
+              ]
+            },
+            {
+              "canonical": "Cauliflower",
+              "aliases": []
+            },
+            {
+              "canonical": "Collard Greens",
+              "aliases": [
+                "Collards",
+                "Collard"
+              ]
+            },
+            {
+              "canonical": "Swiss Chard",
+              "aliases": [
+                "Chard"
+              ]
+            },
+            {
+              "canonical": "Parsnip",
+              "aliases": [
+                "Parsnips"
+              ]
+            },
+            {
+              "canonical": "Ginger",
+              "aliases": [
+                "Ginger Root"
+              ]
+            },
+            {
+              "canonical": "Shallot",
+              "aliases": [
+                "Shallots"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-sports",
+          "category": "Sports",
+          "prompt": "Name as many famous athletes as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Michael Jordan",
+              "aliases": [
+                "Jordan",
+                "MJ",
+                "Air Jordan"
+              ]
+            },
+            {
+              "canonical": "LeBron James",
+              "aliases": [
+                "LeBron",
+                "King James"
+              ]
+            },
+            {
+              "canonical": "Kobe Bryant",
+              "aliases": [
+                "Kobe",
+                "Black Mamba"
+              ]
+            },
+            {
+              "canonical": "Serena Williams",
+              "aliases": [
+                "Serena"
+              ]
+            },
+            {
+              "canonical": "Venus Williams",
+              "aliases": [
+                "Venus"
+              ]
+            },
+            {
+              "canonical": "Tom Brady",
+              "aliases": [
+                "Brady",
+                "TB12"
+              ]
+            },
+            {
+              "canonical": "Lionel Messi",
+              "aliases": [
+                "Messi",
+                "Leo Messi"
+              ]
+            },
+            {
+              "canonical": "Cristiano Ronaldo",
+              "aliases": [
+                "Cristiano",
+                "CR7"
+              ]
+            },
+            {
+              "canonical": "Babe Ruth",
+              "aliases": [
+                "The Babe",
+                "George Herman Ruth",
+                "Sultan of Swat"
+              ]
+            },
+            {
+              "canonical": "Wayne Gretzky",
+              "aliases": [
+                "Gretzky",
+                "The Great One"
+              ]
+            },
+            {
+              "canonical": "Tiger Woods",
+              "aliases": [
+                "Tiger"
+              ]
+            },
+            {
+              "canonical": "Usain Bolt",
+              "aliases": [
+                "Bolt"
+              ]
+            },
+            {
+              "canonical": "Muhammad Ali",
+              "aliases": [
+                "Ali",
+                "Cassius Clay"
+              ]
+            },
+            {
+              "canonical": "Michael Phelps",
+              "aliases": [
+                "Phelps"
+              ]
+            },
+            {
+              "canonical": "Simone Biles",
+              "aliases": [
+                "Biles"
+              ]
+            },
+            {
+              "canonical": "Stephen Curry",
+              "aliases": [
+                "Steph Curry",
+                "Curry",
+                "Chef Curry"
+              ]
+            },
+            {
+              "canonical": "Patrick Mahomes",
+              "aliases": [
+                "Mahomes"
+              ]
+            },
+            {
+              "canonical": "Shohei Ohtani",
+              "aliases": [
+                "Ohtani",
+                "Shotime"
+              ]
+            },
+            {
+              "canonical": "Caitlin Clark",
+              "aliases": []
+            },
+            {
+              "canonical": "Shaquille O'Neal",
+              "aliases": [
+                "Shaq",
+                "Shaquille",
+                "Shaquille Oneal"
+              ]
+            },
+            {
+              "canonical": "Magic Johnson",
+              "aliases": [
+                "Magic"
+              ]
+            },
+            {
+              "canonical": "Larry Bird",
+              "aliases": [
+                "Larry Legend"
+              ]
+            },
+            {
+              "canonical": "Peyton Manning",
+              "aliases": [
+                "Peyton"
+              ]
+            },
+            {
+              "canonical": "Joe Montana",
+              "aliases": [
+                "Joe Cool"
+              ]
+            },
+            {
+              "canonical": "Jackie Robinson",
+              "aliases": []
+            },
+            {
+              "canonical": "Derek Jeter",
+              "aliases": [
+                "Jeter"
+              ]
+            },
+            {
+              "canonical": "Hank Aaron",
+              "aliases": [
+                "Hammerin Hank",
+                "Henry Aaron"
+              ]
+            },
+            {
+              "canonical": "Willie Mays",
+              "aliases": [
+                "Say Hey Kid"
+              ]
+            },
+            {
+              "canonical": "Roger Federer",
+              "aliases": [
+                "Federer"
+              ]
+            },
+            {
+              "canonical": "Rafael Nadal",
+              "aliases": [
+                "Nadal",
+                "Rafa",
+                "Rafa Nadal"
+              ]
+            },
+            {
+              "canonical": "Novak Djokovic",
+              "aliases": [
+                "Djokovic",
+                "Nole"
+              ]
+            },
+            {
+              "canonical": "David Beckham",
+              "aliases": [
+                "Beckham",
+                "Becks"
+              ]
+            },
+            {
+              "canonical": "Mia Hamm",
+              "aliases": []
+            },
+            {
+              "canonical": "Tony Hawk",
+              "aliases": []
+            },
+            {
+              "canonical": "Shaun White",
+              "aliases": [
+                "Flying Tomato"
+              ]
+            },
+            {
+              "canonical": "Katie Ledecky",
+              "aliases": [
+                "Ledecky"
+              ]
+            },
+            {
+              "canonical": "Jesse Owens",
+              "aliases": []
+            },
+            {
+              "canonical": "Mike Tyson",
+              "aliases": [
+                "Iron Mike"
+              ]
+            },
+            {
+              "canonical": "Lewis Hamilton",
+              "aliases": []
+            },
+            {
+              "canonical": "Dale Earnhardt",
+              "aliases": [
+                "Earnhardt",
+                "The Intimidator"
+              ]
+            },
+            {
+              "canonical": "Sidney Crosby",
+              "aliases": [
+                "Crosby",
+                "Sid the Kid"
+              ]
+            },
+            {
+              "canonical": "Giannis Antetokounmpo",
+              "aliases": [
+                "Giannis",
+                "Greek Freak"
+              ]
+            },
+            {
+              "canonical": "Kevin Durant",
+              "aliases": [
+                "Durant",
+                "KD"
+              ]
+            },
+            {
+              "canonical": "Bill Russell",
+              "aliases": []
+            },
+            {
+              "canonical": "Jackie Joyner-Kersee",
+              "aliases": [
+                "Joyner Kersee"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many famous TV shows as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Friends",
+              "aliases": []
+            },
+            {
+              "canonical": "The Office",
+              "aliases": [
+                "Office"
+              ]
+            },
+            {
+              "canonical": "Seinfeld",
+              "aliases": []
+            },
+            {
+              "canonical": "The Simpsons",
+              "aliases": [
+                "Simpsons"
+              ]
+            },
+            {
+              "canonical": "SpongeBob SquarePants",
+              "aliases": [
+                "SpongeBob",
+                "Sponge Bob"
+              ]
+            },
+            {
+              "canonical": "Breaking Bad",
+              "aliases": []
+            },
+            {
+              "canonical": "Game of Thrones",
+              "aliases": [
+                "GOT"
+              ]
+            },
+            {
+              "canonical": "Stranger Things",
+              "aliases": []
+            },
+            {
+              "canonical": "The Big Bang Theory",
+              "aliases": [
+                "Big Bang Theory"
+              ]
+            },
+            {
+              "canonical": "Grey's Anatomy",
+              "aliases": [
+                "Greys Anatomy",
+                "Grey Anatomy"
+              ]
+            },
+            {
+              "canonical": "How I Met Your Mother",
+              "aliases": [
+                "HIMYM"
+              ]
+            },
+            {
+              "canonical": "Parks and Recreation",
+              "aliases": [
+                "Parks and Rec"
+              ]
+            },
+            {
+              "canonical": "Brooklyn Nine-Nine",
+              "aliases": [
+                "Brooklyn 99"
+              ]
+            },
+            {
+              "canonical": "Modern Family",
+              "aliases": []
+            },
+            {
+              "canonical": "The Sopranos",
+              "aliases": [
+                "Sopranos"
+              ]
+            },
+            {
+              "canonical": "Lost",
+              "aliases": []
+            },
+            {
+              "canonical": "ER",
+              "aliases": [
+                "Emergency Room"
+              ]
+            },
+            {
+              "canonical": "Law & Order",
+              "aliases": []
+            },
+            {
+              "canonical": "Saturday Night Live",
+              "aliases": [
+                "SNL"
+              ]
+            },
+            {
+              "canonical": "Jeopardy!",
+              "aliases": []
+            },
+            {
+              "canonical": "Wheel of Fortune",
+              "aliases": []
+            },
+            {
+              "canonical": "Survivor",
+              "aliases": []
+            },
+            {
+              "canonical": "Family Guy",
+              "aliases": []
+            },
+            {
+              "canonical": "South Park",
+              "aliases": []
+            },
+            {
+              "canonical": "Rick and Morty",
+              "aliases": []
+            },
+            {
+              "canonical": "The Mandalorian",
+              "aliases": [
+                "Mandalorian"
+              ]
+            },
+            {
+              "canonical": "Wednesday",
+              "aliases": []
+            },
+            {
+              "canonical": "Squid Game",
+              "aliases": []
+            },
+            {
+              "canonical": "The Crown",
+              "aliases": [
+                "Crown"
+              ]
+            },
+            {
+              "canonical": "Ted Lasso",
+              "aliases": []
+            },
+            {
+              "canonical": "The Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "Abbott Elementary",
+              "aliases": []
+            },
+            {
+              "canonical": "Full House",
+              "aliases": []
+            },
+            {
+              "canonical": "The Fresh Prince of Bel-Air",
+              "aliases": [
+                "Fresh Prince",
+                "Fresh Prince of Bel Air"
+              ]
+            },
+            {
+              "canonical": "Saved by the Bell",
+              "aliases": []
+            },
+            {
+              "canonical": "Avatar: The Last Airbender",
+              "aliases": [
+                "Last Airbender"
+              ]
+            },
+            {
+              "canonical": "Scooby-Doo",
+              "aliases": [
+                "Scooby"
+              ]
+            },
+            {
+              "canonical": "Sesame Street",
+              "aliases": []
+            },
+            {
+              "canonical": "The Golden Girls",
+              "aliases": [
+                "Golden Girls"
+              ]
+            },
+            {
+              "canonical": "I Love Lucy",
+              "aliases": []
+            },
+            {
+              "canonical": "Cheers",
+              "aliases": []
+            },
+            {
+              "canonical": "M*A*S*H",
+              "aliases": [
+                "MASH",
+                "MASH 4077"
+              ]
+            },
+            {
+              "canonical": "The Brady Bunch",
+              "aliases": [
+                "Brady Bunch"
+              ]
+            },
+            {
+              "canonical": "Star Trek",
+              "aliases": []
+            },
+            {
+              "canonical": "Doctor Who",
+              "aliases": [
+                "Dr Who"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many famous authors as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "William Shakespeare",
+              "aliases": [
+                "Shakespeare",
+                "William Shakespear"
+              ]
+            },
+            {
+              "canonical": "Jane Austen",
+              "aliases": [
+                "Austen"
+              ]
+            },
+            {
+              "canonical": "Charles Dickens",
+              "aliases": [
+                "Dickens"
+              ]
+            },
+            {
+              "canonical": "Mark Twain",
+              "aliases": [
+                "Twain",
+                "Samuel Clemens"
+              ]
+            },
+            {
+              "canonical": "Ernest Hemingway",
+              "aliases": [
+                "Hemingway"
+              ]
+            },
+            {
+              "canonical": "F. Scott Fitzgerald",
+              "aliases": [
+                "Scott Fitzgerald",
+                "Fitzgerald"
+              ]
+            },
+            {
+              "canonical": "J.K. Rowling",
+              "aliases": [
+                "JK Rowling",
+                "Joanne Rowling",
+                "Rowling"
+              ]
+            },
+            {
+              "canonical": "Stephen King",
+              "aliases": []
+            },
+            {
+              "canonical": "Agatha Christie",
+              "aliases": [
+                "Christie"
+              ]
+            },
+            {
+              "canonical": "Dr. Seuss",
+              "aliases": [
+                "Doctor Seuss",
+                "Seuss",
+                "Theodor Geisel",
+                "Theodor Seuss Geisel"
+              ]
+            },
+            {
+              "canonical": "Roald Dahl",
+              "aliases": [
+                "Dahl"
+              ]
+            },
+            {
+              "canonical": "J.R.R. Tolkien",
+              "aliases": [
+                "JRR Tolkien",
+                "Tolkien"
+              ]
+            },
+            {
+              "canonical": "George R.R. Martin",
+              "aliases": [
+                "George RR Martin",
+                "GRRM"
+              ]
+            },
+            {
+              "canonical": "Harper Lee",
+              "aliases": []
+            },
+            {
+              "canonical": "Maya Angelou",
+              "aliases": [
+                "Angelou"
+              ]
+            },
+            {
+              "canonical": "Toni Morrison",
+              "aliases": []
+            },
+            {
+              "canonical": "Edgar Allan Poe",
+              "aliases": [
+                "Edgar Allen Poe",
+                "Poe"
+              ]
+            },
+            {
+              "canonical": "Emily Dickinson",
+              "aliases": [
+                "Dickinson"
+              ]
+            },
+            {
+              "canonical": "Walt Whitman",
+              "aliases": [
+                "Whitman"
+              ]
+            },
+            {
+              "canonical": "Robert Frost",
+              "aliases": [
+                "Frost"
+              ]
+            },
+            {
+              "canonical": "Louisa May Alcott",
+              "aliases": [
+                "Louisa Alcott",
+                "Alcott"
+              ]
+            },
+            {
+              "canonical": "C.S. Lewis",
+              "aliases": [
+                "CS Lewis"
+              ]
+            },
+            {
+              "canonical": "Lewis Carroll",
+              "aliases": [
+                "Carroll"
+              ]
+            },
+            {
+              "canonical": "Beatrix Potter",
+              "aliases": []
+            },
+            {
+              "canonical": "E.B. White",
+              "aliases": [
+                "EB White"
+              ]
+            },
+            {
+              "canonical": "Judy Blume",
+              "aliases": [
+                "Blume"
+              ]
+            },
+            {
+              "canonical": "R.L. Stine",
+              "aliases": [
+                "RL Stine"
+              ]
+            },
+            {
+              "canonical": "Rick Riordan",
+              "aliases": [
+                "Riordan"
+              ]
+            },
+            {
+              "canonical": "Suzanne Collins",
+              "aliases": []
+            },
+            {
+              "canonical": "George Orwell",
+              "aliases": [
+                "Orwell",
+                "Eric Blair"
+              ]
+            },
+            {
+              "canonical": "Ray Bradbury",
+              "aliases": [
+                "Bradbury"
+              ]
+            },
+            {
+              "canonical": "Mary Shelley",
+              "aliases": [
+                "Shelley"
+              ]
+            },
+            {
+              "canonical": "Bram Stoker",
+              "aliases": [
+                "Stoker"
+              ]
+            },
+            {
+              "canonical": "Oscar Wilde",
+              "aliases": [
+                "Wilde"
+              ]
+            },
+            {
+              "canonical": "Charlotte Bronte",
+              "aliases": []
+            },
+            {
+              "canonical": "Emily Bronte",
+              "aliases": []
+            },
+            {
+              "canonical": "Victor Hugo",
+              "aliases": [
+                "Hugo"
+              ]
+            },
+            {
+              "canonical": "Jules Verne",
+              "aliases": [
+                "Verne"
+              ]
+            },
+            {
+              "canonical": "Leo Tolstoy",
+              "aliases": [
+                "Tolstoy",
+                "Lev Tolstoy"
+              ]
+            },
+            {
+              "canonical": "Shel Silverstein",
+              "aliases": [
+                "Silverstein"
+              ]
+            },
+            {
+              "canonical": "Maurice Sendak",
+              "aliases": [
+                "Sendak"
+              ]
+            },
+            {
+              "canonical": "Eric Carle",
+              "aliases": [
+                "Carle"
+              ]
+            },
+            {
+              "canonical": "Laura Ingalls Wilder",
+              "aliases": [
+                "Laura Ingalls",
+                "Laura Wilder"
+              ]
+            },
+            {
+              "canonical": "L.M. Montgomery",
+              "aliases": [
+                "LM Montgomery",
+                "Lucy Maud Montgomery"
+              ]
+            },
+            {
+              "canonical": "John Green",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many fast-food restaurant chains as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "McDonald's",
+              "aliases": [
+                "McDonalds",
+                "Mickey D's",
+                "Mickey Ds",
+                "McDs"
+              ]
+            },
+            {
+              "canonical": "Burger King",
+              "aliases": [
+                "BK"
+              ]
+            },
+            {
+              "canonical": "Wendy's",
+              "aliases": [
+                "Wendys"
+              ]
+            },
+            {
+              "canonical": "Taco Bell",
+              "aliases": []
+            },
+            {
+              "canonical": "KFC",
+              "aliases": [
+                "Kentucky Fried Chicken"
+              ]
+            },
+            {
+              "canonical": "Subway",
+              "aliases": []
+            },
+            {
+              "canonical": "Pizza Hut",
+              "aliases": []
+            },
+            {
+              "canonical": "Domino's",
+              "aliases": [
+                "Dominos",
+                "Dominos Pizza",
+                "Domino's Pizza"
+              ]
+            },
+            {
+              "canonical": "Papa John's",
+              "aliases": [
+                "Papa Johns",
+                "Papa Johns Pizza"
+              ]
+            },
+            {
+              "canonical": "Little Caesars",
+              "aliases": [
+                "Little Cesars",
+                "Little Caesars Pizza"
+              ]
+            },
+            {
+              "canonical": "Chick-fil-A",
+              "aliases": [
+                "Chickfila",
+                "Chikfila"
+              ]
+            },
+            {
+              "canonical": "Popeyes",
+              "aliases": [
+                "Popeye's",
+                "Popeyes Louisiana Kitchen"
+              ]
+            },
+            {
+              "canonical": "Sonic",
+              "aliases": [
+                "Sonic Drive-In"
+              ]
+            },
+            {
+              "canonical": "Arby's",
+              "aliases": [
+                "Arbys"
+              ]
+            },
+            {
+              "canonical": "Dairy Queen",
+              "aliases": [
+                "DQ"
+              ]
+            },
+            {
+              "canonical": "Dunkin'",
+              "aliases": [
+                "Dunkin Donuts"
+              ]
+            },
+            {
+              "canonical": "Starbucks",
+              "aliases": [
+                "Starbucks Coffee"
+              ]
+            },
+            {
+              "canonical": "Chipotle",
+              "aliases": [
+                "Chipotle Mexican Grill"
+              ]
+            },
+            {
+              "canonical": "Five Guys",
+              "aliases": [
+                "5 Guys"
+              ]
+            },
+            {
+              "canonical": "Shake Shack",
+              "aliases": []
+            },
+            {
+              "canonical": "In-N-Out Burger",
+              "aliases": [
+                "In-N-Out",
+                "In and Out",
+                "In-N-Out Burgers"
+              ]
+            },
+            {
+              "canonical": "Whataburger",
+              "aliases": []
+            },
+            {
+              "canonical": "Culver's",
+              "aliases": [
+                "Culvers"
+              ]
+            },
+            {
+              "canonical": "Jack in the Box",
+              "aliases": []
+            },
+            {
+              "canonical": "Carl's Jr.",
+              "aliases": [
+                "Carls Jr",
+                "Carls Junior",
+                "Carl's Junior"
+              ]
+            },
+            {
+              "canonical": "Hardee's",
+              "aliases": [
+                "Hardees"
+              ]
+            },
+            {
+              "canonical": "White Castle",
+              "aliases": []
+            },
+            {
+              "canonical": "Raising Cane's",
+              "aliases": [
+                "Raising Canes",
+                "Canes",
+                "Raising Cane's Chicken Fingers"
+              ]
+            },
+            {
+              "canonical": "Wingstop",
+              "aliases": [
+                "Wing Stop"
+              ]
+            },
+            {
+              "canonical": "Jersey Mike's",
+              "aliases": [
+                "Jersey Mikes"
+              ]
+            },
+            {
+              "canonical": "Jimmy John's",
+              "aliases": [
+                "Jimmy Johns"
+              ]
+            },
+            {
+              "canonical": "Firehouse Subs",
+              "aliases": [
+                "Firehouse"
+              ]
+            },
+            {
+              "canonical": "Panera Bread",
+              "aliases": [
+                "Panera"
+              ]
+            },
+            {
+              "canonical": "Panda Express",
+              "aliases": []
+            },
+            {
+              "canonical": "Qdoba",
+              "aliases": [
+                "Qdoba Mexican Grill"
+              ]
+            },
+            {
+              "canonical": "Moe's Southwest Grill",
+              "aliases": [
+                "Moes",
+                "Moe's",
+                "Moes Southwest Grill"
+              ]
+            },
+            {
+              "canonical": "Del Taco",
+              "aliases": []
+            },
+            {
+              "canonical": "El Pollo Loco",
+              "aliases": []
+            },
+            {
+              "canonical": "Tim Hortons",
+              "aliases": [
+                "Tims",
+                "Tim Horton's"
+              ]
+            },
+            {
+              "canonical": "Krispy Kreme",
+              "aliases": [
+                "Krispy Kreme Doughnuts"
+              ]
+            },
+            {
+              "canonical": "Baskin-Robbins",
+              "aliases": [
+                "31 Flavors"
+              ]
+            },
+            {
+              "canonical": "A&W",
+              "aliases": [
+                "AW",
+                "A&W Restaurants"
+              ]
+            },
+            {
+              "canonical": "Long John Silver's",
+              "aliases": [
+                "Long John Silvers"
+              ]
+            },
+            {
+              "canonical": "Checkers",
+              "aliases": [
+                "Checkers Drive-In"
+              ]
+            },
+            {
+              "canonical": "Bojangles",
+              "aliases": []
+            },
+            {
+              "canonical": "Zaxby's",
+              "aliases": [
+                "Zaxbys"
+              ]
+            },
+            {
+              "canonical": "Church's Texas Chicken",
+              "aliases": [
+                "Churchs Chicken",
+                "Church's Chicken",
+                "Churches Chicken"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
