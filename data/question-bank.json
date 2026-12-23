@@ -15591,118 +15591,33 @@
               ]
             },
             {
-              "canonical": "Broccoli",
-              "aliases": []
-            },
-            {
               "canonical": "Potato",
               "aliases": [
                 "Potatoes",
-                "White Potato"
-              ]
-            },
-            {
-              "canonical": "Tomato",
-              "aliases": [
-                "Tomatoes"
-              ]
-            },
-            {
-              "canonical": "Onion",
-              "aliases": [
-                "Onions"
-              ]
-            },
-            {
-              "canonical": "Lettuce",
-              "aliases": []
-            },
-            {
-              "canonical": "Spinach",
-              "aliases": []
-            },
-            {
-              "canonical": "Cucumber",
-              "aliases": [
-                "Cucumbers"
-              ]
-            },
-            {
-              "canonical": "Bell Pepper",
-              "aliases": [
-                "Bell Peppers",
-                "Capsicum",
-                "Sweet Pepper"
-              ]
-            },
-            {
-              "canonical": "Corn",
-              "aliases": [
-                "Maize",
-                "Sweet Corn"
-              ]
-            },
-            {
-              "canonical": "Peas",
-              "aliases": [
-                "Pea",
-                "Green Peas"
-              ]
-            },
-            {
-              "canonical": "Green Beans",
-              "aliases": [
-                "Green Bean",
-                "String Beans",
-                "Snap Beans"
-              ]
-            },
-            {
-              "canonical": "Celery",
-              "aliases": []
-            },
-            {
-              "canonical": "Cabbage",
-              "aliases": []
-            },
-            {
-              "canonical": "Kale",
-              "aliases": []
-            },
-            {
-              "canonical": "Zucchini",
-              "aliases": [
-                "Courgette",
-                "Zuchini"
-              ]
-            },
-            {
-              "canonical": "Eggplant",
-              "aliases": [
-                "Aubergine"
-              ]
-            },
-            {
-              "canonical": "Asparagus",
-              "aliases": []
-            },
-            {
-              "canonical": "Brussels Sprouts",
-              "aliases": [
-                "Brussel Sprouts",
-                "Brussels Sprout"
+                "White Potato",
+                "Russet Potato"
               ]
             },
             {
               "canonical": "Sweet Potato",
               "aliases": [
                 "Sweet Potatoes",
-                "Yam"
+                "Kumara"
               ]
             },
             {
-              "canonical": "Garlic",
-              "aliases": []
+              "canonical": "Yam",
+              "aliases": [
+                "Yams"
+              ]
+            },
+            {
+              "canonical": "Beet",
+              "aliases": [
+                "Beets",
+                "Beetroot",
+                "Beet Root"
+              ]
             },
             {
               "canonical": "Radish",
@@ -15711,10 +15626,10 @@
               ]
             },
             {
-              "canonical": "Beet",
+              "canonical": "Daikon",
               "aliases": [
-                "Beets",
-                "Beetroot"
+                "Daikon Radish",
+                "White Radish"
               ]
             },
             {
@@ -15724,19 +15639,147 @@
               ]
             },
             {
-              "canonical": "Pumpkin",
+              "canonical": "Rutabaga",
               "aliases": [
-                "Pumpkins"
+                "Rutabagas",
+                "Swede"
               ]
             },
             {
-              "canonical": "Squash",
+              "canonical": "Parsnip",
+              "aliases": [
+                "Parsnips"
+              ]
+            },
+            {
+              "canonical": "Horseradish",
+              "aliases": [
+                "Horseradish Root"
+              ]
+            },
+            {
+              "canonical": "Wasabi",
               "aliases": []
             },
             {
-              "canonical": "Artichoke",
+              "canonical": "Cassava",
               "aliases": [
-                "Artichokes"
+                "Yuca",
+                "Manioc",
+                "Cassava Root"
+              ]
+            },
+            {
+              "canonical": "Taro",
+              "aliases": [
+                "Taro Root",
+                "Dasheen"
+              ]
+            },
+            {
+              "canonical": "Jicama",
+              "aliases": [
+                "Mexican Turnip"
+              ]
+            },
+            {
+              "canonical": "Ginger",
+              "aliases": [
+                "Ginger Root"
+              ]
+            },
+            {
+              "canonical": "Turmeric",
+              "aliases": [
+                "Turmeric Root"
+              ]
+            },
+            {
+              "canonical": "Galangal",
+              "aliases": [
+                "Thai Ginger"
+              ]
+            },
+            {
+              "canonical": "Celeriac",
+              "aliases": [
+                "Celery Root",
+                "Knob Celery"
+              ]
+            },
+            {
+              "canonical": "Jerusalem Artichoke",
+              "aliases": [
+                "Sunchoke",
+                "Sunchokes"
+              ]
+            },
+            {
+              "canonical": "Lotus Root",
+              "aliases": [
+                "Lotus Roots"
+              ]
+            },
+            {
+              "canonical": "Burdock",
+              "aliases": [
+                "Gobo",
+                "Burdock Root"
+              ]
+            },
+            {
+              "canonical": "Salsify",
+              "aliases": [
+                "Oyster Plant"
+              ]
+            },
+            {
+              "canonical": "Water Chestnut",
+              "aliases": [
+                "Water Chestnuts"
+              ]
+            },
+            {
+              "canonical": "Hamburg Parsley",
+              "aliases": [
+                "Parsley Root"
+              ]
+            },
+            {
+              "canonical": "Yacon",
+              "aliases": []
+            },
+            {
+              "canonical": "Ube",
+              "aliases": [
+                "Purple Yam"
+              ]
+            },
+            {
+              "canonical": "Malanga",
+              "aliases": [
+                "Yautia"
+              ]
+            },
+            {
+              "canonical": "Onion",
+              "aliases": [
+                "Onions",
+                "Yellow Onion",
+                "White Onion",
+                "Red Onion"
+              ]
+            },
+            {
+              "canonical": "Garlic",
+              "aliases": [
+                "Garlic Cloves"
+              ]
+            },
+            {
+              "canonical": "Shallot",
+              "aliases": [
+                "Shallots"
               ]
             },
             {
@@ -15746,40 +15789,127 @@
               ]
             },
             {
-              "canonical": "Green Onion",
+              "canonical": "Scallion",
               "aliases": [
-                "Scallion",
                 "Scallions",
+                "Green Onion",
+                "Green Onions",
                 "Spring Onion",
                 "Spring Onions"
               ]
             },
             {
-              "canonical": "Okra",
+              "canonical": "Chive",
+              "aliases": [
+                "Chives"
+              ]
+            },
+            {
+              "canonical": "Elephant Garlic",
               "aliases": []
             },
             {
-              "canonical": "Bok Choy",
+              "canonical": "Ramp",
               "aliases": [
-                "Pak Choi",
-                "Bok Choi"
+                "Ramps",
+                "Wild Leek"
               ]
             },
             {
-              "canonical": "Arugula",
+              "canonical": "Celery",
               "aliases": [
-                "Rocket"
+                "Celery Stalks"
               ]
             },
             {
-              "canonical": "Mushroom",
-              "aliases": [
-                "Mushrooms"
-              ]
-            },
-            {
-              "canonical": "Cauliflower",
+              "canonical": "Asparagus",
               "aliases": []
+            },
+            {
+              "canonical": "Rhubarb",
+              "aliases": []
+            },
+            {
+              "canonical": "Fennel",
+              "aliases": [
+                "Fennel Bulb",
+                "Florence Fennel"
+              ]
+            },
+            {
+              "canonical": "Kohlrabi",
+              "aliases": []
+            },
+            {
+              "canonical": "Bamboo Shoot",
+              "aliases": [
+                "Bamboo Shoots"
+              ]
+            },
+            {
+              "canonical": "Heart of Palm",
+              "aliases": [
+                "Hearts of Palm"
+              ]
+            },
+            {
+              "canonical": "Cardoon",
+              "aliases": []
+            },
+            {
+              "canonical": "Celtuce",
+              "aliases": [
+                "Stem Lettuce"
+              ]
+            },
+            {
+              "canonical": "Nopal",
+              "aliases": [
+                "Nopales",
+                "Cactus Pads"
+              ]
+            },
+            {
+              "canonical": "Lemongrass",
+              "aliases": [
+                "Lemon Grass"
+              ]
+            },
+            {
+              "canonical": "Lettuce",
+              "aliases": [
+                "Romaine",
+                "Romaine Lettuce",
+                "Iceberg Lettuce",
+                "Butter Lettuce",
+                "Leaf Lettuce"
+              ]
+            },
+            {
+              "canonical": "Spinach",
+              "aliases": []
+            },
+            {
+              "canonical": "Kale",
+              "aliases": [
+                "Curly Kale",
+                "Lacinato Kale",
+                "Tuscan Kale"
+              ]
+            },
+            {
+              "canonical": "Cabbage",
+              "aliases": [
+                "Green Cabbage",
+                "Red Cabbage",
+                "Savoy Cabbage"
+              ]
+            },
+            {
+              "canonical": "Napa Cabbage",
+              "aliases": [
+                "Chinese Cabbage"
+              ]
             },
             {
               "canonical": "Collard Greens",
@@ -15791,25 +15921,263 @@
             {
               "canonical": "Swiss Chard",
               "aliases": [
-                "Chard"
+                "Chard",
+                "Silverbeet"
               ]
             },
             {
-              "canonical": "Parsnip",
+              "canonical": "Arugula",
               "aliases": [
-                "Parsnips"
+                "Rocket",
+                "Roquette"
               ]
             },
             {
-              "canonical": "Ginger",
+              "canonical": "Bok Choy",
               "aliases": [
-                "Ginger Root"
+                "Pak Choi",
+                "Bok Choi",
+                "Pak Choy"
               ]
             },
             {
-              "canonical": "Shallot",
+              "canonical": "Watercress",
+              "aliases": []
+            },
+            {
+              "canonical": "Endive",
               "aliases": [
-                "Shallots"
+                "Curly Endive"
+              ]
+            },
+            {
+              "canonical": "Escarole",
+              "aliases": []
+            },
+            {
+              "canonical": "Frisee",
+              "aliases": []
+            },
+            {
+              "canonical": "Radicchio",
+              "aliases": []
+            },
+            {
+              "canonical": "Belgian Endive",
+              "aliases": [
+                "Witloof"
+              ]
+            },
+            {
+              "canonical": "Chicory",
+              "aliases": []
+            },
+            {
+              "canonical": "Mustard Greens",
+              "aliases": [
+                "Mustard Green"
+              ]
+            },
+            {
+              "canonical": "Turnip Greens",
+              "aliases": []
+            },
+            {
+              "canonical": "Beet Greens",
+              "aliases": []
+            },
+            {
+              "canonical": "Dandelion Greens",
+              "aliases": [
+                "Dandelion"
+              ]
+            },
+            {
+              "canonical": "Water Spinach",
+              "aliases": [
+                "Ong Choy",
+                "Kangkong"
+              ]
+            },
+            {
+              "canonical": "Malabar Spinach",
+              "aliases": []
+            },
+            {
+              "canonical": "New Zealand Spinach",
+              "aliases": []
+            },
+            {
+              "canonical": "Mizuna",
+              "aliases": []
+            },
+            {
+              "canonical": "Tatsoi",
+              "aliases": []
+            },
+            {
+              "canonical": "Komatsuna",
+              "aliases": []
+            },
+            {
+              "canonical": "Yu Choy",
+              "aliases": [
+                "Yau Choy"
+              ]
+            },
+            {
+              "canonical": "Choy Sum",
+              "aliases": [
+                "Choi Sum"
+              ]
+            },
+            {
+              "canonical": "Gai Lan",
+              "aliases": [
+                "Chinese Broccoli",
+                "Chinese Kale"
+              ]
+            },
+            {
+              "canonical": "Rapini",
+              "aliases": [
+                "Broccoli Rabe",
+                "Broccoli Raab"
+              ]
+            },
+            {
+              "canonical": "Broccolini",
+              "aliases": [
+                "Baby Broccoli"
+              ]
+            },
+            {
+              "canonical": "Broccoli",
+              "aliases": []
+            },
+            {
+              "canonical": "Cauliflower",
+              "aliases": []
+            },
+            {
+              "canonical": "Romanesco",
+              "aliases": []
+            },
+            {
+              "canonical": "Brussels Sprouts",
+              "aliases": [
+                "Brussel Sprouts",
+                "Brussels Sprout"
+              ]
+            },
+            {
+              "canonical": "Artichoke",
+              "aliases": [
+                "Artichokes",
+                "Globe Artichoke"
+              ]
+            },
+            {
+              "canonical": "Garden Cress",
+              "aliases": [
+                "Cress"
+              ]
+            },
+            {
+              "canonical": "Lamb's Lettuce",
+              "aliases": [
+                "Mache"
+              ]
+            },
+            {
+              "canonical": "Sorrel",
+              "aliases": []
+            },
+            {
+              "canonical": "Purslane",
+              "aliases": []
+            },
+            {
+              "canonical": "Fiddlehead",
+              "aliases": [
+                "Fiddleheads",
+                "Fiddlehead Ferns"
+              ]
+            },
+            {
+              "canonical": "Samphire",
+              "aliases": [
+                "Glasswort"
+              ]
+            },
+            {
+              "canonical": "Sea Kale",
+              "aliases": []
+            },
+            {
+              "canonical": "Amaranth Greens",
+              "aliases": [
+                "Callaloo"
+              ]
+            },
+            {
+              "canonical": "Chrysanthemum Greens",
+              "aliases": [
+                "Shungiku"
+              ]
+            },
+            {
+              "canonical": "Miner's Lettuce",
+              "aliases": []
+            },
+            {
+              "canonical": "Moringa Leaves",
+              "aliases": []
+            },
+            {
+              "canonical": "Grape Leaves",
+              "aliases": []
+            },
+            {
+              "canonical": "Sweet Potato Leaves",
+              "aliases": []
+            },
+            {
+              "canonical": "Taro Leaves",
+              "aliases": []
+            },
+            {
+              "canonical": "Carrot Greens",
+              "aliases": [
+                "Carrot Tops"
+              ]
+            },
+            {
+              "canonical": "Chaya",
+              "aliases": []
+            },
+            {
+              "canonical": "Jute Mallow",
+              "aliases": [
+                "Molokhia"
+              ]
+            },
+            {
+              "canonical": "Orach",
+              "aliases": [
+                "Mountain Spinach"
+              ]
+            },
+            {
+              "canonical": "Lamb's Quarters",
+              "aliases": [
+                "Wild Spinach"
+              ]
+            },
+            {
+              "canonical": "Borage Greens",
+              "aliases": [
+                "Borage"
               ]
             }
           ]
@@ -15823,7 +16191,6 @@
             {
               "canonical": "Michael Jordan",
               "aliases": [
-                "Jordan",
                 "MJ",
                 "Air Jordan"
               ]
@@ -15857,7 +16224,6 @@
             {
               "canonical": "Tom Brady",
               "aliases": [
-                "Brady",
                 "TB12"
               ]
             },
@@ -15879,15 +16245,15 @@
               "canonical": "Babe Ruth",
               "aliases": [
                 "The Babe",
-                "George Herman Ruth",
-                "Sultan of Swat"
+                "Sultan of Swat",
+                "Bambino"
               ]
             },
             {
               "canonical": "Wayne Gretzky",
               "aliases": [
-                "Gretzky",
-                "The Great One"
+                "The Great One",
+                "Gretzky"
               ]
             },
             {
@@ -15898,15 +16264,13 @@
             },
             {
               "canonical": "Usain Bolt",
-              "aliases": [
-                "Bolt"
-              ]
+              "aliases": []
             },
             {
               "canonical": "Muhammad Ali",
               "aliases": [
-                "Ali",
-                "Cassius Clay"
+                "Cassius Clay",
+                "The Greatest"
               ]
             },
             {
@@ -15925,7 +16289,6 @@
               "canonical": "Stephen Curry",
               "aliases": [
                 "Steph Curry",
-                "Curry",
                 "Chef Curry"
               ]
             },
@@ -15938,8 +16301,8 @@
             {
               "canonical": "Shohei Ohtani",
               "aliases": [
-                "Ohtani",
-                "Shotime"
+                "Shotime",
+                "Ohtani"
               ]
             },
             {
@@ -15950,14 +16313,15 @@
               "canonical": "Shaquille O'Neal",
               "aliases": [
                 "Shaq",
-                "Shaquille",
-                "Shaquille Oneal"
+                "Shaquille Oneal",
+                "O'Neal"
               ]
             },
             {
               "canonical": "Magic Johnson",
               "aliases": [
-                "Magic"
+                "Magic",
+                "Earvin Johnson"
               ]
             },
             {
@@ -15968,9 +16332,11 @@
             },
             {
               "canonical": "Peyton Manning",
-              "aliases": [
-                "Peyton"
-              ]
+              "aliases": []
+            },
+            {
+              "canonical": "Eli Manning",
+              "aliases": []
             },
             {
               "canonical": "Joe Montana",
@@ -16010,23 +16376,22 @@
             {
               "canonical": "Rafael Nadal",
               "aliases": [
-                "Nadal",
-                "Rafa",
-                "Rafa Nadal"
+                "Rafa Nadal",
+                "Nadal"
               ]
             },
             {
               "canonical": "Novak Djokovic",
               "aliases": [
-                "Djokovic",
-                "Nole"
+                "Nole",
+                "Djokovic"
               ]
             },
             {
               "canonical": "David Beckham",
               "aliases": [
-                "Beckham",
-                "Becks"
+                "Becks",
+                "Beckham"
               ]
             },
             {
@@ -16066,29 +16431,35 @@
             {
               "canonical": "Dale Earnhardt",
               "aliases": [
-                "Earnhardt",
                 "The Intimidator"
+              ]
+            },
+            {
+              "canonical": "Dale Earnhardt Jr",
+              "aliases": [
+                "Dale Junior"
               ]
             },
             {
               "canonical": "Sidney Crosby",
               "aliases": [
-                "Crosby",
-                "Sid the Kid"
+                "Sid the Kid",
+                "Crosby"
               ]
             },
             {
               "canonical": "Giannis Antetokounmpo",
               "aliases": [
                 "Giannis",
-                "Greek Freak"
+                "Greek Freak",
+                "Antetokounmpo"
               ]
             },
             {
               "canonical": "Kevin Durant",
               "aliases": [
-                "Durant",
-                "KD"
+                "KD",
+                "Durant"
               ]
             },
             {
@@ -16098,8 +16469,1723 @@
             {
               "canonical": "Jackie Joyner-Kersee",
               "aliases": [
-                "Joyner Kersee"
+                "Joyner-Kersee"
               ]
+            },
+            {
+              "canonical": "Aaron Rodgers",
+              "aliases": [
+                "Rodgers"
+              ]
+            },
+            {
+              "canonical": "Jerry Rice",
+              "aliases": []
+            },
+            {
+              "canonical": "Jim Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "Walter Payton",
+              "aliases": [
+                "Sweetness"
+              ]
+            },
+            {
+              "canonical": "Emmitt Smith",
+              "aliases": []
+            },
+            {
+              "canonical": "Barry Sanders",
+              "aliases": []
+            },
+            {
+              "canonical": "Lawrence Taylor",
+              "aliases": []
+            },
+            {
+              "canonical": "Joe Namath",
+              "aliases": [
+                "Broadway Joe",
+                "Namath"
+              ]
+            },
+            {
+              "canonical": "Johnny Unitas",
+              "aliases": [
+                "Unitas"
+              ]
+            },
+            {
+              "canonical": "Brett Favre",
+              "aliases": [
+                "Favre"
+              ]
+            },
+            {
+              "canonical": "Dan Marino",
+              "aliases": [
+                "Marino"
+              ]
+            },
+            {
+              "canonical": "John Elway",
+              "aliases": [
+                "Elway"
+              ]
+            },
+            {
+              "canonical": "Troy Aikman",
+              "aliases": [
+                "Aikman"
+              ]
+            },
+            {
+              "canonical": "Terry Bradshaw",
+              "aliases": [
+                "Bradshaw"
+              ]
+            },
+            {
+              "canonical": "Roger Staubach",
+              "aliases": [
+                "Staubach"
+              ]
+            },
+            {
+              "canonical": "Drew Brees",
+              "aliases": [
+                "Brees"
+              ]
+            },
+            {
+              "canonical": "Lamar Jackson",
+              "aliases": []
+            },
+            {
+              "canonical": "Josh Allen",
+              "aliases": []
+            },
+            {
+              "canonical": "Justin Herbert",
+              "aliases": [
+                "Herbert"
+              ]
+            },
+            {
+              "canonical": "Joe Burrow",
+              "aliases": [
+                "Burrow"
+              ]
+            },
+            {
+              "canonical": "Travis Kelce",
+              "aliases": []
+            },
+            {
+              "canonical": "Jason Kelce",
+              "aliases": []
+            },
+            {
+              "canonical": "Rob Gronkowski",
+              "aliases": [
+                "Gronk",
+                "Gronkowski"
+              ]
+            },
+            {
+              "canonical": "Randy Moss",
+              "aliases": []
+            },
+            {
+              "canonical": "Deion Sanders",
+              "aliases": [
+                "Prime Time"
+              ]
+            },
+            {
+              "canonical": "Ray Lewis",
+              "aliases": []
+            },
+            {
+              "canonical": "Jim Thorpe",
+              "aliases": [
+                "Thorpe"
+              ]
+            },
+            {
+              "canonical": "Adrian Peterson",
+              "aliases": []
+            },
+            {
+              "canonical": "Derrick Henry",
+              "aliases": []
+            },
+            {
+              "canonical": "Christian McCaffrey",
+              "aliases": [
+                "McCaffrey"
+              ]
+            },
+            {
+              "canonical": "Justin Jefferson",
+              "aliases": [
+                "Jefferson"
+              ]
+            },
+            {
+              "canonical": "Ja'Marr Chase",
+              "aliases": []
+            },
+            {
+              "canonical": "Davante Adams",
+              "aliases": []
+            },
+            {
+              "canonical": "Aaron Donald",
+              "aliases": [
+                "Donald"
+              ]
+            },
+            {
+              "canonical": "J.J. Watt",
+              "aliases": [
+                "JJ Watt",
+                "JJWatt"
+              ]
+            },
+            {
+              "canonical": "T.J. Watt",
+              "aliases": [
+                "TJ Watt",
+                "TJWatt"
+              ]
+            },
+            {
+              "canonical": "Bo Jackson",
+              "aliases": []
+            },
+            {
+              "canonical": "Kareem Abdul-Jabbar",
+              "aliases": [
+                "Kareem",
+                "Lew Alcindor",
+                "Abdul-Jabbar"
+              ]
+            },
+            {
+              "canonical": "Wilt Chamberlain",
+              "aliases": [
+                "Wilt the Stilt",
+                "Chamberlain"
+              ]
+            },
+            {
+              "canonical": "Tim Duncan",
+              "aliases": [
+                "Duncan"
+              ]
+            },
+            {
+              "canonical": "Nikola Jokic",
+              "aliases": [
+                "Jokic"
+              ]
+            },
+            {
+              "canonical": "Luka Doncic",
+              "aliases": [
+                "Doncic"
+              ]
+            },
+            {
+              "canonical": "Joel Embiid",
+              "aliases": [
+                "Embiid"
+              ]
+            },
+            {
+              "canonical": "Kawhi Leonard",
+              "aliases": []
+            },
+            {
+              "canonical": "James Harden",
+              "aliases": [
+                "Harden"
+              ]
+            },
+            {
+              "canonical": "Chris Paul",
+              "aliases": []
+            },
+            {
+              "canonical": "Russell Westbrook",
+              "aliases": [
+                "Westbrook"
+              ]
+            },
+            {
+              "canonical": "Damian Lillard",
+              "aliases": [
+                "Lillard"
+              ]
+            },
+            {
+              "canonical": "Anthony Davis",
+              "aliases": []
+            },
+            {
+              "canonical": "Jayson Tatum",
+              "aliases": [
+                "Tatum"
+              ]
+            },
+            {
+              "canonical": "Jaylen Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "Jimmy Butler",
+              "aliases": []
+            },
+            {
+              "canonical": "Devin Booker",
+              "aliases": [
+                "Booker"
+              ]
+            },
+            {
+              "canonical": "Ja Morant",
+              "aliases": [
+                "Morant"
+              ]
+            },
+            {
+              "canonical": "Zion Williamson",
+              "aliases": [
+                "Williamson"
+              ]
+            },
+            {
+              "canonical": "Victor Wembanyama",
+              "aliases": [
+                "Wemby",
+                "Wembanyama"
+              ]
+            },
+            {
+              "canonical": "Dirk Nowitzki",
+              "aliases": [
+                "Nowitzki"
+              ]
+            },
+            {
+              "canonical": "Dwyane Wade",
+              "aliases": []
+            },
+            {
+              "canonical": "Allen Iverson",
+              "aliases": [
+                "Iverson"
+              ]
+            },
+            {
+              "canonical": "Charles Barkley",
+              "aliases": [
+                "Sir Charles",
+                "Barkley"
+              ]
+            },
+            {
+              "canonical": "Karl Malone",
+              "aliases": [
+                "The Mailman"
+              ]
+            },
+            {
+              "canonical": "John Stockton",
+              "aliases": [
+                "Stockton"
+              ]
+            },
+            {
+              "canonical": "Hakeem Olajuwon",
+              "aliases": [
+                "The Dream",
+                "Olajuwon"
+              ]
+            },
+            {
+              "canonical": "David Robinson",
+              "aliases": [
+                "The Admiral"
+              ]
+            },
+            {
+              "canonical": "Scottie Pippen",
+              "aliases": [
+                "Pippen"
+              ]
+            },
+            {
+              "canonical": "Dennis Rodman",
+              "aliases": [
+                "Rodman"
+              ]
+            },
+            {
+              "canonical": "Julius Erving",
+              "aliases": [
+                "Dr J",
+                "Doctor J",
+                "Erving"
+              ]
+            },
+            {
+              "canonical": "Oscar Robertson",
+              "aliases": [
+                "Robertson"
+              ]
+            },
+            {
+              "canonical": "Jerry West",
+              "aliases": []
+            },
+            {
+              "canonical": "Elgin Baylor",
+              "aliases": [
+                "Baylor"
+              ]
+            },
+            {
+              "canonical": "Pete Maravich",
+              "aliases": [
+                "Pistol Pete",
+                "Maravich"
+              ]
+            },
+            {
+              "canonical": "Moses Malone",
+              "aliases": []
+            },
+            {
+              "canonical": "Isiah Thomas",
+              "aliases": []
+            },
+            {
+              "canonical": "Patrick Ewing",
+              "aliases": [
+                "Ewing"
+              ]
+            },
+            {
+              "canonical": "Clyde Drexler",
+              "aliases": [
+                "Drexler"
+              ]
+            },
+            {
+              "canonical": "Gary Payton",
+              "aliases": []
+            },
+            {
+              "canonical": "Reggie Miller",
+              "aliases": []
+            },
+            {
+              "canonical": "Ray Allen",
+              "aliases": []
+            },
+            {
+              "canonical": "Paul Pierce",
+              "aliases": [
+                "Pierce"
+              ]
+            },
+            {
+              "canonical": "Kevin Garnett",
+              "aliases": [
+                "Garnett"
+              ]
+            },
+            {
+              "canonical": "Steve Nash",
+              "aliases": []
+            },
+            {
+              "canonical": "Jason Kidd",
+              "aliases": []
+            },
+            {
+              "canonical": "Vince Carter",
+              "aliases": []
+            },
+            {
+              "canonical": "Tracy McGrady",
+              "aliases": [
+                "McGrady"
+              ]
+            },
+            {
+              "canonical": "Yao Ming",
+              "aliases": []
+            },
+            {
+              "canonical": "Carmelo Anthony",
+              "aliases": [
+                "Anthony"
+              ]
+            },
+            {
+              "canonical": "Dwight Howard",
+              "aliases": []
+            },
+            {
+              "canonical": "Kyrie Irving",
+              "aliases": [
+                "Irving"
+              ]
+            },
+            {
+              "canonical": "Paul George",
+              "aliases": []
+            },
+            {
+              "canonical": "Sue Bird",
+              "aliases": []
+            },
+            {
+              "canonical": "Diana Taurasi",
+              "aliases": [
+                "Taurasi"
+              ]
+            },
+            {
+              "canonical": "Lisa Leslie",
+              "aliases": [
+                "Leslie"
+              ]
+            },
+            {
+              "canonical": "Sheryl Swoopes",
+              "aliases": [
+                "Swoopes"
+              ]
+            },
+            {
+              "canonical": "Maya Moore",
+              "aliases": []
+            },
+            {
+              "canonical": "A'ja Wilson",
+              "aliases": []
+            },
+            {
+              "canonical": "Ted Williams",
+              "aliases": [
+                "Teddy Ballgame"
+              ]
+            },
+            {
+              "canonical": "Mickey Mantle",
+              "aliases": [
+                "Mantle"
+              ]
+            },
+            {
+              "canonical": "Joe DiMaggio",
+              "aliases": [
+                "Joltin Joe",
+                "DiMaggio"
+              ]
+            },
+            {
+              "canonical": "Lou Gehrig",
+              "aliases": [
+                "The Iron Horse",
+                "Gehrig"
+              ]
+            },
+            {
+              "canonical": "Ty Cobb",
+              "aliases": []
+            },
+            {
+              "canonical": "Sandy Koufax",
+              "aliases": [
+                "Koufax"
+              ]
+            },
+            {
+              "canonical": "Nolan Ryan",
+              "aliases": []
+            },
+            {
+              "canonical": "Randy Johnson",
+              "aliases": [
+                "The Big Unit"
+              ]
+            },
+            {
+              "canonical": "Greg Maddux",
+              "aliases": [
+                "Maddux"
+              ]
+            },
+            {
+              "canonical": "Pedro Martinez",
+              "aliases": []
+            },
+            {
+              "canonical": "Mariano Rivera",
+              "aliases": []
+            },
+            {
+              "canonical": "Cal Ripken Jr",
+              "aliases": [
+                "Cal Ripken",
+                "Ripken"
+              ]
+            },
+            {
+              "canonical": "Ken Griffey Jr",
+              "aliases": [
+                "Ken Griffey",
+                "Griffey"
+              ]
+            },
+            {
+              "canonical": "Barry Bonds",
+              "aliases": [
+                "Bonds"
+              ]
+            },
+            {
+              "canonical": "Albert Pujols",
+              "aliases": [
+                "Pujols"
+              ]
+            },
+            {
+              "canonical": "Mike Trout",
+              "aliases": [
+                "Trout"
+              ]
+            },
+            {
+              "canonical": "Aaron Judge",
+              "aliases": []
+            },
+            {
+              "canonical": "Mookie Betts",
+              "aliases": [
+                "Betts"
+              ]
+            },
+            {
+              "canonical": "Clayton Kershaw",
+              "aliases": [
+                "Kershaw"
+              ]
+            },
+            {
+              "canonical": "Justin Verlander",
+              "aliases": [
+                "Verlander"
+              ]
+            },
+            {
+              "canonical": "Max Scherzer",
+              "aliases": [
+                "Scherzer"
+              ]
+            },
+            {
+              "canonical": "Ichiro Suzuki",
+              "aliases": [
+                "Ichiro",
+                "Suzuki"
+              ]
+            },
+            {
+              "canonical": "Roberto Clemente",
+              "aliases": [
+                "Clemente"
+              ]
+            },
+            {
+              "canonical": "Stan Musial",
+              "aliases": [
+                "Stan the Man",
+                "Musial"
+              ]
+            },
+            {
+              "canonical": "Ernie Banks",
+              "aliases": []
+            },
+            {
+              "canonical": "Yogi Berra",
+              "aliases": [
+                "Berra"
+              ]
+            },
+            {
+              "canonical": "Satchel Paige",
+              "aliases": [
+                "Paige"
+              ]
+            },
+            {
+              "canonical": "Frank Robinson",
+              "aliases": []
+            },
+            {
+              "canonical": "Brooks Robinson",
+              "aliases": []
+            },
+            {
+              "canonical": "Johnny Bench",
+              "aliases": [
+                "Bench"
+              ]
+            },
+            {
+              "canonical": "Tom Seaver",
+              "aliases": [
+                "Seaver"
+              ]
+            },
+            {
+              "canonical": "Bob Gibson",
+              "aliases": [
+                "Gibson"
+              ]
+            },
+            {
+              "canonical": "Reggie Jackson",
+              "aliases": [
+                "Mr October"
+              ]
+            },
+            {
+              "canonical": "Rickey Henderson",
+              "aliases": []
+            },
+            {
+              "canonical": "Tony Gwynn",
+              "aliases": [
+                "Gwynn"
+              ]
+            },
+            {
+              "canonical": "Chipper Jones",
+              "aliases": []
+            },
+            {
+              "canonical": "David Ortiz",
+              "aliases": [
+                "Big Papi",
+                "Ortiz"
+              ]
+            },
+            {
+              "canonical": "Alex Rodriguez",
+              "aliases": [
+                "ARod"
+              ]
+            },
+            {
+              "canonical": "Mario Lemieux",
+              "aliases": [
+                "Lemieux"
+              ]
+            },
+            {
+              "canonical": "Bobby Orr",
+              "aliases": []
+            },
+            {
+              "canonical": "Gordie Howe",
+              "aliases": [
+                "Mr Hockey"
+              ]
+            },
+            {
+              "canonical": "Maurice Richard",
+              "aliases": [
+                "Rocket Richard"
+              ]
+            },
+            {
+              "canonical": "Mark Messier",
+              "aliases": [
+                "Messier"
+              ]
+            },
+            {
+              "canonical": "Steve Yzerman",
+              "aliases": [
+                "Yzerman"
+              ]
+            },
+            {
+              "canonical": "Patrick Roy",
+              "aliases": []
+            },
+            {
+              "canonical": "Martin Brodeur",
+              "aliases": [
+                "Brodeur"
+              ]
+            },
+            {
+              "canonical": "Dominik Hasek",
+              "aliases": [
+                "Hasek"
+              ]
+            },
+            {
+              "canonical": "Jaromir Jagr",
+              "aliases": []
+            },
+            {
+              "canonical": "Alex Ovechkin",
+              "aliases": [
+                "Alexander Ovechkin",
+                "Ovechkin"
+              ]
+            },
+            {
+              "canonical": "Evgeni Malkin",
+              "aliases": [
+                "Malkin"
+              ]
+            },
+            {
+              "canonical": "Connor McDavid",
+              "aliases": [
+                "McDavid"
+              ]
+            },
+            {
+              "canonical": "Auston Matthews",
+              "aliases": [
+                "Matthews"
+              ]
+            },
+            {
+              "canonical": "Nathan MacKinnon",
+              "aliases": [
+                "MacKinnon"
+              ]
+            },
+            {
+              "canonical": "Patrick Kane",
+              "aliases": []
+            },
+            {
+              "canonical": "Jonathan Toews",
+              "aliases": [
+                "Toews"
+              ]
+            },
+            {
+              "canonical": "Joe Sakic",
+              "aliases": [
+                "Sakic"
+              ]
+            },
+            {
+              "canonical": "Nicklas Lidstrom",
+              "aliases": [
+                "Lidstrom"
+              ]
+            },
+            {
+              "canonical": "Ray Bourque",
+              "aliases": [
+                "Bourque"
+              ]
+            },
+            {
+              "canonical": "Teemu Selanne",
+              "aliases": [
+                "Selanne"
+              ]
+            },
+            {
+              "canonical": "Steven Stamkos",
+              "aliases": [
+                "Stamkos"
+              ]
+            },
+            {
+              "canonical": "Leon Draisaitl",
+              "aliases": [
+                "Draisaitl"
+              ]
+            },
+            {
+              "canonical": "Pele",
+              "aliases": [
+                "Edson Arantes do Nascimento"
+              ]
+            },
+            {
+              "canonical": "Diego Maradona",
+              "aliases": [
+                "Maradona"
+              ]
+            },
+            {
+              "canonical": "Johan Cruyff",
+              "aliases": [
+                "Cruyff"
+              ]
+            },
+            {
+              "canonical": "Franz Beckenbauer",
+              "aliases": [
+                "Beckenbauer"
+              ]
+            },
+            {
+              "canonical": "Zinedine Zidane",
+              "aliases": [
+                "Zizou",
+                "Zidane"
+              ]
+            },
+            {
+              "canonical": "Ronaldinho",
+              "aliases": []
+            },
+            {
+              "canonical": "Ronaldo Nazario",
+              "aliases": [
+                "Ronaldo",
+                "O Fenomeno",
+                "Nazario"
+              ]
+            },
+            {
+              "canonical": "Neymar",
+              "aliases": [
+                "Neymar Jr"
+              ]
+            },
+            {
+              "canonical": "Kylian Mbappe",
+              "aliases": [
+                "Mbappe"
+              ]
+            },
+            {
+              "canonical": "Erling Haaland",
+              "aliases": [
+                "Haaland"
+              ]
+            },
+            {
+              "canonical": "Mohamed Salah",
+              "aliases": [
+                "Salah"
+              ]
+            },
+            {
+              "canonical": "Kevin De Bruyne",
+              "aliases": []
+            },
+            {
+              "canonical": "Luka Modric",
+              "aliases": [
+                "Modric"
+              ]
+            },
+            {
+              "canonical": "Andres Iniesta",
+              "aliases": [
+                "Iniesta"
+              ]
+            },
+            {
+              "canonical": "Xavi",
+              "aliases": [
+                "Xavi Hernandez"
+              ]
+            },
+            {
+              "canonical": "Wayne Rooney",
+              "aliases": [
+                "Rooney"
+              ]
+            },
+            {
+              "canonical": "Steven Gerrard",
+              "aliases": [
+                "Gerrard"
+              ]
+            },
+            {
+              "canonical": "Frank Lampard",
+              "aliases": [
+                "Lampard"
+              ]
+            },
+            {
+              "canonical": "Thierry Henry",
+              "aliases": []
+            },
+            {
+              "canonical": "George Best",
+              "aliases": []
+            },
+            {
+              "canonical": "Bobby Charlton",
+              "aliases": [
+                "Charlton"
+              ]
+            },
+            {
+              "canonical": "Paolo Maldini",
+              "aliases": [
+                "Maldini"
+              ]
+            },
+            {
+              "canonical": "Andrea Pirlo",
+              "aliases": [
+                "Pirlo"
+              ]
+            },
+            {
+              "canonical": "Luis Suarez",
+              "aliases": [
+                "Suarez"
+              ]
+            },
+            {
+              "canonical": "Harry Kane",
+              "aliases": []
+            },
+            {
+              "canonical": "Jude Bellingham",
+              "aliases": [
+                "Bellingham"
+              ]
+            },
+            {
+              "canonical": "Robert Lewandowski",
+              "aliases": [
+                "Lewandowski"
+              ]
+            },
+            {
+              "canonical": "Karim Benzema",
+              "aliases": [
+                "Benzema"
+              ]
+            },
+            {
+              "canonical": "Abby Wambach",
+              "aliases": [
+                "Wambach"
+              ]
+            },
+            {
+              "canonical": "Megan Rapinoe",
+              "aliases": [
+                "Rapinoe"
+              ]
+            },
+            {
+              "canonical": "Alex Morgan",
+              "aliases": []
+            },
+            {
+              "canonical": "Carli Lloyd",
+              "aliases": [
+                "Lloyd"
+              ]
+            },
+            {
+              "canonical": "Marta",
+              "aliases": []
+            },
+            {
+              "canonical": "Christine Sinclair",
+              "aliases": [
+                "Sinclair"
+              ]
+            },
+            {
+              "canonical": "Alexia Putellas",
+              "aliases": [
+                "Putellas"
+              ]
+            },
+            {
+              "canonical": "Sam Kerr",
+              "aliases": []
+            },
+            {
+              "canonical": "Pete Sampras",
+              "aliases": [
+                "Sampras"
+              ]
+            },
+            {
+              "canonical": "Andre Agassi",
+              "aliases": [
+                "Agassi"
+              ]
+            },
+            {
+              "canonical": "John McEnroe",
+              "aliases": [
+                "McEnroe"
+              ]
+            },
+            {
+              "canonical": "Bjorn Borg",
+              "aliases": []
+            },
+            {
+              "canonical": "Rod Laver",
+              "aliases": [
+                "Laver"
+              ]
+            },
+            {
+              "canonical": "Jimmy Connors",
+              "aliases": [
+                "Connors"
+              ]
+            },
+            {
+              "canonical": "Steffi Graf",
+              "aliases": []
+            },
+            {
+              "canonical": "Martina Navratilova",
+              "aliases": [
+                "Navratilova"
+              ]
+            },
+            {
+              "canonical": "Chris Evert",
+              "aliases": [
+                "Evert"
+              ]
+            },
+            {
+              "canonical": "Billie Jean King",
+              "aliases": []
+            },
+            {
+              "canonical": "Monica Seles",
+              "aliases": [
+                "Seles"
+              ]
+            },
+            {
+              "canonical": "Maria Sharapova",
+              "aliases": [
+                "Sharapova"
+              ]
+            },
+            {
+              "canonical": "Naomi Osaka",
+              "aliases": [
+                "Osaka"
+              ]
+            },
+            {
+              "canonical": "Coco Gauff",
+              "aliases": [
+                "Gauff"
+              ]
+            },
+            {
+              "canonical": "Iga Swiatek",
+              "aliases": [
+                "Swiatek"
+              ]
+            },
+            {
+              "canonical": "Carlos Alcaraz",
+              "aliases": [
+                "Alcaraz"
+              ]
+            },
+            {
+              "canonical": "Jannik Sinner",
+              "aliases": [
+                "Sinner"
+              ]
+            },
+            {
+              "canonical": "Andy Murray",
+              "aliases": []
+            },
+            {
+              "canonical": "Arthur Ashe",
+              "aliases": []
+            },
+            {
+              "canonical": "Jack Nicklaus",
+              "aliases": [
+                "The Golden Bear",
+                "Nicklaus"
+              ]
+            },
+            {
+              "canonical": "Arnold Palmer",
+              "aliases": [
+                "Palmer"
+              ]
+            },
+            {
+              "canonical": "Gary Player",
+              "aliases": []
+            },
+            {
+              "canonical": "Phil Mickelson",
+              "aliases": [
+                "Mickelson"
+              ]
+            },
+            {
+              "canonical": "Rory McIlroy",
+              "aliases": [
+                "McIlroy"
+              ]
+            },
+            {
+              "canonical": "Jordan Spieth",
+              "aliases": [
+                "Spieth"
+              ]
+            },
+            {
+              "canonical": "Scottie Scheffler",
+              "aliases": [
+                "Scheffler"
+              ]
+            },
+            {
+              "canonical": "Annika Sorenstam",
+              "aliases": [
+                "Sorenstam"
+              ]
+            },
+            {
+              "canonical": "Nancy Lopez",
+              "aliases": []
+            },
+            {
+              "canonical": "Nelly Korda",
+              "aliases": [
+                "Korda"
+              ]
+            },
+            {
+              "canonical": "Babe Didrikson Zaharias",
+              "aliases": [
+                "Babe Zaharias",
+                "Zaharias"
+              ]
+            },
+            {
+              "canonical": "Floyd Mayweather Jr",
+              "aliases": [
+                "Floyd Mayweather",
+                "Money Mayweather",
+                "Mayweather"
+              ]
+            },
+            {
+              "canonical": "Manny Pacquiao",
+              "aliases": [
+                "Pacquiao"
+              ]
+            },
+            {
+              "canonical": "Sugar Ray Leonard",
+              "aliases": []
+            },
+            {
+              "canonical": "Sugar Ray Robinson",
+              "aliases": []
+            },
+            {
+              "canonical": "Joe Louis",
+              "aliases": [
+                "The Brown Bomber"
+              ]
+            },
+            {
+              "canonical": "Rocky Marciano",
+              "aliases": [
+                "Marciano"
+              ]
+            },
+            {
+              "canonical": "Jack Dempsey",
+              "aliases": [
+                "Dempsey"
+              ]
+            },
+            {
+              "canonical": "Joe Frazier",
+              "aliases": [
+                "Smokin Joe",
+                "Frazier"
+              ]
+            },
+            {
+              "canonical": "George Foreman",
+              "aliases": [
+                "Foreman"
+              ]
+            },
+            {
+              "canonical": "Evander Holyfield",
+              "aliases": [
+                "Holyfield"
+              ]
+            },
+            {
+              "canonical": "Lennox Lewis",
+              "aliases": []
+            },
+            {
+              "canonical": "Oscar De La Hoya",
+              "aliases": []
+            },
+            {
+              "canonical": "Roberto Duran",
+              "aliases": [
+                "Hands of Stone",
+                "Duran"
+              ]
+            },
+            {
+              "canonical": "Marvin Hagler",
+              "aliases": [
+                "Hagler"
+              ]
+            },
+            {
+              "canonical": "Roy Jones Jr",
+              "aliases": [
+                "Roy Jones"
+              ]
+            },
+            {
+              "canonical": "Bernard Hopkins",
+              "aliases": [
+                "Hopkins"
+              ]
+            },
+            {
+              "canonical": "Anthony Joshua",
+              "aliases": [
+                "Joshua"
+              ]
+            },
+            {
+              "canonical": "Tyson Fury",
+              "aliases": []
+            },
+            {
+              "canonical": "Canelo Alvarez",
+              "aliases": [
+                "Canelo",
+                "Saul Alvarez",
+                "Alvarez"
+              ]
+            },
+            {
+              "canonical": "Katie Taylor",
+              "aliases": []
+            },
+            {
+              "canonical": "Claressa Shields",
+              "aliases": [
+                "Shields"
+              ]
+            },
+            {
+              "canonical": "Conor McGregor",
+              "aliases": [
+                "McGregor"
+              ]
+            },
+            {
+              "canonical": "Khabib Nurmagomedov",
+              "aliases": [
+                "Nurmagomedov"
+              ]
+            },
+            {
+              "canonical": "Jon Jones",
+              "aliases": []
+            },
+            {
+              "canonical": "Anderson Silva",
+              "aliases": [
+                "Silva"
+              ]
+            },
+            {
+              "canonical": "Georges St-Pierre",
+              "aliases": [
+                "GSP",
+                "St-Pierre"
+              ]
+            },
+            {
+              "canonical": "Ronda Rousey",
+              "aliases": [
+                "Rousey"
+              ]
+            },
+            {
+              "canonical": "Amanda Nunes",
+              "aliases": [
+                "Nunes"
+              ]
+            },
+            {
+              "canonical": "Israel Adesanya",
+              "aliases": [
+                "Adesanya"
+              ]
+            },
+            {
+              "canonical": "Chuck Liddell",
+              "aliases": [
+                "Liddell"
+              ]
+            },
+            {
+              "canonical": "Fedor Emelianenko",
+              "aliases": [
+                "Emelianenko"
+              ]
+            },
+            {
+              "canonical": "Islam Makhachev",
+              "aliases": [
+                "Makhachev"
+              ]
+            },
+            {
+              "canonical": "Valentina Shevchenko",
+              "aliases": [
+                "Shevchenko"
+              ]
+            },
+            {
+              "canonical": "Carl Lewis",
+              "aliases": []
+            },
+            {
+              "canonical": "Florence Griffith Joyner",
+              "aliases": [
+                "Flo Jo",
+                "Joyner"
+              ]
+            },
+            {
+              "canonical": "Allyson Felix",
+              "aliases": [
+                "Felix"
+              ]
+            },
+            {
+              "canonical": "Noah Lyles",
+              "aliases": [
+                "Lyles"
+              ]
+            },
+            {
+              "canonical": "Sydney McLaughlin-Levrone",
+              "aliases": [
+                "Sydney McLaughlin",
+                "McLaughlin-Levrone"
+              ]
+            },
+            {
+              "canonical": "Eliud Kipchoge",
+              "aliases": [
+                "Kipchoge"
+              ]
+            },
+            {
+              "canonical": "Mo Farah",
+              "aliases": [
+                "Farah"
+              ]
+            },
+            {
+              "canonical": "Wilma Rudolph",
+              "aliases": [
+                "Rudolph"
+              ]
+            },
+            {
+              "canonical": "Paavo Nurmi",
+              "aliases": [
+                "Nurmi"
+              ]
+            },
+            {
+              "canonical": "Mark Spitz",
+              "aliases": [
+                "Spitz"
+              ]
+            },
+            {
+              "canonical": "Caeleb Dressel",
+              "aliases": [
+                "Dressel"
+              ]
+            },
+            {
+              "canonical": "Ryan Lochte",
+              "aliases": [
+                "Lochte"
+              ]
+            },
+            {
+              "canonical": "Nadia Comaneci",
+              "aliases": [
+                "Comaneci"
+              ]
+            },
+            {
+              "canonical": "Mary Lou Retton",
+              "aliases": [
+                "Retton"
+              ]
+            },
+            {
+              "canonical": "Gabby Douglas",
+              "aliases": [
+                "Douglas"
+              ]
+            },
+            {
+              "canonical": "Aly Raisman",
+              "aliases": [
+                "Raisman"
+              ]
+            },
+            {
+              "canonical": "Olga Korbut",
+              "aliases": [
+                "Korbut"
+              ]
+            },
+            {
+              "canonical": "Michael Schumacher",
+              "aliases": [
+                "Schumacher"
+              ]
+            },
+            {
+              "canonical": "Ayrton Senna",
+              "aliases": [
+                "Senna"
+              ]
+            },
+            {
+              "canonical": "Alain Prost",
+              "aliases": [
+                "Prost"
+              ]
+            },
+            {
+              "canonical": "Sebastian Vettel",
+              "aliases": [
+                "Vettel"
+              ]
+            },
+            {
+              "canonical": "Max Verstappen",
+              "aliases": [
+                "Verstappen"
+              ]
+            },
+            {
+              "canonical": "Fernando Alonso",
+              "aliases": [
+                "Alonso"
+              ]
+            },
+            {
+              "canonical": "Niki Lauda",
+              "aliases": [
+                "Lauda"
+              ]
+            },
+            {
+              "canonical": "Juan Manuel Fangio",
+              "aliases": [
+                "Fangio"
+              ]
+            },
+            {
+              "canonical": "Richard Petty",
+              "aliases": [
+                "Petty"
+              ]
+            },
+            {
+              "canonical": "Jeff Gordon",
+              "aliases": []
+            },
+            {
+              "canonical": "Jimmie Johnson",
+              "aliases": []
+            },
+            {
+              "canonical": "Danica Patrick",
+              "aliases": []
+            },
+            {
+              "canonical": "Hulk Hogan",
+              "aliases": [
+                "Hogan"
+              ]
+            },
+            {
+              "canonical": "John Cena",
+              "aliases": []
+            },
+            {
+              "canonical": "Dwayne Johnson",
+              "aliases": [
+                "The Rock"
+              ]
+            },
+            {
+              "canonical": "Stone Cold Steve Austin",
+              "aliases": [
+                "Steve Austin",
+                "Stone Cold"
+              ]
+            },
+            {
+              "canonical": "Ric Flair",
+              "aliases": [
+                "Flair"
+              ]
+            },
+            {
+              "canonical": "Kurt Angle",
+              "aliases": [
+                "Angle"
+              ]
+            },
+            {
+              "canonical": "Eddy Merckx",
+              "aliases": [
+                "Merckx"
+              ]
+            },
+            {
+              "canonical": "Tadej Pogacar",
+              "aliases": [
+                "Pogacar"
+              ]
+            },
+            {
+              "canonical": "Mark Cavendish",
+              "aliases": [
+                "Cavendish"
+              ]
+            },
+            {
+              "canonical": "Sachin Tendulkar",
+              "aliases": [
+                "Tendulkar"
+              ]
+            },
+            {
+              "canonical": "Virat Kohli",
+              "aliases": [
+                "Kohli"
+              ]
+            },
+            {
+              "canonical": "MS Dhoni",
+              "aliases": [
+                "Mahendra Singh Dhoni",
+                "Dhoni"
+              ]
+            },
+            {
+              "canonical": "Don Bradman",
+              "aliases": [
+                "Bradman"
+              ]
+            },
+            {
+              "canonical": "Brian Lara",
+              "aliases": []
+            },
+            {
+              "canonical": "Shane Warne",
+              "aliases": [
+                "Warne"
+              ]
+            },
+            {
+              "canonical": "Jonah Lomu",
+              "aliases": []
+            },
+            {
+              "canonical": "Richie McCaw",
+              "aliases": [
+                "McCaw"
+              ]
+            },
+            {
+              "canonical": "Michelle Kwan",
+              "aliases": []
+            },
+            {
+              "canonical": "Yuzuru Hanyu",
+              "aliases": [
+                "Hanyu"
+              ]
+            },
+            {
+              "canonical": "Lindsey Vonn",
+              "aliases": []
+            },
+            {
+              "canonical": "Mikaela Shiffrin",
+              "aliases": [
+                "Shiffrin"
+              ]
+            },
+            {
+              "canonical": "Chloe Kim",
+              "aliases": []
+            },
+            {
+              "canonical": "Apolo Ohno",
+              "aliases": []
+            },
+            {
+              "canonical": "Bonnie Blair",
+              "aliases": []
             }
           ]
         },
@@ -16141,6 +18227,10 @@
               "aliases": []
             },
             {
+              "canonical": "Better Call Saul",
+              "aliases": []
+            },
+            {
               "canonical": "Game of Thrones",
               "aliases": [
                 "GOT"
@@ -16153,6 +18243,7 @@
             {
               "canonical": "The Big Bang Theory",
               "aliases": [
+                "TBBT",
                 "Big Bang Theory"
               ]
             },
@@ -16192,7 +18283,43 @@
               ]
             },
             {
+              "canonical": "The Wire",
+              "aliases": [
+                "Wire"
+              ]
+            },
+            {
+              "canonical": "Mad Men",
+              "aliases": []
+            },
+            {
               "canonical": "Lost",
+              "aliases": []
+            },
+            {
+              "canonical": "24",
+              "aliases": []
+            },
+            {
+              "canonical": "Homeland",
+              "aliases": []
+            },
+            {
+              "canonical": "Yellowstone",
+              "aliases": []
+            },
+            {
+              "canonical": "Squid Game",
+              "aliases": []
+            },
+            {
+              "canonical": "The Mandalorian",
+              "aliases": [
+                "Mandalorian"
+              ]
+            },
+            {
+              "canonical": "Ted Lasso",
               "aliases": []
             },
             {
@@ -16202,7 +18329,87 @@
               ]
             },
             {
+              "canonical": "House",
+              "aliases": [
+                "House MD",
+                "House M.D."
+              ]
+            },
+            {
               "canonical": "Law & Order",
+              "aliases": []
+            },
+            {
+              "canonical": "Law & Order: Special Victims Unit",
+              "aliases": [
+                "Law and Order SVU",
+                "SVU",
+                "Special Victims Unit"
+              ]
+            },
+            {
+              "canonical": "Law & Order: Criminal Intent",
+              "aliases": [
+                "Criminal Intent"
+              ]
+            },
+            {
+              "canonical": "Law & Order: Organized Crime",
+              "aliases": []
+            },
+            {
+              "canonical": "NCIS",
+              "aliases": [
+                "Naval Criminal Investigative Service"
+              ]
+            },
+            {
+              "canonical": "NCIS: Los Angeles",
+              "aliases": [
+                "NCIS LA"
+              ]
+            },
+            {
+              "canonical": "NCIS: New Orleans",
+              "aliases": []
+            },
+            {
+              "canonical": "NCIS: Hawai'i",
+              "aliases": [
+                "NCIS Hawaii"
+              ]
+            },
+            {
+              "canonical": "NCIS: Origins",
+              "aliases": []
+            },
+            {
+              "canonical": "NCIS: Sydney",
+              "aliases": []
+            },
+            {
+              "canonical": "CSI",
+              "aliases": [
+                "CSI Crime Scene Investigation",
+                "Crime Scene Investigation"
+              ]
+            },
+            {
+              "canonical": "CSI: Miami",
+              "aliases": []
+            },
+            {
+              "canonical": "CSI: NY",
+              "aliases": [
+                "CSI New York"
+              ]
+            },
+            {
+              "canonical": "CSI: Vegas",
+              "aliases": []
+            },
+            {
+              "canonical": "Criminal Minds",
               "aliases": []
             },
             {
@@ -16236,17 +18443,7 @@
               "aliases": []
             },
             {
-              "canonical": "The Mandalorian",
-              "aliases": [
-                "Mandalorian"
-              ]
-            },
-            {
               "canonical": "Wednesday",
-              "aliases": []
-            },
-            {
-              "canonical": "Squid Game",
               "aliases": []
             },
             {
@@ -16256,12 +18453,10 @@
               ]
             },
             {
-              "canonical": "Ted Lasso",
-              "aliases": []
-            },
-            {
               "canonical": "The Bear",
-              "aliases": []
+              "aliases": [
+                "Bear"
+              ]
             },
             {
               "canonical": "Abbott Elementary",
@@ -16285,7 +18480,14 @@
             {
               "canonical": "Avatar: The Last Airbender",
               "aliases": [
-                "Last Airbender"
+                "Last Airbender",
+                "ATLA"
+              ]
+            },
+            {
+              "canonical": "The Legend of Korra",
+              "aliases": [
+                "Legend of Korra"
               ]
             },
             {
@@ -16313,10 +18515,13 @@
               "aliases": []
             },
             {
+              "canonical": "Frasier",
+              "aliases": []
+            },
+            {
               "canonical": "M*A*S*H",
               "aliases": [
-                "MASH",
-                "MASH 4077"
+                "MASH"
               ]
             },
             {
@@ -16330,10 +18535,1574 @@
               "aliases": []
             },
             {
+              "canonical": "Star Trek: The Next Generation",
+              "aliases": [
+                "Star Trek TNG",
+                "TNG",
+                "The Next Generation"
+              ]
+            },
+            {
+              "canonical": "Star Trek: Deep Space Nine",
+              "aliases": [
+                "Star Trek DS9",
+                "DS9",
+                "Deep Space Nine"
+              ]
+            },
+            {
+              "canonical": "Star Trek: Voyager",
+              "aliases": []
+            },
+            {
+              "canonical": "Star Trek: Discovery",
+              "aliases": []
+            },
+            {
+              "canonical": "Star Trek: Picard",
+              "aliases": []
+            },
+            {
+              "canonical": "Star Trek: Strange New Worlds",
+              "aliases": [
+                "Strange New Worlds"
+              ]
+            },
+            {
               "canonical": "Doctor Who",
               "aliases": [
                 "Dr Who"
               ]
+            },
+            {
+              "canonical": "The Walking Dead",
+              "aliases": [
+                "TWD",
+                "Walking Dead"
+              ]
+            },
+            {
+              "canonical": "The Boys",
+              "aliases": [
+                "Boys"
+              ]
+            },
+            {
+              "canonical": "The Umbrella Academy",
+              "aliases": [
+                "Umbrella Academy"
+              ]
+            },
+            {
+              "canonical": "The Witcher",
+              "aliases": [
+                "Witcher"
+              ]
+            },
+            {
+              "canonical": "The Last of Us",
+              "aliases": [
+                "TLOU",
+                "Last of Us"
+              ]
+            },
+            {
+              "canonical": "House of the Dragon",
+              "aliases": []
+            },
+            {
+              "canonical": "The Rings of Power",
+              "aliases": [
+                "Rings of Power"
+              ]
+            },
+            {
+              "canonical": "Andor",
+              "aliases": []
+            },
+            {
+              "canonical": "Ahsoka",
+              "aliases": []
+            },
+            {
+              "canonical": "Obi-Wan Kenobi",
+              "aliases": []
+            },
+            {
+              "canonical": "The Book of Boba Fett",
+              "aliases": [
+                "Book of Boba Fett"
+              ]
+            },
+            {
+              "canonical": "WandaVision",
+              "aliases": [
+                "Wanda Vision"
+              ]
+            },
+            {
+              "canonical": "Loki",
+              "aliases": []
+            },
+            {
+              "canonical": "Hawkeye",
+              "aliases": []
+            },
+            {
+              "canonical": "Moon Knight",
+              "aliases": []
+            },
+            {
+              "canonical": "Daredevil",
+              "aliases": []
+            },
+            {
+              "canonical": "The Falcon and the Winter Soldier",
+              "aliases": [
+                "Falcon and the Winter Soldier"
+              ]
+            },
+            {
+              "canonical": "Succession",
+              "aliases": []
+            },
+            {
+              "canonical": "The White Lotus",
+              "aliases": [
+                "White Lotus"
+              ]
+            },
+            {
+              "canonical": "Euphoria",
+              "aliases": []
+            },
+            {
+              "canonical": "Severance",
+              "aliases": []
+            },
+            {
+              "canonical": "Ozark",
+              "aliases": []
+            },
+            {
+              "canonical": "Narcos",
+              "aliases": []
+            },
+            {
+              "canonical": "True Detective",
+              "aliases": []
+            },
+            {
+              "canonical": "Fargo",
+              "aliases": []
+            },
+            {
+              "canonical": "Westworld",
+              "aliases": []
+            },
+            {
+              "canonical": "Black Mirror",
+              "aliases": []
+            },
+            {
+              "canonical": "The Twilight Zone",
+              "aliases": [
+                "Twilight Zone"
+              ]
+            },
+            {
+              "canonical": "The X-Files",
+              "aliases": [
+                "X Files"
+              ]
+            },
+            {
+              "canonical": "Buffy the Vampire Slayer",
+              "aliases": [
+                "Buffy"
+              ]
+            },
+            {
+              "canonical": "Supernatural",
+              "aliases": []
+            },
+            {
+              "canonical": "The Vampire Diaries",
+              "aliases": [
+                "Vampire Diaries"
+              ]
+            },
+            {
+              "canonical": "Gilmore Girls",
+              "aliases": []
+            },
+            {
+              "canonical": "Dawson's Creek",
+              "aliases": [
+                "Dawsons Creek"
+              ]
+            },
+            {
+              "canonical": "One Tree Hill",
+              "aliases": []
+            },
+            {
+              "canonical": "The O.C.",
+              "aliases": [
+                "The OC",
+                "O.C."
+              ]
+            },
+            {
+              "canonical": "Beverly Hills, 90210",
+              "aliases": [
+                "90210"
+              ]
+            },
+            {
+              "canonical": "Gossip Girl",
+              "aliases": []
+            },
+            {
+              "canonical": "Pretty Little Liars",
+              "aliases": []
+            },
+            {
+              "canonical": "Riverdale",
+              "aliases": []
+            },
+            {
+              "canonical": "Glee",
+              "aliases": []
+            },
+            {
+              "canonical": "Empire",
+              "aliases": []
+            },
+            {
+              "canonical": "Scandal",
+              "aliases": []
+            },
+            {
+              "canonical": "How to Get Away with Murder",
+              "aliases": []
+            },
+            {
+              "canonical": "The Good Wife",
+              "aliases": [
+                "Good Wife"
+              ]
+            },
+            {
+              "canonical": "This Is Us",
+              "aliases": []
+            },
+            {
+              "canonical": "Friday Night Lights",
+              "aliases": []
+            },
+            {
+              "canonical": "The West Wing",
+              "aliases": [
+                "West Wing"
+              ]
+            },
+            {
+              "canonical": "30 Rock",
+              "aliases": []
+            },
+            {
+              "canonical": "Arrested Development",
+              "aliases": []
+            },
+            {
+              "canonical": "Community",
+              "aliases": []
+            },
+            {
+              "canonical": "Curb Your Enthusiasm",
+              "aliases": []
+            },
+            {
+              "canonical": "Veep",
+              "aliases": []
+            },
+            {
+              "canonical": "Silicon Valley",
+              "aliases": []
+            },
+            {
+              "canonical": "Atlanta",
+              "aliases": []
+            },
+            {
+              "canonical": "Barry",
+              "aliases": []
+            },
+            {
+              "canonical": "Schitt's Creek",
+              "aliases": [
+                "Schitts Creek"
+              ]
+            },
+            {
+              "canonical": "Fleabag",
+              "aliases": []
+            },
+            {
+              "canonical": "The Marvelous Mrs. Maisel",
+              "aliases": [
+                "Marvelous Mrs Maisel"
+              ]
+            },
+            {
+              "canonical": "Orange Is the New Black",
+              "aliases": [
+                "OITNB"
+              ]
+            },
+            {
+              "canonical": "House of Cards",
+              "aliases": []
+            },
+            {
+              "canonical": "The Handmaid's Tale",
+              "aliases": [
+                "Handmaids Tale",
+                "Handmaid's Tale"
+              ]
+            },
+            {
+              "canonical": "Big Little Lies",
+              "aliases": []
+            },
+            {
+              "canonical": "The Queen's Gambit",
+              "aliases": [
+                "Queens Gambit",
+                "Queen's Gambit"
+              ]
+            },
+            {
+              "canonical": "Bridgerton",
+              "aliases": []
+            },
+            {
+              "canonical": "Outlander",
+              "aliases": []
+            },
+            {
+              "canonical": "Downton Abbey",
+              "aliases": []
+            },
+            {
+              "canonical": "Peaky Blinders",
+              "aliases": []
+            },
+            {
+              "canonical": "Sherlock",
+              "aliases": []
+            },
+            {
+              "canonical": "Dexter",
+              "aliases": []
+            },
+            {
+              "canonical": "Bones",
+              "aliases": []
+            },
+            {
+              "canonical": "Castle",
+              "aliases": []
+            },
+            {
+              "canonical": "The Mentalist",
+              "aliases": [
+                "Mentalist"
+              ]
+            },
+            {
+              "canonical": "Psych",
+              "aliases": []
+            },
+            {
+              "canonical": "Monk",
+              "aliases": []
+            },
+            {
+              "canonical": "Columbo",
+              "aliases": []
+            },
+            {
+              "canonical": "Murder, She Wrote",
+              "aliases": []
+            },
+            {
+              "canonical": "Hawaii Five-0",
+              "aliases": [
+                "Hawaii Five O",
+                "Hawaii 5-0"
+              ]
+            },
+            {
+              "canonical": "Blue Bloods",
+              "aliases": []
+            },
+            {
+              "canonical": "Chicago Fire",
+              "aliases": []
+            },
+            {
+              "canonical": "Chicago P.D.",
+              "aliases": [
+                "Chicago PD"
+              ]
+            },
+            {
+              "canonical": "Chicago Med",
+              "aliases": []
+            },
+            {
+              "canonical": "9-1-1",
+              "aliases": [
+                "911"
+              ]
+            },
+            {
+              "canonical": "Scrubs",
+              "aliases": []
+            },
+            {
+              "canonical": "The A-Team",
+              "aliases": [
+                "A Team"
+              ]
+            },
+            {
+              "canonical": "MacGyver",
+              "aliases": []
+            },
+            {
+              "canonical": "Knight Rider",
+              "aliases": []
+            },
+            {
+              "canonical": "Miami Vice",
+              "aliases": []
+            },
+            {
+              "canonical": "Dallas",
+              "aliases": []
+            },
+            {
+              "canonical": "Dynasty",
+              "aliases": []
+            },
+            {
+              "canonical": "Twin Peaks",
+              "aliases": []
+            },
+            {
+              "canonical": "Angel",
+              "aliases": []
+            },
+            {
+              "canonical": "Charmed",
+              "aliases": []
+            },
+            {
+              "canonical": "Bewitched",
+              "aliases": []
+            },
+            {
+              "canonical": "I Dream of Jeannie",
+              "aliases": []
+            },
+            {
+              "canonical": "The Addams Family",
+              "aliases": [
+                "Addams Family"
+              ]
+            },
+            {
+              "canonical": "The Munsters",
+              "aliases": [
+                "Munsters"
+              ]
+            },
+            {
+              "canonical": "The Flintstones",
+              "aliases": [
+                "Flintstones"
+              ]
+            },
+            {
+              "canonical": "The Jetsons",
+              "aliases": [
+                "Jetsons"
+              ]
+            },
+            {
+              "canonical": "Looney Tunes",
+              "aliases": []
+            },
+            {
+              "canonical": "Tom and Jerry",
+              "aliases": []
+            },
+            {
+              "canonical": "The Powerpuff Girls",
+              "aliases": [
+                "Powerpuff Girls"
+              ]
+            },
+            {
+              "canonical": "Dexter's Laboratory",
+              "aliases": [
+                "Dexters Laboratory"
+              ]
+            },
+            {
+              "canonical": "Samurai Jack",
+              "aliases": []
+            },
+            {
+              "canonical": "Teen Titans",
+              "aliases": []
+            },
+            {
+              "canonical": "Batman: The Animated Series",
+              "aliases": []
+            },
+            {
+              "canonical": "Teenage Mutant Ninja Turtles",
+              "aliases": [
+                "TMNT",
+                "Ninja Turtles"
+              ]
+            },
+            {
+              "canonical": "Power Rangers",
+              "aliases": [
+                "Mighty Morphin Power Rangers"
+              ]
+            },
+            {
+              "canonical": "Pokemon",
+              "aliases": []
+            },
+            {
+              "canonical": "Dragon Ball Z",
+              "aliases": [
+                "DBZ"
+              ]
+            },
+            {
+              "canonical": "Naruto",
+              "aliases": []
+            },
+            {
+              "canonical": "One Piece",
+              "aliases": []
+            },
+            {
+              "canonical": "Attack on Titan",
+              "aliases": []
+            },
+            {
+              "canonical": "Sailor Moon",
+              "aliases": []
+            },
+            {
+              "canonical": "Rugrats",
+              "aliases": []
+            },
+            {
+              "canonical": "Hey Arnold!",
+              "aliases": []
+            },
+            {
+              "canonical": "Kim Possible",
+              "aliases": []
+            },
+            {
+              "canonical": "Phineas and Ferb",
+              "aliases": []
+            },
+            {
+              "canonical": "Gravity Falls",
+              "aliases": []
+            },
+            {
+              "canonical": "Adventure Time",
+              "aliases": []
+            },
+            {
+              "canonical": "Regular Show",
+              "aliases": []
+            },
+            {
+              "canonical": "Steven Universe",
+              "aliases": []
+            },
+            {
+              "canonical": "Bluey",
+              "aliases": []
+            },
+            {
+              "canonical": "Paw Patrol",
+              "aliases": []
+            },
+            {
+              "canonical": "Peppa Pig",
+              "aliases": []
+            },
+            {
+              "canonical": "Arthur",
+              "aliases": []
+            },
+            {
+              "canonical": "Dora the Explorer",
+              "aliases": [
+                "Dora"
+              ]
+            },
+            {
+              "canonical": "Blue's Clues",
+              "aliases": [
+                "Blues Clues"
+              ]
+            },
+            {
+              "canonical": "Mister Rogers' Neighborhood",
+              "aliases": [
+                "Mister Rogers"
+              ]
+            },
+            {
+              "canonical": "The Muppet Show",
+              "aliases": [
+                "Muppet Show"
+              ]
+            },
+            {
+              "canonical": "Animaniacs",
+              "aliases": []
+            },
+            {
+              "canonical": "The Smurfs",
+              "aliases": [
+                "Smurfs"
+              ]
+            },
+            {
+              "canonical": "American Idol",
+              "aliases": []
+            },
+            {
+              "canonical": "The Voice",
+              "aliases": [
+                "Voice"
+              ]
+            },
+            {
+              "canonical": "The Masked Singer",
+              "aliases": [
+                "Masked Singer"
+              ]
+            },
+            {
+              "canonical": "Dancing with the Stars",
+              "aliases": [
+                "DWTS"
+              ]
+            },
+            {
+              "canonical": "America's Got Talent",
+              "aliases": [
+                "Americas Got Talent",
+                "AGT"
+              ]
+            },
+            {
+              "canonical": "America's Next Top Model",
+              "aliases": [
+                "Americas Next Top Model",
+                "ANTM"
+              ]
+            },
+            {
+              "canonical": "Project Runway",
+              "aliases": []
+            },
+            {
+              "canonical": "RuPaul's Drag Race",
+              "aliases": [
+                "Rupauls Drag Race",
+                "Drag Race"
+              ]
+            },
+            {
+              "canonical": "The Bachelor",
+              "aliases": [
+                "Bachelor"
+              ]
+            },
+            {
+              "canonical": "The Bachelorette",
+              "aliases": [
+                "Bachelorette"
+              ]
+            },
+            {
+              "canonical": "Love Island",
+              "aliases": []
+            },
+            {
+              "canonical": "Love Is Blind",
+              "aliases": []
+            },
+            {
+              "canonical": "Big Brother",
+              "aliases": []
+            },
+            {
+              "canonical": "The Amazing Race",
+              "aliases": [
+                "Amazing Race"
+              ]
+            },
+            {
+              "canonical": "The Traitors",
+              "aliases": [
+                "Traitors"
+              ]
+            },
+            {
+              "canonical": "The Real World",
+              "aliases": [
+                "Real World"
+              ]
+            },
+            {
+              "canonical": "Jersey Shore",
+              "aliases": []
+            },
+            {
+              "canonical": "Keeping Up with the Kardashians",
+              "aliases": [
+                "KUWTK"
+              ]
+            },
+            {
+              "canonical": "Queer Eye",
+              "aliases": []
+            },
+            {
+              "canonical": "Shark Tank",
+              "aliases": []
+            },
+            {
+              "canonical": "The Apprentice",
+              "aliases": [
+                "Apprentice"
+              ]
+            },
+            {
+              "canonical": "Top Chef",
+              "aliases": []
+            },
+            {
+              "canonical": "MasterChef",
+              "aliases": [
+                "Master Chef"
+              ]
+            },
+            {
+              "canonical": "Hell's Kitchen",
+              "aliases": [
+                "Hells Kitchen"
+              ]
+            },
+            {
+              "canonical": "The Great British Bake Off",
+              "aliases": [
+                "Great British Bake Off",
+                "GBBO",
+                "The Great British Baking Show"
+              ]
+            },
+            {
+              "canonical": "The Price Is Right",
+              "aliases": [
+                "Price is Right"
+              ]
+            },
+            {
+              "canonical": "Family Feud",
+              "aliases": []
+            },
+            {
+              "canonical": "Who Wants to Be a Millionaire",
+              "aliases": []
+            },
+            {
+              "canonical": "Deal or No Deal",
+              "aliases": []
+            },
+            {
+              "canonical": "Let's Make a Deal",
+              "aliases": [
+                "Lets Make a Deal"
+              ]
+            },
+            {
+              "canonical": "The Tonight Show",
+              "aliases": [
+                "Tonight Show"
+              ]
+            },
+            {
+              "canonical": "The Late Show",
+              "aliases": [
+                "Late Show"
+              ]
+            },
+            {
+              "canonical": "The Daily Show",
+              "aliases": [
+                "Daily Show"
+              ]
+            },
+            {
+              "canonical": "Last Week Tonight",
+              "aliases": []
+            },
+            {
+              "canonical": "The View",
+              "aliases": [
+                "View"
+              ]
+            },
+            {
+              "canonical": "The Oprah Winfrey Show",
+              "aliases": [
+                "Oprah Winfrey Show"
+              ]
+            },
+            {
+              "canonical": "The Ellen DeGeneres Show",
+              "aliases": [
+                "Ellen DeGeneres Show"
+              ]
+            },
+            {
+              "canonical": "Good Morning America",
+              "aliases": [
+                "GMA"
+              ]
+            },
+            {
+              "canonical": "60 Minutes",
+              "aliases": []
+            },
+            {
+              "canonical": "Dateline NBC",
+              "aliases": [
+                "Dateline"
+              ]
+            },
+            {
+              "canonical": "General Hospital",
+              "aliases": []
+            },
+            {
+              "canonical": "Days of Our Lives",
+              "aliases": []
+            },
+            {
+              "canonical": "The Young and the Restless",
+              "aliases": [
+                "Young and the Restless"
+              ]
+            },
+            {
+              "canonical": "The Bold and the Beautiful",
+              "aliases": [
+                "Bold and the Beautiful"
+              ]
+            },
+            {
+              "canonical": "Coronation Street",
+              "aliases": []
+            },
+            {
+              "canonical": "EastEnders",
+              "aliases": []
+            },
+            {
+              "canonical": "The Cosby Show",
+              "aliases": [
+                "Cosby Show"
+              ]
+            },
+            {
+              "canonical": "Family Matters",
+              "aliases": []
+            },
+            {
+              "canonical": "Growing Pains",
+              "aliases": []
+            },
+            {
+              "canonical": "Family Ties",
+              "aliases": []
+            },
+            {
+              "canonical": "Happy Days",
+              "aliases": []
+            },
+            {
+              "canonical": "Diff'rent Strokes",
+              "aliases": [
+                "Different Strokes"
+              ]
+            },
+            {
+              "canonical": "The Facts of Life",
+              "aliases": [
+                "Facts of Life"
+              ]
+            },
+            {
+              "canonical": "Three's Company",
+              "aliases": [
+                "Threes Company"
+              ]
+            },
+            {
+              "canonical": "Taxi",
+              "aliases": []
+            },
+            {
+              "canonical": "Night Court",
+              "aliases": []
+            },
+            {
+              "canonical": "Everybody Loves Raymond",
+              "aliases": []
+            },
+            {
+              "canonical": "The King of Queens",
+              "aliases": [
+                "King of Queens"
+              ]
+            },
+            {
+              "canonical": "The Nanny",
+              "aliases": [
+                "Nanny"
+              ]
+            },
+            {
+              "canonical": "Will & Grace",
+              "aliases": []
+            },
+            {
+              "canonical": "Sex and the City",
+              "aliases": []
+            },
+            {
+              "canonical": "3rd Rock from the Sun",
+              "aliases": [
+                "Third Rock from the Sun"
+              ]
+            },
+            {
+              "canonical": "Roseanne",
+              "aliases": []
+            },
+            {
+              "canonical": "Murphy Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "The Mary Tyler Moore Show",
+              "aliases": [
+                "Mary Tyler Moore Show"
+              ]
+            },
+            {
+              "canonical": "All in the Family",
+              "aliases": []
+            },
+            {
+              "canonical": "The Jeffersons",
+              "aliases": [
+                "Jeffersons"
+              ]
+            },
+            {
+              "canonical": "Good Times",
+              "aliases": []
+            },
+            {
+              "canonical": "Sanford and Son",
+              "aliases": []
+            },
+            {
+              "canonical": "The Honeymooners",
+              "aliases": [
+                "Honeymooners"
+              ]
+            },
+            {
+              "canonical": "The Dick Van Dyke Show",
+              "aliases": [
+                "Dick Van Dyke Show"
+              ]
+            },
+            {
+              "canonical": "The Andy Griffith Show",
+              "aliases": [
+                "Andy Griffith Show"
+              ]
+            },
+            {
+              "canonical": "Leave It to Beaver",
+              "aliases": []
+            },
+            {
+              "canonical": "Little House on the Prairie",
+              "aliases": []
+            },
+            {
+              "canonical": "The Waltons",
+              "aliases": [
+                "Waltons"
+              ]
+            },
+            {
+              "canonical": "Bonanza",
+              "aliases": []
+            },
+            {
+              "canonical": "Gunsmoke",
+              "aliases": []
+            },
+            {
+              "canonical": "Hannah Montana",
+              "aliases": []
+            },
+            {
+              "canonical": "Boy Meets World",
+              "aliases": []
+            },
+            {
+              "canonical": "iCarly",
+              "aliases": []
+            },
+            {
+              "canonical": "Drake & Josh",
+              "aliases": []
+            },
+            {
+              "canonical": "The Suite Life of Zack & Cody",
+              "aliases": [
+                "Suite Life of Zack and Cody"
+              ]
+            },
+            {
+              "canonical": "Wizards of Waverly Place",
+              "aliases": []
+            },
+            {
+              "canonical": "Desperate Housewives",
+              "aliases": []
+            },
+            {
+              "canonical": "Shameless",
+              "aliases": []
+            },
+            {
+              "canonical": "Billions",
+              "aliases": []
+            },
+            {
+              "canonical": "Boardwalk Empire",
+              "aliases": []
+            },
+            {
+              "canonical": "Deadwood",
+              "aliases": []
+            },
+            {
+              "canonical": "Six Feet Under",
+              "aliases": []
+            },
+            {
+              "canonical": "True Blood",
+              "aliases": []
+            },
+            {
+              "canonical": "Band of Brothers",
+              "aliases": []
+            },
+            {
+              "canonical": "Chernobyl",
+              "aliases": []
+            },
+            {
+              "canonical": "The Americans",
+              "aliases": [
+                "Americans"
+              ]
+            },
+            {
+              "canonical": "Prison Break",
+              "aliases": []
+            },
+            {
+              "canonical": "Heroes",
+              "aliases": []
+            },
+            {
+              "canonical": "Fringe",
+              "aliases": []
+            },
+            {
+              "canonical": "Once Upon a Time",
+              "aliases": []
+            },
+            {
+              "canonical": "The 100",
+              "aliases": [
+                "100"
+              ]
+            },
+            {
+              "canonical": "The Leftovers",
+              "aliases": [
+                "Leftovers"
+              ]
+            },
+            {
+              "canonical": "Watchmen",
+              "aliases": []
+            },
+            {
+              "canonical": "Invincible",
+              "aliases": []
+            },
+            {
+              "canonical": "Arcane",
+              "aliases": []
+            },
+            {
+              "canonical": "The Expanse",
+              "aliases": [
+                "Expanse"
+              ]
+            },
+            {
+              "canonical": "Firefly",
+              "aliases": []
+            },
+            {
+              "canonical": "Battlestar Galactica",
+              "aliases": []
+            },
+            {
+              "canonical": "Stargate SG-1",
+              "aliases": [
+                "Stargate SG1",
+                "SG-1"
+              ]
+            },
+            {
+              "canonical": "The Orville",
+              "aliases": [
+                "Orville"
+              ]
+            },
+            {
+              "canonical": "Foundation",
+              "aliases": []
+            },
+            {
+              "canonical": "Silo",
+              "aliases": []
+            },
+            {
+              "canonical": "For All Mankind",
+              "aliases": []
+            },
+            {
+              "canonical": "Fallout",
+              "aliases": []
+            },
+            {
+              "canonical": "Yellowjackets",
+              "aliases": []
+            },
+            {
+              "canonical": "1883",
+              "aliases": []
+            },
+            {
+              "canonical": "1923",
+              "aliases": []
+            },
+            {
+              "canonical": "Mindhunter",
+              "aliases": []
+            },
+            {
+              "canonical": "Killing Eve",
+              "aliases": []
+            },
+            {
+              "canonical": "Mare of Easttown",
+              "aliases": []
+            },
+            {
+              "canonical": "Emily in Paris",
+              "aliases": []
+            },
+            {
+              "canonical": "Heartstopper",
+              "aliases": []
+            },
+            {
+              "canonical": "Sex Education",
+              "aliases": []
+            },
+            {
+              "canonical": "Derry Girls",
+              "aliases": []
+            },
+            {
+              "canonical": "Vikings",
+              "aliases": []
+            },
+            {
+              "canonical": "The Last Kingdom",
+              "aliases": [
+                "Last Kingdom"
+              ]
+            },
+            {
+              "canonical": "Call the Midwife",
+              "aliases": []
+            },
+            {
+              "canonical": "Shrinking",
+              "aliases": []
+            },
+            {
+              "canonical": "Beef",
+              "aliases": []
+            },
+            {
+              "canonical": "Ms. Marvel",
+              "aliases": []
+            },
+            {
+              "canonical": "Jessica Jones",
+              "aliases": []
+            },
+            {
+              "canonical": "Agents of S.H.I.E.L.D.",
+              "aliases": [
+                "Agents of SHIELD"
+              ]
+            },
+            {
+              "canonical": "Gen V",
+              "aliases": []
+            },
+            {
+              "canonical": "Shadow and Bone",
+              "aliases": []
+            },
+            {
+              "canonical": "The Wheel of Time",
+              "aliases": [
+                "Wheel of Time"
+              ]
+            },
+            {
+              "canonical": "Good Omens",
+              "aliases": []
+            },
+            {
+              "canonical": "American Gods",
+              "aliases": []
+            },
+            {
+              "canonical": "The Outer Limits",
+              "aliases": [
+                "Outer Limits"
+              ]
+            },
+            {
+              "canonical": "Torchwood",
+              "aliases": []
+            },
+            {
+              "canonical": "Altered Carbon",
+              "aliases": []
+            },
+            {
+              "canonical": "American Horror Story",
+              "aliases": []
+            },
+            {
+              "canonical": "Pose",
+              "aliases": []
+            },
+            {
+              "canonical": "Parenthood",
+              "aliases": []
+            },
+            {
+              "canonical": "The Good Fight",
+              "aliases": [
+                "Good Fight"
+              ]
+            },
+            {
+              "canonical": "Private Practice",
+              "aliases": []
+            },
+            {
+              "canonical": "Nurse Jackie",
+              "aliases": []
+            },
+            {
+              "canonical": "The Originals",
+              "aliases": [
+                "Originals"
+              ]
+            },
+            {
+              "canonical": "Teen Wolf",
+              "aliases": []
+            },
+            {
+              "canonical": "Party of Five",
+              "aliases": []
+            },
+            {
+              "canonical": "7th Heaven",
+              "aliases": [
+                "Seventh Heaven"
+              ]
+            },
+            {
+              "canonical": "Freaks and Geeks",
+              "aliases": []
+            },
+            {
+              "canonical": "My So-Called Life",
+              "aliases": []
+            },
+            {
+              "canonical": "Fuller House",
+              "aliases": []
+            },
+            {
+              "canonical": "Girl Meets World",
+              "aliases": []
+            },
+            {
+              "canonical": "The Newsroom",
+              "aliases": [
+                "Newsroom"
+              ]
+            },
+            {
+              "canonical": "Superstore",
+              "aliases": []
+            },
+            {
+              "canonical": "Girls",
+              "aliases": []
+            },
+            {
+              "canonical": "Broad City",
+              "aliases": []
+            },
+            {
+              "canonical": "What We Do in the Shadows",
+              "aliases": []
+            },
+            {
+              "canonical": "Reservation Dogs",
+              "aliases": []
+            },
+            {
+              "canonical": "The Morning Show",
+              "aliases": [
+                "Morning Show"
+              ]
+            },
+            {
+              "canonical": "Big Love",
+              "aliases": []
+            },
+            {
+              "canonical": "Rome",
+              "aliases": []
+            },
+            {
+              "canonical": "The Pacific",
+              "aliases": [
+                "Pacific"
+              ]
+            },
+            {
+              "canonical": "Roots",
+              "aliases": []
+            },
+            {
+              "canonical": "Shogun",
+              "aliases": []
+            },
+            {
+              "canonical": "Planet Earth",
+              "aliases": []
+            },
+            {
+              "canonical": "Cosmos",
+              "aliases": []
+            },
+            {
+              "canonical": "American Dad!",
+              "aliases": []
+            },
+            {
+              "canonical": "Bob's Burgers",
+              "aliases": [
+                "Bobs Burgers"
+              ]
+            },
+            {
+              "canonical": "King of the Hill",
+              "aliases": []
+            },
+            {
+              "canonical": "Futurama",
+              "aliases": []
+            },
+            {
+              "canonical": "Archer",
+              "aliases": []
+            },
+            {
+              "canonical": "BoJack Horseman",
+              "aliases": []
+            },
+            {
+              "canonical": "Daria",
+              "aliases": []
+            },
+            {
+              "canonical": "Beavis and Butt-Head",
+              "aliases": [
+                "Beavis and Butthead"
+              ]
+            },
+            {
+              "canonical": "Teen Titans Go!",
+              "aliases": []
+            },
+            {
+              "canonical": "Star Wars: The Clone Wars",
+              "aliases": [
+                "The Clone Wars",
+                "Clone Wars"
+              ]
+            },
+            {
+              "canonical": "Star Wars Rebels",
+              "aliases": []
+            },
+            {
+              "canonical": "The Bad Batch",
+              "aliases": [
+                "Bad Batch"
+              ]
+            },
+            {
+              "canonical": "Skeleton Crew",
+              "aliases": []
+            },
+            {
+              "canonical": "The Acolyte",
+              "aliases": [
+                "Acolyte"
+              ]
+            },
+            {
+              "canonical": "Alice in Borderland",
+              "aliases": []
+            },
+            {
+              "canonical": "Money Heist",
+              "aliases": []
+            },
+            {
+              "canonical": "Dark",
+              "aliases": []
+            },
+            {
+              "canonical": "Lupin",
+              "aliases": []
+            },
+            {
+              "canonical": "Narcos: Mexico",
+              "aliases": []
+            },
+            {
+              "canonical": "Snowfall",
+              "aliases": []
+            },
+            {
+              "canonical": "Power",
+              "aliases": []
+            },
+            {
+              "canonical": "The Penguin",
+              "aliases": [
+                "Penguin"
+              ]
+            },
+            {
+              "canonical": "The Gilded Age",
+              "aliases": [
+                "Gilded Age"
+              ]
+            },
+            {
+              "canonical": "Only Murders in the Building",
+              "aliases": []
+            },
+            {
+              "canonical": "Hacks",
+              "aliases": []
+            },
+            {
+              "canonical": "Slow Horses",
+              "aliases": []
+            },
+            {
+              "canonical": "Reacher",
+              "aliases": []
+            },
+            {
+              "canonical": "Jack Ryan",
+              "aliases": []
             }
           ]
         },
@@ -16346,8 +20115,7 @@
             {
               "canonical": "William Shakespeare",
               "aliases": [
-                "Shakespeare",
-                "William Shakespear"
+                "Shakespeare"
               ]
             },
             {
@@ -16365,8 +20133,9 @@
             {
               "canonical": "Mark Twain",
               "aliases": [
-                "Twain",
-                "Samuel Clemens"
+                "Samuel Clemens",
+                "Samuel Langhorne Clemens",
+                "Twain"
               ]
             },
             {
@@ -16379,20 +20148,25 @@
               "canonical": "F. Scott Fitzgerald",
               "aliases": [
                 "Scott Fitzgerald",
+                "FScott Fitzgerald",
                 "Fitzgerald"
               ]
             },
             {
-              "canonical": "J.K. Rowling",
+              "canonical": "J. K. Rowling",
               "aliases": [
-                "JK Rowling",
                 "Joanne Rowling",
+                "Robert Galbraith",
+                "JK Rowling",
+                "JKRowling",
                 "Rowling"
               ]
             },
             {
               "canonical": "Stephen King",
-              "aliases": []
+              "aliases": [
+                "Richard Bachman"
+              ]
             },
             {
               "canonical": "Agatha Christie",
@@ -16404,28 +20178,26 @@
               "canonical": "Dr. Seuss",
               "aliases": [
                 "Doctor Seuss",
-                "Seuss",
                 "Theodor Geisel",
-                "Theodor Seuss Geisel"
+                "Theodor Seuss Geisel",
+                "Seuss"
               ]
             },
             {
               "canonical": "Roald Dahl",
-              "aliases": [
-                "Dahl"
-              ]
+              "aliases": []
             },
             {
-              "canonical": "J.R.R. Tolkien",
+              "canonical": "J. R. R. Tolkien",
               "aliases": [
                 "JRR Tolkien",
+                "JRRTolkien",
                 "Tolkien"
               ]
             },
             {
-              "canonical": "George R.R. Martin",
+              "canonical": "George R. R. Martin",
               "aliases": [
-                "George RR Martin",
                 "GRRM"
               ]
             },
@@ -16441,13 +20213,14 @@
             },
             {
               "canonical": "Toni Morrison",
-              "aliases": []
+              "aliases": [
+                "Morrison"
+              ]
             },
             {
               "canonical": "Edgar Allan Poe",
               "aliases": [
-                "Edgar Allen Poe",
-                "Poe"
+                "Edgar Allen Poe"
               ]
             },
             {
@@ -16476,25 +20249,30 @@
               ]
             },
             {
-              "canonical": "C.S. Lewis",
+              "canonical": "C. S. Lewis",
               "aliases": [
-                "CS Lewis"
+                "CS Lewis",
+                "CSLewis"
               ]
             },
             {
               "canonical": "Lewis Carroll",
               "aliases": [
+                "Charles Dodgson",
                 "Carroll"
               ]
             },
             {
               "canonical": "Beatrix Potter",
-              "aliases": []
+              "aliases": [
+                "Potter"
+              ]
             },
             {
-              "canonical": "E.B. White",
+              "canonical": "E. B. White",
               "aliases": [
-                "EB White"
+                "EB White",
+                "EBWhite"
               ]
             },
             {
@@ -16504,9 +20282,11 @@
               ]
             },
             {
-              "canonical": "R.L. Stine",
+              "canonical": "R. L. Stine",
               "aliases": [
-                "RL Stine"
+                "RL Stine",
+                "RLStine",
+                "Stine"
               ]
             },
             {
@@ -16522,8 +20302,8 @@
             {
               "canonical": "George Orwell",
               "aliases": [
-                "Orwell",
-                "Eric Blair"
+                "Eric Blair",
+                "Orwell"
               ]
             },
             {
@@ -16534,9 +20314,7 @@
             },
             {
               "canonical": "Mary Shelley",
-              "aliases": [
-                "Shelley"
-              ]
+              "aliases": []
             },
             {
               "canonical": "Bram Stoker",
@@ -16552,17 +20330,25 @@
             },
             {
               "canonical": "Charlotte Bronte",
-              "aliases": []
+              "aliases": [
+                "Currer Bell"
+              ]
             },
             {
               "canonical": "Emily Bronte",
-              "aliases": []
+              "aliases": [
+                "Ellis Bell"
+              ]
+            },
+            {
+              "canonical": "Anne Bronte",
+              "aliases": [
+                "Acton Bell"
+              ]
             },
             {
               "canonical": "Victor Hugo",
-              "aliases": [
-                "Hugo"
-              ]
+              "aliases": []
             },
             {
               "canonical": "Jules Verne",
@@ -16573,8 +20359,8 @@
             {
               "canonical": "Leo Tolstoy",
               "aliases": [
-                "Tolstoy",
-                "Lev Tolstoy"
+                "Lev Tolstoy",
+                "Tolstoy"
               ]
             },
             {
@@ -16598,20 +20384,2214 @@
             {
               "canonical": "Laura Ingalls Wilder",
               "aliases": [
-                "Laura Ingalls",
-                "Laura Wilder"
+                "Laura Ingalls"
               ]
             },
             {
-              "canonical": "L.M. Montgomery",
+              "canonical": "L. M. Montgomery",
               "aliases": [
+                "Lucy Maud Montgomery",
                 "LM Montgomery",
-                "Lucy Maud Montgomery"
+                "LMMontgomery",
+                "Montgomery"
               ]
             },
             {
               "canonical": "John Green",
               "aliases": []
+            },
+            {
+              "canonical": "William Faulkner",
+              "aliases": [
+                "Faulkner"
+              ]
+            },
+            {
+              "canonical": "John Steinbeck",
+              "aliases": [
+                "Steinbeck"
+              ]
+            },
+            {
+              "canonical": "Herman Melville",
+              "aliases": [
+                "Melville"
+              ]
+            },
+            {
+              "canonical": "Nathaniel Hawthorne",
+              "aliases": [
+                "Hawthorne"
+              ]
+            },
+            {
+              "canonical": "Henry David Thoreau",
+              "aliases": [
+                "Thoreau"
+              ]
+            },
+            {
+              "canonical": "Ralph Waldo Emerson",
+              "aliases": [
+                "Emerson"
+              ]
+            },
+            {
+              "canonical": "Henry James",
+              "aliases": []
+            },
+            {
+              "canonical": "Edith Wharton",
+              "aliases": [
+                "Wharton"
+              ]
+            },
+            {
+              "canonical": "Willa Cather",
+              "aliases": [
+                "Cather"
+              ]
+            },
+            {
+              "canonical": "Jack London",
+              "aliases": [
+                "London"
+              ]
+            },
+            {
+              "canonical": "Stephen Crane",
+              "aliases": [
+                "Crane"
+              ]
+            },
+            {
+              "canonical": "Kate Chopin",
+              "aliases": [
+                "Chopin"
+              ]
+            },
+            {
+              "canonical": "Zora Neale Hurston",
+              "aliases": [
+                "Hurston"
+              ]
+            },
+            {
+              "canonical": "Langston Hughes",
+              "aliases": []
+            },
+            {
+              "canonical": "James Baldwin",
+              "aliases": [
+                "Baldwin"
+              ]
+            },
+            {
+              "canonical": "Ralph Ellison",
+              "aliases": [
+                "Ellison"
+              ]
+            },
+            {
+              "canonical": "Richard Wright",
+              "aliases": []
+            },
+            {
+              "canonical": "Alice Walker",
+              "aliases": []
+            },
+            {
+              "canonical": "Flannery O'Connor",
+              "aliases": [
+                "Flannery OConnor",
+                "O'Connor"
+              ]
+            },
+            {
+              "canonical": "Eudora Welty",
+              "aliases": [
+                "Welty"
+              ]
+            },
+            {
+              "canonical": "Carson McCullers",
+              "aliases": [
+                "McCullers"
+              ]
+            },
+            {
+              "canonical": "Truman Capote",
+              "aliases": [
+                "Capote"
+              ]
+            },
+            {
+              "canonical": "Tennessee Williams",
+              "aliases": []
+            },
+            {
+              "canonical": "Arthur Miller",
+              "aliases": []
+            },
+            {
+              "canonical": "Eugene O'Neill",
+              "aliases": [
+                "Eugene ONeill",
+                "O'Neill"
+              ]
+            },
+            {
+              "canonical": "Edward Albee",
+              "aliases": [
+                "Albee"
+              ]
+            },
+            {
+              "canonical": "August Wilson",
+              "aliases": []
+            },
+            {
+              "canonical": "Lorraine Hansberry",
+              "aliases": [
+                "Hansberry"
+              ]
+            },
+            {
+              "canonical": "Thornton Wilder",
+              "aliases": []
+            },
+            {
+              "canonical": "Neil Simon",
+              "aliases": [
+                "Simon"
+              ]
+            },
+            {
+              "canonical": "George Bernard Shaw",
+              "aliases": []
+            },
+            {
+              "canonical": "Henrik Ibsen",
+              "aliases": [
+                "Ibsen"
+              ]
+            },
+            {
+              "canonical": "Anton Chekhov",
+              "aliases": [
+                "Anton Chekov",
+                "Chekhov"
+              ]
+            },
+            {
+              "canonical": "Fyodor Dostoevsky",
+              "aliases": [
+                "Fyodor Dostoyevsky",
+                "Dostoevsky"
+              ]
+            },
+            {
+              "canonical": "Ivan Turgenev",
+              "aliases": [
+                "Turgenev"
+              ]
+            },
+            {
+              "canonical": "Nikolai Gogol",
+              "aliases": [
+                "Gogol"
+              ]
+            },
+            {
+              "canonical": "Alexander Pushkin",
+              "aliases": [
+                "Pushkin"
+              ]
+            },
+            {
+              "canonical": "Vladimir Nabokov",
+              "aliases": [
+                "Nabokov"
+              ]
+            },
+            {
+              "canonical": "Aleksandr Solzhenitsyn",
+              "aliases": [
+                "Alexander Solzhenitsyn",
+                "Solzhenitsyn"
+              ]
+            },
+            {
+              "canonical": "Boris Pasternak",
+              "aliases": [
+                "Pasternak"
+              ]
+            },
+            {
+              "canonical": "Mikhail Bulgakov",
+              "aliases": [
+                "Bulgakov"
+              ]
+            },
+            {
+              "canonical": "Franz Kafka",
+              "aliases": [
+                "Kafka"
+              ]
+            },
+            {
+              "canonical": "Thomas Mann",
+              "aliases": []
+            },
+            {
+              "canonical": "Hermann Hesse",
+              "aliases": [
+                "Hesse"
+              ]
+            },
+            {
+              "canonical": "Johann Wolfgang von Goethe",
+              "aliases": [
+                "Goethe",
+                "von Goethe"
+              ]
+            },
+            {
+              "canonical": "Marcel Proust",
+              "aliases": [
+                "Proust"
+              ]
+            },
+            {
+              "canonical": "Albert Camus",
+              "aliases": [
+                "Camus"
+              ]
+            },
+            {
+              "canonical": "Jean-Paul Sartre",
+              "aliases": [
+                "Sartre"
+              ]
+            },
+            {
+              "canonical": "Gustave Flaubert",
+              "aliases": [
+                "Flaubert"
+              ]
+            },
+            {
+              "canonical": "Honore de Balzac",
+              "aliases": [
+                "de Balzac"
+              ]
+            },
+            {
+              "canonical": "Emile Zola",
+              "aliases": []
+            },
+            {
+              "canonical": "Alexandre Dumas",
+              "aliases": [
+                "Dumas"
+              ]
+            },
+            {
+              "canonical": "Guy de Maupassant",
+              "aliases": [
+                "de Maupassant"
+              ]
+            },
+            {
+              "canonical": "Voltaire",
+              "aliases": []
+            },
+            {
+              "canonical": "Moliere",
+              "aliases": []
+            },
+            {
+              "canonical": "Dante Alighieri",
+              "aliases": [
+                "Dante",
+                "Alighieri"
+              ]
+            },
+            {
+              "canonical": "Miguel de Cervantes",
+              "aliases": [
+                "Cervantes",
+                "de Cervantes"
+              ]
+            },
+            {
+              "canonical": "Gabriel Garcia Marquez",
+              "aliases": [
+                "Garcia Marquez",
+                "Marquez"
+              ]
+            },
+            {
+              "canonical": "Jorge Luis Borges",
+              "aliases": [
+                "Borges"
+              ]
+            },
+            {
+              "canonical": "Pablo Neruda",
+              "aliases": [
+                "Neruda"
+              ]
+            },
+            {
+              "canonical": "Isabel Allende",
+              "aliases": [
+                "Allende"
+              ]
+            },
+            {
+              "canonical": "Mario Vargas Llosa",
+              "aliases": [
+                "Llosa"
+              ]
+            },
+            {
+              "canonical": "Julio Cortazar",
+              "aliases": [
+                "Cortazar"
+              ]
+            },
+            {
+              "canonical": "Paulo Coelho",
+              "aliases": [
+                "Coelho"
+              ]
+            },
+            {
+              "canonical": "Homer",
+              "aliases": []
+            },
+            {
+              "canonical": "Virgil",
+              "aliases": []
+            },
+            {
+              "canonical": "Ovid",
+              "aliases": []
+            },
+            {
+              "canonical": "Sophocles",
+              "aliases": []
+            },
+            {
+              "canonical": "Euripides",
+              "aliases": []
+            },
+            {
+              "canonical": "Aeschylus",
+              "aliases": []
+            },
+            {
+              "canonical": "Haruki Murakami",
+              "aliases": [
+                "Murakami"
+              ]
+            },
+            {
+              "canonical": "Kazuo Ishiguro",
+              "aliases": [
+                "Ishiguro"
+              ]
+            },
+            {
+              "canonical": "Yukio Mishima",
+              "aliases": [
+                "Mishima"
+              ]
+            },
+            {
+              "canonical": "Chimamanda Ngozi Adichie",
+              "aliases": [
+                "Chimamanda Adichie",
+                "Adichie"
+              ]
+            },
+            {
+              "canonical": "Chinua Achebe",
+              "aliases": [
+                "Achebe"
+              ]
+            },
+            {
+              "canonical": "Wole Soyinka",
+              "aliases": [
+                "Soyinka"
+              ]
+            },
+            {
+              "canonical": "Ngugi wa Thiong'o",
+              "aliases": [
+                "Ngugi wa Thiongo",
+                "Thiong'o"
+              ]
+            },
+            {
+              "canonical": "Nadine Gordimer",
+              "aliases": [
+                "Gordimer"
+              ]
+            },
+            {
+              "canonical": "J. M. Coetzee",
+              "aliases": [
+                "JM Coetzee",
+                "JMCoetzee",
+                "Coetzee"
+              ]
+            },
+            {
+              "canonical": "Doris Lessing",
+              "aliases": [
+                "Lessing"
+              ]
+            },
+            {
+              "canonical": "Salman Rushdie",
+              "aliases": [
+                "Rushdie"
+              ]
+            },
+            {
+              "canonical": "Arundhati Roy",
+              "aliases": []
+            },
+            {
+              "canonical": "Jhumpa Lahiri",
+              "aliases": [
+                "Lahiri"
+              ]
+            },
+            {
+              "canonical": "Rabindranath Tagore",
+              "aliases": [
+                "Tagore"
+              ]
+            },
+            {
+              "canonical": "Khaled Hosseini",
+              "aliases": [
+                "Hosseini"
+              ]
+            },
+            {
+              "canonical": "Orhan Pamuk",
+              "aliases": [
+                "Pamuk"
+              ]
+            },
+            {
+              "canonical": "Margaret Atwood",
+              "aliases": [
+                "Atwood"
+              ]
+            },
+            {
+              "canonical": "Alice Munro",
+              "aliases": [
+                "Munro"
+              ]
+            },
+            {
+              "canonical": "Michael Ondaatje",
+              "aliases": [
+                "Ondaatje"
+              ]
+            },
+            {
+              "canonical": "Yann Martel",
+              "aliases": [
+                "Martel"
+              ]
+            },
+            {
+              "canonical": "Margaret Mitchell",
+              "aliases": []
+            },
+            {
+              "canonical": "Ayn Rand",
+              "aliases": []
+            },
+            {
+              "canonical": "J. D. Salinger",
+              "aliases": [
+                "JD Salinger",
+                "JDSalinger",
+                "Salinger"
+              ]
+            },
+            {
+              "canonical": "Joseph Heller",
+              "aliases": [
+                "Heller"
+              ]
+            },
+            {
+              "canonical": "Kurt Vonnegut",
+              "aliases": [
+                "Vonnegut"
+              ]
+            },
+            {
+              "canonical": "Thomas Pynchon",
+              "aliases": [
+                "Pynchon"
+              ]
+            },
+            {
+              "canonical": "Don DeLillo",
+              "aliases": [
+                "DeLillo"
+              ]
+            },
+            {
+              "canonical": "Philip Roth",
+              "aliases": []
+            },
+            {
+              "canonical": "Saul Bellow",
+              "aliases": [
+                "Bellow"
+              ]
+            },
+            {
+              "canonical": "John Updike",
+              "aliases": [
+                "Updike"
+              ]
+            },
+            {
+              "canonical": "Raymond Carver",
+              "aliases": [
+                "Carver"
+              ]
+            },
+            {
+              "canonical": "Joyce Carol Oates",
+              "aliases": [
+                "Oates"
+              ]
+            },
+            {
+              "canonical": "Cormac McCarthy",
+              "aliases": [
+                "McCarthy"
+              ]
+            },
+            {
+              "canonical": "Barbara Kingsolver",
+              "aliases": [
+                "Kingsolver"
+              ]
+            },
+            {
+              "canonical": "Jonathan Franzen",
+              "aliases": [
+                "Franzen"
+              ]
+            },
+            {
+              "canonical": "Michael Chabon",
+              "aliases": [
+                "Chabon"
+              ]
+            },
+            {
+              "canonical": "Donna Tartt",
+              "aliases": [
+                "Tartt"
+              ]
+            },
+            {
+              "canonical": "Jeffrey Eugenides",
+              "aliases": [
+                "Eugenides"
+              ]
+            },
+            {
+              "canonical": "Zadie Smith",
+              "aliases": []
+            },
+            {
+              "canonical": "Ian McEwan",
+              "aliases": [
+                "McEwan"
+              ]
+            },
+            {
+              "canonical": "Hilary Mantel",
+              "aliases": [
+                "Mantel"
+              ]
+            },
+            {
+              "canonical": "Evelyn Waugh",
+              "aliases": [
+                "Waugh"
+              ]
+            },
+            {
+              "canonical": "Graham Greene",
+              "aliases": [
+                "Greene"
+              ]
+            },
+            {
+              "canonical": "E. M. Forster",
+              "aliases": [
+                "EM Forster",
+                "EMForster",
+                "Forster"
+              ]
+            },
+            {
+              "canonical": "Virginia Woolf",
+              "aliases": [
+                "Woolf"
+              ]
+            },
+            {
+              "canonical": "James Joyce",
+              "aliases": [
+                "Joyce"
+              ]
+            },
+            {
+              "canonical": "W. B. Yeats",
+              "aliases": [
+                "William Butler Yeats",
+                "WB Yeats",
+                "WBYeats",
+                "Yeats"
+              ]
+            },
+            {
+              "canonical": "Seamus Heaney",
+              "aliases": [
+                "Heaney"
+              ]
+            },
+            {
+              "canonical": "T. S. Eliot",
+              "aliases": [
+                "TS Eliot",
+                "TSEliot"
+              ]
+            },
+            {
+              "canonical": "Sylvia Plath",
+              "aliases": [
+                "Plath"
+              ]
+            },
+            {
+              "canonical": "Allen Ginsberg",
+              "aliases": [
+                "Ginsberg"
+              ]
+            },
+            {
+              "canonical": "Jack Kerouac",
+              "aliases": [
+                "Kerouac"
+              ]
+            },
+            {
+              "canonical": "e. e. cummings",
+              "aliases": [
+                "cummings"
+              ]
+            },
+            {
+              "canonical": "Gwendolyn Brooks",
+              "aliases": []
+            },
+            {
+              "canonical": "Mary Oliver",
+              "aliases": [
+                "Oliver"
+              ]
+            },
+            {
+              "canonical": "Amanda Gorman",
+              "aliases": [
+                "Gorman"
+              ]
+            },
+            {
+              "canonical": "Geoffrey Chaucer",
+              "aliases": [
+                "Chaucer"
+              ]
+            },
+            {
+              "canonical": "John Milton",
+              "aliases": [
+                "Milton"
+              ]
+            },
+            {
+              "canonical": "William Wordsworth",
+              "aliases": [
+                "Wordsworth"
+              ]
+            },
+            {
+              "canonical": "Samuel Taylor Coleridge",
+              "aliases": [
+                "Coleridge"
+              ]
+            },
+            {
+              "canonical": "Lord Byron",
+              "aliases": [
+                "George Gordon Byron",
+                "Byron"
+              ]
+            },
+            {
+              "canonical": "Percy Bysshe Shelley",
+              "aliases": []
+            },
+            {
+              "canonical": "John Keats",
+              "aliases": [
+                "Keats"
+              ]
+            },
+            {
+              "canonical": "Alfred Lord Tennyson",
+              "aliases": [
+                "Alfred Tennyson",
+                "Tennyson"
+              ]
+            },
+            {
+              "canonical": "Robert Louis Stevenson",
+              "aliases": [
+                "Stevenson"
+              ]
+            },
+            {
+              "canonical": "Rudyard Kipling",
+              "aliases": [
+                "Kipling"
+              ]
+            },
+            {
+              "canonical": "Arthur Conan Doyle",
+              "aliases": []
+            },
+            {
+              "canonical": "H. G. Wells",
+              "aliases": [
+                "HG Wells",
+                "HGWells",
+                "Wells"
+              ]
+            },
+            {
+              "canonical": "H. P. Lovecraft",
+              "aliases": [
+                "HP Lovecraft",
+                "HPLovecraft",
+                "Lovecraft"
+              ]
+            },
+            {
+              "canonical": "Edgar Rice Burroughs",
+              "aliases": [
+                "Burroughs"
+              ]
+            },
+            {
+              "canonical": "Isaac Asimov",
+              "aliases": [
+                "Asimov"
+              ]
+            },
+            {
+              "canonical": "Arthur C. Clarke",
+              "aliases": []
+            },
+            {
+              "canonical": "Robert A. Heinlein",
+              "aliases": []
+            },
+            {
+              "canonical": "Frank Herbert",
+              "aliases": [
+                "Herbert"
+              ]
+            },
+            {
+              "canonical": "Philip K. Dick",
+              "aliases": []
+            },
+            {
+              "canonical": "Ursula K. Le Guin",
+              "aliases": [
+                "Le Guin"
+              ]
+            },
+            {
+              "canonical": "Octavia E. Butler",
+              "aliases": []
+            },
+            {
+              "canonical": "N. K. Jemisin",
+              "aliases": [
+                "NK Jemisin",
+                "NKJemisin",
+                "Jemisin"
+              ]
+            },
+            {
+              "canonical": "Andy Weir",
+              "aliases": []
+            },
+            {
+              "canonical": "Neal Stephenson",
+              "aliases": [
+                "Stephenson"
+              ]
+            },
+            {
+              "canonical": "William Gibson",
+              "aliases": [
+                "Gibson"
+              ]
+            },
+            {
+              "canonical": "Orson Scott Card",
+              "aliases": []
+            },
+            {
+              "canonical": "Terry Pratchett",
+              "aliases": [
+                "Pratchett"
+              ]
+            },
+            {
+              "canonical": "Neil Gaiman",
+              "aliases": [
+                "Gaiman"
+              ]
+            },
+            {
+              "canonical": "Douglas Adams",
+              "aliases": []
+            },
+            {
+              "canonical": "Patrick Rothfuss",
+              "aliases": [
+                "Rothfuss"
+              ]
+            },
+            {
+              "canonical": "Brandon Sanderson",
+              "aliases": [
+                "Sanderson"
+              ]
+            },
+            {
+              "canonical": "Robert Jordan",
+              "aliases": []
+            },
+            {
+              "canonical": "Robin Hobb",
+              "aliases": []
+            },
+            {
+              "canonical": "Christopher Paolini",
+              "aliases": [
+                "Paolini"
+              ]
+            },
+            {
+              "canonical": "Philip Pullman",
+              "aliases": [
+                "Pullman"
+              ]
+            },
+            {
+              "canonical": "Madeleine L'Engle",
+              "aliases": [
+                "Madeleine LEngle",
+                "L'Engle"
+              ]
+            },
+            {
+              "canonical": "Cassandra Clare",
+              "aliases": [
+                "Clare"
+              ]
+            },
+            {
+              "canonical": "Sarah J. Maas",
+              "aliases": []
+            },
+            {
+              "canonical": "Leigh Bardugo",
+              "aliases": [
+                "Bardugo"
+              ]
+            },
+            {
+              "canonical": "Veronica Roth",
+              "aliases": []
+            },
+            {
+              "canonical": "Stephenie Meyer",
+              "aliases": [
+                "Meyer"
+              ]
+            },
+            {
+              "canonical": "Rainbow Rowell",
+              "aliases": [
+                "Rowell"
+              ]
+            },
+            {
+              "canonical": "Angie Thomas",
+              "aliases": []
+            },
+            {
+              "canonical": "Lois Lowry",
+              "aliases": [
+                "Lowry"
+              ]
+            },
+            {
+              "canonical": "Beverly Cleary",
+              "aliases": [
+                "Cleary"
+              ]
+            },
+            {
+              "canonical": "Ann M. Martin",
+              "aliases": []
+            },
+            {
+              "canonical": "Lemony Snicket",
+              "aliases": [
+                "Daniel Handler",
+                "Snicket"
+              ]
+            },
+            {
+              "canonical": "Jeff Kinney",
+              "aliases": [
+                "Kinney"
+              ]
+            },
+            {
+              "canonical": "Dav Pilkey",
+              "aliases": [
+                "Pilkey"
+              ]
+            },
+            {
+              "canonical": "Mo Willems",
+              "aliases": [
+                "Willems"
+              ]
+            },
+            {
+              "canonical": "Enid Blyton",
+              "aliases": [
+                "Blyton"
+              ]
+            },
+            {
+              "canonical": "Astrid Lindgren",
+              "aliases": [
+                "Lindgren"
+              ]
+            },
+            {
+              "canonical": "A. A. Milne",
+              "aliases": [
+                "AA Milne",
+                "AAMilne",
+                "Milne"
+              ]
+            },
+            {
+              "canonical": "Kenneth Grahame",
+              "aliases": [
+                "Grahame"
+              ]
+            },
+            {
+              "canonical": "J. M. Barrie",
+              "aliases": [
+                "JM Barrie",
+                "JMBarrie",
+                "Barrie"
+              ]
+            },
+            {
+              "canonical": "L. Frank Baum",
+              "aliases": [
+                "Frank Baum",
+                "LFrank Baum"
+              ]
+            },
+            {
+              "canonical": "Frances Hodgson Burnett",
+              "aliases": [
+                "Burnett"
+              ]
+            },
+            {
+              "canonical": "Raymond Chandler",
+              "aliases": [
+                "Chandler"
+              ]
+            },
+            {
+              "canonical": "Dashiell Hammett",
+              "aliases": [
+                "Hammett"
+              ]
+            },
+            {
+              "canonical": "Patricia Highsmith",
+              "aliases": [
+                "Highsmith"
+              ]
+            },
+            {
+              "canonical": "P. D. James",
+              "aliases": [
+                "PD James",
+                "PDJames"
+              ]
+            },
+            {
+              "canonical": "Sue Grafton",
+              "aliases": [
+                "Grafton"
+              ]
+            },
+            {
+              "canonical": "Patricia Cornwell",
+              "aliases": [
+                "Cornwell"
+              ]
+            },
+            {
+              "canonical": "James Patterson",
+              "aliases": []
+            },
+            {
+              "canonical": "John Grisham",
+              "aliases": [
+                "Grisham"
+              ]
+            },
+            {
+              "canonical": "Michael Connelly",
+              "aliases": [
+                "Connelly"
+              ]
+            },
+            {
+              "canonical": "Lee Child",
+              "aliases": []
+            },
+            {
+              "canonical": "Gillian Flynn",
+              "aliases": []
+            },
+            {
+              "canonical": "Paula Hawkins",
+              "aliases": [
+                "Hawkins"
+              ]
+            },
+            {
+              "canonical": "Janet Evanovich",
+              "aliases": [
+                "Evanovich"
+              ]
+            },
+            {
+              "canonical": "Elmore Leonard",
+              "aliases": []
+            },
+            {
+              "canonical": "Rex Stout",
+              "aliases": [
+                "Stout"
+              ]
+            },
+            {
+              "canonical": "Erle Stanley Gardner",
+              "aliases": [
+                "Gardner"
+              ]
+            },
+            {
+              "canonical": "Dorothy L. Sayers",
+              "aliases": [
+                "Sayers"
+              ]
+            },
+            {
+              "canonical": "Stieg Larsson",
+              "aliases": [
+                "Larsson"
+              ]
+            },
+            {
+              "canonical": "Jo Nesbo",
+              "aliases": [
+                "Jo Nesbø",
+                "Nesbo"
+              ]
+            },
+            {
+              "canonical": "Dan Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "Tom Clancy",
+              "aliases": [
+                "Clancy"
+              ]
+            },
+            {
+              "canonical": "Robert Ludlum",
+              "aliases": [
+                "Ludlum"
+              ]
+            },
+            {
+              "canonical": "Michael Crichton",
+              "aliases": [
+                "Crichton"
+              ]
+            },
+            {
+              "canonical": "Ken Follett",
+              "aliases": [
+                "Follett"
+              ]
+            },
+            {
+              "canonical": "Jeffrey Archer",
+              "aliases": [
+                "Archer"
+              ]
+            },
+            {
+              "canonical": "Sidney Sheldon",
+              "aliases": [
+                "Sheldon"
+              ]
+            },
+            {
+              "canonical": "Danielle Steel",
+              "aliases": [
+                "Steel"
+              ]
+            },
+            {
+              "canonical": "Nora Roberts",
+              "aliases": []
+            },
+            {
+              "canonical": "Nicholas Sparks",
+              "aliases": [
+                "Sparks"
+              ]
+            },
+            {
+              "canonical": "Colleen Hoover",
+              "aliases": [
+                "Hoover"
+              ]
+            },
+            {
+              "canonical": "Emily Henry",
+              "aliases": []
+            },
+            {
+              "canonical": "Taylor Jenkins Reid",
+              "aliases": []
+            },
+            {
+              "canonical": "Kristin Hannah",
+              "aliases": []
+            },
+            {
+              "canonical": "Liane Moriarty",
+              "aliases": [
+                "Moriarty"
+              ]
+            },
+            {
+              "canonical": "Celeste Ng",
+              "aliases": []
+            },
+            {
+              "canonical": "Amy Tan",
+              "aliases": []
+            },
+            {
+              "canonical": "Sandra Cisneros",
+              "aliases": [
+                "Cisneros"
+              ]
+            },
+            {
+              "canonical": "Junot Diaz",
+              "aliases": []
+            },
+            {
+              "canonical": "Joan Didion",
+              "aliases": [
+                "Didion"
+              ]
+            },
+            {
+              "canonical": "Hunter S. Thompson",
+              "aliases": []
+            },
+            {
+              "canonical": "Tom Wolfe",
+              "aliases": [
+                "Wolfe"
+              ]
+            },
+            {
+              "canonical": "Bill Bryson",
+              "aliases": [
+                "Bryson"
+              ]
+            },
+            {
+              "canonical": "Malcolm Gladwell",
+              "aliases": [
+                "Gladwell"
+              ]
+            },
+            {
+              "canonical": "Michael Lewis",
+              "aliases": []
+            },
+            {
+              "canonical": "Walter Isaacson",
+              "aliases": [
+                "Isaacson"
+              ]
+            },
+            {
+              "canonical": "David McCullough",
+              "aliases": [
+                "McCullough"
+              ]
+            },
+            {
+              "canonical": "Elie Wiesel",
+              "aliases": [
+                "Wiesel"
+              ]
+            },
+            {
+              "canonical": "Anne Frank",
+              "aliases": [
+                "Frank"
+              ]
+            },
+            {
+              "canonical": "Frederick Douglass",
+              "aliases": [
+                "Douglass"
+              ]
+            },
+            {
+              "canonical": "Rachel Carson",
+              "aliases": [
+                "Carson"
+              ]
+            },
+            {
+              "canonical": "Carl Sagan",
+              "aliases": [
+                "Sagan"
+              ]
+            },
+            {
+              "canonical": "Stephen Hawking",
+              "aliases": [
+                "Hawking"
+              ]
+            },
+            {
+              "canonical": "George Eliot",
+              "aliases": [
+                "Mary Ann Evans"
+              ]
+            },
+            {
+              "canonical": "Thomas Hardy",
+              "aliases": [
+                "Hardy"
+              ]
+            },
+            {
+              "canonical": "Anthony Trollope",
+              "aliases": [
+                "Trollope"
+              ]
+            },
+            {
+              "canonical": "William Makepeace Thackeray",
+              "aliases": [
+                "Thackeray"
+              ]
+            },
+            {
+              "canonical": "Aldous Huxley",
+              "aliases": [
+                "Huxley"
+              ]
+            },
+            {
+              "canonical": "William Golding",
+              "aliases": [
+                "Golding"
+              ]
+            },
+            {
+              "canonical": "Anthony Burgess",
+              "aliases": [
+                "Burgess"
+              ]
+            },
+            {
+              "canonical": "Iris Murdoch",
+              "aliases": [
+                "Murdoch"
+              ]
+            },
+            {
+              "canonical": "Eiichiro Oda",
+              "aliases": []
+            },
+            {
+              "canonical": "Akira Toriyama",
+              "aliases": [
+                "Toriyama"
+              ]
+            },
+            {
+              "canonical": "Masashi Kishimoto",
+              "aliases": [
+                "Kishimoto"
+              ]
+            },
+            {
+              "canonical": "Stan Lee",
+              "aliases": []
+            },
+            {
+              "canonical": "Alan Moore",
+              "aliases": []
+            },
+            {
+              "canonical": "Art Spiegelman",
+              "aliases": [
+                "Spiegelman"
+              ]
+            },
+            {
+              "canonical": "Dean Koontz",
+              "aliases": [
+                "Koontz"
+              ]
+            },
+            {
+              "canonical": "Anne Rice",
+              "aliases": []
+            },
+            {
+              "canonical": "Shirley Jackson",
+              "aliases": []
+            },
+            {
+              "canonical": "Daphne du Maurier",
+              "aliases": [
+                "du Maurier"
+              ]
+            },
+            {
+              "canonical": "Barbara Cartland",
+              "aliases": [
+                "Cartland"
+              ]
+            },
+            {
+              "canonical": "Jackie Collins",
+              "aliases": []
+            },
+            {
+              "canonical": "Louis L'Amour",
+              "aliases": [
+                "Louis LAmour",
+                "L'Amour"
+              ]
+            },
+            {
+              "canonical": "Zane Grey",
+              "aliases": []
+            },
+            {
+              "canonical": "James A. Michener",
+              "aliases": [
+                "James Michener",
+                "Michener"
+              ]
+            },
+            {
+              "canonical": "Leon Uris",
+              "aliases": []
+            },
+            {
+              "canonical": "Herman Wouk",
+              "aliases": []
+            },
+            {
+              "canonical": "Pearl S. Buck",
+              "aliases": [
+                "Pearl Buck"
+              ]
+            },
+            {
+              "canonical": "Sinclair Lewis",
+              "aliases": []
+            },
+            {
+              "canonical": "Booth Tarkington",
+              "aliases": [
+                "Tarkington"
+              ]
+            },
+            {
+              "canonical": "Upton Sinclair",
+              "aliases": [
+                "Sinclair"
+              ]
+            },
+            {
+              "canonical": "Theodore Dreiser",
+              "aliases": [
+                "Dreiser"
+              ]
+            },
+            {
+              "canonical": "Harriet Beecher Stowe",
+              "aliases": [
+                "Stowe"
+              ]
+            },
+            {
+              "canonical": "James Fenimore Cooper",
+              "aliases": []
+            },
+            {
+              "canonical": "Washington Irving",
+              "aliases": [
+                "Irving"
+              ]
+            },
+            {
+              "canonical": "Toni Cade Bambara",
+              "aliases": [
+                "Bambara"
+              ]
+            },
+            {
+              "canonical": "Margaret Wise Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "P. L. Travers",
+              "aliases": [
+                "Pamela Travers",
+                "PL Travers",
+                "PLTravers",
+                "Travers"
+              ]
+            },
+            {
+              "canonical": "Norton Juster",
+              "aliases": [
+                "Juster"
+              ]
+            },
+            {
+              "canonical": "E. L. Konigsburg",
+              "aliases": [
+                "EL Konigsburg",
+                "ELKonigsburg",
+                "Konigsburg"
+              ]
+            },
+            {
+              "canonical": "Katherine Paterson",
+              "aliases": [
+                "Paterson"
+              ]
+            },
+            {
+              "canonical": "Gary Paulsen",
+              "aliases": [
+                "Paulsen"
+              ]
+            },
+            {
+              "canonical": "Jerry Spinelli",
+              "aliases": [
+                "Spinelli"
+              ]
+            },
+            {
+              "canonical": "Louis Sachar",
+              "aliases": [
+                "Sachar"
+              ]
+            },
+            {
+              "canonical": "Kate DiCamillo",
+              "aliases": [
+                "DiCamillo"
+              ]
+            },
+            {
+              "canonical": "Jason Reynolds",
+              "aliases": [
+                "Reynolds"
+              ]
+            },
+            {
+              "canonical": "Kwame Alexander",
+              "aliases": []
+            },
+            {
+              "canonical": "Jacqueline Woodson",
+              "aliases": [
+                "Woodson"
+              ]
+            },
+            {
+              "canonical": "Walter Dean Myers",
+              "aliases": [
+                "Myers"
+              ]
+            },
+            {
+              "canonical": "Christopher Paul Curtis",
+              "aliases": [
+                "Curtis"
+              ]
+            },
+            {
+              "canonical": "Sharon Creech",
+              "aliases": [
+                "Creech"
+              ]
+            },
+            {
+              "canonical": "Lloyd Alexander",
+              "aliases": []
+            },
+            {
+              "canonical": "Brian Jacques",
+              "aliases": [
+                "Jacques"
+              ]
+            },
+            {
+              "canonical": "Tamora Pierce",
+              "aliases": [
+                "Pierce"
+              ]
+            },
+            {
+              "canonical": "Garth Nix",
+              "aliases": []
+            },
+            {
+              "canonical": "Susan Cooper",
+              "aliases": []
+            },
+            {
+              "canonical": "Anne McCaffrey",
+              "aliases": [
+                "McCaffrey"
+              ]
+            },
+            {
+              "canonical": "Marion Zimmer Bradley",
+              "aliases": [
+                "Bradley"
+              ]
+            },
+            {
+              "canonical": "Mercedes Lackey",
+              "aliases": [
+                "Lackey"
+              ]
+            },
+            {
+              "canonical": "Terry Brooks",
+              "aliases": []
+            },
+            {
+              "canonical": "David Eddings",
+              "aliases": [
+                "Eddings"
+              ]
+            },
+            {
+              "canonical": "Raymond E. Feist",
+              "aliases": [
+                "Feist"
+              ]
+            },
+            {
+              "canonical": "Joe Abercrombie",
+              "aliases": [
+                "Abercrombie"
+              ]
+            },
+            {
+              "canonical": "Scott Lynch",
+              "aliases": []
+            },
+            {
+              "canonical": "Ernest Cline",
+              "aliases": [
+                "Cline"
+              ]
+            },
+            {
+              "canonical": "Blake Crouch",
+              "aliases": [
+                "Crouch"
+              ]
+            },
+            {
+              "canonical": "Hugh Howey",
+              "aliases": [
+                "Howey"
+              ]
+            },
+            {
+              "canonical": "Pierce Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "Ted Chiang",
+              "aliases": [
+                "Chiang"
+              ]
+            },
+            {
+              "canonical": "Liu Cixin",
+              "aliases": [
+                "Cixin"
+              ]
+            },
+            {
+              "canonical": "Emily St. John Mandel",
+              "aliases": [
+                "Mandel"
+              ]
+            },
+            {
+              "canonical": "David Foster Wallace",
+              "aliases": []
+            },
+            {
+              "canonical": "Rita Dove",
+              "aliases": []
+            },
+            {
+              "canonical": "Ocean Vuong",
+              "aliases": [
+                "Vuong"
+              ]
+            },
+            {
+              "canonical": "Rupi Kaur",
+              "aliases": []
+            },
+            {
+              "canonical": "Billy Collins",
+              "aliases": []
+            },
+            {
+              "canonical": "Anne Sexton",
+              "aliases": [
+                "Sexton"
+              ]
+            },
+            {
+              "canonical": "Elizabeth Bishop",
+              "aliases": [
+                "Bishop"
+              ]
+            },
+            {
+              "canonical": "Dylan Thomas",
+              "aliases": []
+            },
+            {
+              "canonical": "W. H. Auden",
+              "aliases": [
+                "WH Auden",
+                "WHAuden",
+                "Auden"
+              ]
+            },
+            {
+              "canonical": "Ezra Pound",
+              "aliases": [
+                "Pound"
+              ]
+            },
+            {
+              "canonical": "William Carlos Williams",
+              "aliases": []
+            },
+            {
+              "canonical": "Wallace Stevens",
+              "aliases": [
+                "Stevens"
+              ]
+            },
+            {
+              "canonical": "Marianne Moore",
+              "aliases": []
+            },
+            {
+              "canonical": "Edna St. Vincent Millay",
+              "aliases": [
+                "Millay"
+              ]
+            },
+            {
+              "canonical": "Dorothy Parker",
+              "aliases": []
+            },
+            {
+              "canonical": "Ogden Nash",
+              "aliases": []
+            },
+            {
+              "canonical": "Jack Prelutsky",
+              "aliases": [
+                "Prelutsky"
+              ]
+            },
+            {
+              "canonical": "Christopher Marlowe",
+              "aliases": [
+                "Marlowe"
+              ]
+            },
+            {
+              "canonical": "Ben Jonson",
+              "aliases": [
+                "Jonson"
+              ]
+            },
+            {
+              "canonical": "Tom Stoppard",
+              "aliases": [
+                "Stoppard"
+              ]
+            },
+            {
+              "canonical": "Harold Pinter",
+              "aliases": [
+                "Pinter"
+              ]
+            },
+            {
+              "canonical": "Samuel Beckett",
+              "aliases": [
+                "Beckett"
+              ]
+            },
+            {
+              "canonical": "David Mamet",
+              "aliases": [
+                "Mamet"
+              ]
+            },
+            {
+              "canonical": "Tony Kushner",
+              "aliases": [
+                "Kushner"
+              ]
+            },
+            {
+              "canonical": "Sam Shepard",
+              "aliases": [
+                "Shepard"
+              ]
+            },
+            {
+              "canonical": "Lin-Manuel Miranda",
+              "aliases": [
+                "Miranda"
+              ]
+            },
+            {
+              "canonical": "Delia Owens",
+              "aliases": []
+            },
+            {
+              "canonical": "Anthony Doerr",
+              "aliases": [
+                "Doerr"
+              ]
+            },
+            {
+              "canonical": "Amor Towles",
+              "aliases": [
+                "Towles"
+              ]
+            },
+            {
+              "canonical": "Fredrik Backman",
+              "aliases": [
+                "Backman"
+              ]
+            },
+            {
+              "canonical": "Matt Haig",
+              "aliases": []
+            },
+            {
+              "canonical": "Gail Honeyman",
+              "aliases": [
+                "Honeyman"
+              ]
+            },
+            {
+              "canonical": "Ali Hazelwood",
+              "aliases": [
+                "Hazelwood"
+              ]
+            },
+            {
+              "canonical": "Rebecca Yarros",
+              "aliases": [
+                "Yarros"
+              ]
+            },
+            {
+              "canonical": "Holly Black",
+              "aliases": []
+            },
+            {
+              "canonical": "Maggie Stiefvater",
+              "aliases": [
+                "Stiefvater"
+              ]
+            },
+            {
+              "canonical": "P. D. Eastman",
+              "aliases": [
+                "PD Eastman",
+                "PDEastman",
+                "Eastman"
+              ]
+            },
+            {
+              "canonical": "Stan Berenstain",
+              "aliases": []
+            },
+            {
+              "canonical": "Jan Berenstain",
+              "aliases": []
+            },
+            {
+              "canonical": "Richard Scarry",
+              "aliases": [
+                "Scarry"
+              ]
+            },
+            {
+              "canonical": "Norman Bridwell",
+              "aliases": [
+                "Bridwell"
+              ]
+            },
+            {
+              "canonical": "Roger Hargreaves",
+              "aliases": [
+                "Hargreaves"
+              ]
+            },
+            {
+              "canonical": "Tove Jansson",
+              "aliases": [
+                "Jansson"
+              ]
+            },
+            {
+              "canonical": "Michael Bond",
+              "aliases": []
+            },
+            {
+              "canonical": "Judith Kerr",
+              "aliases": []
+            },
+            {
+              "canonical": "Julia Donaldson",
+              "aliases": [
+                "Donaldson"
+              ]
+            },
+            {
+              "canonical": "Axel Scheffler",
+              "aliases": [
+                "Scheffler"
+              ]
+            },
+            {
+              "canonical": "Oliver Jeffers",
+              "aliases": [
+                "Jeffers"
+              ]
+            },
+            {
+              "canonical": "Jon Klassen",
+              "aliases": [
+                "Klassen"
+              ]
+            },
+            {
+              "canonical": "Mac Barnett",
+              "aliases": [
+                "Barnett"
+              ]
+            },
+            {
+              "canonical": "Raina Telgemeier",
+              "aliases": [
+                "Telgemeier"
+              ]
+            },
+            {
+              "canonical": "Johanna Spyri",
+              "aliases": [
+                "Spyri"
+              ]
+            },
+            {
+              "canonical": "Carlo Collodi",
+              "aliases": [
+                "Collodi"
+              ]
+            },
+            {
+              "canonical": "Hans Christian Andersen",
+              "aliases": [
+                "Andersen"
+              ]
+            },
+            {
+              "canonical": "Brothers Grimm",
+              "aliases": [
+                "Grimm"
+              ]
+            },
+            {
+              "canonical": "Charles Perrault",
+              "aliases": [
+                "Perrault"
+              ]
+            },
+            {
+              "canonical": "Aesop",
+              "aliases": []
+            },
+            {
+              "canonical": "Malala Yousafzai",
+              "aliases": [
+                "Yousafzai"
+              ]
+            },
+            {
+              "canonical": "Barack Obama",
+              "aliases": []
+            },
+            {
+              "canonical": "Michelle Obama",
+              "aliases": []
+            },
+            {
+              "canonical": "Trevor Noah",
+              "aliases": []
+            },
+            {
+              "canonical": "Tina Fey",
+              "aliases": []
+            },
+            {
+              "canonical": "Amy Poehler",
+              "aliases": [
+                "Poehler"
+              ]
+            },
+            {
+              "canonical": "Mindy Kaling",
+              "aliases": [
+                "Kaling"
+              ]
+            },
+            {
+              "canonical": "David Sedaris",
+              "aliases": [
+                "Sedaris"
+              ]
+            },
+            {
+              "canonical": "Nora Ephron",
+              "aliases": [
+                "Ephron"
+              ]
+            },
+            {
+              "canonical": "Ron Chernow",
+              "aliases": [
+                "Chernow"
+              ]
+            },
+            {
+              "canonical": "Doris Kearns Goodwin",
+              "aliases": [
+                "Goodwin"
+              ]
+            },
+            {
+              "canonical": "Jon Krakauer",
+              "aliases": [
+                "Krakauer"
+              ]
+            },
+            {
+              "canonical": "Cheryl Strayed",
+              "aliases": [
+                "Strayed"
+              ]
+            },
+            {
+              "canonical": "Elizabeth Gilbert",
+              "aliases": [
+                "Gilbert"
+              ]
+            },
+            {
+              "canonical": "Glennon Doyle",
+              "aliases": []
+            },
+            {
+              "canonical": "Brené Brown",
+              "aliases": []
+            },
+            {
+              "canonical": "Ta-Nehisi Coates",
+              "aliases": [
+                "Coates"
+              ]
+            },
+            {
+              "canonical": "bell hooks",
+              "aliases": [
+                "hooks"
+              ]
+            },
+            {
+              "canonical": "Gloria Steinem",
+              "aliases": [
+                "Steinem"
+              ]
+            },
+            {
+              "canonical": "Betty Friedan",
+              "aliases": [
+                "Friedan"
+              ]
+            },
+            {
+              "canonical": "Simone de Beauvoir",
+              "aliases": [
+                "de Beauvoir"
+              ]
+            },
+            {
+              "canonical": "Neil deGrasse Tyson",
+              "aliases": []
+            },
+            {
+              "canonical": "Jane Goodall",
+              "aliases": [
+                "Goodall"
+              ]
+            },
+            {
+              "canonical": "Yuval Noah Harari",
+              "aliases": [
+                "Harari"
+              ]
+            },
+            {
+              "canonical": "Jared Diamond",
+              "aliases": [
+                "Diamond"
+              ]
+            },
+            {
+              "canonical": "Steven Pinker",
+              "aliases": [
+                "Pinker"
+              ]
+            },
+            {
+              "canonical": "Noam Chomsky",
+              "aliases": [
+                "Chomsky"
+              ]
+            },
+            {
+              "canonical": "Howard Zinn",
+              "aliases": []
+            },
+            {
+              "canonical": "Hannah Arendt",
+              "aliases": [
+                "Arendt"
+              ]
             }
           ]
         },
