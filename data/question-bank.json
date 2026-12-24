@@ -22885,6 +22885,4170 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "id": "2026-12-24-history",
+          "category": "History",
+          "prompt": "List as many member countries of NATO as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Albania",
+              "aliases": [
+                "AL",
+                "ALB",
+                "Republic of Albania",
+                "Shqiperia"
+              ]
+            },
+            {
+              "canonical": "Belgium",
+              "aliases": [
+                "BE",
+                "BEL",
+                "Kingdom of Belgium",
+                "Belgique",
+                "Belgie"
+              ]
+            },
+            {
+              "canonical": "Bulgaria",
+              "aliases": [
+                "BG",
+                "BGR",
+                "Republic of Bulgaria"
+              ]
+            },
+            {
+              "canonical": "Canada",
+              "aliases": [
+                "CA",
+                "CAN",
+                "Dominion of Canada"
+              ]
+            },
+            {
+              "canonical": "Croatia",
+              "aliases": [
+                "HR",
+                "HRV",
+                "Republic of Croatia",
+                "Hrvatska"
+              ]
+            },
+            {
+              "canonical": "Czech Republic",
+              "aliases": [
+                "Czechia",
+                "CZ",
+                "CZE",
+                "Czech"
+              ]
+            },
+            {
+              "canonical": "Denmark",
+              "aliases": [
+                "DK",
+                "DNK",
+                "DEN",
+                "Danmark",
+                "Kingdom of Denmark"
+              ]
+            },
+            {
+              "canonical": "Estonia",
+              "aliases": [
+                "EE",
+                "EST",
+                "Republic of Estonia",
+                "Eesti"
+              ]
+            },
+            {
+              "canonical": "Finland",
+              "aliases": [
+                "FI",
+                "FIN",
+                "Suomi",
+                "Republic of Finland"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "FR",
+                "FRA",
+                "French Republic",
+                "Republique Francaise"
+              ]
+            },
+            {
+              "canonical": "Germany",
+              "aliases": [
+                "DE",
+                "DEU",
+                "GER",
+                "Deutschland",
+                "Federal Republic of Germany"
+              ]
+            },
+            {
+              "canonical": "Greece",
+              "aliases": [
+                "GR",
+                "GRC",
+                "Hellenic Republic",
+                "Hellas"
+              ]
+            },
+            {
+              "canonical": "Hungary",
+              "aliases": [
+                "HU",
+                "HUN",
+                "Magyarorszag"
+              ]
+            },
+            {
+              "canonical": "Iceland",
+              "aliases": [
+                "IS",
+                "ISL",
+                "Republic of Iceland",
+                "Island"
+              ]
+            },
+            {
+              "canonical": "Italy",
+              "aliases": [
+                "IT",
+                "ITA",
+                "Italian Republic",
+                "Italia"
+              ]
+            },
+            {
+              "canonical": "Latvia",
+              "aliases": [
+                "LV",
+                "LVA",
+                "Republic of Latvia",
+                "Latvija"
+              ]
+            },
+            {
+              "canonical": "Lithuania",
+              "aliases": [
+                "LT",
+                "LTU",
+                "Republic of Lithuania",
+                "Lietuva"
+              ]
+            },
+            {
+              "canonical": "Luxembourg",
+              "aliases": [
+                "LU",
+                "LUX",
+                "Grand Duchy of Luxembourg",
+                "Luxemburg"
+              ]
+            },
+            {
+              "canonical": "Montenegro",
+              "aliases": [
+                "ME",
+                "MNE",
+                "Crna Gora"
+              ]
+            },
+            {
+              "canonical": "Netherlands",
+              "aliases": [
+                "The Netherlands",
+                "NL",
+                "NLD",
+                "NED",
+                "Kingdom of the Netherlands",
+                "Nederland"
+              ]
+            },
+            {
+              "canonical": "North Macedonia",
+              "aliases": [
+                "Macedonia",
+                "MK",
+                "MKD",
+                "Republic of North Macedonia",
+                "FYROM",
+                "Former Yugoslav Republic of Macedonia"
+              ]
+            },
+            {
+              "canonical": "Norway",
+              "aliases": [
+                "NO",
+                "NOR",
+                "Kingdom of Norway",
+                "Norge",
+                "Noreg"
+              ]
+            },
+            {
+              "canonical": "Poland",
+              "aliases": [
+                "PL",
+                "POL",
+                "Republic of Poland",
+                "Polska"
+              ]
+            },
+            {
+              "canonical": "Portugal",
+              "aliases": [
+                "PT",
+                "PRT",
+                "POR",
+                "Portuguese Republic"
+              ]
+            },
+            {
+              "canonical": "Romania",
+              "aliases": [
+                "RO",
+                "ROU",
+                "ROM",
+                "Rumania"
+              ]
+            },
+            {
+              "canonical": "Slovakia",
+              "aliases": [
+                "SK",
+                "SVK",
+                "Slovak Republic",
+                "Slovensko"
+              ]
+            },
+            {
+              "canonical": "Slovenia",
+              "aliases": [
+                "SI",
+                "SVN",
+                "SLO",
+                "Republic of Slovenia",
+                "Slovenija"
+              ]
+            },
+            {
+              "canonical": "Spain",
+              "aliases": [
+                "ES",
+                "ESP",
+                "Kingdom of Spain",
+                "Espana"
+              ]
+            },
+            {
+              "canonical": "Sweden",
+              "aliases": [
+                "SE",
+                "SWE",
+                "Kingdom of Sweden",
+                "Sverige"
+              ]
+            },
+            {
+              "canonical": "Turkey",
+              "aliases": [
+                "Turkiye",
+                "TR",
+                "TUR",
+                "Republic of Turkey",
+                "Republic of Turkiye"
+              ]
+            },
+            {
+              "canonical": "United Kingdom",
+              "aliases": [
+                "UK",
+                "U.K.",
+                "GB",
+                "GBR",
+                "Britain",
+                "Great Britain",
+                "United Kingdom of Great Britain and Northern Ireland"
+              ]
+            },
+            {
+              "canonical": "United States",
+              "aliases": [
+                "US",
+                "U.S.",
+                "USA",
+                "U.S.A.",
+                "America",
+                "United States of America",
+                "The United States",
+                "The United States of America"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-geography",
+          "category": "Geography",
+          "prompt": "List as many countries in Africa as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Algeria",
+              "aliases": [
+                "DZ",
+                "DZA",
+                "People's Democratic Republic of Algeria"
+              ]
+            },
+            {
+              "canonical": "Angola",
+              "aliases": [
+                "AO",
+                "AGO",
+                "Republic of Angola"
+              ]
+            },
+            {
+              "canonical": "Benin",
+              "aliases": [
+                "BJ",
+                "BEN",
+                "Republic of Benin",
+                "Dahomey"
+              ]
+            },
+            {
+              "canonical": "Botswana",
+              "aliases": [
+                "BW",
+                "BWA",
+                "Republic of Botswana"
+              ]
+            },
+            {
+              "canonical": "Burkina Faso",
+              "aliases": [
+                "BF",
+                "BFA",
+                "Burkina",
+                "Upper Volta"
+              ]
+            },
+            {
+              "canonical": "Burundi",
+              "aliases": [
+                "BI",
+                "BDI",
+                "Republic of Burundi"
+              ]
+            },
+            {
+              "canonical": "Cameroon",
+              "aliases": [
+                "CM",
+                "CMR",
+                "Republic of Cameroon",
+                "Cameroun"
+              ]
+            },
+            {
+              "canonical": "Cape Verde",
+              "aliases": [
+                "Cabo Verde",
+                "CV",
+                "CPV",
+                "Republic of Cabo Verde",
+                "Republic of Cape Verde"
+              ]
+            },
+            {
+              "canonical": "Central African Republic",
+              "aliases": [
+                "CF",
+                "CAF",
+                "CAR",
+                "Centrafrique"
+              ]
+            },
+            {
+              "canonical": "Chad",
+              "aliases": [
+                "TD",
+                "TCD",
+                "Republic of Chad",
+                "Tchad"
+              ]
+            },
+            {
+              "canonical": "Comoros",
+              "aliases": [
+                "KM",
+                "COM",
+                "Union of the Comoros",
+                "The Comoros"
+              ]
+            },
+            {
+              "canonical": "Democratic Republic of the Congo",
+              "aliases": [
+                "DRC",
+                "DR Congo",
+                "D.R.C.",
+                "Congo-Kinshasa",
+                "Democratic Republic of Congo",
+                "Zaire",
+                "CD",
+                "COD"
+              ]
+            },
+            {
+              "canonical": "Republic of the Congo",
+              "aliases": [
+                "Congo-Brazzaville",
+                "Republic of Congo",
+                "CG",
+                "COG"
+              ]
+            },
+            {
+              "canonical": "Djibouti",
+              "aliases": [
+                "DJ",
+                "DJI",
+                "Republic of Djibouti"
+              ]
+            },
+            {
+              "canonical": "Egypt",
+              "aliases": [
+                "EG",
+                "EGY",
+                "Arab Republic of Egypt"
+              ]
+            },
+            {
+              "canonical": "Equatorial Guinea",
+              "aliases": [
+                "GQ",
+                "GNQ",
+                "Republic of Equatorial Guinea",
+                "Guinea Ecuatorial"
+              ]
+            },
+            {
+              "canonical": "Eritrea",
+              "aliases": [
+                "ER",
+                "ERI",
+                "State of Eritrea"
+              ]
+            },
+            {
+              "canonical": "Eswatini",
+              "aliases": [
+                "Swaziland",
+                "SZ",
+                "SWZ",
+                "Kingdom of Eswatini",
+                "Kingdom of Swaziland"
+              ]
+            },
+            {
+              "canonical": "Ethiopia",
+              "aliases": [
+                "ET",
+                "ETH",
+                "Federal Democratic Republic of Ethiopia",
+                "Abyssinia"
+              ]
+            },
+            {
+              "canonical": "Gabon",
+              "aliases": [
+                "GA",
+                "GAB",
+                "Gabonese Republic"
+              ]
+            },
+            {
+              "canonical": "Gambia",
+              "aliases": [
+                "The Gambia",
+                "GM",
+                "GMB",
+                "Republic of the Gambia",
+                "Republic of Gambia"
+              ]
+            },
+            {
+              "canonical": "Ghana",
+              "aliases": [
+                "GH",
+                "GHA",
+                "Republic of Ghana"
+              ]
+            },
+            {
+              "canonical": "Guinea",
+              "aliases": [
+                "GN",
+                "GIN",
+                "Republic of Guinea",
+                "Guinea-Conakry"
+              ]
+            },
+            {
+              "canonical": "Guinea-Bissau",
+              "aliases": [
+                "GW",
+                "GNB",
+                "Republic of Guinea-Bissau"
+              ]
+            },
+            {
+              "canonical": "Ivory Coast",
+              "aliases": [
+                "Cote d'Ivoire",
+                "Cote dIvoire",
+                "CI",
+                "CIV",
+                "Republic of Cote d'Ivoire"
+              ]
+            },
+            {
+              "canonical": "Kenya",
+              "aliases": [
+                "KE",
+                "KEN",
+                "Republic of Kenya"
+              ]
+            },
+            {
+              "canonical": "Lesotho",
+              "aliases": [
+                "LS",
+                "LSO",
+                "Kingdom of Lesotho"
+              ]
+            },
+            {
+              "canonical": "Liberia",
+              "aliases": [
+                "LR",
+                "LBR",
+                "Republic of Liberia"
+              ]
+            },
+            {
+              "canonical": "Libya",
+              "aliases": [
+                "LY",
+                "LBY",
+                "State of Libya"
+              ]
+            },
+            {
+              "canonical": "Madagascar",
+              "aliases": [
+                "MG",
+                "MDG",
+                "Republic of Madagascar"
+              ]
+            },
+            {
+              "canonical": "Malawi",
+              "aliases": [
+                "MW",
+                "MWI",
+                "Republic of Malawi",
+                "Nyasaland"
+              ]
+            },
+            {
+              "canonical": "Mali",
+              "aliases": [
+                "ML",
+                "MLI",
+                "Republic of Mali"
+              ]
+            },
+            {
+              "canonical": "Mauritania",
+              "aliases": [
+                "MR",
+                "MRT",
+                "Islamic Republic of Mauritania"
+              ]
+            },
+            {
+              "canonical": "Mauritius",
+              "aliases": [
+                "MU",
+                "MUS",
+                "Republic of Mauritius"
+              ]
+            },
+            {
+              "canonical": "Morocco",
+              "aliases": [
+                "MA",
+                "MAR",
+                "Kingdom of Morocco"
+              ]
+            },
+            {
+              "canonical": "Mozambique",
+              "aliases": [
+                "MZ",
+                "MOZ",
+                "Republic of Mozambique",
+                "Mocambique"
+              ]
+            },
+            {
+              "canonical": "Namibia",
+              "aliases": [
+                "NA",
+                "NAM",
+                "Republic of Namibia"
+              ]
+            },
+            {
+              "canonical": "Niger",
+              "aliases": [
+                "NE",
+                "NER",
+                "Republic of the Niger",
+                "Republic of Niger"
+              ]
+            },
+            {
+              "canonical": "Nigeria",
+              "aliases": [
+                "NG",
+                "NGA",
+                "Federal Republic of Nigeria"
+              ]
+            },
+            {
+              "canonical": "Rwanda",
+              "aliases": [
+                "RW",
+                "RWA",
+                "Republic of Rwanda"
+              ]
+            },
+            {
+              "canonical": "Sao Tome and Principe",
+              "aliases": [
+                "Sao Tome",
+                "ST",
+                "STP",
+                "Democratic Republic of Sao Tome and Principe"
+              ]
+            },
+            {
+              "canonical": "Senegal",
+              "aliases": [
+                "SN",
+                "SEN",
+                "Republic of Senegal"
+              ]
+            },
+            {
+              "canonical": "Seychelles",
+              "aliases": [
+                "SC",
+                "SYC",
+                "Republic of Seychelles"
+              ]
+            },
+            {
+              "canonical": "Sierra Leone",
+              "aliases": [
+                "SL",
+                "SLE",
+                "Republic of Sierra Leone"
+              ]
+            },
+            {
+              "canonical": "Somalia",
+              "aliases": [
+                "SO",
+                "SOM",
+                "Federal Republic of Somalia"
+              ]
+            },
+            {
+              "canonical": "South Africa",
+              "aliases": [
+                "ZA",
+                "ZAF",
+                "RSA",
+                "Republic of South Africa"
+              ]
+            },
+            {
+              "canonical": "South Sudan",
+              "aliases": [
+                "SS",
+                "SSD",
+                "Republic of South Sudan"
+              ]
+            },
+            {
+              "canonical": "Sudan",
+              "aliases": [
+                "SD",
+                "SDN",
+                "Republic of the Sudan",
+                "Republic of Sudan"
+              ]
+            },
+            {
+              "canonical": "Tanzania",
+              "aliases": [
+                "TZ",
+                "TZA",
+                "United Republic of Tanzania"
+              ]
+            },
+            {
+              "canonical": "Togo",
+              "aliases": [
+                "TG",
+                "TGO",
+                "Togolese Republic"
+              ]
+            },
+            {
+              "canonical": "Tunisia",
+              "aliases": [
+                "TN",
+                "TUN",
+                "Republic of Tunisia"
+              ]
+            },
+            {
+              "canonical": "Uganda",
+              "aliases": [
+                "UG",
+                "UGA",
+                "Republic of Uganda"
+              ]
+            },
+            {
+              "canonical": "Zambia",
+              "aliases": [
+                "ZM",
+                "ZMB",
+                "Republic of Zambia"
+              ]
+            },
+            {
+              "canonical": "Zimbabwe",
+              "aliases": [
+                "ZW",
+                "ZWE",
+                "Republic of Zimbabwe",
+                "Rhodesia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of trees as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Oak",
+              "aliases": [
+                "Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Maple",
+              "aliases": [
+                "Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Pine",
+              "aliases": [
+                "Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Birch",
+              "aliases": [
+                "Birch Tree"
+              ]
+            },
+            {
+              "canonical": "Willow",
+              "aliases": [
+                "Willow Tree"
+              ]
+            },
+            {
+              "canonical": "Cedar",
+              "aliases": [
+                "Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Spruce",
+              "aliases": [
+                "Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "Fir",
+              "aliases": [
+                "Fir Tree"
+              ]
+            },
+            {
+              "canonical": "Elm",
+              "aliases": [
+                "Elm Tree"
+              ]
+            },
+            {
+              "canonical": "Ash",
+              "aliases": [
+                "Ash Tree"
+              ]
+            },
+            {
+              "canonical": "Cherry",
+              "aliases": [
+                "Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Palm",
+              "aliases": [
+                "Palm Tree"
+              ]
+            },
+            {
+              "canonical": "Redwood",
+              "aliases": [
+                "Redwood Tree"
+              ]
+            },
+            {
+              "canonical": "Sequoia",
+              "aliases": [
+                "Sequoia Tree"
+              ]
+            },
+            {
+              "canonical": "Magnolia",
+              "aliases": [
+                "Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Dogwood",
+              "aliases": [
+                "Dogwood Tree"
+              ]
+            },
+            {
+              "canonical": "Hickory",
+              "aliases": [
+                "Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Walnut",
+              "aliases": [
+                "Walnut Tree"
+              ]
+            },
+            {
+              "canonical": "Chestnut",
+              "aliases": [
+                "Chestnut Tree"
+              ]
+            },
+            {
+              "canonical": "Beech",
+              "aliases": [
+                "Beech Tree"
+              ]
+            },
+            {
+              "canonical": "Poplar",
+              "aliases": [
+                "Poplar Tree"
+              ]
+            },
+            {
+              "canonical": "Aspen",
+              "aliases": [
+                "Aspen Tree"
+              ]
+            },
+            {
+              "canonical": "Cottonwood",
+              "aliases": [
+                "Cottonwood Tree"
+              ]
+            },
+            {
+              "canonical": "Sycamore",
+              "aliases": [
+                "Sycamore Tree",
+                "Plane Tree",
+                "American Plane"
+              ]
+            },
+            {
+              "canonical": "Cypress",
+              "aliases": [
+                "Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Juniper",
+              "aliases": [
+                "Juniper Tree"
+              ]
+            },
+            {
+              "canonical": "Hemlock",
+              "aliases": [
+                "Hemlock Tree"
+              ]
+            },
+            {
+              "canonical": "Larch",
+              "aliases": [
+                "Larch Tree"
+              ]
+            },
+            {
+              "canonical": "Alder",
+              "aliases": [
+                "Alder Tree"
+              ]
+            },
+            {
+              "canonical": "Linden",
+              "aliases": [
+                "Linden Tree"
+              ]
+            },
+            {
+              "canonical": "Basswood",
+              "aliases": [
+                "Basswood Tree"
+              ]
+            },
+            {
+              "canonical": "Locust",
+              "aliases": [
+                "Locust Tree"
+              ]
+            },
+            {
+              "canonical": "Sweetgum",
+              "aliases": [
+                "Sweetgum Tree",
+                "Sweet Gum",
+                "American Sweetgum"
+              ]
+            },
+            {
+              "canonical": "Holly",
+              "aliases": [
+                "Holly Tree"
+              ]
+            },
+            {
+              "canonical": "Laurel",
+              "aliases": [
+                "Laurel Tree"
+              ]
+            },
+            {
+              "canonical": "Olive",
+              "aliases": [
+                "Olive Tree"
+              ]
+            },
+            {
+              "canonical": "Eucalyptus",
+              "aliases": [
+                "Eucalyptus Tree",
+                "Gum Tree"
+              ]
+            },
+            {
+              "canonical": "Baobab",
+              "aliases": [
+                "Baobab Tree"
+              ]
+            },
+            {
+              "canonical": "Teak",
+              "aliases": [
+                "Teak Tree"
+              ]
+            },
+            {
+              "canonical": "Mahogany",
+              "aliases": [
+                "Mahogany Tree"
+              ]
+            },
+            {
+              "canonical": "Ebony",
+              "aliases": [
+                "Ebony Tree"
+              ]
+            },
+            {
+              "canonical": "Balsa",
+              "aliases": [
+                "Balsa Tree"
+              ]
+            },
+            {
+              "canonical": "Ginkgo",
+              "aliases": [
+                "Ginkgo Tree",
+                "Ginkgo Biloba",
+                "Maidenhair Tree",
+                "Maidenhair"
+              ]
+            },
+            {
+              "canonical": "Yew",
+              "aliases": [
+                "Yew Tree"
+              ]
+            },
+            {
+              "canonical": "Palmetto",
+              "aliases": [
+                "Palmetto Tree"
+              ]
+            },
+            {
+              "canonical": "Mangrove",
+              "aliases": [
+                "Mangrove Tree"
+              ]
+            },
+            {
+              "canonical": "Banyan",
+              "aliases": [
+                "Banyan Tree"
+              ]
+            },
+            {
+              "canonical": "Acacia",
+              "aliases": [
+                "Acacia Tree",
+                "Wattle"
+              ]
+            },
+            {
+              "canonical": "Jacaranda",
+              "aliases": [
+                "Jacaranda Tree"
+              ]
+            },
+            {
+              "canonical": "Redbud",
+              "aliases": [
+                "Redbud Tree"
+              ]
+            },
+            {
+              "canonical": "Hawthorn",
+              "aliases": [
+                "Hawthorn Tree"
+              ]
+            },
+            {
+              "canonical": "Crabapple",
+              "aliases": [
+                "Crabapple Tree"
+              ]
+            },
+            {
+              "canonical": "Apple",
+              "aliases": [
+                "Apple Tree"
+              ]
+            },
+            {
+              "canonical": "Pear",
+              "aliases": [
+                "Pear Tree"
+              ]
+            },
+            {
+              "canonical": "Peach",
+              "aliases": [
+                "Peach Tree"
+              ]
+            },
+            {
+              "canonical": "Plum",
+              "aliases": [
+                "Plum Tree"
+              ]
+            },
+            {
+              "canonical": "Orange",
+              "aliases": [
+                "Orange Tree"
+              ]
+            },
+            {
+              "canonical": "Lemon",
+              "aliases": [
+                "Lemon Tree"
+              ]
+            },
+            {
+              "canonical": "Lime",
+              "aliases": [
+                "Lime Tree"
+              ]
+            },
+            {
+              "canonical": "Fig",
+              "aliases": [
+                "Fig Tree"
+              ]
+            },
+            {
+              "canonical": "Coconut Palm",
+              "aliases": [
+                "Coconut Palm Tree",
+                "Coconut Tree",
+                "Coconut"
+              ]
+            },
+            {
+              "canonical": "Date Palm",
+              "aliases": [
+                "Date Palm Tree",
+                "Date Tree"
+              ]
+            },
+            {
+              "canonical": "Joshua Tree",
+              "aliases": [
+                "Joshua"
+              ]
+            },
+            {
+              "canonical": "Ironwood",
+              "aliases": [
+                "Ironwood Tree"
+              ]
+            },
+            {
+              "canonical": "Tupelo",
+              "aliases": [
+                "Tupelo Tree"
+              ]
+            },
+            {
+              "canonical": "Catalpa",
+              "aliases": [
+                "Catalpa Tree"
+              ]
+            },
+            {
+              "canonical": "Sassafras",
+              "aliases": [
+                "Sassafras Tree"
+              ]
+            },
+            {
+              "canonical": "Persimmon",
+              "aliases": [
+                "Persimmon Tree"
+              ]
+            },
+            {
+              "canonical": "Pecan",
+              "aliases": [
+                "Pecan Tree"
+              ]
+            },
+            {
+              "canonical": "Almond",
+              "aliases": [
+                "Almond Tree"
+              ]
+            },
+            {
+              "canonical": "Buckeye",
+              "aliases": [
+                "Buckeye Tree"
+              ]
+            },
+            {
+              "canonical": "Horse Chestnut",
+              "aliases": [
+                "Horse Chestnut Tree",
+                "Conker Tree"
+              ]
+            },
+            {
+              "canonical": "Mimosa",
+              "aliases": [
+                "Mimosa Tree"
+              ]
+            },
+            {
+              "canonical": "Tamarind",
+              "aliases": [
+                "Tamarind Tree"
+              ]
+            },
+            {
+              "canonical": "Kapok",
+              "aliases": [
+                "Kapok Tree"
+              ]
+            },
+            {
+              "canonical": "Rubber Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Breadfruit",
+              "aliases": [
+                "Breadfruit Tree"
+              ]
+            },
+            {
+              "canonical": "Jackfruit",
+              "aliases": [
+                "Jackfruit Tree"
+              ]
+            },
+            {
+              "canonical": "Mango",
+              "aliases": [
+                "Mango Tree"
+              ]
+            },
+            {
+              "canonical": "Avocado",
+              "aliases": [
+                "Avocado Tree"
+              ]
+            },
+            {
+              "canonical": "Papaya",
+              "aliases": [
+                "Papaya Tree"
+              ]
+            },
+            {
+              "canonical": "Guava",
+              "aliases": [
+                "Guava Tree"
+              ]
+            },
+            {
+              "canonical": "Pomegranate",
+              "aliases": [
+                "Pomegranate Tree"
+              ]
+            },
+            {
+              "canonical": "Apricot",
+              "aliases": [
+                "Apricot Tree"
+              ]
+            },
+            {
+              "canonical": "Grapefruit",
+              "aliases": [
+                "Grapefruit Tree"
+              ]
+            },
+            {
+              "canonical": "Mulberry",
+              "aliases": [
+                "Mulberry Tree"
+              ]
+            },
+            {
+              "canonical": "Witch Hazel",
+              "aliases": [
+                "Witch Hazel Tree"
+              ]
+            },
+            {
+              "canonical": "Serviceberry",
+              "aliases": [
+                "Serviceberry Tree",
+                "Juneberry",
+                "Saskatoon"
+              ]
+            },
+            {
+              "canonical": "Pawpaw",
+              "aliases": [
+                "Pawpaw Tree",
+                "Papaw"
+              ]
+            },
+            {
+              "canonical": "Osage Orange",
+              "aliases": [
+                "Osage Orange Tree",
+                "Hedge Apple",
+                "Bois D Arc",
+                "Bodark"
+              ]
+            },
+            {
+              "canonical": "Hackberry",
+              "aliases": [
+                "Hackberry Tree"
+              ]
+            },
+            {
+              "canonical": "Hornbeam",
+              "aliases": [
+                "Hornbeam Tree"
+              ]
+            },
+            {
+              "canonical": "Hophornbeam",
+              "aliases": [
+                "Hophornbeam Tree"
+              ]
+            },
+            {
+              "canonical": "Black Locust",
+              "aliases": [
+                "Black Locust Tree"
+              ]
+            },
+            {
+              "canonical": "Honey Locust",
+              "aliases": [
+                "Honey Locust Tree"
+              ]
+            },
+            {
+              "canonical": "Bottlebrush",
+              "aliases": [
+                "Bottlebrush Tree"
+              ]
+            },
+            {
+              "canonical": "Norfolk Island Pine",
+              "aliases": [
+                "Norfolk Island Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Monkey Puzzle",
+              "aliases": [
+                "Monkey Puzzle Tree"
+              ]
+            },
+            {
+              "canonical": "Kauri",
+              "aliases": [
+                "Kauri Tree"
+              ]
+            },
+            {
+              "canonical": "Dawn Redwood",
+              "aliases": [
+                "Dawn Redwood Tree",
+                "Metasequoia"
+              ]
+            },
+            {
+              "canonical": "Bald Cypress",
+              "aliases": [
+                "Bald Cypress Tree",
+                "Swamp Cypress"
+              ]
+            },
+            {
+              "canonical": "Monterey Cypress",
+              "aliases": [
+                "Monterey Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Italian Cypress",
+              "aliases": [
+                "Italian Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Leyland Cypress",
+              "aliases": [
+                "Leyland Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Arborvitae",
+              "aliases": [
+                "Arborvitae Tree"
+              ]
+            },
+            {
+              "canonical": "Eastern Redcedar",
+              "aliases": [
+                "Eastern Redcedar Tree",
+                "Eastern Red Cedar"
+              ]
+            },
+            {
+              "canonical": "Western Redcedar",
+              "aliases": [
+                "Western Redcedar Tree",
+                "Western Red Cedar"
+              ]
+            },
+            {
+              "canonical": "Douglas Fir",
+              "aliases": [
+                "Douglas Fir Tree",
+                "Oregon Pine"
+              ]
+            },
+            {
+              "canonical": "Fraser Fir",
+              "aliases": [
+                "Fraser Fir Tree"
+              ]
+            },
+            {
+              "canonical": "Balsam Fir",
+              "aliases": [
+                "Balsam Fir Tree"
+              ]
+            },
+            {
+              "canonical": "Noble Fir",
+              "aliases": [
+                "Noble Fir Tree"
+              ]
+            },
+            {
+              "canonical": "Grand Fir",
+              "aliases": [
+                "Grand Fir Tree"
+              ]
+            },
+            {
+              "canonical": "White Fir",
+              "aliases": [
+                "White Fir Tree"
+              ]
+            },
+            {
+              "canonical": "Blue Spruce",
+              "aliases": [
+                "Blue Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "Norway Spruce",
+              "aliases": [
+                "Norway Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "Sitka Spruce",
+              "aliases": [
+                "Sitka Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "White Spruce",
+              "aliases": [
+                "White Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "Black Spruce",
+              "aliases": [
+                "Black Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "Engelmann Spruce",
+              "aliases": [
+                "Engelmann Spruce Tree"
+              ]
+            },
+            {
+              "canonical": "Ponderosa Pine",
+              "aliases": [
+                "Ponderosa Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Lodgepole Pine",
+              "aliases": [
+                "Lodgepole Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Eastern White Pine",
+              "aliases": [
+                "Eastern White Pine Tree",
+                "White Pine"
+              ]
+            },
+            {
+              "canonical": "Western White Pine",
+              "aliases": [
+                "Western White Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Sugar Pine",
+              "aliases": [
+                "Sugar Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Loblolly Pine",
+              "aliases": [
+                "Loblolly Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Longleaf Pine",
+              "aliases": [
+                "Longleaf Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Slash Pine",
+              "aliases": [
+                "Slash Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Jack Pine",
+              "aliases": [
+                "Jack Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Scots Pine",
+              "aliases": [
+                "Scots Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Red Pine",
+              "aliases": [
+                "Red Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Pitch Pine",
+              "aliases": [
+                "Pitch Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Bristlecone Pine",
+              "aliases": [
+                "Bristlecone Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Pinyon Pine",
+              "aliases": [
+                "Pinyon Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Stone Pine",
+              "aliases": [
+                "Stone Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Monterey Pine",
+              "aliases": [
+                "Monterey Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Austrian Pine",
+              "aliases": [
+                "Austrian Pine Tree"
+              ]
+            },
+            {
+              "canonical": "Live Oak",
+              "aliases": [
+                "Live Oak Tree"
+              ]
+            },
+            {
+              "canonical": "White Oak",
+              "aliases": [
+                "White Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Red Oak",
+              "aliases": [
+                "Red Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Pin Oak",
+              "aliases": [
+                "Pin Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Bur Oak",
+              "aliases": [
+                "Bur Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Scarlet Oak",
+              "aliases": [
+                "Scarlet Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Black Oak",
+              "aliases": [
+                "Black Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Willow Oak",
+              "aliases": [
+                "Willow Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Water Oak",
+              "aliases": [
+                "Water Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Chestnut Oak",
+              "aliases": [
+                "Chestnut Oak Tree"
+              ]
+            },
+            {
+              "canonical": "English Oak",
+              "aliases": [
+                "English Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Cork Oak",
+              "aliases": [
+                "Cork Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Valley Oak",
+              "aliases": [
+                "Valley Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Southern Live Oak",
+              "aliases": [
+                "Southern Live Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Sugar Maple",
+              "aliases": [
+                "Sugar Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Red Maple",
+              "aliases": [
+                "Red Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Silver Maple",
+              "aliases": [
+                "Silver Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Japanese Maple",
+              "aliases": [
+                "Japanese Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Norway Maple",
+              "aliases": [
+                "Norway Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Black Maple",
+              "aliases": [
+                "Black Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Boxelder",
+              "aliases": [
+                "Boxelder Tree",
+                "Box Elder",
+                "Ashleaf Maple"
+              ]
+            },
+            {
+              "canonical": "Paper Birch",
+              "aliases": [
+                "Paper Birch Tree"
+              ]
+            },
+            {
+              "canonical": "River Birch",
+              "aliases": [
+                "River Birch Tree"
+              ]
+            },
+            {
+              "canonical": "Yellow Birch",
+              "aliases": [
+                "Yellow Birch Tree"
+              ]
+            },
+            {
+              "canonical": "White Birch",
+              "aliases": [
+                "White Birch Tree"
+              ]
+            },
+            {
+              "canonical": "Weeping Willow",
+              "aliases": [
+                "Weeping Willow Tree"
+              ]
+            },
+            {
+              "canonical": "Black Willow",
+              "aliases": [
+                "Black Willow Tree"
+              ]
+            },
+            {
+              "canonical": "Pussy Willow",
+              "aliases": [
+                "Pussy Willow Tree"
+              ]
+            },
+            {
+              "canonical": "White Willow",
+              "aliases": [
+                "White Willow Tree"
+              ]
+            },
+            {
+              "canonical": "American Elm",
+              "aliases": [
+                "American Elm Tree"
+              ]
+            },
+            {
+              "canonical": "English Elm",
+              "aliases": [
+                "English Elm Tree"
+              ]
+            },
+            {
+              "canonical": "Siberian Elm",
+              "aliases": [
+                "Siberian Elm Tree"
+              ]
+            },
+            {
+              "canonical": "Slippery Elm",
+              "aliases": [
+                "Slippery Elm Tree"
+              ]
+            },
+            {
+              "canonical": "White Ash",
+              "aliases": [
+                "White Ash Tree"
+              ]
+            },
+            {
+              "canonical": "Green Ash",
+              "aliases": [
+                "Green Ash Tree"
+              ]
+            },
+            {
+              "canonical": "Black Ash",
+              "aliases": [
+                "Black Ash Tree"
+              ]
+            },
+            {
+              "canonical": "Mountain Ash",
+              "aliases": [
+                "Mountain Ash Tree",
+                "Rowan",
+                "Rowan Tree",
+                "European Mountain Ash",
+                "European Rowan"
+              ]
+            },
+            {
+              "canonical": "American Beech",
+              "aliases": [
+                "American Beech Tree"
+              ]
+            },
+            {
+              "canonical": "European Beech",
+              "aliases": [
+                "European Beech Tree"
+              ]
+            },
+            {
+              "canonical": "American Chestnut",
+              "aliases": [
+                "American Chestnut Tree"
+              ]
+            },
+            {
+              "canonical": "Chinese Chestnut",
+              "aliases": [
+                "Chinese Chestnut Tree"
+              ]
+            },
+            {
+              "canonical": "Black Walnut",
+              "aliases": [
+                "Black Walnut Tree"
+              ]
+            },
+            {
+              "canonical": "English Walnut",
+              "aliases": [
+                "English Walnut Tree"
+              ]
+            },
+            {
+              "canonical": "Butternut",
+              "aliases": [
+                "Butternut Tree"
+              ]
+            },
+            {
+              "canonical": "Shagbark Hickory",
+              "aliases": [
+                "Shagbark Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Pignut Hickory",
+              "aliases": [
+                "Pignut Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "American Sycamore",
+              "aliases": [
+                "American Sycamore Tree"
+              ]
+            },
+            {
+              "canonical": "London Plane",
+              "aliases": [
+                "London Plane Tree"
+              ]
+            },
+            {
+              "canonical": "Tulip Tree",
+              "aliases": [
+                "Tulip Poplar",
+                "Yellow Poplar",
+                "Tulip Poplar Tree"
+              ]
+            },
+            {
+              "canonical": "Quaking Aspen",
+              "aliases": [
+                "Quaking Aspen Tree",
+                "Trembling Aspen",
+                "Trembling Aspen Tree"
+              ]
+            },
+            {
+              "canonical": "Eastern Cottonwood",
+              "aliases": [
+                "Eastern Cottonwood Tree"
+              ]
+            },
+            {
+              "canonical": "Lombardy Poplar",
+              "aliases": [
+                "Lombardy Poplar Tree"
+              ]
+            },
+            {
+              "canonical": "White Poplar",
+              "aliases": [
+                "White Poplar Tree"
+              ]
+            },
+            {
+              "canonical": "Black Tupelo",
+              "aliases": [
+                "Black Tupelo Tree",
+                "Blackgum",
+                "Black Gum",
+                "Black Gum Tree"
+              ]
+            },
+            {
+              "canonical": "Flowering Dogwood",
+              "aliases": [
+                "Flowering Dogwood Tree"
+              ]
+            },
+            {
+              "canonical": "Eastern Redbud",
+              "aliases": [
+                "Eastern Redbud Tree"
+              ]
+            },
+            {
+              "canonical": "Southern Magnolia",
+              "aliases": [
+                "Southern Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Star Magnolia",
+              "aliases": [
+                "Star Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "American Holly",
+              "aliases": [
+                "American Holly Tree"
+              ]
+            },
+            {
+              "canonical": "English Holly",
+              "aliases": [
+                "English Holly Tree"
+              ]
+            },
+            {
+              "canonical": "Crape Myrtle",
+              "aliases": [
+                "Crape Myrtle Tree",
+                "Crepe Myrtle"
+              ]
+            },
+            {
+              "canonical": "American Basswood",
+              "aliases": [
+                "American Basswood Tree"
+              ]
+            },
+            {
+              "canonical": "Kentucky Coffeetree",
+              "aliases": [
+                "Kentucky Coffeetree Tree",
+                "Kentucky Coffee Tree"
+              ]
+            },
+            {
+              "canonical": "Sourwood",
+              "aliases": [
+                "Sourwood Tree"
+              ]
+            },
+            {
+              "canonical": "Pacific Madrone",
+              "aliases": [
+                "Pacific Madrone Tree",
+                "Madrone",
+                "Madrona"
+              ]
+            },
+            {
+              "canonical": "Tanoak",
+              "aliases": [
+                "Tanoak Tree"
+              ]
+            },
+            {
+              "canonical": "Oregon White Oak",
+              "aliases": [
+                "Oregon White Oak Tree"
+              ]
+            },
+            {
+              "canonical": "California Black Oak",
+              "aliases": [
+                "California Black Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Blue Oak",
+              "aliases": [
+                "Blue Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Post Oak",
+              "aliases": [
+                "Post Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Northern Red Oak",
+              "aliases": [
+                "Northern Red Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Southern Red Oak",
+              "aliases": [
+                "Southern Red Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Sawtooth Oak",
+              "aliases": [
+                "Sawtooth Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Corkscrew Willow",
+              "aliases": [
+                "Corkscrew Willow Tree"
+              ]
+            },
+            {
+              "canonical": "Fremont Cottonwood",
+              "aliases": [
+                "Fremont Cottonwood Tree"
+              ]
+            },
+            {
+              "canonical": "Sweetbay Magnolia",
+              "aliases": [
+                "Sweetbay Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Saucer Magnolia",
+              "aliases": [
+                "Saucer Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Yaupon Holly",
+              "aliases": [
+                "Yaupon Holly Tree"
+              ]
+            },
+            {
+              "canonical": "Mountain Laurel",
+              "aliases": [
+                "Mountain Laurel Tree"
+              ]
+            },
+            {
+              "canonical": "Cherry Laurel",
+              "aliases": [
+                "Cherry Laurel Tree"
+              ]
+            },
+            {
+              "canonical": "Northern Catalpa",
+              "aliases": [
+                "Northern Catalpa Tree"
+              ]
+            },
+            {
+              "canonical": "Southern Catalpa",
+              "aliases": [
+                "Southern Catalpa Tree"
+              ]
+            },
+            {
+              "canonical": "Littleleaf Linden",
+              "aliases": [
+                "Littleleaf Linden Tree"
+              ]
+            },
+            {
+              "canonical": "Ohio Buckeye",
+              "aliases": [
+                "Ohio Buckeye Tree"
+              ]
+            },
+            {
+              "canonical": "Yellow Buckeye",
+              "aliases": [
+                "Yellow Buckeye Tree"
+              ]
+            },
+            {
+              "canonical": "California Buckeye",
+              "aliases": [
+                "California Buckeye Tree"
+              ]
+            },
+            {
+              "canonical": "American Persimmon",
+              "aliases": [
+                "American Persimmon Tree"
+              ]
+            },
+            {
+              "canonical": "Downy Serviceberry",
+              "aliases": [
+                "Downy Serviceberry Tree"
+              ]
+            },
+            {
+              "canonical": "Black Cherry",
+              "aliases": [
+                "Black Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Chokecherry",
+              "aliases": [
+                "Chokecherry Tree"
+              ]
+            },
+            {
+              "canonical": "Yoshino Cherry",
+              "aliases": [
+                "Yoshino Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Bradford Pear",
+              "aliases": [
+                "Bradford Pear Tree"
+              ]
+            },
+            {
+              "canonical": "Callery Pear",
+              "aliases": [
+                "Callery Pear Tree"
+              ]
+            },
+            {
+              "canonical": "Royal Palm",
+              "aliases": [
+                "Royal Palm Tree"
+              ]
+            },
+            {
+              "canonical": "Queen Palm",
+              "aliases": [
+                "Queen Palm Tree"
+              ]
+            },
+            {
+              "canonical": "Cabbage Palm",
+              "aliases": [
+                "Cabbage Palm Tree"
+              ]
+            },
+            {
+              "canonical": "Canary Island Date Palm",
+              "aliases": [
+                "Canary Island Date Palm Tree"
+              ]
+            },
+            {
+              "canonical": "California Fan Palm",
+              "aliases": [
+                "California Fan Palm Tree"
+              ]
+            },
+            {
+              "canonical": "Mexican Fan Palm",
+              "aliases": [
+                "Mexican Fan Palm Tree"
+              ]
+            },
+            {
+              "canonical": "Cedar of Lebanon",
+              "aliases": [
+                "Cedar of Lebanon Tree"
+              ]
+            },
+            {
+              "canonical": "Deodar Cedar",
+              "aliases": [
+                "Deodar Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Atlas Cedar",
+              "aliases": [
+                "Atlas Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Incense Cedar",
+              "aliases": [
+                "Incense Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Alaska Cedar",
+              "aliases": [
+                "Alaska Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Eastern Hemlock",
+              "aliases": [
+                "Eastern Hemlock Tree"
+              ]
+            },
+            {
+              "canonical": "Western Hemlock",
+              "aliases": [
+                "Western Hemlock Tree"
+              ]
+            },
+            {
+              "canonical": "Tamarack",
+              "aliases": [
+                "Tamarack Tree"
+              ]
+            },
+            {
+              "canonical": "European Larch",
+              "aliases": [
+                "European Larch Tree"
+              ]
+            },
+            {
+              "canonical": "Red Alder",
+              "aliases": [
+                "Red Alder Tree"
+              ]
+            },
+            {
+              "canonical": "White Alder",
+              "aliases": [
+                "White Alder Tree"
+              ]
+            },
+            {
+              "canonical": "American Hornbeam",
+              "aliases": [
+                "American Hornbeam Tree"
+              ]
+            },
+            {
+              "canonical": "Bay Laurel",
+              "aliases": [
+                "Bay Laurel Tree"
+              ]
+            },
+            {
+              "canonical": "California Bay",
+              "aliases": [
+                "California Bay Tree"
+              ]
+            },
+            {
+              "canonical": "Chinaberry",
+              "aliases": [
+                "Chinaberry Tree"
+              ]
+            },
+            {
+              "canonical": "Tree of Heaven",
+              "aliases": [
+                "Tree of Heaven Tree"
+              ]
+            },
+            {
+              "canonical": "Empress Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Katsura",
+              "aliases": [
+                "Katsura Tree"
+              ]
+            },
+            {
+              "canonical": "Goldenrain Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Smoke Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Fringe Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Pond Cypress",
+              "aliases": [
+                "Pond Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Giant Sequoia",
+              "aliases": [
+                "Giant Sequoia Tree",
+                "Sierra Redwood",
+                "Giant Redwood"
+              ]
+            },
+            {
+              "canonical": "Coast Redwood",
+              "aliases": [
+                "Coast Redwood Tree",
+                "California Redwood"
+              ]
+            },
+            {
+              "canonical": "English Yew",
+              "aliases": [
+                "English Yew Tree"
+              ]
+            },
+            {
+              "canonical": "Pacific Yew",
+              "aliases": [
+                "Pacific Yew Tree"
+              ]
+            },
+            {
+              "canonical": "Common Juniper",
+              "aliases": [
+                "Common Juniper Tree"
+              ]
+            },
+            {
+              "canonical": "Rocky Mountain Juniper",
+              "aliases": [
+                "Rocky Mountain Juniper Tree"
+              ]
+            },
+            {
+              "canonical": "Eastern White Cedar",
+              "aliases": [
+                "Eastern White Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Port Orford Cedar",
+              "aliases": [
+                "Port Orford Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Hinoki Cypress",
+              "aliases": [
+                "Hinoki Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Nootka Cypress",
+              "aliases": [
+                "Nootka Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Lawson Cypress",
+              "aliases": [
+                "Lawson Cypress Tree"
+              ]
+            },
+            {
+              "canonical": "Blue Atlas Cedar",
+              "aliases": [
+                "Blue Atlas Cedar Tree"
+              ]
+            },
+            {
+              "canonical": "Paperbark Maple",
+              "aliases": [
+                "Paperbark Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Bigleaf Maple",
+              "aliases": [
+                "Bigleaf Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Striped Maple",
+              "aliases": [
+                "Striped Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Vine Maple",
+              "aliases": [
+                "Vine Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Hedge Maple",
+              "aliases": [
+                "Hedge Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Field Maple",
+              "aliases": [
+                "Field Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Sycamore Maple",
+              "aliases": [
+                "Sycamore Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Amur Maple",
+              "aliases": [
+                "Amur Maple Tree"
+              ]
+            },
+            {
+              "canonical": "Gray Birch",
+              "aliases": [
+                "Gray Birch Tree"
+              ]
+            },
+            {
+              "canonical": "Melaleuca",
+              "aliases": [
+                "Melaleuca Tree",
+                "Paperbark"
+              ]
+            },
+            {
+              "canonical": "She Oak",
+              "aliases": [
+                "She Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Casuarina",
+              "aliases": [
+                "Casuarina Tree"
+              ]
+            },
+            {
+              "canonical": "Royal Poinciana",
+              "aliases": [
+                "Royal Poinciana Tree"
+              ]
+            },
+            {
+              "canonical": "Flame Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Silk Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Honey Mesquite",
+              "aliases": [
+                "Honey Mesquite Tree"
+              ]
+            },
+            {
+              "canonical": "Mesquite",
+              "aliases": [
+                "Mesquite Tree"
+              ]
+            },
+            {
+              "canonical": "Palo Verde",
+              "aliases": [
+                "Palo Verde Tree"
+              ]
+            },
+            {
+              "canonical": "Desert Willow",
+              "aliases": [
+                "Desert Willow Tree"
+              ]
+            },
+            {
+              "canonical": "Texas Ebony",
+              "aliases": [
+                "Texas Ebony Tree"
+              ]
+            },
+            {
+              "canonical": "Anacacho Orchid Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Texas Mountain Laurel",
+              "aliases": [
+                "Texas Mountain Laurel Tree"
+              ]
+            },
+            {
+              "canonical": "Yaupon",
+              "aliases": [
+                "Yaupon Tree"
+              ]
+            },
+            {
+              "canonical": "Possumhaw",
+              "aliases": [
+                "Possumhaw Tree"
+              ]
+            },
+            {
+              "canonical": "American Yellowwood",
+              "aliases": [
+                "American Yellowwood Tree"
+              ]
+            },
+            {
+              "canonical": "Cucumber Tree",
+              "aliases": []
+            },
+            {
+              "canonical": "Umbrella Magnolia",
+              "aliases": [
+                "Umbrella Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Bigleaf Magnolia",
+              "aliases": [
+                "Bigleaf Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Fraser Magnolia",
+              "aliases": [
+                "Fraser Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Sweetbay",
+              "aliases": [
+                "Sweetbay Tree"
+              ]
+            },
+            {
+              "canonical": "Lily Magnolia",
+              "aliases": [
+                "Lily Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Yulan Magnolia",
+              "aliases": [
+                "Yulan Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Campbell Magnolia",
+              "aliases": [
+                "Campbell Magnolia Tree"
+              ]
+            },
+            {
+              "canonical": "Whitebeam",
+              "aliases": [
+                "Whitebeam Tree"
+              ]
+            },
+            {
+              "canonical": "Wild Cherry",
+              "aliases": [
+                "Wild Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Bird Cherry",
+              "aliases": [
+                "Bird Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Sour Cherry",
+              "aliases": [
+                "Sour Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Sweet Cherry",
+              "aliases": [
+                "Sweet Cherry Tree"
+              ]
+            },
+            {
+              "canonical": "Damson",
+              "aliases": [
+                "Damson Tree"
+              ]
+            },
+            {
+              "canonical": "Greengage",
+              "aliases": [
+                "Greengage Tree"
+              ]
+            },
+            {
+              "canonical": "Quince",
+              "aliases": [
+                "Quince Tree"
+              ]
+            },
+            {
+              "canonical": "Medlar",
+              "aliases": [
+                "Medlar Tree"
+              ]
+            },
+            {
+              "canonical": "Loquat",
+              "aliases": [
+                "Loquat Tree"
+              ]
+            },
+            {
+              "canonical": "Kumquat",
+              "aliases": [
+                "Kumquat Tree"
+              ]
+            },
+            {
+              "canonical": "Tangerine",
+              "aliases": [
+                "Tangerine Tree"
+              ]
+            },
+            {
+              "canonical": "Clementine",
+              "aliases": [
+                "Clementine Tree"
+              ]
+            },
+            {
+              "canonical": "Nectarine",
+              "aliases": [
+                "Nectarine Tree"
+              ]
+            },
+            {
+              "canonical": "Macadamia",
+              "aliases": [
+                "Macadamia Tree"
+              ]
+            },
+            {
+              "canonical": "Cashew",
+              "aliases": [
+                "Cashew Tree"
+              ]
+            },
+            {
+              "canonical": "Pistachio",
+              "aliases": [
+                "Pistachio Tree"
+              ]
+            },
+            {
+              "canonical": "Brazil Nut",
+              "aliases": [
+                "Brazil Nut Tree"
+              ]
+            },
+            {
+              "canonical": "Hazelnut",
+              "aliases": [
+                "Hazelnut Tree",
+                "Hazel",
+                "Filbert",
+                "Filbert Tree"
+              ]
+            },
+            {
+              "canonical": "Mockernut Hickory",
+              "aliases": [
+                "Mockernut Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Bitternut Hickory",
+              "aliases": [
+                "Bitternut Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Shellbark Hickory",
+              "aliases": [
+                "Shellbark Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Black Hickory",
+              "aliases": [
+                "Black Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Water Hickory",
+              "aliases": [
+                "Water Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Nutmeg Hickory",
+              "aliases": [
+                "Nutmeg Hickory Tree"
+              ]
+            },
+            {
+              "canonical": "Shingle Oak",
+              "aliases": [
+                "Shingle Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Blackjack Oak",
+              "aliases": [
+                "Blackjack Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Chinkapin Oak",
+              "aliases": [
+                "Chinkapin Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Swamp White Oak",
+              "aliases": [
+                "Swamp White Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Swamp Chestnut Oak",
+              "aliases": [
+                "Swamp Chestnut Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Overcup Oak",
+              "aliases": [
+                "Overcup Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Shumard Oak",
+              "aliases": [
+                "Shumard Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Nuttall Oak",
+              "aliases": [
+                "Nuttall Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Laurel Oak",
+              "aliases": [
+                "Laurel Oak Tree"
+              ]
+            },
+            {
+              "canonical": "Cherrybark Oak",
+              "aliases": [
+                "Cherrybark Oak Tree"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-sports",
+          "category": "Sports",
+          "prompt": "List as many current MLB teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Arizona Diamondbacks",
+              "aliases": [
+                "Diamondbacks",
+                "D-backs",
+                "Dbacks",
+                "Arizona",
+                "ARI",
+                "AZ"
+              ]
+            },
+            {
+              "canonical": "Athletics",
+              "aliases": [
+                "A's",
+                "As",
+                "ATH",
+                "Oakland Athletics",
+                "Oakland A's",
+                "Oakland As",
+                "Sacramento Athletics"
+              ]
+            },
+            {
+              "canonical": "Atlanta Braves",
+              "aliases": [
+                "Braves",
+                "Atlanta",
+                "ATL"
+              ]
+            },
+            {
+              "canonical": "Baltimore Orioles",
+              "aliases": [
+                "Orioles",
+                "O's",
+                "Os",
+                "Baltimore",
+                "BAL"
+              ]
+            },
+            {
+              "canonical": "Boston Red Sox",
+              "aliases": [
+                "Red Sox",
+                "Redsox",
+                "Boston",
+                "BOS"
+              ]
+            },
+            {
+              "canonical": "Chicago Cubs",
+              "aliases": [
+                "Cubs",
+                "CHC",
+                "Cubbies"
+              ]
+            },
+            {
+              "canonical": "Chicago White Sox",
+              "aliases": [
+                "White Sox",
+                "Whitesox",
+                "CWS",
+                "CHW",
+                "ChiSox",
+                "Chi Sox"
+              ]
+            },
+            {
+              "canonical": "Cincinnati Reds",
+              "aliases": [
+                "Reds",
+                "Cincinnati",
+                "CIN"
+              ]
+            },
+            {
+              "canonical": "Cleveland Guardians",
+              "aliases": [
+                "Guardians",
+                "Cleveland",
+                "CLE",
+                "Cleveland Indians",
+                "Indians"
+              ]
+            },
+            {
+              "canonical": "Colorado Rockies",
+              "aliases": [
+                "Rockies",
+                "Colorado",
+                "COL"
+              ]
+            },
+            {
+              "canonical": "Detroit Tigers",
+              "aliases": [
+                "Tigers",
+                "Detroit",
+                "DET"
+              ]
+            },
+            {
+              "canonical": "Houston Astros",
+              "aliases": [
+                "Astros",
+                "Houston",
+                "HOU"
+              ]
+            },
+            {
+              "canonical": "Kansas City Royals",
+              "aliases": [
+                "Royals",
+                "Kansas City",
+                "KC",
+                "KCR"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Angels",
+              "aliases": [
+                "Angels",
+                "LA Angels",
+                "LAA",
+                "Anaheim Angels",
+                "Los Angeles Angels of Anaheim",
+                "California Angels",
+                "Halos"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Dodgers",
+              "aliases": [
+                "Dodgers",
+                "LA Dodgers",
+                "LAD",
+                "Brooklyn Dodgers"
+              ]
+            },
+            {
+              "canonical": "Miami Marlins",
+              "aliases": [
+                "Marlins",
+                "Miami",
+                "MIA",
+                "Florida Marlins"
+              ]
+            },
+            {
+              "canonical": "Milwaukee Brewers",
+              "aliases": [
+                "Brewers",
+                "Milwaukee",
+                "MIL",
+                "Brew Crew"
+              ]
+            },
+            {
+              "canonical": "Minnesota Twins",
+              "aliases": [
+                "Twins",
+                "Minnesota",
+                "MIN"
+              ]
+            },
+            {
+              "canonical": "New York Mets",
+              "aliases": [
+                "Mets",
+                "NY Mets",
+                "NYM"
+              ]
+            },
+            {
+              "canonical": "New York Yankees",
+              "aliases": [
+                "Yankees",
+                "Yanks",
+                "NY Yankees",
+                "NYY",
+                "Bronx Bombers"
+              ]
+            },
+            {
+              "canonical": "Philadelphia Phillies",
+              "aliases": [
+                "Phillies",
+                "Philly",
+                "Philadelphia",
+                "PHI"
+              ]
+            },
+            {
+              "canonical": "Pittsburgh Pirates",
+              "aliases": [
+                "Pirates",
+                "Pittsburgh",
+                "PIT",
+                "Bucs"
+              ]
+            },
+            {
+              "canonical": "San Diego Padres",
+              "aliases": [
+                "Padres",
+                "San Diego",
+                "SD",
+                "SDP"
+              ]
+            },
+            {
+              "canonical": "San Francisco Giants",
+              "aliases": [
+                "SF Giants",
+                "San Francisco",
+                "SF",
+                "SFG"
+              ]
+            },
+            {
+              "canonical": "Seattle Mariners",
+              "aliases": [
+                "Mariners",
+                "Seattle",
+                "SEA",
+                "M's"
+              ]
+            },
+            {
+              "canonical": "St. Louis Cardinals",
+              "aliases": [
+                "Cardinals",
+                "Cards",
+                "Saint Louis Cardinals",
+                "STL"
+              ]
+            },
+            {
+              "canonical": "Tampa Bay Rays",
+              "aliases": [
+                "Rays",
+                "Tampa Bay",
+                "TB",
+                "TBR",
+                "Tampa Bay Devil Rays",
+                "Devil Rays"
+              ]
+            },
+            {
+              "canonical": "Texas Rangers",
+              "aliases": [
+                "Rangers",
+                "Texas",
+                "TEX"
+              ]
+            },
+            {
+              "canonical": "Toronto Blue Jays",
+              "aliases": [
+                "Blue Jays",
+                "Bluejays",
+                "Jays",
+                "Toronto",
+                "TOR"
+              ]
+            },
+            {
+              "canonical": "Washington Nationals",
+              "aliases": [
+                "Nationals",
+                "Nats",
+                "Washington",
+                "WSH",
+                "WSN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from Harry Potter as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Hannah Abbott",
+              "aliases": []
+            },
+            {
+              "canonical": "Ludo Bagman",
+              "aliases": []
+            },
+            {
+              "canonical": "Bathilda Bagshot",
+              "aliases": []
+            },
+            {
+              "canonical": "Katie Bell",
+              "aliases": [
+                "Katie"
+              ]
+            },
+            {
+              "canonical": "Cuthbert Binns",
+              "aliases": []
+            },
+            {
+              "canonical": "Regulus Black",
+              "aliases": []
+            },
+            {
+              "canonical": "Sirius Black",
+              "aliases": [
+                "Sirius",
+                "Padfoot",
+                "Snuffles"
+              ]
+            },
+            {
+              "canonical": "Susan Bones",
+              "aliases": []
+            },
+            {
+              "canonical": "Terry Boot",
+              "aliases": []
+            },
+            {
+              "canonical": "Lavender Brown",
+              "aliases": [
+                "Lavender"
+              ]
+            },
+            {
+              "canonical": "Frank Bryce",
+              "aliases": []
+            },
+            {
+              "canonical": "Charity Burbage",
+              "aliases": []
+            },
+            {
+              "canonical": "Alecto Carrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Amycus Carrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Cho Chang",
+              "aliases": [
+                "Cho"
+              ]
+            },
+            {
+              "canonical": "Michael Corner",
+              "aliases": []
+            },
+            {
+              "canonical": "Vincent Crabbe",
+              "aliases": [
+                "Crabbe"
+              ]
+            },
+            {
+              "canonical": "Colin Creevey",
+              "aliases": [
+                "Colin"
+              ]
+            },
+            {
+              "canonical": "Bartemius Crouch Sr",
+              "aliases": []
+            },
+            {
+              "canonical": "Barty Crouch Jr",
+              "aliases": []
+            },
+            {
+              "canonical": "John Dawlish",
+              "aliases": []
+            },
+            {
+              "canonical": "Fleur Delacour",
+              "aliases": [
+                "Fleur"
+              ]
+            },
+            {
+              "canonical": "Dedalus Diggle",
+              "aliases": []
+            },
+            {
+              "canonical": "Amos Diggory",
+              "aliases": []
+            },
+            {
+              "canonical": "Cedric Diggory",
+              "aliases": [
+                "Cedric"
+              ]
+            },
+            {
+              "canonical": "Elphias Doge",
+              "aliases": []
+            },
+            {
+              "canonical": "Antonin Dolohov",
+              "aliases": []
+            },
+            {
+              "canonical": "Aberforth Dumbledore",
+              "aliases": [
+                "Aberforth"
+              ]
+            },
+            {
+              "canonical": "Albus Dumbledore",
+              "aliases": [
+                "Dumbledore",
+                "Albus",
+                "Professor Dumbledore",
+                "Headmaster Dumbledore"
+              ]
+            },
+            {
+              "canonical": "Ariana Dumbledore",
+              "aliases": []
+            },
+            {
+              "canonical": "Dudley Dursley",
+              "aliases": [
+                "Dudley"
+              ]
+            },
+            {
+              "canonical": "Marge Dursley",
+              "aliases": [
+                "Aunt Marge",
+                "Marge"
+              ]
+            },
+            {
+              "canonical": "Petunia Dursley",
+              "aliases": [
+                "Petunia",
+                "Aunt Petunia"
+              ]
+            },
+            {
+              "canonical": "Vernon Dursley",
+              "aliases": [
+                "Vernon",
+                "Uncle Vernon"
+              ]
+            },
+            {
+              "canonical": "Marietta Edgecombe",
+              "aliases": []
+            },
+            {
+              "canonical": "Arabella Figg",
+              "aliases": []
+            },
+            {
+              "canonical": "Argus Filch",
+              "aliases": [
+                "Filch"
+              ]
+            },
+            {
+              "canonical": "Justin Finch-Fletchley",
+              "aliases": []
+            },
+            {
+              "canonical": "Seamus Finnigan",
+              "aliases": [
+                "Seamus"
+              ]
+            },
+            {
+              "canonical": "Mundungus Fletcher",
+              "aliases": []
+            },
+            {
+              "canonical": "Filius Flitwick",
+              "aliases": [
+                "Flitwick",
+                "Professor Flitwick"
+              ]
+            },
+            {
+              "canonical": "Cornelius Fudge",
+              "aliases": [
+                "Fudge",
+                "Minister Fudge"
+              ]
+            },
+            {
+              "canonical": "Anthony Goldstein",
+              "aliases": []
+            },
+            {
+              "canonical": "Gregory Goyle",
+              "aliases": [
+                "Goyle"
+              ]
+            },
+            {
+              "canonical": "Hermione Granger",
+              "aliases": [
+                "Hermione",
+                "Hermione Jean Granger"
+              ]
+            },
+            {
+              "canonical": "Hugo Granger-Weasley",
+              "aliases": []
+            },
+            {
+              "canonical": "Rose Granger-Weasley",
+              "aliases": []
+            },
+            {
+              "canonical": "Percival Graves",
+              "aliases": []
+            },
+            {
+              "canonical": "Astoria Greengrass",
+              "aliases": []
+            },
+            {
+              "canonical": "Fenrir Greyback",
+              "aliases": [
+                "Greyback",
+                "Fenrir"
+              ]
+            },
+            {
+              "canonical": "Gellert Grindelwald",
+              "aliases": [
+                "Grindelwald"
+              ]
+            },
+            {
+              "canonical": "Wilhelmina Grubbly-Plank",
+              "aliases": []
+            },
+            {
+              "canonical": "Godric Gryffindor",
+              "aliases": [
+                "Gryffindor"
+              ]
+            },
+            {
+              "canonical": "Rubeus Hagrid",
+              "aliases": [
+                "Hagrid",
+                "Professor Hagrid"
+              ]
+            },
+            {
+              "canonical": "Rolanda Hooch",
+              "aliases": []
+            },
+            {
+              "canonical": "Mafalda Hopkirk",
+              "aliases": []
+            },
+            {
+              "canonical": "Helga Hufflepuff",
+              "aliases": [
+                "Hufflepuff"
+              ]
+            },
+            {
+              "canonical": "Angelina Johnson",
+              "aliases": [
+                "Angelina"
+              ]
+            },
+            {
+              "canonical": "Lee Jordan",
+              "aliases": [
+                "Lee"
+              ]
+            },
+            {
+              "canonical": "Bertha Jorkins",
+              "aliases": []
+            },
+            {
+              "canonical": "Igor Karkaroff",
+              "aliases": []
+            },
+            {
+              "canonical": "Viktor Krum",
+              "aliases": [
+                "Krum",
+                "Victor Krum"
+              ]
+            },
+            {
+              "canonical": "Bellatrix Lestrange",
+              "aliases": [
+                "Bellatrix",
+                "Bella Lestrange"
+              ]
+            },
+            {
+              "canonical": "Gilderoy Lockhart",
+              "aliases": [
+                "Lockhart",
+                "Professor Lockhart"
+              ]
+            },
+            {
+              "canonical": "Augusta Longbottom",
+              "aliases": []
+            },
+            {
+              "canonical": "Neville Longbottom",
+              "aliases": [
+                "Neville"
+              ]
+            },
+            {
+              "canonical": "Luna Lovegood",
+              "aliases": [
+                "Luna"
+              ]
+            },
+            {
+              "canonical": "Xenophilius Lovegood",
+              "aliases": [
+                "Xenophilius"
+              ]
+            },
+            {
+              "canonical": "Remus Lupin",
+              "aliases": [
+                "Lupin",
+                "Professor Lupin",
+                "Moony"
+              ]
+            },
+            {
+              "canonical": "Teddy Lupin",
+              "aliases": []
+            },
+            {
+              "canonical": "Ernie Macmillan",
+              "aliases": []
+            },
+            {
+              "canonical": "Walden Macnair",
+              "aliases": []
+            },
+            {
+              "canonical": "Draco Malfoy",
+              "aliases": [
+                "Draco",
+                "Malfoy"
+              ]
+            },
+            {
+              "canonical": "Lucius Malfoy",
+              "aliases": [
+                "Lucius"
+              ]
+            },
+            {
+              "canonical": "Narcissa Malfoy",
+              "aliases": [
+                "Narcissa"
+              ]
+            },
+            {
+              "canonical": "Olympe Maxime",
+              "aliases": []
+            },
+            {
+              "canonical": "Minerva McGonagall",
+              "aliases": [
+                "McGonagall",
+                "Professor McGonagall",
+                "Minerva"
+              ]
+            },
+            {
+              "canonical": "Cormac McLaggen",
+              "aliases": [
+                "McLaggen"
+              ]
+            },
+            {
+              "canonical": "Alastor Moody",
+              "aliases": [
+                "Moody",
+                "Mad-Eye Moody",
+                "Mad-Eye"
+              ]
+            },
+            {
+              "canonical": "Garrick Ollivander",
+              "aliases": []
+            },
+            {
+              "canonical": "Pansy Parkinson",
+              "aliases": [
+                "Pansy"
+              ]
+            },
+            {
+              "canonical": "Padma Patil",
+              "aliases": [
+                "Padma"
+              ]
+            },
+            {
+              "canonical": "Parvati Patil",
+              "aliases": [
+                "Parvati"
+              ]
+            },
+            {
+              "canonical": "Peter Pettigrew",
+              "aliases": [
+                "Pettigrew",
+                "Wormtail",
+                "Scabbers"
+              ]
+            },
+            {
+              "canonical": "Irma Pince",
+              "aliases": []
+            },
+            {
+              "canonical": "Poppy Pomfrey",
+              "aliases": []
+            },
+            {
+              "canonical": "Harry Potter",
+              "aliases": [
+                "Harry",
+                "The Boy Who Lived"
+              ]
+            },
+            {
+              "canonical": "James Potter",
+              "aliases": [
+                "James",
+                "Prongs"
+              ]
+            },
+            {
+              "canonical": "Lily Potter",
+              "aliases": [
+                "Lily",
+                "Lily Evans"
+              ]
+            },
+            {
+              "canonical": "Quirinus Quirrell",
+              "aliases": [
+                "Quirrell",
+                "Professor Quirrell"
+              ]
+            },
+            {
+              "canonical": "Rowena Ravenclaw",
+              "aliases": [
+                "Ravenclaw"
+              ]
+            },
+            {
+              "canonical": "Augustus Rookwood",
+              "aliases": []
+            },
+            {
+              "canonical": "Thorfinn Rowle",
+              "aliases": []
+            },
+            {
+              "canonical": "Newt Scamander",
+              "aliases": [
+                "Newt"
+              ]
+            },
+            {
+              "canonical": "Rufus Scrimgeour",
+              "aliases": []
+            },
+            {
+              "canonical": "Kingsley Shacklebolt",
+              "aliases": [
+                "Kingsley",
+                "Shacklebolt"
+              ]
+            },
+            {
+              "canonical": "Stan Shunpike",
+              "aliases": []
+            },
+            {
+              "canonical": "Rita Skeeter",
+              "aliases": [
+                "Rita",
+                "Skeeter"
+              ]
+            },
+            {
+              "canonical": "Horace Slughorn",
+              "aliases": [
+                "Slughorn",
+                "Professor Slughorn"
+              ]
+            },
+            {
+              "canonical": "Salazar Slytherin",
+              "aliases": [
+                "Slytherin"
+              ]
+            },
+            {
+              "canonical": "Hepzibah Smith",
+              "aliases": []
+            },
+            {
+              "canonical": "Zacharias Smith",
+              "aliases": []
+            },
+            {
+              "canonical": "Severus Snape",
+              "aliases": [
+                "Snape",
+                "Professor Snape",
+                "Severus"
+              ]
+            },
+            {
+              "canonical": "Alicia Spinnet",
+              "aliases": []
+            },
+            {
+              "canonical": "Pomona Sprout",
+              "aliases": [
+                "Sprout",
+                "Professor Sprout"
+              ]
+            },
+            {
+              "canonical": "Dean Thomas",
+              "aliases": [
+                "Dean"
+              ]
+            },
+            {
+              "canonical": "Pius Thicknesse",
+              "aliases": []
+            },
+            {
+              "canonical": "Andromeda Tonks",
+              "aliases": []
+            },
+            {
+              "canonical": "Nymphadora Tonks",
+              "aliases": [
+                "Tonks",
+                "Nymphadora"
+              ]
+            },
+            {
+              "canonical": "Ted Tonks",
+              "aliases": []
+            },
+            {
+              "canonical": "Sybill Trelawney",
+              "aliases": [
+                "Trelawney",
+                "Professor Trelawney"
+              ]
+            },
+            {
+              "canonical": "Dolores Umbridge",
+              "aliases": [
+                "Umbridge",
+                "Professor Umbridge"
+              ]
+            },
+            {
+              "canonical": "Voldemort",
+              "aliases": [
+                "Lord Voldemort",
+                "Tom Riddle",
+                "Tom Marvolo Riddle",
+                "You Know Who",
+                "He Who Must Not Be Named",
+                "The Dark Lord",
+                "Dark Lord"
+              ]
+            },
+            {
+              "canonical": "Arthur Weasley",
+              "aliases": [
+                "Arthur",
+                "Mr Weasley"
+              ]
+            },
+            {
+              "canonical": "Bill Weasley",
+              "aliases": [
+                "Bill"
+              ]
+            },
+            {
+              "canonical": "Charlie Weasley",
+              "aliases": [
+                "Charlie"
+              ]
+            },
+            {
+              "canonical": "Fred Weasley",
+              "aliases": [
+                "Fred"
+              ]
+            },
+            {
+              "canonical": "George Weasley",
+              "aliases": [
+                "George"
+              ]
+            },
+            {
+              "canonical": "Ginny Weasley",
+              "aliases": [
+                "Ginny",
+                "Ginevra Weasley",
+                "Ginevra Molly Weasley"
+              ]
+            },
+            {
+              "canonical": "Molly Weasley",
+              "aliases": [
+                "Molly",
+                "Mrs Weasley"
+              ]
+            },
+            {
+              "canonical": "Percy Weasley",
+              "aliases": [
+                "Percy"
+              ]
+            },
+            {
+              "canonical": "Ron Weasley",
+              "aliases": [
+                "Ron",
+                "Ronald Weasley",
+                "Ronald Bilius Weasley"
+              ]
+            },
+            {
+              "canonical": "Oliver Wood",
+              "aliases": [
+                "Wood"
+              ]
+            },
+            {
+              "canonical": "Corban Yaxley",
+              "aliases": []
+            },
+            {
+              "canonical": "Blaise Zabini",
+              "aliases": [
+                "Zabini"
+              ]
+            },
+            {
+              "canonical": "Aragog",
+              "aliases": []
+            },
+            {
+              "canonical": "The Bloody Baron",
+              "aliases": [
+                "Bloody Baron"
+              ]
+            },
+            {
+              "canonical": "Dobby",
+              "aliases": [
+                "Dobby the House Elf"
+              ]
+            },
+            {
+              "canonical": "The Fat Friar",
+              "aliases": [
+                "Fat Friar"
+              ]
+            },
+            {
+              "canonical": "Fawkes",
+              "aliases": [
+                "Fawkes the Phoenix"
+              ]
+            },
+            {
+              "canonical": "Firenze",
+              "aliases": [
+                "Firenze the Centaur"
+              ]
+            },
+            {
+              "canonical": "The Grey Lady",
+              "aliases": [
+                "Grey Lady",
+                "Helena Ravenclaw"
+              ]
+            },
+            {
+              "canonical": "Griphook",
+              "aliases": []
+            },
+            {
+              "canonical": "Hedwig",
+              "aliases": [
+                "Hedwig the Owl"
+              ]
+            },
+            {
+              "canonical": "Kreacher",
+              "aliases": []
+            },
+            {
+              "canonical": "Muriel",
+              "aliases": []
+            },
+            {
+              "canonical": "Nagini",
+              "aliases": []
+            },
+            {
+              "canonical": "Nearly Headless Nick",
+              "aliases": [
+                "Nick",
+                "Sir Nicholas",
+                "Sir Nicholas de Mimsy-Porpington",
+                "Nicholas de Mimsy Porpington"
+              ]
+            },
+            {
+              "canonical": "Peeves",
+              "aliases": [
+                "Peeves the Poltergeist"
+              ]
+            },
+            {
+              "canonical": "Madam Rosmerta",
+              "aliases": []
+            },
+            {
+              "canonical": "Tom",
+              "aliases": [
+                "Tom the Innkeeper"
+              ]
+            },
+            {
+              "canonical": "Winky",
+              "aliases": []
+            },
+            {
+              "canonical": "Moaning Myrtle",
+              "aliases": [
+                "Myrtle",
+                "Myrtle Warren"
+              ]
+            },
+            {
+              "canonical": "Buckbeak",
+              "aliases": [
+                "Buckbeak the Hippogriff"
+              ]
+            },
+            {
+              "canonical": "Fluffy",
+              "aliases": [
+                "Fluffy the Three Headed Dog"
+              ]
+            },
+            {
+              "canonical": "Fang",
+              "aliases": [
+                "Fang the Dog"
+              ]
+            },
+            {
+              "canonical": "Crookshanks",
+              "aliases": []
+            },
+            {
+              "canonical": "Mrs. Norris",
+              "aliases": [
+                "Norris"
+              ]
+            },
+            {
+              "canonical": "Norbert",
+              "aliases": [
+                "Norberta",
+                "Norbert the Dragon"
+              ]
+            },
+            {
+              "canonical": "Grawp",
+              "aliases": [
+                "Grawp the Giant"
+              ]
+            },
+            {
+              "canonical": "Trevor",
+              "aliases": [
+                "Trevor the Toad"
+              ]
+            },
+            {
+              "canonical": "Pigwidgeon",
+              "aliases": [
+                "Pig",
+                "Pigwidgeon the Owl"
+              ]
+            },
+            {
+              "canonical": "Errol",
+              "aliases": [
+                "Errol the Owl"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many books in The Chronicles of Narnia as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "The Lion, the Witch and the Wardrobe",
+              "aliases": [
+                "Lion Witch and the Wardrobe",
+                "The Lion Witch and the Wardrobe",
+                "Lion, the Witch and the Wardrobe",
+                "LWW"
+              ]
+            },
+            {
+              "canonical": "Prince Caspian",
+              "aliases": [
+                "Prince Caspian: The Return to Narnia",
+                "The Return to Narnia"
+              ]
+            },
+            {
+              "canonical": "The Voyage of the Dawn Treader",
+              "aliases": [
+                "Voyage of the Dawn Treader",
+                "Dawn Treader"
+              ]
+            },
+            {
+              "canonical": "The Silver Chair",
+              "aliases": [
+                "Silver Chair"
+              ]
+            },
+            {
+              "canonical": "The Horse and His Boy",
+              "aliases": [
+                "Horse and His Boy",
+                "A Horse and His Boy"
+              ]
+            },
+            {
+              "canonical": "The Magician's Nephew",
+              "aliases": [
+                "Magician's Nephew",
+                "Magicians Nephew",
+                "The Magicians Nephew"
+              ]
+            },
+            {
+              "canonical": "The Last Battle",
+              "aliases": [
+                "Last Battle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many gifts in the song The Twelve Days of Christmas as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Partridge in a Pear Tree",
+              "aliases": [
+                "A Partridge in a Pear Tree",
+                "Partridge"
+              ]
+            },
+            {
+              "canonical": "Turtle Doves",
+              "aliases": [
+                "Two Turtle Doves",
+                "2 Turtle Doves",
+                "Turtle Dove",
+                "Turtledoves"
+              ]
+            },
+            {
+              "canonical": "French Hens",
+              "aliases": [
+                "Three French Hens",
+                "3 French Hens",
+                "French Hen"
+              ]
+            },
+            {
+              "canonical": "Calling Birds",
+              "aliases": [
+                "Four Calling Birds",
+                "4 Calling Birds",
+                "Calling Bird",
+                "Colly Birds",
+                "Four Colly Birds",
+                "Colly Bird"
+              ]
+            },
+            {
+              "canonical": "Gold Rings",
+              "aliases": [
+                "Five Gold Rings",
+                "5 Gold Rings",
+                "Golden Rings",
+                "Five Golden Rings",
+                "5 Golden Rings",
+                "Gold Ring"
+              ]
+            },
+            {
+              "canonical": "Geese a-Laying",
+              "aliases": [
+                "Six Geese a-Laying",
+                "6 Geese a-Laying",
+                "Geese Laying",
+                "Geese"
+              ]
+            },
+            {
+              "canonical": "Swans a-Swimming",
+              "aliases": [
+                "Seven Swans a-Swimming",
+                "7 Swans a-Swimming",
+                "Swans Swimming",
+                "Swans"
+              ]
+            },
+            {
+              "canonical": "Maids a-Milking",
+              "aliases": [
+                "Eight Maids a-Milking",
+                "8 Maids a-Milking",
+                "Maids Milking",
+                "Maids"
+              ]
+            },
+            {
+              "canonical": "Ladies Dancing",
+              "aliases": [
+                "Nine Ladies Dancing",
+                "9 Ladies Dancing",
+                "Ladies"
+              ]
+            },
+            {
+              "canonical": "Lords a-Leaping",
+              "aliases": [
+                "Ten Lords a-Leaping",
+                "10 Lords a-Leaping",
+                "Lords Leaping",
+                "Lords"
+              ]
+            },
+            {
+              "canonical": "Pipers Piping",
+              "aliases": [
+                "Eleven Pipers Piping",
+                "11 Pipers Piping",
+                "Pipers"
+              ]
+            },
+            {
+              "canonical": "Drummers Drumming",
+              "aliases": [
+                "Twelve Drummers Drumming",
+                "12 Drummers Drumming",
+                "Drummers"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
