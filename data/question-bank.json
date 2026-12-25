@@ -27049,6 +27049,479 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "id": "2026-12-25-history",
+          "category": "History",
+          "prompt": "List as many of the ten plagues of Egypt as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Blood",
+              "aliases": [
+                "Water into Blood",
+                "Water to Blood",
+                "Nile to Blood",
+                "Nile into Blood",
+                "River of Blood",
+                "Waters turned to Blood",
+                "Plague of Blood",
+                "The Nile turned to Blood"
+              ]
+            },
+            {
+              "canonical": "Frogs",
+              "aliases": [
+                "Plague of Frogs",
+                "Invasion of Frogs",
+                "Frog"
+              ]
+            },
+            {
+              "canonical": "Gnats",
+              "aliases": [
+                "Lice",
+                "Plague of Gnats",
+                "Plague of Lice",
+                "Gnats from the Dust",
+                "Lice from the Dust",
+                "Gnat"
+              ]
+            },
+            {
+              "canonical": "Flies",
+              "aliases": [
+                "Swarms of Flies",
+                "Plague of Flies",
+                "Wild Animals",
+                "Hordes of Wild Animals",
+                "Fly"
+              ]
+            },
+            {
+              "canonical": "Livestock Pestilence",
+              "aliases": [
+                "Pestilence of Livestock",
+                "Livestock Disease",
+                "Death of Livestock",
+                "Plague on Livestock",
+                "Diseased Livestock",
+                "Pestilence",
+                "Murrain"
+              ]
+            },
+            {
+              "canonical": "Boils",
+              "aliases": [
+                "Plague of Boils",
+                "Festering Boils",
+                "Boil"
+              ]
+            },
+            {
+              "canonical": "Hail",
+              "aliases": [
+                "Plague of Hail",
+                "Hailstorm",
+                "Storm of Hail",
+                "Hail and Fire"
+              ]
+            },
+            {
+              "canonical": "Locusts",
+              "aliases": [
+                "Plague of Locusts",
+                "Swarms of Locusts",
+                "Locust"
+              ]
+            },
+            {
+              "canonical": "Darkness",
+              "aliases": [
+                "Three Days of Darkness",
+                "Plague of Darkness",
+                "Egyptian Darkness"
+              ]
+            },
+            {
+              "canonical": "Death of the Firstborn",
+              "aliases": [
+                "Death of the First Born",
+                "Killing of the Firstborn",
+                "Firstborn",
+                "First Born",
+                "Death of Firstborn",
+                "Slaying of the Firstborn"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-geography",
+          "category": "Geography",
+          "prompt": "List as many of the five boroughs of New York City as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Manhattan",
+              "aliases": [
+                "New York County",
+                "Borough of Manhattan"
+              ]
+            },
+            {
+              "canonical": "Brooklyn",
+              "aliases": [
+                "Kings County",
+                "Borough of Brooklyn"
+              ]
+            },
+            {
+              "canonical": "Queens",
+              "aliases": [
+                "Queens County",
+                "Borough of Queens"
+              ]
+            },
+            {
+              "canonical": "The Bronx",
+              "aliases": [
+                "Bronx",
+                "Bronx County",
+                "Borough of the Bronx",
+                "The Bronx County"
+              ]
+            },
+            {
+              "canonical": "Staten Island",
+              "aliases": [
+                "Richmond County",
+                "Borough of Staten Island",
+                "Borough of Richmond",
+                "Staten Is"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many of the five traditional human senses as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Sight",
+              "aliases": [
+                "Vision",
+                "Eyesight",
+                "Seeing",
+                "Sense of Sight",
+                "Sense of Vision"
+              ]
+            },
+            {
+              "canonical": "Hearing",
+              "aliases": [
+                "Hearing Sense",
+                "Sense of Hearing",
+                "Audition"
+              ]
+            },
+            {
+              "canonical": "Smell",
+              "aliases": [
+                "Smelling",
+                "Scent",
+                "Sense of Smell",
+                "Olfaction"
+              ]
+            },
+            {
+              "canonical": "Taste",
+              "aliases": [
+                "Tasting",
+                "Sense of Taste",
+                "Gustation"
+              ]
+            },
+            {
+              "canonical": "Touch",
+              "aliases": [
+                "Touching",
+                "Sense of Touch",
+                "Feeling",
+                "Tactition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-sports",
+          "category": "Sports",
+          "prompt": "Name as many standard positions in ice hockey as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Center",
+              "aliases": [
+                "Centre",
+                "Center Ice",
+                "Centre Ice",
+                "C"
+              ]
+            },
+            {
+              "canonical": "Left Wing",
+              "aliases": [
+                "Left Winger",
+                "LW",
+                "Left Wing Forward"
+              ]
+            },
+            {
+              "canonical": "Right Wing",
+              "aliases": [
+                "Right Winger",
+                "RW",
+                "Right Wing Forward"
+              ]
+            },
+            {
+              "canonical": "Defenseman",
+              "aliases": [
+                "Defenceman",
+                "Defense",
+                "Defence",
+                "Defensemen",
+                "Defencemen",
+                "D",
+                "Blueliner",
+                "Left Defense",
+                "Right Defense",
+                "Left Defence",
+                "Right Defence"
+              ]
+            },
+            {
+              "canonical": "Goaltender",
+              "aliases": [
+                "Goalie",
+                "Goalkeeper",
+                "Goal Keeper",
+                "Netminder",
+                "G",
+                "Goal tender"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from the original 1994 animated film The Lion King as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Simba",
+              "aliases": [
+                "Young Simba",
+                "Adult Simba",
+                "King Simba"
+              ]
+            },
+            {
+              "canonical": "Mufasa",
+              "aliases": [
+                "King Mufasa",
+                "Mufasa's Ghost"
+              ]
+            },
+            {
+              "canonical": "Scar",
+              "aliases": [
+                "Uncle Scar"
+              ]
+            },
+            {
+              "canonical": "Nala",
+              "aliases": [
+                "Young Nala",
+                "Adult Nala",
+                "Queen Nala"
+              ]
+            },
+            {
+              "canonical": "Timon",
+              "aliases": []
+            },
+            {
+              "canonical": "Pumbaa",
+              "aliases": [
+                "Pumba",
+                "Pumbaa the Warthog"
+              ]
+            },
+            {
+              "canonical": "Rafiki",
+              "aliases": []
+            },
+            {
+              "canonical": "Zazu",
+              "aliases": []
+            },
+            {
+              "canonical": "Sarabi",
+              "aliases": [
+                "Queen Sarabi"
+              ]
+            },
+            {
+              "canonical": "Shenzi",
+              "aliases": []
+            },
+            {
+              "canonical": "Banzai",
+              "aliases": [
+                "Banzai the Hyena"
+              ]
+            },
+            {
+              "canonical": "Ed",
+              "aliases": [
+                "Ed the Hyena"
+              ]
+            },
+            {
+              "canonical": "Sarafina",
+              "aliases": [
+                "Sarafina Nala's Mother"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-arts",
+          "category": "Arts & Literature",
+          "prompt": "List as many of the five books of the Torah as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Genesis",
+              "aliases": [
+                "Book of Genesis",
+                "Bereshit",
+                "Beresheet",
+                "Gen"
+              ]
+            },
+            {
+              "canonical": "Exodus",
+              "aliases": [
+                "Book of Exodus",
+                "Shemot",
+                "Exod",
+                "Ex"
+              ]
+            },
+            {
+              "canonical": "Leviticus",
+              "aliases": [
+                "Book of Leviticus",
+                "Vayikra",
+                "Lev"
+              ]
+            },
+            {
+              "canonical": "Numbers",
+              "aliases": [
+                "Book of Numbers",
+                "Bemidbar",
+                "Bamidbar",
+                "Num"
+              ]
+            },
+            {
+              "canonical": "Deuteronomy",
+              "aliases": [
+                "Book of Deuteronomy",
+                "Devarim",
+                "Deut"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-general",
+          "category": "General Knowledge",
+          "prompt": "List as many of the eight main compass directions as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "North",
+              "aliases": [
+                "N"
+              ]
+            },
+            {
+              "canonical": "Northeast",
+              "aliases": [
+                "NE",
+                "N.E.",
+                "North East",
+                "North-East"
+              ]
+            },
+            {
+              "canonical": "East",
+              "aliases": [
+                "E"
+              ]
+            },
+            {
+              "canonical": "Southeast",
+              "aliases": [
+                "SE",
+                "S.E.",
+                "South East",
+                "South-East"
+              ]
+            },
+            {
+              "canonical": "South",
+              "aliases": [
+                "S"
+              ]
+            },
+            {
+              "canonical": "Southwest",
+              "aliases": [
+                "SW",
+                "S.W.",
+                "South West",
+                "South-West"
+              ]
+            },
+            {
+              "canonical": "West",
+              "aliases": [
+                "W"
+              ]
+            },
+            {
+              "canonical": "Northwest",
+              "aliases": [
+                "NW",
+                "N.W.",
+                "North West",
+                "North-West"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
