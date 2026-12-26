@@ -27522,6 +27522,3681 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "questions": [
+        {
+          "id": "2026-12-26-history",
+          "category": "History",
+          "prompt": "Name as many wives of U.S. presidents who served as first lady as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Martha Washington",
+              "aliases": [
+                "Martha",
+                "Martha Dandridge",
+                "Martha Dandridge Custis",
+                "Lady Washington"
+              ]
+            },
+            {
+              "canonical": "Abigail Adams",
+              "aliases": [
+                "Abigail",
+                "Abigail Smith",
+                "Abigail Smith Adams"
+              ]
+            },
+            {
+              "canonical": "Dolley Madison",
+              "aliases": [
+                "Dolley",
+                "Dolly Madison",
+                "Dolly",
+                "Dolley Payne",
+                "Dolley Payne Todd",
+                "Dolley Todd"
+              ]
+            },
+            {
+              "canonical": "Elizabeth Monroe",
+              "aliases": [
+                "Elizabeth Kortright",
+                "Eliza Monroe"
+              ]
+            },
+            {
+              "canonical": "Louisa Adams",
+              "aliases": [
+                "Louisa",
+                "Louisa Catherine Adams",
+                "Louisa Johnson",
+                "Louisa Catherine Johnson"
+              ]
+            },
+            {
+              "canonical": "Anna Harrison",
+              "aliases": [
+                "Anna",
+                "Anna Symmes",
+                "Anna Tuthill Symmes"
+              ]
+            },
+            {
+              "canonical": "Letitia Tyler",
+              "aliases": [
+                "Letitia",
+                "Letitia Christian",
+                "Letitia Christian Tyler"
+              ]
+            },
+            {
+              "canonical": "Julia Tyler",
+              "aliases": [
+                "Julia Gardiner",
+                "Julia Gardiner Tyler"
+              ]
+            },
+            {
+              "canonical": "Sarah Polk",
+              "aliases": [
+                "Sarah Childress",
+                "Sarah Childress Polk"
+              ]
+            },
+            {
+              "canonical": "Margaret Taylor",
+              "aliases": [
+                "Peggy Taylor",
+                "Margaret Smith",
+                "Margaret Mackall Smith"
+              ]
+            },
+            {
+              "canonical": "Abigail Fillmore",
+              "aliases": [
+                "Abigail Powers",
+                "Abigail Powers Fillmore"
+              ]
+            },
+            {
+              "canonical": "Jane Pierce",
+              "aliases": [
+                "Jane Appleton",
+                "Jane Means Appleton"
+              ]
+            },
+            {
+              "canonical": "Mary Todd Lincoln",
+              "aliases": [
+                "Mary Lincoln",
+                "Mary Todd",
+                "Mary Ann Todd"
+              ]
+            },
+            {
+              "canonical": "Eliza Johnson",
+              "aliases": [
+                "Eliza McCardle",
+                "Eliza McCardle Johnson"
+              ]
+            },
+            {
+              "canonical": "Julia Grant",
+              "aliases": [
+                "Julia Dent",
+                "Julia Dent Grant",
+                "Julia Boggs Dent"
+              ]
+            },
+            {
+              "canonical": "Lucy Hayes",
+              "aliases": [
+                "Lucy Webb",
+                "Lucy Webb Hayes"
+              ]
+            },
+            {
+              "canonical": "Lucretia Garfield",
+              "aliases": [
+                "Lucretia",
+                "Lucretia Rudolph",
+                "Lucretia Rudolph Garfield",
+                "Crete Garfield"
+              ]
+            },
+            {
+              "canonical": "Frances Cleveland",
+              "aliases": [
+                "Frances Folsom",
+                "Frances Folsom Cleveland",
+                "Frank Cleveland"
+              ]
+            },
+            {
+              "canonical": "Caroline Harrison",
+              "aliases": [
+                "Caroline Scott",
+                "Caroline Lavinia Scott",
+                "Carrie Harrison"
+              ]
+            },
+            {
+              "canonical": "Ida McKinley",
+              "aliases": [
+                "Ida Saxton",
+                "Ida Saxton McKinley"
+              ]
+            },
+            {
+              "canonical": "Edith Roosevelt",
+              "aliases": [
+                "Edith Carow",
+                "Edith Kermit Carow",
+                "Edith Kermit Roosevelt"
+              ]
+            },
+            {
+              "canonical": "Helen Taft",
+              "aliases": [
+                "Nellie Taft",
+                "Helen Herron",
+                "Helen Herron Taft",
+                "Nellie Herron Taft"
+              ]
+            },
+            {
+              "canonical": "Ellen Wilson",
+              "aliases": [
+                "Ellen Axson",
+                "Ellen Louise Axson",
+                "Ellen Axson Wilson"
+              ]
+            },
+            {
+              "canonical": "Edith Wilson",
+              "aliases": [
+                "Edith Bolling",
+                "Edith Bolling Galt",
+                "Edith Galt Wilson",
+                "Edith Bolling Wilson"
+              ]
+            },
+            {
+              "canonical": "Florence Harding",
+              "aliases": [
+                "Florence Kling",
+                "Florence Kling Harding",
+                "Florence Mabel Kling"
+              ]
+            },
+            {
+              "canonical": "Grace Coolidge",
+              "aliases": [
+                "Grace Goodhue",
+                "Grace Anna Goodhue"
+              ]
+            },
+            {
+              "canonical": "Lou Hoover",
+              "aliases": [
+                "Lou Henry",
+                "Lou Henry Hoover"
+              ]
+            },
+            {
+              "canonical": "Eleanor Roosevelt",
+              "aliases": [
+                "Eleanor",
+                "Eleanor Roosevelt Roosevelt",
+                "Anna Eleanor Roosevelt"
+              ]
+            },
+            {
+              "canonical": "Bess Truman",
+              "aliases": [
+                "Bess",
+                "Elizabeth Truman",
+                "Bess Wallace",
+                "Elizabeth Wallace",
+                "Bess Wallace Truman"
+              ]
+            },
+            {
+              "canonical": "Mamie Eisenhower",
+              "aliases": [
+                "Mamie",
+                "Mamie Doud",
+                "Mamie Geneva Doud",
+                "Mary Eisenhower"
+              ]
+            },
+            {
+              "canonical": "Jacqueline Kennedy",
+              "aliases": [
+                "Jackie Kennedy",
+                "Jackie",
+                "Jacqueline Bouvier",
+                "Jackie Kennedy Onassis",
+                "Jacqueline Kennedy Onassis",
+                "Jackie O",
+                "Jacqueline Bouvier Kennedy"
+              ]
+            },
+            {
+              "canonical": "Lady Bird Johnson",
+              "aliases": [
+                "Lady Bird",
+                "Claudia Johnson",
+                "Claudia Alta Taylor",
+                "Claudia Taylor Johnson",
+                "Lady Bird Taylor"
+              ]
+            },
+            {
+              "canonical": "Pat Nixon",
+              "aliases": [
+                "Pat",
+                "Thelma Nixon",
+                "Thelma Catherine Ryan",
+                "Pat Ryan",
+                "Thelma Ryan"
+              ]
+            },
+            {
+              "canonical": "Betty Ford",
+              "aliases": [
+                "Betty",
+                "Elizabeth Ford",
+                "Betty Bloomer",
+                "Elizabeth Bloomer",
+                "Elizabeth Anne Bloomer"
+              ]
+            },
+            {
+              "canonical": "Rosalynn Carter",
+              "aliases": [
+                "Rosalynn",
+                "Rosalynn Smith",
+                "Eleanor Rosalynn Smith",
+                "Rosalynn Smith Carter"
+              ]
+            },
+            {
+              "canonical": "Nancy Reagan",
+              "aliases": [
+                "Nancy",
+                "Nancy Davis",
+                "Anne Frances Robbins",
+                "Nancy Davis Reagan"
+              ]
+            },
+            {
+              "canonical": "Barbara Bush",
+              "aliases": [
+                "Barbara",
+                "Barbara Pierce",
+                "Barbara Pierce Bush"
+              ]
+            },
+            {
+              "canonical": "Hillary Clinton",
+              "aliases": [
+                "Hillary",
+                "Hillary Rodham",
+                "Hillary Rodham Clinton",
+                "Hillary Diane Rodham"
+              ]
+            },
+            {
+              "canonical": "Laura Bush",
+              "aliases": [
+                "Laura",
+                "Laura Welch",
+                "Laura Lane Welch",
+                "Laura Welch Bush"
+              ]
+            },
+            {
+              "canonical": "Michelle Obama",
+              "aliases": [
+                "Michelle",
+                "Michelle Robinson",
+                "Michelle LaVaughn Robinson",
+                "Michelle Robinson Obama"
+              ]
+            },
+            {
+              "canonical": "Melania Trump",
+              "aliases": [
+                "Melania",
+                "Melania Knauss",
+                "Melanija Knavs",
+                "Melania Knavs"
+              ]
+            },
+            {
+              "canonical": "Jill Biden",
+              "aliases": [
+                "Jill",
+                "Jill Jacobs",
+                "Jill Tracy Jacobs",
+                "Dr Jill Biden",
+                "Jill Jacobs Biden"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-geography",
+          "category": "Geography",
+          "prompt": "List as many of the eight main Hawaiian Islands as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Hawaii",
+              "aliases": [
+                "Hawaiʻi",
+                "Hawaii Island",
+                "The Big Island",
+                "Big Island",
+                "Hawaii the Big Island"
+              ]
+            },
+            {
+              "canonical": "Maui",
+              "aliases": [
+                "The Valley Isle",
+                "Valley Isle"
+              ]
+            },
+            {
+              "canonical": "Oahu",
+              "aliases": [
+                "Oʻahu",
+                "The Gathering Place",
+                "Gathering Place"
+              ]
+            },
+            {
+              "canonical": "Kauai",
+              "aliases": [
+                "Kauaʻi",
+                "The Garden Isle",
+                "Garden Isle"
+              ]
+            },
+            {
+              "canonical": "Molokai",
+              "aliases": [
+                "Molokaʻi",
+                "The Friendly Isle",
+                "Friendly Isle"
+              ]
+            },
+            {
+              "canonical": "Lanai",
+              "aliases": [
+                "Lānaʻi",
+                "The Pineapple Isle",
+                "Pineapple Isle"
+              ]
+            },
+            {
+              "canonical": "Niihau",
+              "aliases": [
+                "Niʻihau",
+                "Niihau Island",
+                "The Forbidden Isle",
+                "Forbidden Isle"
+              ]
+            },
+            {
+              "canonical": "Kahoolawe",
+              "aliases": [
+                "Kahoʻolawe",
+                "The Target Isle",
+                "Target Isle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of birds as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Robin",
+              "aliases": [
+                "American Robin"
+              ]
+            },
+            {
+              "canonical": "Eagle",
+              "aliases": [
+                "Bald Eagle",
+                "American Eagle"
+              ]
+            },
+            {
+              "canonical": "Golden Eagle",
+              "aliases": []
+            },
+            {
+              "canonical": "Harpy Eagle",
+              "aliases": []
+            },
+            {
+              "canonical": "Blue Jay",
+              "aliases": [
+                "Jay"
+              ]
+            },
+            {
+              "canonical": "Steller's Jay",
+              "aliases": [
+                "Stellers Jay"
+              ]
+            },
+            {
+              "canonical": "Canada Jay",
+              "aliases": [
+                "Gray Jay",
+                "Grey Jay"
+              ]
+            },
+            {
+              "canonical": "California Scrub-Jay",
+              "aliases": [
+                "Scrub Jay",
+                "Western Scrub Jay"
+              ]
+            },
+            {
+              "canonical": "Cardinal",
+              "aliases": [
+                "Northern Cardinal",
+                "Redbird"
+              ]
+            },
+            {
+              "canonical": "Duck",
+              "aliases": [
+                "Mallard"
+              ]
+            },
+            {
+              "canonical": "Wood Duck",
+              "aliases": []
+            },
+            {
+              "canonical": "Mandarin Duck",
+              "aliases": []
+            },
+            {
+              "canonical": "Muscovy Duck",
+              "aliases": []
+            },
+            {
+              "canonical": "American Black Duck",
+              "aliases": [
+                "Black Duck"
+              ]
+            },
+            {
+              "canonical": "Ruddy Duck",
+              "aliases": []
+            },
+            {
+              "canonical": "Goose",
+              "aliases": [
+                "Canada Goose"
+              ]
+            },
+            {
+              "canonical": "Snow Goose",
+              "aliases": []
+            },
+            {
+              "canonical": "Ross's Goose",
+              "aliases": [
+                "Ross Goose"
+              ]
+            },
+            {
+              "canonical": "Greater White-fronted Goose",
+              "aliases": [
+                "White-fronted Goose"
+              ]
+            },
+            {
+              "canonical": "Brant",
+              "aliases": [
+                "Brant Goose"
+              ]
+            },
+            {
+              "canonical": "Pigeon",
+              "aliases": [
+                "Rock Pigeon",
+                "Rock Dove"
+              ]
+            },
+            {
+              "canonical": "Sparrow",
+              "aliases": [
+                "House Sparrow"
+              ]
+            },
+            {
+              "canonical": "Song Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Chipping Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "White-throated Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "White-crowned Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Savannah Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Fox Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Lincoln's Sparrow",
+              "aliases": [
+                "Lincolns Sparrow"
+              ]
+            },
+            {
+              "canonical": "Swamp Sparrow",
+              "aliases": []
+            },
+            {
+              "canonical": "Owl",
+              "aliases": [
+                "Barn Owl"
+              ]
+            },
+            {
+              "canonical": "Great Horned Owl",
+              "aliases": [
+                "Horned Owl"
+              ]
+            },
+            {
+              "canonical": "Snowy Owl",
+              "aliases": []
+            },
+            {
+              "canonical": "Barred Owl",
+              "aliases": []
+            },
+            {
+              "canonical": "Eastern Screech-Owl",
+              "aliases": [
+                "Screech Owl"
+              ]
+            },
+            {
+              "canonical": "Burrowing Owl",
+              "aliases": []
+            },
+            {
+              "canonical": "Short-eared Owl",
+              "aliases": []
+            },
+            {
+              "canonical": "Long-eared Owl",
+              "aliases": []
+            },
+            {
+              "canonical": "Puffin",
+              "aliases": [
+                "Atlantic Puffin"
+              ]
+            },
+            {
+              "canonical": "Penguin",
+              "aliases": [
+                "Emperor Penguin"
+              ]
+            },
+            {
+              "canonical": "Adelie Penguin",
+              "aliases": [
+                "Adelie"
+              ]
+            },
+            {
+              "canonical": "King Penguin",
+              "aliases": []
+            },
+            {
+              "canonical": "Gentoo Penguin",
+              "aliases": []
+            },
+            {
+              "canonical": "Chinstrap Penguin",
+              "aliases": []
+            },
+            {
+              "canonical": "African Penguin",
+              "aliases": [
+                "Jackass Penguin"
+              ]
+            },
+            {
+              "canonical": "Macaroni Penguin",
+              "aliases": []
+            },
+            {
+              "canonical": "Little Penguin",
+              "aliases": [
+                "Little Blue Penguin",
+                "Fairy Penguin"
+              ]
+            },
+            {
+              "canonical": "Hummingbird",
+              "aliases": [
+                "Ruby-throated Hummingbird"
+              ]
+            },
+            {
+              "canonical": "Anna's Hummingbird",
+              "aliases": [
+                "Annas Hummingbird"
+              ]
+            },
+            {
+              "canonical": "Rufous Hummingbird",
+              "aliases": []
+            },
+            {
+              "canonical": "Turkey",
+              "aliases": [
+                "Wild Turkey"
+              ]
+            },
+            {
+              "canonical": "Crow",
+              "aliases": [
+                "American Crow"
+              ]
+            },
+            {
+              "canonical": "Fish Crow",
+              "aliases": []
+            },
+            {
+              "canonical": "Raven",
+              "aliases": [
+                "Common Raven"
+              ]
+            },
+            {
+              "canonical": "Chickadee",
+              "aliases": [
+                "Black-capped Chickadee"
+              ]
+            },
+            {
+              "canonical": "Carolina Chickadee",
+              "aliases": []
+            },
+            {
+              "canonical": "Dove",
+              "aliases": [
+                "Mourning Dove"
+              ]
+            },
+            {
+              "canonical": "Eurasian Collared-Dove",
+              "aliases": [
+                "Collared Dove"
+              ]
+            },
+            {
+              "canonical": "White-winged Dove",
+              "aliases": []
+            },
+            {
+              "canonical": "Inca Dove",
+              "aliases": []
+            },
+            {
+              "canonical": "Common Ground Dove",
+              "aliases": [
+                "Ground Dove"
+              ]
+            },
+            {
+              "canonical": "Starling",
+              "aliases": [
+                "European Starling"
+              ]
+            },
+            {
+              "canonical": "Finch",
+              "aliases": [
+                "House Finch"
+              ]
+            },
+            {
+              "canonical": "Purple Finch",
+              "aliases": []
+            },
+            {
+              "canonical": "Goldfinch",
+              "aliases": [
+                "American Goldfinch"
+              ]
+            },
+            {
+              "canonical": "Lesser Goldfinch",
+              "aliases": []
+            },
+            {
+              "canonical": "Woodpecker",
+              "aliases": [
+                "Downy Woodpecker"
+              ]
+            },
+            {
+              "canonical": "Hairy Woodpecker",
+              "aliases": []
+            },
+            {
+              "canonical": "Pileated Woodpecker",
+              "aliases": []
+            },
+            {
+              "canonical": "Red-headed Woodpecker",
+              "aliases": []
+            },
+            {
+              "canonical": "Red-bellied Woodpecker",
+              "aliases": []
+            },
+            {
+              "canonical": "Northern Flicker",
+              "aliases": [
+                "Flicker"
+              ]
+            },
+            {
+              "canonical": "Yellow-bellied Sapsucker",
+              "aliases": [
+                "Sapsucker"
+              ]
+            },
+            {
+              "canonical": "Hawk",
+              "aliases": [
+                "Red-tailed Hawk"
+              ]
+            },
+            {
+              "canonical": "Cooper's Hawk",
+              "aliases": [
+                "Coopers Hawk"
+              ]
+            },
+            {
+              "canonical": "Sharp-shinned Hawk",
+              "aliases": []
+            },
+            {
+              "canonical": "Red-shouldered Hawk",
+              "aliases": []
+            },
+            {
+              "canonical": "Broad-winged Hawk",
+              "aliases": []
+            },
+            {
+              "canonical": "Rough-legged Buzzard",
+              "aliases": [
+                "Rough-legged Hawk"
+              ]
+            },
+            {
+              "canonical": "Northern Harrier",
+              "aliases": [
+                "Harrier",
+                "Marsh Hawk"
+              ]
+            },
+            {
+              "canonical": "Falcon",
+              "aliases": [
+                "Peregrine Falcon"
+              ]
+            },
+            {
+              "canonical": "Gyrfalcon",
+              "aliases": [
+                "Gyr Falcon"
+              ]
+            },
+            {
+              "canonical": "Merlin",
+              "aliases": []
+            },
+            {
+              "canonical": "Kestrel",
+              "aliases": [
+                "American Kestrel"
+              ]
+            },
+            {
+              "canonical": "Osprey",
+              "aliases": [
+                "Fish Hawk"
+              ]
+            },
+            {
+              "canonical": "Heron",
+              "aliases": [
+                "Great Blue Heron"
+              ]
+            },
+            {
+              "canonical": "Green Heron",
+              "aliases": []
+            },
+            {
+              "canonical": "Black-crowned Night Heron",
+              "aliases": [
+                "Night Heron"
+              ]
+            },
+            {
+              "canonical": "Egret",
+              "aliases": [
+                "Great Egret"
+              ]
+            },
+            {
+              "canonical": "Snowy Egret",
+              "aliases": []
+            },
+            {
+              "canonical": "Cattle Egret",
+              "aliases": []
+            },
+            {
+              "canonical": "Swan",
+              "aliases": [
+                "Mute Swan"
+              ]
+            },
+            {
+              "canonical": "Trumpeter Swan",
+              "aliases": []
+            },
+            {
+              "canonical": "Tundra Swan",
+              "aliases": []
+            },
+            {
+              "canonical": "Mockingbird",
+              "aliases": [
+                "Northern Mockingbird"
+              ]
+            },
+            {
+              "canonical": "Brown Thrasher",
+              "aliases": [
+                "Thrasher"
+              ]
+            },
+            {
+              "canonical": "Gray Catbird",
+              "aliases": [
+                "Catbird",
+                "Grey Catbird"
+              ]
+            },
+            {
+              "canonical": "Cedar Waxwing",
+              "aliases": [
+                "Waxwing"
+              ]
+            },
+            {
+              "canonical": "Swallow",
+              "aliases": [
+                "Barn Swallow"
+              ]
+            },
+            {
+              "canonical": "Tree Swallow",
+              "aliases": []
+            },
+            {
+              "canonical": "Cliff Swallow",
+              "aliases": []
+            },
+            {
+              "canonical": "Sand Martin",
+              "aliases": [
+                "Bank Swallow"
+              ]
+            },
+            {
+              "canonical": "Northern Rough-winged Swallow",
+              "aliases": [
+                "Rough-winged Swallow"
+              ]
+            },
+            {
+              "canonical": "Purple Martin",
+              "aliases": [
+                "Martin"
+              ]
+            },
+            {
+              "canonical": "Swift",
+              "aliases": [
+                "Chimney Swift"
+              ]
+            },
+            {
+              "canonical": "Kingfisher",
+              "aliases": [
+                "Belted Kingfisher"
+              ]
+            },
+            {
+              "canonical": "Vulture",
+              "aliases": [
+                "Turkey Vulture"
+              ]
+            },
+            {
+              "canonical": "Black Vulture",
+              "aliases": []
+            },
+            {
+              "canonical": "California Condor",
+              "aliases": [
+                "Condor"
+              ]
+            },
+            {
+              "canonical": "Andean Condor",
+              "aliases": []
+            },
+            {
+              "canonical": "Loon",
+              "aliases": [
+                "Common Loon"
+              ]
+            },
+            {
+              "canonical": "Cormorant",
+              "aliases": [
+                "Double-crested Cormorant"
+              ]
+            },
+            {
+              "canonical": "Pelican",
+              "aliases": [
+                "Brown Pelican"
+              ]
+            },
+            {
+              "canonical": "American White Pelican",
+              "aliases": [
+                "White Pelican"
+              ]
+            },
+            {
+              "canonical": "Gull",
+              "aliases": [
+                "Herring Gull",
+                "Seagull",
+                "Sea Gull"
+              ]
+            },
+            {
+              "canonical": "Ring-billed Gull",
+              "aliases": []
+            },
+            {
+              "canonical": "Laughing Gull",
+              "aliases": []
+            },
+            {
+              "canonical": "Great Black-backed Gull",
+              "aliases": [
+                "Black-backed Gull"
+              ]
+            },
+            {
+              "canonical": "Tern",
+              "aliases": [
+                "Common Tern"
+              ]
+            },
+            {
+              "canonical": "Black Skimmer",
+              "aliases": [
+                "Skimmer"
+              ]
+            },
+            {
+              "canonical": "Razorbill",
+              "aliases": []
+            },
+            {
+              "canonical": "Common Murre",
+              "aliases": [
+                "Murre"
+              ]
+            },
+            {
+              "canonical": "Black Guillemot",
+              "aliases": [
+                "Guillemot"
+              ]
+            },
+            {
+              "canonical": "Flamingo",
+              "aliases": [
+                "Greater Flamingo"
+              ]
+            },
+            {
+              "canonical": "Spoonbill",
+              "aliases": [
+                "Roseate Spoonbill"
+              ]
+            },
+            {
+              "canonical": "Ibis",
+              "aliases": [
+                "White Ibis"
+              ]
+            },
+            {
+              "canonical": "Scarlet Ibis",
+              "aliases": []
+            },
+            {
+              "canonical": "Stork",
+              "aliases": [
+                "Wood Stork"
+              ]
+            },
+            {
+              "canonical": "Crane",
+              "aliases": [
+                "Sandhill Crane"
+              ]
+            },
+            {
+              "canonical": "Whooping Crane",
+              "aliases": []
+            },
+            {
+              "canonical": "Bittern",
+              "aliases": [
+                "American Bittern"
+              ]
+            },
+            {
+              "canonical": "Least Bittern",
+              "aliases": []
+            },
+            {
+              "canonical": "Rail",
+              "aliases": [
+                "Clapper Rail"
+              ]
+            },
+            {
+              "canonical": "Virginia Rail",
+              "aliases": []
+            },
+            {
+              "canonical": "Sora",
+              "aliases": []
+            },
+            {
+              "canonical": "Coot",
+              "aliases": [
+                "American Coot"
+              ]
+            },
+            {
+              "canonical": "Gallinule",
+              "aliases": [
+                "Common Gallinule"
+              ]
+            },
+            {
+              "canonical": "Purple Gallinule",
+              "aliases": []
+            },
+            {
+              "canonical": "Killdeer",
+              "aliases": []
+            },
+            {
+              "canonical": "Avocet",
+              "aliases": [
+                "American Avocet"
+              ]
+            },
+            {
+              "canonical": "Black-necked Stilt",
+              "aliases": [
+                "Stilt"
+              ]
+            },
+            {
+              "canonical": "Willet",
+              "aliases": []
+            },
+            {
+              "canonical": "Yellowlegs",
+              "aliases": [
+                "Greater Yellowlegs"
+              ]
+            },
+            {
+              "canonical": "Lesser Yellowlegs",
+              "aliases": []
+            },
+            {
+              "canonical": "Sandpiper",
+              "aliases": [
+                "Spotted Sandpiper"
+              ]
+            },
+            {
+              "canonical": "Sanderling",
+              "aliases": []
+            },
+            {
+              "canonical": "Dunlin",
+              "aliases": []
+            },
+            {
+              "canonical": "Ruddy Turnstone",
+              "aliases": [
+                "Turnstone"
+              ]
+            },
+            {
+              "canonical": "Woodcock",
+              "aliases": [
+                "American Woodcock"
+              ]
+            },
+            {
+              "canonical": "Snipe",
+              "aliases": [
+                "Wilson's Snipe",
+                "Wilsons Snipe"
+              ]
+            },
+            {
+              "canonical": "Curlew",
+              "aliases": [
+                "Long-billed Curlew"
+              ]
+            },
+            {
+              "canonical": "Whimbrel",
+              "aliases": []
+            },
+            {
+              "canonical": "Godwit",
+              "aliases": [
+                "Marbled Godwit"
+              ]
+            },
+            {
+              "canonical": "Pintail",
+              "aliases": [
+                "Northern Pintail"
+              ]
+            },
+            {
+              "canonical": "Wigeon",
+              "aliases": [
+                "American Wigeon"
+              ]
+            },
+            {
+              "canonical": "Gadwall",
+              "aliases": []
+            },
+            {
+              "canonical": "Shoveler",
+              "aliases": [
+                "Northern Shoveler"
+              ]
+            },
+            {
+              "canonical": "Teal",
+              "aliases": [
+                "Blue-winged Teal"
+              ]
+            },
+            {
+              "canonical": "Green-winged Teal",
+              "aliases": []
+            },
+            {
+              "canonical": "Canvasback",
+              "aliases": []
+            },
+            {
+              "canonical": "Redhead",
+              "aliases": [
+                "Redhead Duck"
+              ]
+            },
+            {
+              "canonical": "Ring-necked Duck",
+              "aliases": []
+            },
+            {
+              "canonical": "Scaup",
+              "aliases": [
+                "Lesser Scaup"
+              ]
+            },
+            {
+              "canonical": "Greater Scaup",
+              "aliases": []
+            },
+            {
+              "canonical": "Bufflehead",
+              "aliases": []
+            },
+            {
+              "canonical": "Goldeneye",
+              "aliases": [
+                "Common Goldeneye"
+              ]
+            },
+            {
+              "canonical": "Merganser",
+              "aliases": [
+                "Hooded Merganser"
+              ]
+            },
+            {
+              "canonical": "Common Merganser",
+              "aliases": []
+            },
+            {
+              "canonical": "Red-breasted Merganser",
+              "aliases": []
+            },
+            {
+              "canonical": "Quail",
+              "aliases": [
+                "California Quail"
+              ]
+            },
+            {
+              "canonical": "Bobwhite",
+              "aliases": [
+                "Northern Bobwhite"
+              ]
+            },
+            {
+              "canonical": "Pheasant",
+              "aliases": [
+                "Ring-necked Pheasant"
+              ]
+            },
+            {
+              "canonical": "Grouse",
+              "aliases": [
+                "Ruffed Grouse"
+              ]
+            },
+            {
+              "canonical": "Prairie Chicken",
+              "aliases": [
+                "Greater Prairie-Chicken"
+              ]
+            },
+            {
+              "canonical": "Cuckoo",
+              "aliases": [
+                "Yellow-billed Cuckoo"
+              ]
+            },
+            {
+              "canonical": "Black-billed Cuckoo",
+              "aliases": []
+            },
+            {
+              "canonical": "Roadrunner",
+              "aliases": [
+                "Greater Roadrunner"
+              ]
+            },
+            {
+              "canonical": "Chuck-will's-widow",
+              "aliases": [
+                "Chuck Wills Widow"
+              ]
+            },
+            {
+              "canonical": "Whip-poor-will",
+              "aliases": [
+                "Whippoorwill",
+                "Eastern Whip-poor-will"
+              ]
+            },
+            {
+              "canonical": "Nighthawk",
+              "aliases": [
+                "Common Nighthawk"
+              ]
+            },
+            {
+              "canonical": "Phoebe",
+              "aliases": [
+                "Eastern Phoebe"
+              ]
+            },
+            {
+              "canonical": "Kingbird",
+              "aliases": [
+                "Eastern Kingbird"
+              ]
+            },
+            {
+              "canonical": "Western Kingbird",
+              "aliases": []
+            },
+            {
+              "canonical": "Flycatcher",
+              "aliases": [
+                "Great Crested Flycatcher"
+              ]
+            },
+            {
+              "canonical": "Pewee",
+              "aliases": [
+                "Eastern Wood-Pewee",
+                "Wood Pewee"
+              ]
+            },
+            {
+              "canonical": "Acadian Flycatcher",
+              "aliases": []
+            },
+            {
+              "canonical": "Willow Flycatcher",
+              "aliases": []
+            },
+            {
+              "canonical": "Least Flycatcher",
+              "aliases": []
+            },
+            {
+              "canonical": "Shrike",
+              "aliases": [
+                "Loggerhead Shrike"
+              ]
+            },
+            {
+              "canonical": "Vireo",
+              "aliases": [
+                "Red-eyed Vireo"
+              ]
+            },
+            {
+              "canonical": "White-eyed Vireo",
+              "aliases": []
+            },
+            {
+              "canonical": "Blue-headed Vireo",
+              "aliases": []
+            },
+            {
+              "canonical": "Warbling Vireo",
+              "aliases": []
+            },
+            {
+              "canonical": "Magpie",
+              "aliases": [
+                "Black-billed Magpie"
+              ]
+            },
+            {
+              "canonical": "Lark",
+              "aliases": [
+                "Horned Lark"
+              ]
+            },
+            {
+              "canonical": "Titmouse",
+              "aliases": [
+                "Tufted Titmouse"
+              ]
+            },
+            {
+              "canonical": "Oak Titmouse",
+              "aliases": []
+            },
+            {
+              "canonical": "Nuthatch",
+              "aliases": [
+                "White-breasted Nuthatch"
+              ]
+            },
+            {
+              "canonical": "Red-breasted Nuthatch",
+              "aliases": []
+            },
+            {
+              "canonical": "Creeper",
+              "aliases": [
+                "Brown Creeper"
+              ]
+            },
+            {
+              "canonical": "Wren",
+              "aliases": [
+                "House Wren"
+              ]
+            },
+            {
+              "canonical": "Carolina Wren",
+              "aliases": []
+            },
+            {
+              "canonical": "Winter Wren",
+              "aliases": []
+            },
+            {
+              "canonical": "Marsh Wren",
+              "aliases": []
+            },
+            {
+              "canonical": "Bewick's Wren",
+              "aliases": [
+                "Bewicks Wren"
+              ]
+            },
+            {
+              "canonical": "Cactus Wren",
+              "aliases": []
+            },
+            {
+              "canonical": "Gnatcatcher",
+              "aliases": [
+                "Blue-gray Gnatcatcher"
+              ]
+            },
+            {
+              "canonical": "Kinglet",
+              "aliases": [
+                "Golden-crowned Kinglet"
+              ]
+            },
+            {
+              "canonical": "Ruby-crowned Kinglet",
+              "aliases": []
+            },
+            {
+              "canonical": "Bluebird",
+              "aliases": [
+                "Eastern Bluebird"
+              ]
+            },
+            {
+              "canonical": "Western Bluebird",
+              "aliases": []
+            },
+            {
+              "canonical": "Mountain Bluebird",
+              "aliases": []
+            },
+            {
+              "canonical": "Thrush",
+              "aliases": [
+                "Wood Thrush"
+              ]
+            },
+            {
+              "canonical": "Hermit Thrush",
+              "aliases": []
+            },
+            {
+              "canonical": "Swainson's Thrush",
+              "aliases": [
+                "Swainsons Thrush"
+              ]
+            },
+            {
+              "canonical": "Veery",
+              "aliases": []
+            },
+            {
+              "canonical": "Pipit",
+              "aliases": [
+                "American Pipit"
+              ]
+            },
+            {
+              "canonical": "Siskin",
+              "aliases": [
+                "Pine Siskin"
+              ]
+            },
+            {
+              "canonical": "Grosbeak",
+              "aliases": [
+                "Rose-breasted Grosbeak"
+              ]
+            },
+            {
+              "canonical": "Evening Grosbeak",
+              "aliases": []
+            },
+            {
+              "canonical": "Black-headed Grosbeak",
+              "aliases": []
+            },
+            {
+              "canonical": "Blue Grosbeak",
+              "aliases": []
+            },
+            {
+              "canonical": "Bunting",
+              "aliases": [
+                "Indigo Bunting"
+              ]
+            },
+            {
+              "canonical": "Painted Bunting",
+              "aliases": []
+            },
+            {
+              "canonical": "Lazuli Bunting",
+              "aliases": []
+            },
+            {
+              "canonical": "Snow Bunting",
+              "aliases": []
+            },
+            {
+              "canonical": "Dickcissel",
+              "aliases": []
+            },
+            {
+              "canonical": "Towhee",
+              "aliases": [
+                "Eastern Towhee"
+              ]
+            },
+            {
+              "canonical": "Spotted Towhee",
+              "aliases": []
+            },
+            {
+              "canonical": "Junco",
+              "aliases": [
+                "Dark-eyed Junco"
+              ]
+            },
+            {
+              "canonical": "Bobolink",
+              "aliases": []
+            },
+            {
+              "canonical": "Blackbird",
+              "aliases": [
+                "Red-winged Blackbird"
+              ]
+            },
+            {
+              "canonical": "Yellow-headed Blackbird",
+              "aliases": []
+            },
+            {
+              "canonical": "Rusty Blackbird",
+              "aliases": []
+            },
+            {
+              "canonical": "Brewer's Blackbird",
+              "aliases": [
+                "Brewers Blackbird"
+              ]
+            },
+            {
+              "canonical": "Grackle",
+              "aliases": [
+                "Common Grackle"
+              ]
+            },
+            {
+              "canonical": "Great-tailed Grackle",
+              "aliases": []
+            },
+            {
+              "canonical": "Boat-tailed Grackle",
+              "aliases": []
+            },
+            {
+              "canonical": "Cowbird",
+              "aliases": [
+                "Brown-headed Cowbird"
+              ]
+            },
+            {
+              "canonical": "Oriole",
+              "aliases": [
+                "Baltimore Oriole"
+              ]
+            },
+            {
+              "canonical": "Orchard Oriole",
+              "aliases": []
+            },
+            {
+              "canonical": "Bullock's Oriole",
+              "aliases": [
+                "Bullocks Oriole"
+              ]
+            },
+            {
+              "canonical": "Ovenbird",
+              "aliases": []
+            },
+            {
+              "canonical": "Waterthrush",
+              "aliases": [
+                "Northern Waterthrush"
+              ]
+            },
+            {
+              "canonical": "Louisiana Waterthrush",
+              "aliases": []
+            },
+            {
+              "canonical": "Warbler",
+              "aliases": [
+                "Yellow Warbler"
+              ]
+            },
+            {
+              "canonical": "Black-and-white Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Prothonotary Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Tennessee Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Orange-crowned Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Nashville Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Yellowthroat",
+              "aliases": [
+                "Common Yellowthroat"
+              ]
+            },
+            {
+              "canonical": "Redstart",
+              "aliases": [
+                "American Redstart"
+              ]
+            },
+            {
+              "canonical": "Parula",
+              "aliases": [
+                "Northern Parula"
+              ]
+            },
+            {
+              "canonical": "Magnolia Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Blackpoll Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Black-throated Blue Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Black-throated Green Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Yellow-rumped Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Blackburnian Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Pine Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Prairie Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Palm Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Bay-breasted Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Canada Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Wilson's Warbler",
+              "aliases": [
+                "Wilsons Warbler"
+              ]
+            },
+            {
+              "canonical": "Hooded Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Kentucky Warbler",
+              "aliases": []
+            },
+            {
+              "canonical": "Tanager",
+              "aliases": [
+                "Scarlet Tanager"
+              ]
+            },
+            {
+              "canonical": "Summer Tanager",
+              "aliases": []
+            },
+            {
+              "canonical": "Western Tanager",
+              "aliases": []
+            },
+            {
+              "canonical": "Pyrrhuloxia",
+              "aliases": []
+            },
+            {
+              "canonical": "Peacock",
+              "aliases": [
+                "Indian Peafowl",
+                "Peafowl"
+              ]
+            },
+            {
+              "canonical": "Ostrich",
+              "aliases": [
+                "Common Ostrich"
+              ]
+            },
+            {
+              "canonical": "Emu",
+              "aliases": []
+            },
+            {
+              "canonical": "Rhea",
+              "aliases": [
+                "Greater Rhea"
+              ]
+            },
+            {
+              "canonical": "Cassowary",
+              "aliases": [
+                "Southern Cassowary"
+              ]
+            },
+            {
+              "canonical": "Kiwi",
+              "aliases": [
+                "North Island Brown Kiwi"
+              ]
+            },
+            {
+              "canonical": "Kea",
+              "aliases": []
+            },
+            {
+              "canonical": "Cockatoo",
+              "aliases": [
+                "Sulphur-crested Cockatoo",
+                "Sulfur-crested Cockatoo"
+              ]
+            },
+            {
+              "canonical": "Macaw",
+              "aliases": [
+                "Scarlet Macaw"
+              ]
+            },
+            {
+              "canonical": "Blue-and-yellow Macaw",
+              "aliases": [
+                "Blue and Gold Macaw"
+              ]
+            },
+            {
+              "canonical": "Parrot",
+              "aliases": [
+                "African Grey Parrot",
+                "African Gray Parrot"
+              ]
+            },
+            {
+              "canonical": "Budgerigar",
+              "aliases": [
+                "Budgie",
+                "Parakeet"
+              ]
+            },
+            {
+              "canonical": "Cockatiel",
+              "aliases": []
+            },
+            {
+              "canonical": "Lovebird",
+              "aliases": []
+            },
+            {
+              "canonical": "Toucan",
+              "aliases": [
+                "Toco Toucan"
+              ]
+            },
+            {
+              "canonical": "Keel-billed Toucan",
+              "aliases": []
+            },
+            {
+              "canonical": "Hornbill",
+              "aliases": [
+                "Great Hornbill"
+              ]
+            },
+            {
+              "canonical": "Hoatzin",
+              "aliases": []
+            },
+            {
+              "canonical": "Secretarybird",
+              "aliases": [
+                "Secretary Bird"
+              ]
+            },
+            {
+              "canonical": "Shoebill",
+              "aliases": [
+                "Shoebill Stork"
+              ]
+            },
+            {
+              "canonical": "Hamerkop",
+              "aliases": []
+            },
+            {
+              "canonical": "Kookaburra",
+              "aliases": [
+                "Laughing Kookaburra"
+              ]
+            },
+            {
+              "canonical": "Lyrebird",
+              "aliases": [
+                "Superb Lyrebird"
+              ]
+            },
+            {
+              "canonical": "Bird-of-paradise",
+              "aliases": []
+            },
+            {
+              "canonical": "Quetzal",
+              "aliases": [
+                "Resplendent Quetzal"
+              ]
+            },
+            {
+              "canonical": "Chicken",
+              "aliases": [
+                "Hen",
+                "Rooster"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-sports",
+          "category": "Sports",
+          "prompt": "Name as many sports on the Summer Olympic program as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Swimming",
+              "aliases": [
+                "Swim",
+                "Pool Swimming",
+                "Olympic Swimming"
+              ]
+            },
+            {
+              "canonical": "Diving",
+              "aliases": [
+                "Springboard Diving",
+                "Platform Diving"
+              ]
+            },
+            {
+              "canonical": "Water Polo",
+              "aliases": [
+                "Waterpolo"
+              ]
+            },
+            {
+              "canonical": "Artistic Swimming",
+              "aliases": [
+                "Synchronized Swimming",
+                "Synchro",
+                "Synchronised Swimming"
+              ]
+            },
+            {
+              "canonical": "Open Water Swimming",
+              "aliases": [
+                "Marathon Swimming"
+              ]
+            },
+            {
+              "canonical": "Archery",
+              "aliases": []
+            },
+            {
+              "canonical": "Track and Field",
+              "aliases": [
+                "Athletics",
+                "Track",
+                "Track and Field Athletics"
+              ]
+            },
+            {
+              "canonical": "Badminton",
+              "aliases": []
+            },
+            {
+              "canonical": "Basketball",
+              "aliases": [
+                "3x3 Basketball",
+                "3 on 3 Basketball",
+                "Three on Three Basketball"
+              ]
+            },
+            {
+              "canonical": "Boxing",
+              "aliases": []
+            },
+            {
+              "canonical": "Canoeing",
+              "aliases": [
+                "Canoe",
+                "Sprint Canoe",
+                "Canoe Sprint",
+                "Paddlesport"
+              ]
+            },
+            {
+              "canonical": "Canoe Slalom",
+              "aliases": [
+                "Slalom Canoe",
+                "Whitewater Canoe",
+                "Kayak Slalom"
+              ]
+            },
+            {
+              "canonical": "Cycling",
+              "aliases": [
+                "Road Cycling",
+                "Track Cycling",
+                "BMX",
+                "BMX Racing",
+                "BMX Freestyle",
+                "Mountain Biking",
+                "Mountain Bike"
+              ]
+            },
+            {
+              "canonical": "Equestrian",
+              "aliases": [
+                "Horse Riding",
+                "Dressage",
+                "Show Jumping",
+                "Eventing",
+                "Equestrianism"
+              ]
+            },
+            {
+              "canonical": "Fencing",
+              "aliases": []
+            },
+            {
+              "canonical": "Field Hockey",
+              "aliases": [
+                "Hockey"
+              ]
+            },
+            {
+              "canonical": "Soccer",
+              "aliases": [
+                "Football",
+                "Association Football"
+              ]
+            },
+            {
+              "canonical": "Golf",
+              "aliases": []
+            },
+            {
+              "canonical": "Gymnastics",
+              "aliases": [
+                "Artistic Gymnastics",
+                "Rhythmic Gymnastics",
+                "Trampoline",
+                "Trampolining"
+              ]
+            },
+            {
+              "canonical": "Handball",
+              "aliases": [
+                "Team Handball"
+              ]
+            },
+            {
+              "canonical": "Judo",
+              "aliases": []
+            },
+            {
+              "canonical": "Modern Pentathlon",
+              "aliases": [
+                "Pentathlon"
+              ]
+            },
+            {
+              "canonical": "Rowing",
+              "aliases": [
+                "Crew"
+              ]
+            },
+            {
+              "canonical": "Rugby",
+              "aliases": [
+                "Rugby Sevens",
+                "Rugby 7s",
+                "Sevens"
+              ]
+            },
+            {
+              "canonical": "Sailing",
+              "aliases": [
+                "Yachting"
+              ]
+            },
+            {
+              "canonical": "Shooting",
+              "aliases": [
+                "Sport Shooting",
+                "Olympic Shooting"
+              ]
+            },
+            {
+              "canonical": "Skateboarding",
+              "aliases": [
+                "Skateboard"
+              ]
+            },
+            {
+              "canonical": "Sport Climbing",
+              "aliases": [
+                "Climbing",
+                "Rock Climbing"
+              ]
+            },
+            {
+              "canonical": "Surfing",
+              "aliases": [
+                "Surf"
+              ]
+            },
+            {
+              "canonical": "Table Tennis",
+              "aliases": [
+                "Ping Pong",
+                "Pingpong"
+              ]
+            },
+            {
+              "canonical": "Taekwondo",
+              "aliases": [
+                "Tae Kwon Do",
+                "Taekwon-Do",
+                "TKD"
+              ]
+            },
+            {
+              "canonical": "Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Triathlon",
+              "aliases": []
+            },
+            {
+              "canonical": "Volleyball",
+              "aliases": [
+                "Indoor Volleyball"
+              ]
+            },
+            {
+              "canonical": "Beach Volleyball",
+              "aliases": [
+                "Beach Volley"
+              ]
+            },
+            {
+              "canonical": "Weightlifting",
+              "aliases": [
+                "Weight Lifting",
+                "Olympic Weightlifting"
+              ]
+            },
+            {
+              "canonical": "Wrestling",
+              "aliases": [
+                "Freestyle Wrestling",
+                "Greco-Roman Wrestling"
+              ]
+            },
+            {
+              "canonical": "Baseball",
+              "aliases": []
+            },
+            {
+              "canonical": "Softball",
+              "aliases": []
+            },
+            {
+              "canonical": "Cricket",
+              "aliases": []
+            },
+            {
+              "canonical": "Flag Football",
+              "aliases": []
+            },
+            {
+              "canonical": "Lacrosse",
+              "aliases": [
+                "Lax"
+              ]
+            },
+            {
+              "canonical": "Squash",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from Sesame Street as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Abby Cadabby",
+              "aliases": [
+                "Abby",
+                "Cadabby"
+              ]
+            },
+            {
+              "canonical": "Alice Snuffleupagus",
+              "aliases": [
+                "Alice"
+              ]
+            },
+            {
+              "canonical": "Alistair Cookie",
+              "aliases": []
+            },
+            {
+              "canonical": "The Amazing Mumford",
+              "aliases": [
+                "Amazing Mumford",
+                "Mumford"
+              ]
+            },
+            {
+              "canonical": "Aristotle",
+              "aliases": []
+            },
+            {
+              "canonical": "Arlene Frantic",
+              "aliases": []
+            },
+            {
+              "canonical": "Baby Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "Barkley",
+              "aliases": []
+            },
+            {
+              "canonical": "Beautiful Day Monster",
+              "aliases": []
+            },
+            {
+              "canonical": "Bennett Snerf",
+              "aliases": []
+            },
+            {
+              "canonical": "Benny Rabbit",
+              "aliases": [
+                "Benny"
+              ]
+            },
+            {
+              "canonical": "Bert",
+              "aliases": []
+            },
+            {
+              "canonical": "Betty Lou",
+              "aliases": []
+            },
+            {
+              "canonical": "Biff",
+              "aliases": []
+            },
+            {
+              "canonical": "Big Bird",
+              "aliases": [
+                "Bigbird"
+              ]
+            },
+            {
+              "canonical": "Bip Bippadotta",
+              "aliases": [
+                "Bip"
+              ]
+            },
+            {
+              "canonical": "Bruno the Trashman",
+              "aliases": [
+                "Bruno"
+              ]
+            },
+            {
+              "canonical": "Buster the Horse",
+              "aliases": [
+                "Buster"
+              ]
+            },
+            {
+              "canonical": "Captain Vegetable",
+              "aliases": []
+            },
+            {
+              "canonical": "Clementine",
+              "aliases": []
+            },
+            {
+              "canonical": "Colambo",
+              "aliases": []
+            },
+            {
+              "canonical": "Cookie Monster",
+              "aliases": [
+                "Cookie"
+              ]
+            },
+            {
+              "canonical": "Count von Count",
+              "aliases": [
+                "The Count",
+                "Count",
+                "Count Count"
+              ]
+            },
+            {
+              "canonical": "Countess Dahling von Dahling",
+              "aliases": [
+                "The Countess",
+                "Countess"
+              ]
+            },
+            {
+              "canonical": "Curly Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "Deena",
+              "aliases": []
+            },
+            {
+              "canonical": "Dexter",
+              "aliases": []
+            },
+            {
+              "canonical": "Don Music",
+              "aliases": []
+            },
+            {
+              "canonical": "Ronald Grump",
+              "aliases": [
+                "Donald Grump"
+              ]
+            },
+            {
+              "canonical": "Dr. Feel",
+              "aliases": []
+            },
+            {
+              "canonical": "Dr. Nobel Price",
+              "aliases": []
+            },
+            {
+              "canonical": "Elizabeth",
+              "aliases": []
+            },
+            {
+              "canonical": "Elmo",
+              "aliases": []
+            },
+            {
+              "canonical": "Elijah",
+              "aliases": []
+            },
+            {
+              "canonical": "Ernie",
+              "aliases": []
+            },
+            {
+              "canonical": "Farley",
+              "aliases": []
+            },
+            {
+              "canonical": "Fatima",
+              "aliases": []
+            },
+            {
+              "canonical": "Ferlinghetti Donizetti",
+              "aliases": []
+            },
+            {
+              "canonical": "Flo Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "Forgetful Jones",
+              "aliases": [
+                "Forgetful"
+              ]
+            },
+            {
+              "canonical": "Frazzle",
+              "aliases": []
+            },
+            {
+              "canonical": "Fred the Horse",
+              "aliases": [
+                "Fred"
+              ]
+            },
+            {
+              "canonical": "Gabrielle",
+              "aliases": []
+            },
+            {
+              "canonical": "Gladys the Cow",
+              "aliases": [
+                "Gladys"
+              ]
+            },
+            {
+              "canonical": "Granny Bird",
+              "aliases": [
+                "Granny"
+              ]
+            },
+            {
+              "canonical": "Mrs. Grouch",
+              "aliases": []
+            },
+            {
+              "canonical": "Gonger",
+              "aliases": []
+            },
+            {
+              "canonical": "Granny Fanny Nestlerode",
+              "aliases": []
+            },
+            {
+              "canonical": "Grover",
+              "aliases": [
+                "Super Grover"
+              ]
+            },
+            {
+              "canonical": "Grundgetta",
+              "aliases": []
+            },
+            {
+              "canonical": "Gulliver",
+              "aliases": []
+            },
+            {
+              "canonical": "Guy Smiley",
+              "aliases": []
+            },
+            {
+              "canonical": "H. Ross Parrot",
+              "aliases": []
+            },
+            {
+              "canonical": "Harvey Kneeslapper",
+              "aliases": []
+            },
+            {
+              "canonical": "Herbert Birdsfoot",
+              "aliases": []
+            },
+            {
+              "canonical": "Herry Monster",
+              "aliases": [
+                "Herry"
+              ]
+            },
+            {
+              "canonical": "Hoots the Owl",
+              "aliases": [
+                "Hoots"
+              ]
+            },
+            {
+              "canonical": "Horatio the Elephant",
+              "aliases": [
+                "Horatio"
+              ]
+            },
+            {
+              "canonical": "Humphrey",
+              "aliases": []
+            },
+            {
+              "canonical": "Ingrid",
+              "aliases": []
+            },
+            {
+              "canonical": "Jamie Fox",
+              "aliases": []
+            },
+            {
+              "canonical": "Ji-Young",
+              "aliases": []
+            },
+            {
+              "canonical": "Julia",
+              "aliases": []
+            },
+            {
+              "canonical": "Kermit the Frog",
+              "aliases": [
+                "Kermit"
+              ]
+            },
+            {
+              "canonical": "Kingston Livingston III",
+              "aliases": [
+                "Kingston"
+              ]
+            },
+            {
+              "canonical": "Lefty the Salesman",
+              "aliases": [
+                "Lefty"
+              ]
+            },
+            {
+              "canonical": "Leo the Party Monster",
+              "aliases": [
+                "Leo"
+              ]
+            },
+            {
+              "canonical": "Little Bird",
+              "aliases": []
+            },
+            {
+              "canonical": "Little Chrissy",
+              "aliases": []
+            },
+            {
+              "canonical": "Little Jerry",
+              "aliases": []
+            },
+            {
+              "canonical": "Little Murray Sparkles",
+              "aliases": []
+            },
+            {
+              "canonical": "Liz",
+              "aliases": []
+            },
+            {
+              "canonical": "Louie",
+              "aliases": [
+                "Elmo's Dad"
+              ]
+            },
+            {
+              "canonical": "Mama Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "The Martians",
+              "aliases": [
+                "Martians",
+                "Yip Yips"
+              ]
+            },
+            {
+              "canonical": "Merry Monster",
+              "aliases": []
+            },
+            {
+              "canonical": "Meryl Sheep",
+              "aliases": []
+            },
+            {
+              "canonical": "Monty",
+              "aliases": []
+            },
+            {
+              "canonical": "Mr. Johnson",
+              "aliases": [
+                "Fat Blue"
+              ]
+            },
+            {
+              "canonical": "Murray Monster",
+              "aliases": [
+                "Murray"
+              ]
+            },
+            {
+              "canonical": "Natasha",
+              "aliases": []
+            },
+            {
+              "canonical": "Oscar the Grouch",
+              "aliases": [
+                "Oscar",
+                "Oscar Grouch"
+              ]
+            },
+            {
+              "canonical": "Ovejita",
+              "aliases": []
+            },
+            {
+              "canonical": "Papa Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "Placido Flamingo",
+              "aliases": []
+            },
+            {
+              "canonical": "Poco Loco",
+              "aliases": []
+            },
+            {
+              "canonical": "Prairie Dawn",
+              "aliases": [
+                "Prairie"
+              ]
+            },
+            {
+              "canonical": "Prince Charming",
+              "aliases": []
+            },
+            {
+              "canonical": "Professor Hastings",
+              "aliases": []
+            },
+            {
+              "canonical": "Rodeo Rosie",
+              "aliases": []
+            },
+            {
+              "canonical": "Roosevelt Franklin",
+              "aliases": []
+            },
+            {
+              "canonical": "Roosevelt Franklin's Mother",
+              "aliases": [
+                "Roosevelt Franklin Mother"
+              ]
+            },
+            {
+              "canonical": "Rosita",
+              "aliases": []
+            },
+            {
+              "canonical": "Rowlf the Dog",
+              "aliases": [
+                "Rowlf"
+              ]
+            },
+            {
+              "canonical": "Roxie Marie",
+              "aliases": []
+            },
+            {
+              "canonical": "Ruby",
+              "aliases": []
+            },
+            {
+              "canonical": "Rudy",
+              "aliases": []
+            },
+            {
+              "canonical": "SAM the Robot",
+              "aliases": [
+                "SAM"
+              ]
+            },
+            {
+              "canonical": "Segi",
+              "aliases": []
+            },
+            {
+              "canonical": "Sherlock Hemlock",
+              "aliases": [
+                "Sherlock"
+              ]
+            },
+            {
+              "canonical": "Sherry Netherland",
+              "aliases": []
+            },
+            {
+              "canonical": "Simon Soundman",
+              "aliases": []
+            },
+            {
+              "canonical": "Slimey the Worm",
+              "aliases": [
+                "Slimey",
+                "Slimey Worm"
+              ]
+            },
+            {
+              "canonical": "Smartie",
+              "aliases": []
+            },
+            {
+              "canonical": "Mr. Snuffleupagus",
+              "aliases": [
+                "Snuffleupagus",
+                "Snuffy",
+                "Aloysius Snuffleupagus"
+              ]
+            },
+            {
+              "canonical": "Sonny Friendly",
+              "aliases": []
+            },
+            {
+              "canonical": "The Squirelles",
+              "aliases": [
+                "Squirelles"
+              ]
+            },
+            {
+              "canonical": "The Oinker Sisters",
+              "aliases": [
+                "Oinker Sisters"
+              ]
+            },
+            {
+              "canonical": "Stinky the Stinkweed",
+              "aliases": [
+                "Stinky"
+              ]
+            },
+            {
+              "canonical": "Sully",
+              "aliases": []
+            },
+            {
+              "canonical": "Tango",
+              "aliases": [
+                "Elmo's Puppy"
+              ]
+            },
+            {
+              "canonical": "Tamir",
+              "aliases": []
+            },
+            {
+              "canonical": "Telly Monster",
+              "aliases": [
+                "Telly"
+              ]
+            },
+            {
+              "canonical": "The Twiddlebugs",
+              "aliases": [
+                "Twiddlebugs"
+              ]
+            },
+            {
+              "canonical": "The Two-Headed Monster",
+              "aliases": [
+                "Two-Headed Monster"
+              ]
+            },
+            {
+              "canonical": "Wes",
+              "aliases": []
+            },
+            {
+              "canonical": "Zoe",
+              "aliases": []
+            },
+            {
+              "canonical": "Alan",
+              "aliases": []
+            },
+            {
+              "canonical": "Angela",
+              "aliases": []
+            },
+            {
+              "canonical": "Antonio",
+              "aliases": []
+            },
+            {
+              "canonical": "Armando",
+              "aliases": [
+                "Mando"
+              ]
+            },
+            {
+              "canonical": "Billy Tuesday",
+              "aliases": []
+            },
+            {
+              "canonical": "Bob",
+              "aliases": [
+                "Bob Johnson"
+              ]
+            },
+            {
+              "canonical": "Buddy",
+              "aliases": []
+            },
+            {
+              "canonical": "Jim",
+              "aliases": []
+            },
+            {
+              "canonical": "Buffy",
+              "aliases": [
+                "Buffy Sainte-Marie"
+              ]
+            },
+            {
+              "canonical": "Carlo",
+              "aliases": []
+            },
+            {
+              "canonical": "Celina",
+              "aliases": []
+            },
+            {
+              "canonical": "Charlie",
+              "aliases": [
+                "Charlotte"
+              ]
+            },
+            {
+              "canonical": "Chris",
+              "aliases": [
+                "Chris Robinson"
+              ]
+            },
+            {
+              "canonical": "Christy Robinson",
+              "aliases": [
+                "Christy"
+              ]
+            },
+            {
+              "canonical": "Cody",
+              "aliases": []
+            },
+            {
+              "canonical": "David",
+              "aliases": []
+            },
+            {
+              "canonical": "Duane",
+              "aliases": []
+            },
+            {
+              "canonical": "Edith Ann",
+              "aliases": []
+            },
+            {
+              "canonical": "Ernestine",
+              "aliases": [
+                "Ernestine the Telephone Operator"
+              ]
+            },
+            {
+              "canonical": "Gabi",
+              "aliases": [
+                "Gabriela Rodriguez",
+                "Gabriela",
+                "Gabi Rodriguez"
+              ]
+            },
+            {
+              "canonical": "Gina",
+              "aliases": [
+                "Dr Gina Jefferson",
+                "Gina Jefferson",
+                "Dr. Gina"
+              ]
+            },
+            {
+              "canonical": "Gordon",
+              "aliases": [
+                "Gordon Robinson"
+              ]
+            },
+            {
+              "canonical": "Grace",
+              "aliases": []
+            },
+            {
+              "canonical": "Hiroshi",
+              "aliases": []
+            },
+            {
+              "canonical": "Mr. Hooper",
+              "aliases": [
+                "Harold Hooper",
+                "Hooper"
+              ]
+            },
+            {
+              "canonical": "Jamal",
+              "aliases": []
+            },
+            {
+              "canonical": "Jane Tuesday",
+              "aliases": []
+            },
+            {
+              "canonical": "Jason",
+              "aliases": []
+            },
+            {
+              "canonical": "Jelani",
+              "aliases": []
+            },
+            {
+              "canonical": "Jennie",
+              "aliases": []
+            },
+            {
+              "canonical": "Joey",
+              "aliases": []
+            },
+            {
+              "canonical": "John-John",
+              "aliases": []
+            },
+            {
+              "canonical": "Kayla",
+              "aliases": []
+            },
+            {
+              "canonical": "Larry",
+              "aliases": []
+            },
+            {
+              "canonical": "Phyllis",
+              "aliases": []
+            },
+            {
+              "canonical": "Leela",
+              "aliases": []
+            },
+            {
+              "canonical": "Lillian",
+              "aliases": []
+            },
+            {
+              "canonical": "Linda",
+              "aliases": [
+                "Linda Bove"
+              ]
+            },
+            {
+              "canonical": "Luis",
+              "aliases": [
+                "Luis Rodriguez"
+              ]
+            },
+            {
+              "canonical": "Marco",
+              "aliases": [
+                "Marco Jefferson"
+              ]
+            },
+            {
+              "canonical": "Maria",
+              "aliases": [
+                "Maria Rodriguez",
+                "Maria Figueroa"
+              ]
+            },
+            {
+              "canonical": "Miguel",
+              "aliases": []
+            },
+            {
+              "canonical": "Mike",
+              "aliases": []
+            },
+            {
+              "canonical": "Mia",
+              "aliases": []
+            },
+            {
+              "canonical": "Miles",
+              "aliases": [
+                "Miles Robinson"
+              ]
+            },
+            {
+              "canonical": "Molly",
+              "aliases": [
+                "Molly the Mail Carrier"
+              ]
+            },
+            {
+              "canonical": "Mr. Handford",
+              "aliases": [
+                "Handford"
+              ]
+            },
+            {
+              "canonical": "Mr. MacIntosh",
+              "aliases": []
+            },
+            {
+              "canonical": "Mr. Noodle",
+              "aliases": []
+            },
+            {
+              "canonical": "Ms. Noodle",
+              "aliases": []
+            },
+            {
+              "canonical": "Miss Noodle",
+              "aliases": []
+            },
+            {
+              "canonical": "Nina",
+              "aliases": []
+            },
+            {
+              "canonical": "The Number Painter",
+              "aliases": [
+                "Number Painter"
+              ]
+            },
+            {
+              "canonical": "Olivia",
+              "aliases": [
+                "Olivia Robinson"
+              ]
+            },
+            {
+              "canonical": "Pirate Captain",
+              "aliases": []
+            },
+            {
+              "canonical": "Piri",
+              "aliases": []
+            },
+            {
+              "canonical": "Rafael",
+              "aliases": []
+            },
+            {
+              "canonical": "Ruthie",
+              "aliases": []
+            },
+            {
+              "canonical": "Sally",
+              "aliases": []
+            },
+            {
+              "canonical": "Savion",
+              "aliases": []
+            },
+            {
+              "canonical": "Sheldon",
+              "aliases": []
+            },
+            {
+              "canonical": "Susan",
+              "aliases": [
+                "Susan Robinson"
+              ]
+            },
+            {
+              "canonical": "Tarah",
+              "aliases": []
+            },
+            {
+              "canonical": "Tom",
+              "aliases": []
+            },
+            {
+              "canonical": "Trash Gordon",
+              "aliases": []
+            },
+            {
+              "canonical": "Mrs. Mae Trump",
+              "aliases": [
+                "Mae Trump"
+              ]
+            },
+            {
+              "canonical": "Uncle Wally",
+              "aliases": [
+                "Wally"
+              ]
+            },
+            {
+              "canonical": "Wanda Falbo",
+              "aliases": [
+                "Word Fairy",
+                "Wanda"
+              ]
+            },
+            {
+              "canonical": "Ralph",
+              "aliases": []
+            },
+            {
+              "canonical": "Willy",
+              "aliases": [
+                "Willy the Hot Dog Vendor"
+              ]
+            },
+            {
+              "canonical": "Dave",
+              "aliases": []
+            },
+            {
+              "canonical": "Frank",
+              "aliases": []
+            },
+            {
+              "canonical": "Naomi",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many Dr. Seuss books as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "The Pocket Book of Boners",
+              "aliases": [
+                "Pocket Book of Boners"
+              ]
+            },
+            {
+              "canonical": "And to Think That I Saw It on Mulberry Street",
+              "aliases": [
+                "Mulberry Street",
+                "To Think That I Saw It on Mulberry Street"
+              ]
+            },
+            {
+              "canonical": "The 500 Hats of Bartholomew Cubbins",
+              "aliases": [
+                "500 Hats of Bartholomew Cubbins",
+                "Bartholomew Cubbins"
+              ]
+            },
+            {
+              "canonical": "The King's Stilts",
+              "aliases": [
+                "Kings Stilts",
+                "King's Stilts"
+              ]
+            },
+            {
+              "canonical": "The Seven Lady Godivas",
+              "aliases": [
+                "Seven Lady Godivas"
+              ]
+            },
+            {
+              "canonical": "Horton Hatches the Egg",
+              "aliases": [
+                "Horton Hatches Egg"
+              ]
+            },
+            {
+              "canonical": "McElligot's Pool",
+              "aliases": [
+                "McElligots Pool",
+                "McElligot Pool"
+              ]
+            },
+            {
+              "canonical": "Thidwick the Big-Hearted Moose",
+              "aliases": [
+                "Thidwick"
+              ]
+            },
+            {
+              "canonical": "Bartholomew and the Oobleck",
+              "aliases": [
+                "The Oobleck",
+                "Oobleck"
+              ]
+            },
+            {
+              "canonical": "If I Ran the Zoo",
+              "aliases": []
+            },
+            {
+              "canonical": "Gerald McBoing-Boing",
+              "aliases": [
+                "McBoing Boing"
+              ]
+            },
+            {
+              "canonical": "Scrambled Eggs Super!",
+              "aliases": []
+            },
+            {
+              "canonical": "Horton Hears a Who!",
+              "aliases": []
+            },
+            {
+              "canonical": "On Beyond Zebra!",
+              "aliases": []
+            },
+            {
+              "canonical": "If I Ran the Circus",
+              "aliases": []
+            },
+            {
+              "canonical": "The Cat in the Hat",
+              "aliases": [
+                "Cat in the Hat"
+              ]
+            },
+            {
+              "canonical": "How the Grinch Stole Christmas!",
+              "aliases": [
+                "The Grinch",
+                "Grinch"
+              ]
+            },
+            {
+              "canonical": "Yertle the Turtle and Other Stories",
+              "aliases": [
+                "Yertle the Turtle",
+                "Yertle"
+              ]
+            },
+            {
+              "canonical": "The Cat in the Hat Comes Back",
+              "aliases": [
+                "Cat in the Hat Comes Back"
+              ]
+            },
+            {
+              "canonical": "Happy Birthday to You!",
+              "aliases": []
+            },
+            {
+              "canonical": "One Fish, Two Fish, Red Fish, Blue Fish",
+              "aliases": [
+                "One Fish Two Fish"
+              ]
+            },
+            {
+              "canonical": "Green Eggs and Ham",
+              "aliases": []
+            },
+            {
+              "canonical": "The Sneetches and Other Stories",
+              "aliases": [
+                "The Sneetches",
+                "Sneetches"
+              ]
+            },
+            {
+              "canonical": "Dr. Seuss's Sleep Book",
+              "aliases": [
+                "Sleep Book",
+                "Dr Seuss Sleep Book",
+                "The Sleep Book"
+              ]
+            },
+            {
+              "canonical": "Dr. Seuss's ABC",
+              "aliases": [
+                "Dr Seuss ABC",
+                "Seuss ABC",
+                "ABC Book"
+              ]
+            },
+            {
+              "canonical": "Hop on Pop",
+              "aliases": []
+            },
+            {
+              "canonical": "The Cat in the Hat Beginner Book Dictionary",
+              "aliases": [
+                "Beginner Book Dictionary",
+                "Cat in the Hat Dictionary"
+              ]
+            },
+            {
+              "canonical": "Fox in Socks",
+              "aliases": []
+            },
+            {
+              "canonical": "I Had Trouble in Getting to Solla Sollew",
+              "aliases": [
+                "Solla Sollew"
+              ]
+            },
+            {
+              "canonical": "The Cat in the Hat Song Book",
+              "aliases": [
+                "Cat in the Hat Song Book",
+                "Cat in the Hat Songbook"
+              ]
+            },
+            {
+              "canonical": "The Foot Book",
+              "aliases": [
+                "Foot Book"
+              ]
+            },
+            {
+              "canonical": "I Can Lick 30 Tigers Today! and Other Stories",
+              "aliases": [
+                "I Can Lick 30 Tigers Today",
+                "I Can Lick Thirty Tigers Today"
+              ]
+            },
+            {
+              "canonical": "My Book about ME",
+              "aliases": []
+            },
+            {
+              "canonical": "I Can Draw It Myself",
+              "aliases": [
+                "I Can Draw It Myself by Me Myself"
+              ]
+            },
+            {
+              "canonical": "Mr. Brown Can Moo! Can You?",
+              "aliases": [
+                "Mr Brown Can Moo"
+              ]
+            },
+            {
+              "canonical": "The Lorax",
+              "aliases": [
+                "Lorax"
+              ]
+            },
+            {
+              "canonical": "Marvin K. Mooney Will You Please Go Now!",
+              "aliases": [
+                "Marvin K Mooney"
+              ]
+            },
+            {
+              "canonical": "Did I Ever Tell You How Lucky You Are?",
+              "aliases": []
+            },
+            {
+              "canonical": "The Shape of Me and Other Stuff",
+              "aliases": [
+                "Shape of Me and Other Stuff"
+              ]
+            },
+            {
+              "canonical": "There's a Wocket in My Pocket",
+              "aliases": [
+                "Theres a Wocket in My Pocket",
+                "Wocket in My Pocket"
+              ]
+            },
+            {
+              "canonical": "Great Day for Up!",
+              "aliases": []
+            },
+            {
+              "canonical": "Oh, the Thinks You Can Think!",
+              "aliases": [
+                "The Thinks You Can Think"
+              ]
+            },
+            {
+              "canonical": "The Cat's Quizzer",
+              "aliases": [
+                "Cats Quizzer",
+                "Cat's Quizzer"
+              ]
+            },
+            {
+              "canonical": "I Can Read with My Eyes Shut!",
+              "aliases": []
+            },
+            {
+              "canonical": "Oh Say Can You Say?",
+              "aliases": []
+            },
+            {
+              "canonical": "Hunches in Bunches",
+              "aliases": []
+            },
+            {
+              "canonical": "The Butter Battle Book",
+              "aliases": [
+                "Butter Battle Book"
+              ]
+            },
+            {
+              "canonical": "You're Only Old Once!",
+              "aliases": [
+                "Youre Only Old Once"
+              ]
+            },
+            {
+              "canonical": "I Am Not Going to Get Up Today!",
+              "aliases": []
+            },
+            {
+              "canonical": "The Tough Coughs as He Ploughs the Dough",
+              "aliases": [
+                "Tough Coughs as He Ploughs the Dough"
+              ]
+            },
+            {
+              "canonical": "Oh, the Places You'll Go!",
+              "aliases": [
+                "Oh the Places Youll Go",
+                "Oh Places You'll Go"
+              ]
+            },
+            {
+              "canonical": "Daisy-Head Mayzie",
+              "aliases": []
+            },
+            {
+              "canonical": "My Many Colored Days",
+              "aliases": []
+            },
+            {
+              "canonical": "Hooray for Diffendoofer Day!",
+              "aliases": [
+                "Diffendoofer Day"
+              ]
+            },
+            {
+              "canonical": "What Pet Should I Get?",
+              "aliases": []
+            },
+            {
+              "canonical": "The Bippolo Seed and Other Lost Stories",
+              "aliases": [
+                "The Bippolo Seed",
+                "Bippolo Seed"
+              ]
+            },
+            {
+              "canonical": "Horton and the Kwuggerbug and More Lost Stories",
+              "aliases": [
+                "Horton and the Kwuggerbug"
+              ]
+            },
+            {
+              "canonical": "Sing the 50 United States!",
+              "aliases": []
+            },
+            {
+              "canonical": "Ten Apples Up On Top!",
+              "aliases": []
+            },
+            {
+              "canonical": "I Wish That I Had Duck Feet",
+              "aliases": [
+                "Duck Feet"
+              ]
+            },
+            {
+              "canonical": "Come over to My House",
+              "aliases": []
+            },
+            {
+              "canonical": "The Eye Book",
+              "aliases": [
+                "Eye Book"
+              ]
+            },
+            {
+              "canonical": "I Can Write!",
+              "aliases": []
+            },
+            {
+              "canonical": "In a People House",
+              "aliases": []
+            },
+            {
+              "canonical": "Wacky Wednesday",
+              "aliases": []
+            },
+            {
+              "canonical": "The Many Mice of Mr. Brice",
+              "aliases": [
+                "Many Mice of Mr Brice",
+                "Pop-Up Mice of Mr Brice"
+              ]
+            },
+            {
+              "canonical": "Would You Rather Be a Bullfrog?",
+              "aliases": []
+            },
+            {
+              "canonical": "Because a Little Bug Went Ka-Choo!",
+              "aliases": [
+                "A Little Bug Went Ka Choo"
+              ]
+            },
+            {
+              "canonical": "Hooper Humperdink...? Not Him!",
+              "aliases": [
+                "Hooper Humperdink"
+              ]
+            },
+            {
+              "canonical": "Please Try to Remember the First of Octember!",
+              "aliases": [
+                "First of Octember"
+              ]
+            },
+            {
+              "canonical": "Maybe You Should Fly a Jet! Maybe You Should Be a Vet!",
+              "aliases": [
+                "Maybe You Should Fly a Jet",
+                "Maybe You Should Be a Vet"
+              ]
+            },
+            {
+              "canonical": "The Tooth Book",
+              "aliases": [
+                "Tooth Book"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-general",
+          "category": "General Knowledge",
+          "prompt": "List as many months of the year as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "January",
+              "aliases": [
+                "Jan"
+              ]
+            },
+            {
+              "canonical": "February",
+              "aliases": [
+                "Feb",
+                "Febuary"
+              ]
+            },
+            {
+              "canonical": "March",
+              "aliases": [
+                "Mar"
+              ]
+            },
+            {
+              "canonical": "April",
+              "aliases": [
+                "Apr"
+              ]
+            },
+            {
+              "canonical": "May",
+              "aliases": []
+            },
+            {
+              "canonical": "June",
+              "aliases": [
+                "Jun"
+              ]
+            },
+            {
+              "canonical": "July",
+              "aliases": [
+                "Jul"
+              ]
+            },
+            {
+              "canonical": "August",
+              "aliases": [
+                "Aug"
+              ]
+            },
+            {
+              "canonical": "September",
+              "aliases": [
+                "Sep",
+                "Sept"
+              ]
+            },
+            {
+              "canonical": "October",
+              "aliases": [
+                "Oct"
+              ]
+            },
+            {
+              "canonical": "November",
+              "aliases": [
+                "Nov"
+              ]
+            },
+            {
+              "canonical": "December",
+              "aliases": [
+                "Dec"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
