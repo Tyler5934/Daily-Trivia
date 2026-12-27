@@ -31197,6 +31197,675 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "questions": [
+        {
+          "id": "2026-12-27-history",
+          "category": "History",
+          "prompt": "Name as many of the five freedoms protected by the First Amendment as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Freedom of Religion",
+              "aliases": [
+                "Religion",
+                "Religious Freedom",
+                "Freedom of Religious Belief",
+                "Free Exercise of Religion",
+                "Freedom of Worship"
+              ]
+            },
+            {
+              "canonical": "Freedom of Speech",
+              "aliases": [
+                "Speech",
+                "Free Speech",
+                "Free Speech Rights"
+              ]
+            },
+            {
+              "canonical": "Freedom of the Press",
+              "aliases": [
+                "Press",
+                "Free Press",
+                "Freedom of Press",
+                "Freedom of the Media"
+              ]
+            },
+            {
+              "canonical": "Freedom of Assembly",
+              "aliases": [
+                "Assembly",
+                "Peaceable Assembly",
+                "Right to Assemble",
+                "Freedom to Assemble",
+                "Right of Assembly"
+              ]
+            },
+            {
+              "canonical": "Freedom of Petition",
+              "aliases": [
+                "Petition",
+                "Right to Petition",
+                "Freedom to Petition",
+                "Petition the Government",
+                "Right of Petition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-geography",
+          "category": "Geography",
+          "prompt": "List as many countries that share a land border with Italy as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Austria",
+              "aliases": [
+                "AT",
+                "AUT",
+                "Republic of Austria",
+                "Osterreich",
+                "Österreich"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "FR",
+                "FRA",
+                "French Republic",
+                "Republique Francaise",
+                "République Française"
+              ]
+            },
+            {
+              "canonical": "San Marino",
+              "aliases": [
+                "SM",
+                "SMR",
+                "Republic of San Marino",
+                "Sanmarino"
+              ]
+            },
+            {
+              "canonical": "Slovenia",
+              "aliases": [
+                "SI",
+                "SVN",
+                "SLO",
+                "Republic of Slovenia",
+                "Slovenija"
+              ]
+            },
+            {
+              "canonical": "Switzerland",
+              "aliases": [
+                "CH",
+                "CHE",
+                "SUI",
+                "Swiss Confederation",
+                "Suisse",
+                "Schweiz",
+                "Svizzera",
+                "Svizra"
+              ]
+            },
+            {
+              "canonical": "Vatican City",
+              "aliases": [
+                "Vatican",
+                "Holy See",
+                "VA",
+                "VAT",
+                "Vatican City State",
+                "The Vatican",
+                "Citta del Vaticano"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many of the five basic tastes as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Sweet",
+              "aliases": [
+                "Sweetness",
+                "Sweet taste"
+              ]
+            },
+            {
+              "canonical": "Sour",
+              "aliases": [
+                "Sourness",
+                "Sour taste"
+              ]
+            },
+            {
+              "canonical": "Salty",
+              "aliases": [
+                "Saltiness",
+                "Salt",
+                "Salty taste"
+              ]
+            },
+            {
+              "canonical": "Bitter",
+              "aliases": [
+                "Bitterness",
+                "Bitter taste"
+              ]
+            },
+            {
+              "canonical": "Umami",
+              "aliases": [
+                "Savory",
+                "Savoury",
+                "Savoriness",
+                "Savouriness",
+                "Savory taste",
+                "Savoury taste"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-sports",
+          "category": "Sports",
+          "prompt": "List as many current MLS teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Atlanta United",
+              "aliases": [
+                "Atlanta United FC",
+                "Atlanta Utd",
+                "ATL UTD",
+                "Atlanta",
+                "ATL"
+              ]
+            },
+            {
+              "canonical": "Austin FC",
+              "aliases": [
+                "Austin",
+                "ATX FC",
+                "Austin Football Club"
+              ]
+            },
+            {
+              "canonical": "Charlotte FC",
+              "aliases": [
+                "Charlotte",
+                "CLT FC",
+                "Charlotte Football Club"
+              ]
+            },
+            {
+              "canonical": "Chicago Fire",
+              "aliases": [
+                "Chicago Fire FC",
+                "Fire",
+                "Chicago",
+                "CHI",
+                "Chicago Fire Football Club"
+              ]
+            },
+            {
+              "canonical": "FC Cincinnati",
+              "aliases": [
+                "Cincinnati",
+                "Cincy",
+                "FCC",
+                "Cincy FC"
+              ]
+            },
+            {
+              "canonical": "Colorado Rapids",
+              "aliases": [
+                "Rapids",
+                "Colorado",
+                "COL"
+              ]
+            },
+            {
+              "canonical": "Columbus Crew",
+              "aliases": [
+                "Crew",
+                "Columbus",
+                "Columbus Crew SC",
+                "The Crew",
+                "CLB"
+              ]
+            },
+            {
+              "canonical": "D.C. United",
+              "aliases": [
+                "DC United",
+                "DCU",
+                "D.C.",
+                "DC",
+                "District United"
+              ]
+            },
+            {
+              "canonical": "FC Dallas",
+              "aliases": [
+                "Dallas",
+                "FCD",
+                "Dallas FC"
+              ]
+            },
+            {
+              "canonical": "Houston Dynamo",
+              "aliases": [
+                "Houston Dynamo FC",
+                "Dynamo",
+                "Houston",
+                "HOU",
+                "Houston Dynamo Football Club"
+              ]
+            },
+            {
+              "canonical": "Sporting Kansas City",
+              "aliases": [
+                "Sporting KC",
+                "SKC",
+                "Kansas City",
+                "KC",
+                "Kansas City Wizards",
+                "KC Wizards"
+              ]
+            },
+            {
+              "canonical": "LA Galaxy",
+              "aliases": [
+                "Galaxy",
+                "Los Angeles Galaxy",
+                "L.A. Galaxy",
+                "LAG",
+                "LA Galazy"
+              ]
+            },
+            {
+              "canonical": "Los Angeles FC",
+              "aliases": [
+                "LAFC",
+                "LA FC",
+                "L.A. FC",
+                "Los Angeles Football Club",
+                "L.A. Football Club"
+              ]
+            },
+            {
+              "canonical": "Inter Miami",
+              "aliases": [
+                "Inter Miami CF",
+                "Inter Miami FC",
+                "Miami",
+                "IMCF",
+                "Club Internacional de Futbol Miami"
+              ]
+            },
+            {
+              "canonical": "Minnesota United",
+              "aliases": [
+                "Minnesota United FC",
+                "MNUFC",
+                "Minnesota",
+                "Loons",
+                "The Loons",
+                "MIN"
+              ]
+            },
+            {
+              "canonical": "CF Montreal",
+              "aliases": [
+                "CF Montréal",
+                "Montreal",
+                "Montréal",
+                "Montreal Impact",
+                "Impact",
+                "Club de Foot Montreal",
+                "CF MTL"
+              ]
+            },
+            {
+              "canonical": "Nashville SC",
+              "aliases": [
+                "Nashville",
+                "NSH",
+                "Nashville Soccer Club"
+              ]
+            },
+            {
+              "canonical": "New England Revolution",
+              "aliases": [
+                "Revolution",
+                "Revs",
+                "New England",
+                "NE Revolution",
+                "NER"
+              ]
+            },
+            {
+              "canonical": "New York Red Bulls",
+              "aliases": [
+                "Red Bull New York",
+                "Red Bulls",
+                "RBNY",
+                "NYRB",
+                "NY Red Bulls",
+                "MetroStars",
+                "Metrostars",
+                "Metro Stars"
+              ]
+            },
+            {
+              "canonical": "New York City FC",
+              "aliases": [
+                "NYCFC",
+                "NYC FC",
+                "New York City Football Club",
+                "NYC Football Club"
+              ]
+            },
+            {
+              "canonical": "Orlando City",
+              "aliases": [
+                "Orlando City SC",
+                "Orlando",
+                "OCSC",
+                "Orlando City Soccer Club"
+              ]
+            },
+            {
+              "canonical": "Philadelphia Union",
+              "aliases": [
+                "Union",
+                "Philadelphia",
+                "Philly Union",
+                "PHI",
+                "Philly"
+              ]
+            },
+            {
+              "canonical": "Portland Timbers",
+              "aliases": [
+                "Timbers",
+                "Portland",
+                "POR",
+                "PTFC"
+              ]
+            },
+            {
+              "canonical": "Real Salt Lake",
+              "aliases": [
+                "RSL",
+                "Salt Lake",
+                "Real Salt Lake City"
+              ]
+            },
+            {
+              "canonical": "San Diego FC",
+              "aliases": [
+                "San Diego",
+                "SDFC",
+                "San Diego Football Club"
+              ]
+            },
+            {
+              "canonical": "San Jose Earthquakes",
+              "aliases": [
+                "Earthquakes",
+                "Quakes",
+                "San Jose",
+                "SJ Earthquakes",
+                "SJ Quakes",
+                "San Jose Quakes"
+              ]
+            },
+            {
+              "canonical": "Seattle Sounders",
+              "aliases": [
+                "Seattle Sounders FC",
+                "Sounders",
+                "Seattle",
+                "SEA",
+                "Sounders FC"
+              ]
+            },
+            {
+              "canonical": "St. Louis City SC",
+              "aliases": [
+                "St Louis City SC",
+                "St. Louis City",
+                "Saint Louis City SC",
+                "Saint Louis City",
+                "STL City",
+                "St Louis City",
+                "CITY SC"
+              ]
+            },
+            {
+              "canonical": "Toronto FC",
+              "aliases": [
+                "Toronto",
+                "TFC",
+                "Toronto Football Club"
+              ]
+            },
+            {
+              "canonical": "Vancouver Whitecaps",
+              "aliases": [
+                "Vancouver Whitecaps FC",
+                "Whitecaps",
+                "Vancouver",
+                "VAN",
+                "Caps",
+                "VWFC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many of the five main members of the Scooby-Doo gang as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Scooby-Doo",
+              "aliases": [
+                "Scooby",
+                "Scooby Doo",
+                "Scoob",
+                "Scoobert",
+                "Scooby Dooby Doo"
+              ]
+            },
+            {
+              "canonical": "Shaggy Rogers",
+              "aliases": [
+                "Shaggy",
+                "Norville Rogers",
+                "Norville"
+              ]
+            },
+            {
+              "canonical": "Velma Dinkley",
+              "aliases": [
+                "Velma",
+                "Velma Dinkly"
+              ]
+            },
+            {
+              "canonical": "Daphne Blake",
+              "aliases": [
+                "Daphne",
+                "Daphne Blak"
+              ]
+            },
+            {
+              "canonical": "Fred Jones",
+              "aliases": [
+                "Fred",
+                "Freddy Jones",
+                "Freddie Jones",
+                "Fred Jones Jr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many of Jane Austen's six completed novels as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Sense and Sensibility",
+              "aliases": [
+                "Sense & Sensibility",
+                "Sense Sensibility",
+                "Sence and Sensibility"
+              ]
+            },
+            {
+              "canonical": "Pride and Prejudice",
+              "aliases": [
+                "Pride & Prejudice",
+                "Pride Prejudice",
+                "P and P",
+                "P&P"
+              ]
+            },
+            {
+              "canonical": "Mansfield Park",
+              "aliases": [
+                "Mansfeild Park",
+                "Mansfield"
+              ]
+            },
+            {
+              "canonical": "Emma",
+              "aliases": []
+            },
+            {
+              "canonical": "Northanger Abbey",
+              "aliases": [
+                "Northanger",
+                "North Anger Abbey"
+              ]
+            },
+            {
+              "canonical": "Persuasion",
+              "aliases": [
+                "Persausion"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-general",
+          "category": "General Knowledge",
+          "prompt": "List as many ranks in a standard deck of playing cards as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Ace",
+              "aliases": [
+                "Aces",
+                "A"
+              ]
+            },
+            {
+              "canonical": "Two",
+              "aliases": [
+                "2",
+                "Deuce"
+              ]
+            },
+            {
+              "canonical": "Three",
+              "aliases": [
+                "3"
+              ]
+            },
+            {
+              "canonical": "Four",
+              "aliases": [
+                "4"
+              ]
+            },
+            {
+              "canonical": "Five",
+              "aliases": [
+                "5"
+              ]
+            },
+            {
+              "canonical": "Six",
+              "aliases": [
+                "6"
+              ]
+            },
+            {
+              "canonical": "Seven",
+              "aliases": [
+                "7"
+              ]
+            },
+            {
+              "canonical": "Eight",
+              "aliases": [
+                "8"
+              ]
+            },
+            {
+              "canonical": "Nine",
+              "aliases": [
+                "9"
+              ]
+            },
+            {
+              "canonical": "Ten",
+              "aliases": [
+                "10"
+              ]
+            },
+            {
+              "canonical": "Jack",
+              "aliases": [
+                "Jacks",
+                "J",
+                "Knave"
+              ]
+            },
+            {
+              "canonical": "Queen",
+              "aliases": [
+                "Queens",
+                "Q"
+              ]
+            },
+            {
+              "canonical": "King",
+              "aliases": [
+                "Kings",
+                "K"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
