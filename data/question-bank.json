@@ -31866,6 +31866,1429 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "questions": [
+        {
+          "id": "2026-12-28-history",
+          "category": "History",
+          "prompt": "List as many people who signed the United States Declaration of Independence as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "John Hancock",
+              "aliases": [
+                "Hancock"
+              ]
+            },
+            {
+              "canonical": "Josiah Bartlett",
+              "aliases": [
+                "Bartlett"
+              ]
+            },
+            {
+              "canonical": "William Whipple",
+              "aliases": [
+                "Whipple"
+              ]
+            },
+            {
+              "canonical": "Matthew Thornton",
+              "aliases": [
+                "Thornton"
+              ]
+            },
+            {
+              "canonical": "Samuel Adams",
+              "aliases": [
+                "Sam Adams"
+              ]
+            },
+            {
+              "canonical": "John Adams",
+              "aliases": []
+            },
+            {
+              "canonical": "Robert Treat Paine",
+              "aliases": [
+                "Robert Paine",
+                "Robert Treat Payne",
+                "Paine"
+              ]
+            },
+            {
+              "canonical": "Elbridge Gerry",
+              "aliases": [
+                "Gerry"
+              ]
+            },
+            {
+              "canonical": "Stephen Hopkins",
+              "aliases": [
+                "Hopkins"
+              ]
+            },
+            {
+              "canonical": "William Ellery",
+              "aliases": [
+                "Ellery"
+              ]
+            },
+            {
+              "canonical": "Roger Sherman",
+              "aliases": [
+                "Sherman"
+              ]
+            },
+            {
+              "canonical": "Samuel Huntington",
+              "aliases": [
+                "Huntington"
+              ]
+            },
+            {
+              "canonical": "William Williams",
+              "aliases": [
+                "Williams"
+              ]
+            },
+            {
+              "canonical": "Oliver Wolcott",
+              "aliases": [
+                "Wolcott"
+              ]
+            },
+            {
+              "canonical": "William Floyd",
+              "aliases": [
+                "Floyd"
+              ]
+            },
+            {
+              "canonical": "Philip Livingston",
+              "aliases": [
+                "Livingston"
+              ]
+            },
+            {
+              "canonical": "Francis Lewis",
+              "aliases": [
+                "Lewis"
+              ]
+            },
+            {
+              "canonical": "Lewis Morris",
+              "aliases": []
+            },
+            {
+              "canonical": "Richard Stockton",
+              "aliases": [
+                "Stockton"
+              ]
+            },
+            {
+              "canonical": "John Witherspoon",
+              "aliases": [
+                "Witherspoon"
+              ]
+            },
+            {
+              "canonical": "Francis Hopkinson",
+              "aliases": [
+                "Hopkinson"
+              ]
+            },
+            {
+              "canonical": "John Hart",
+              "aliases": [
+                "Hart"
+              ]
+            },
+            {
+              "canonical": "Abraham Clark",
+              "aliases": [
+                "Clark"
+              ]
+            },
+            {
+              "canonical": "Robert Morris",
+              "aliases": []
+            },
+            {
+              "canonical": "Benjamin Rush",
+              "aliases": [
+                "Rush"
+              ]
+            },
+            {
+              "canonical": "Benjamin Franklin",
+              "aliases": [
+                "Franklin",
+                "Ben Franklin",
+                "Benj Franklin"
+              ]
+            },
+            {
+              "canonical": "John Morton",
+              "aliases": [
+                "Morton"
+              ]
+            },
+            {
+              "canonical": "George Clymer",
+              "aliases": [
+                "Clymer"
+              ]
+            },
+            {
+              "canonical": "James Smith",
+              "aliases": [
+                "Smith"
+              ]
+            },
+            {
+              "canonical": "George Taylor",
+              "aliases": [
+                "Taylor"
+              ]
+            },
+            {
+              "canonical": "James Wilson",
+              "aliases": [
+                "Wilson"
+              ]
+            },
+            {
+              "canonical": "George Ross",
+              "aliases": [
+                "Ross"
+              ]
+            },
+            {
+              "canonical": "Caesar Rodney",
+              "aliases": [
+                "Rodney",
+                "Cesar Rodney"
+              ]
+            },
+            {
+              "canonical": "George Read",
+              "aliases": [
+                "Read"
+              ]
+            },
+            {
+              "canonical": "Thomas McKean",
+              "aliases": [
+                "McKean"
+              ]
+            },
+            {
+              "canonical": "Samuel Chase",
+              "aliases": [
+                "Chase"
+              ]
+            },
+            {
+              "canonical": "William Paca",
+              "aliases": [
+                "Paca"
+              ]
+            },
+            {
+              "canonical": "Thomas Stone",
+              "aliases": [
+                "Stone"
+              ]
+            },
+            {
+              "canonical": "Charles Carroll",
+              "aliases": [
+                "Carroll",
+                "Charles Carroll of Carrollton",
+                "Carroll of Carrollton"
+              ]
+            },
+            {
+              "canonical": "George Wythe",
+              "aliases": [
+                "Wythe"
+              ]
+            },
+            {
+              "canonical": "Richard Henry Lee",
+              "aliases": [
+                "Richard H Lee",
+                "R H Lee"
+              ]
+            },
+            {
+              "canonical": "Thomas Jefferson",
+              "aliases": [
+                "Jefferson",
+                "Jeffersen"
+              ]
+            },
+            {
+              "canonical": "Benjamin Harrison",
+              "aliases": [
+                "Benjamin Harrison V",
+                "Harrison"
+              ]
+            },
+            {
+              "canonical": "Thomas Nelson Jr.",
+              "aliases": [
+                "Nelson",
+                "Thomas Nelson",
+                "Thomas Nelson Junior"
+              ]
+            },
+            {
+              "canonical": "Francis Lightfoot Lee",
+              "aliases": [
+                "Francis L Lee"
+              ]
+            },
+            {
+              "canonical": "Carter Braxton",
+              "aliases": [
+                "Braxton"
+              ]
+            },
+            {
+              "canonical": "William Hooper",
+              "aliases": [
+                "Hooper"
+              ]
+            },
+            {
+              "canonical": "Joseph Hewes",
+              "aliases": [
+                "Hewes"
+              ]
+            },
+            {
+              "canonical": "John Penn",
+              "aliases": [
+                "Penn"
+              ]
+            },
+            {
+              "canonical": "Edward Rutledge",
+              "aliases": [
+                "Rutledge"
+              ]
+            },
+            {
+              "canonical": "Thomas Heyward Jr.",
+              "aliases": [
+                "Heyward",
+                "Thomas Heyward",
+                "Thomas Heyward Junior"
+              ]
+            },
+            {
+              "canonical": "Thomas Lynch Jr.",
+              "aliases": [
+                "Lynch",
+                "Thomas Lynch",
+                "Thomas Lynch Junior"
+              ]
+            },
+            {
+              "canonical": "Arthur Middleton",
+              "aliases": [
+                "Middleton"
+              ]
+            },
+            {
+              "canonical": "Button Gwinnett",
+              "aliases": [
+                "Gwinnett"
+              ]
+            },
+            {
+              "canonical": "Lyman Hall",
+              "aliases": [
+                "Hall"
+              ]
+            },
+            {
+              "canonical": "George Walton",
+              "aliases": [
+                "Walton"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-geography",
+          "category": "Geography",
+          "prompt": "List as many United Nations member countries in Oceania as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Australia",
+              "aliases": [
+                "AU",
+                "AUS",
+                "Commonwealth of Australia"
+              ]
+            },
+            {
+              "canonical": "Fiji",
+              "aliases": [
+                "FJ",
+                "FJI",
+                "Republic of Fiji",
+                "Viti"
+              ]
+            },
+            {
+              "canonical": "Kiribati",
+              "aliases": [
+                "KI",
+                "KIR",
+                "Republic of Kiribati",
+                "Gilbert Islands"
+              ]
+            },
+            {
+              "canonical": "Marshall Islands",
+              "aliases": [
+                "MH",
+                "MHL",
+                "Republic of the Marshall Islands",
+                "Marshalls"
+              ]
+            },
+            {
+              "canonical": "Federated States of Micronesia",
+              "aliases": [
+                "Micronesia",
+                "FM",
+                "FSM"
+              ]
+            },
+            {
+              "canonical": "Nauru",
+              "aliases": [
+                "NR",
+                "NRU",
+                "Republic of Nauru",
+                "Republic of Naoero",
+                "Naoero",
+                "Pleasant Island"
+              ]
+            },
+            {
+              "canonical": "New Zealand",
+              "aliases": [
+                "NZ",
+                "NZL",
+                "Aotearoa"
+              ]
+            },
+            {
+              "canonical": "Palau",
+              "aliases": [
+                "PW",
+                "PLW",
+                "Republic of Palau",
+                "Belau"
+              ]
+            },
+            {
+              "canonical": "Papua New Guinea",
+              "aliases": [
+                "PNG",
+                "PG",
+                "Independent State of Papua New Guinea",
+                "Papua Niugini"
+              ]
+            },
+            {
+              "canonical": "Samoa",
+              "aliases": [
+                "WS",
+                "WSM",
+                "Independent State of Samoa",
+                "Western Samoa"
+              ]
+            },
+            {
+              "canonical": "Solomon Islands",
+              "aliases": [
+                "SB",
+                "SLB",
+                "Solomons"
+              ]
+            },
+            {
+              "canonical": "Tonga",
+              "aliases": [
+                "TO",
+                "TON",
+                "Kingdom of Tonga"
+              ]
+            },
+            {
+              "canonical": "Tuvalu",
+              "aliases": [
+                "TV",
+                "TUV",
+                "Ellice Islands"
+              ]
+            },
+            {
+              "canonical": "Vanuatu",
+              "aliases": [
+                "VU",
+                "VUT",
+                "Republic of Vanuatu",
+                "New Hebrides"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of natural disasters as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Earthquake",
+              "aliases": [
+                "Earthquakes",
+                "Quake",
+                "Seismic event",
+                "Tremor"
+              ]
+            },
+            {
+              "canonical": "Tsunami",
+              "aliases": [
+                "Tsunamis",
+                "Tidal wave",
+                "Seismic sea wave"
+              ]
+            },
+            {
+              "canonical": "Volcanic Eruption",
+              "aliases": [
+                "Volcano",
+                "Volcanoes",
+                "Volcanic eruptions",
+                "Eruption",
+                "Volcanic activity"
+              ]
+            },
+            {
+              "canonical": "Flood",
+              "aliases": [
+                "Floods",
+                "Flooding",
+                "Flash flood",
+                "Flash flooding"
+              ]
+            },
+            {
+              "canonical": "Drought",
+              "aliases": [
+                "Droughts"
+              ]
+            },
+            {
+              "canonical": "Wildfire",
+              "aliases": [
+                "Wildfires",
+                "Wild fire",
+                "Forest fire",
+                "Bushfire",
+                "Bush fire"
+              ]
+            },
+            {
+              "canonical": "Tropical Cyclone",
+              "aliases": [
+                "Hurricane",
+                "Hurricanes",
+                "Typhoon",
+                "Typhoons",
+                "Tropical cyclones"
+              ]
+            },
+            {
+              "canonical": "Tornado",
+              "aliases": [
+                "Tornadoes",
+                "Tornados",
+                "Twister",
+                "Twisters"
+              ]
+            },
+            {
+              "canonical": "Blizzard",
+              "aliases": [
+                "Blizzards"
+              ]
+            },
+            {
+              "canonical": "Landslide",
+              "aliases": [
+                "Landslides",
+                "Landslip",
+                "Mudslide",
+                "Mudslides",
+                "Rockslide",
+                "Rock slide"
+              ]
+            },
+            {
+              "canonical": "Avalanche",
+              "aliases": [
+                "Avalanches",
+                "Snowslide"
+              ]
+            },
+            {
+              "canonical": "Sinkhole",
+              "aliases": [
+                "Sinkholes",
+                "Sink hole"
+              ]
+            },
+            {
+              "canonical": "Hailstorm",
+              "aliases": [
+                "Hailstorms",
+                "Hail storm",
+                "Hail"
+              ]
+            },
+            {
+              "canonical": "Heat Wave",
+              "aliases": [
+                "Heat waves",
+                "Heatwave",
+                "Heatwaves"
+              ]
+            },
+            {
+              "canonical": "Ice Storm",
+              "aliases": [
+                "Ice storms",
+                "Icestorm"
+              ]
+            },
+            {
+              "canonical": "Dust Storm",
+              "aliases": [
+                "Dust storms",
+                "Duststorm",
+                "Sandstorm",
+                "Sand storm"
+              ]
+            },
+            {
+              "canonical": "Thunderstorm",
+              "aliases": [
+                "Thunderstorms",
+                "Thunder storm",
+                "Electrical storm"
+              ]
+            },
+            {
+              "canonical": "Firestorm",
+              "aliases": [
+                "Firestorms",
+                "Fire storm"
+              ]
+            },
+            {
+              "canonical": "Cold Wave",
+              "aliases": [
+                "Cold waves",
+                "Coldwave",
+                "Cold snap"
+              ]
+            },
+            {
+              "canonical": "Lightning",
+              "aliases": [
+                "Lightning strike",
+                "Lightning strikes"
+              ]
+            },
+            {
+              "canonical": "Coastal Erosion",
+              "aliases": [
+                "Coast erosion"
+              ]
+            },
+            {
+              "canonical": "Waterspout",
+              "aliases": [
+                "Waterspouts",
+                "Water spout"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-sports",
+          "category": "Sports",
+          "prompt": "List as many current WNBA teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Atlanta Dream",
+              "aliases": [
+                "Dream",
+                "Atlanta"
+              ]
+            },
+            {
+              "canonical": "Chicago Sky",
+              "aliases": [
+                "Sky",
+                "Chicago"
+              ]
+            },
+            {
+              "canonical": "Connecticut Sun",
+              "aliases": [
+                "Sun",
+                "Connecticut"
+              ]
+            },
+            {
+              "canonical": "Dallas Wings",
+              "aliases": [
+                "Wings",
+                "Dallas"
+              ]
+            },
+            {
+              "canonical": "Golden State Valkyries",
+              "aliases": [
+                "Valkyries",
+                "Golden State",
+                "Valks"
+              ]
+            },
+            {
+              "canonical": "Indiana Fever",
+              "aliases": [
+                "Fever",
+                "Indiana",
+                "Indianapolis"
+              ]
+            },
+            {
+              "canonical": "Las Vegas Aces",
+              "aliases": [
+                "Aces",
+                "Las Vegas",
+                "Vegas"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Sparks",
+              "aliases": [
+                "Sparks",
+                "Los Angeles",
+                "LA Sparks",
+                "L A Sparks"
+              ]
+            },
+            {
+              "canonical": "Minnesota Lynx",
+              "aliases": [
+                "Lynx",
+                "Minnesota",
+                "Minneapolis"
+              ]
+            },
+            {
+              "canonical": "New York Liberty",
+              "aliases": [
+                "Liberty",
+                "New York",
+                "NY Liberty"
+              ]
+            },
+            {
+              "canonical": "Phoenix Mercury",
+              "aliases": [
+                "Mercury",
+                "Phoenix"
+              ]
+            },
+            {
+              "canonical": "Portland Fire",
+              "aliases": [
+                "Fire",
+                "Portland"
+              ]
+            },
+            {
+              "canonical": "Seattle Storm",
+              "aliases": [
+                "Storm",
+                "Seattle"
+              ]
+            },
+            {
+              "canonical": "Toronto Tempo",
+              "aliases": [
+                "Tempo",
+                "Toronto"
+              ]
+            },
+            {
+              "canonical": "Washington Mystics",
+              "aliases": [
+                "Mystics",
+                "Washington",
+                "Washington DC",
+                "DC Mystics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from the Frozen films as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Anna",
+              "aliases": [
+                "Princess Anna",
+                "Queen Anna"
+              ]
+            },
+            {
+              "canonical": "Elsa",
+              "aliases": [
+                "Queen Elsa",
+                "Princess Elsa"
+              ]
+            },
+            {
+              "canonical": "Kristoff",
+              "aliases": [
+                "Kristoff Bjorgman",
+                "Kristoff Bjorgmann"
+              ]
+            },
+            {
+              "canonical": "Olaf",
+              "aliases": []
+            },
+            {
+              "canonical": "Sven",
+              "aliases": []
+            },
+            {
+              "canonical": "Hans",
+              "aliases": [
+                "Prince Hans",
+                "Hans of the Southern Isles"
+              ]
+            },
+            {
+              "canonical": "Grand Pabbie",
+              "aliases": [
+                "Pabbie",
+                "Grandpabbie"
+              ]
+            },
+            {
+              "canonical": "Bulda",
+              "aliases": []
+            },
+            {
+              "canonical": "Cliff",
+              "aliases": []
+            },
+            {
+              "canonical": "Oaken",
+              "aliases": [
+                "Wandering Oaken"
+              ]
+            },
+            {
+              "canonical": "Duke of Weselton",
+              "aliases": [
+                "Weselton",
+                "Duke of Weaseltown",
+                "Weaseltown"
+              ]
+            },
+            {
+              "canonical": "Marshmallow",
+              "aliases": []
+            },
+            {
+              "canonical": "King Agnarr",
+              "aliases": [
+                "Agnarr",
+                "King Agnar",
+                "Agnar"
+              ]
+            },
+            {
+              "canonical": "Queen Iduna",
+              "aliases": [
+                "Iduna",
+                "Queen Idun",
+                "Idun"
+              ]
+            },
+            {
+              "canonical": "Kai",
+              "aliases": []
+            },
+            {
+              "canonical": "Erik",
+              "aliases": []
+            },
+            {
+              "canonical": "Francis",
+              "aliases": []
+            },
+            {
+              "canonical": "Sitron",
+              "aliases": []
+            },
+            {
+              "canonical": "Wolves",
+              "aliases": [
+                "Wolf",
+                "The wolves"
+              ]
+            },
+            {
+              "canonical": "Trolls",
+              "aliases": [
+                "Troll",
+                "The trolls"
+              ]
+            },
+            {
+              "canonical": "Snowgies",
+              "aliases": [
+                "Snowgie"
+              ]
+            },
+            {
+              "canonical": "Mr. Olsen",
+              "aliases": [
+                "Mister Olsen",
+                "Mr Olsen"
+              ]
+            },
+            {
+              "canonical": "Mrs. Olsen",
+              "aliases": [
+                "Misses Olsen",
+                "Mrs Olsen",
+                "Olga Olsen",
+                "Olga"
+              ]
+            },
+            {
+              "canonical": "Destin Mattias",
+              "aliases": [
+                "Mattias",
+                "Lieutenant Mattias",
+                "General Mattias",
+                "General Destin Mattias"
+              ]
+            },
+            {
+              "canonical": "Yelana",
+              "aliases": [
+                "Yelena"
+              ]
+            },
+            {
+              "canonical": "Ryder",
+              "aliases": []
+            },
+            {
+              "canonical": "Honeymaren",
+              "aliases": [
+                "Honey Maren"
+              ]
+            },
+            {
+              "canonical": "Northuldra",
+              "aliases": [
+                "The Northuldra"
+              ]
+            },
+            {
+              "canonical": "The Nokk",
+              "aliases": [
+                "Nokk",
+                "Water Spirit"
+              ]
+            },
+            {
+              "canonical": "Bruni",
+              "aliases": [
+                "Fire Spirit"
+              ]
+            },
+            {
+              "canonical": "Gale",
+              "aliases": [
+                "Wind Spirit"
+              ]
+            },
+            {
+              "canonical": "Earth Giants",
+              "aliases": [
+                "Earth Giant",
+                "Giants"
+              ]
+            },
+            {
+              "canonical": "King Runeard",
+              "aliases": [
+                "Runeard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many characters from Alice's Adventures in Wonderland as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Alice",
+              "aliases": []
+            },
+            {
+              "canonical": "White Rabbit",
+              "aliases": [
+                "The White Rabbit",
+                "Rabbit"
+              ]
+            },
+            {
+              "canonical": "Mouse",
+              "aliases": [
+                "The Mouse"
+              ]
+            },
+            {
+              "canonical": "Dodo",
+              "aliases": [
+                "The Dodo"
+              ]
+            },
+            {
+              "canonical": "Lory",
+              "aliases": [
+                "The Lory",
+                "Lorikeet"
+              ]
+            },
+            {
+              "canonical": "Eaglet",
+              "aliases": [
+                "The Eaglet"
+              ]
+            },
+            {
+              "canonical": "Duck",
+              "aliases": [
+                "The Duck"
+              ]
+            },
+            {
+              "canonical": "Pat",
+              "aliases": []
+            },
+            {
+              "canonical": "Bill the Lizard",
+              "aliases": [
+                "Bill",
+                "Lizard",
+                "The Lizard"
+              ]
+            },
+            {
+              "canonical": "Puppy",
+              "aliases": [
+                "The Puppy"
+              ]
+            },
+            {
+              "canonical": "Caterpillar",
+              "aliases": [
+                "The Caterpillar"
+              ]
+            },
+            {
+              "canonical": "Duchess",
+              "aliases": [
+                "The Duchess"
+              ]
+            },
+            {
+              "canonical": "Cheshire Cat",
+              "aliases": [
+                "The Cheshire Cat",
+                "Cheshire"
+              ]
+            },
+            {
+              "canonical": "Hatter",
+              "aliases": [
+                "The Hatter",
+                "Mad Hatter",
+                "The Mad Hatter"
+              ]
+            },
+            {
+              "canonical": "March Hare",
+              "aliases": [
+                "The March Hare",
+                "Hare"
+              ]
+            },
+            {
+              "canonical": "Dormouse",
+              "aliases": [
+                "The Dormouse"
+              ]
+            },
+            {
+              "canonical": "Queen of Hearts",
+              "aliases": [
+                "The Queen of Hearts",
+                "Queen"
+              ]
+            },
+            {
+              "canonical": "King of Hearts",
+              "aliases": [
+                "The King of Hearts",
+                "King"
+              ]
+            },
+            {
+              "canonical": "Knave of Hearts",
+              "aliases": [
+                "The Knave of Hearts",
+                "Jack of Hearts",
+                "Knave",
+                "Jack"
+              ]
+            },
+            {
+              "canonical": "Gryphon",
+              "aliases": [
+                "The Gryphon",
+                "Griffin",
+                "Griffon"
+              ]
+            },
+            {
+              "canonical": "Mock Turtle",
+              "aliases": [
+                "The Mock Turtle"
+              ]
+            },
+            {
+              "canonical": "Alice's Sister",
+              "aliases": [
+                "Alices Sister",
+                "Alice Sister",
+                "Sister"
+              ]
+            },
+            {
+              "canonical": "Dinah",
+              "aliases": [
+                "Dinah the cat"
+              ]
+            },
+            {
+              "canonical": "Cook",
+              "aliases": [
+                "The Cook",
+                "Duchess Cook",
+                "Duchess's Cook"
+              ]
+            },
+            {
+              "canonical": "Executioner",
+              "aliases": [
+                "The Executioner"
+              ]
+            },
+            {
+              "canonical": "Fish Footman",
+              "aliases": [
+                "Fish-Footman",
+                "The Fish Footman"
+              ]
+            },
+            {
+              "canonical": "Frog Footman",
+              "aliases": [
+                "Frog-Footman",
+                "The Frog Footman"
+              ]
+            },
+            {
+              "canonical": "Mary Ann",
+              "aliases": [
+                "Maryann",
+                "Mary Anne"
+              ]
+            },
+            {
+              "canonical": "Pig Baby",
+              "aliases": [
+                "The Pig Baby",
+                "Pig-Baby",
+                "Baby"
+              ]
+            },
+            {
+              "canonical": "Playing Cards",
+              "aliases": [
+                "Cards",
+                "Card soldiers",
+                "Card gardeners"
+              ]
+            },
+            {
+              "canonical": "Tortoise",
+              "aliases": [
+                "The Tortoise"
+              ]
+            },
+            {
+              "canonical": "Pigeon",
+              "aliases": [
+                "The Pigeon"
+              ]
+            },
+            {
+              "canonical": "Time",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many common geometric shapes as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Circle",
+              "aliases": [
+                "Circles",
+                "Round"
+              ]
+            },
+            {
+              "canonical": "Oval",
+              "aliases": [
+                "Ovals"
+              ]
+            },
+            {
+              "canonical": "Ellipse",
+              "aliases": [
+                "Ellipses",
+                "Elliptical"
+              ]
+            },
+            {
+              "canonical": "Triangle",
+              "aliases": [
+                "Triangles"
+              ]
+            },
+            {
+              "canonical": "Square",
+              "aliases": [
+                "Squares"
+              ]
+            },
+            {
+              "canonical": "Rectangle",
+              "aliases": [
+                "Rectangles"
+              ]
+            },
+            {
+              "canonical": "Pentagon",
+              "aliases": [
+                "Pentagons"
+              ]
+            },
+            {
+              "canonical": "Hexagon",
+              "aliases": [
+                "Hexagons"
+              ]
+            },
+            {
+              "canonical": "Heptagon",
+              "aliases": [
+                "Heptagons",
+                "Septagon",
+                "Septagons"
+              ]
+            },
+            {
+              "canonical": "Octagon",
+              "aliases": [
+                "Octagons"
+              ]
+            },
+            {
+              "canonical": "Nonagon",
+              "aliases": [
+                "Nonagons",
+                "Enneagon",
+                "Enneagons"
+              ]
+            },
+            {
+              "canonical": "Decagon",
+              "aliases": [
+                "Decagons"
+              ]
+            },
+            {
+              "canonical": "Rhombus",
+              "aliases": [
+                "Rhombuses",
+                "Rhombi",
+                "Diamond"
+              ]
+            },
+            {
+              "canonical": "Parallelogram",
+              "aliases": [
+                "Parallelograms"
+              ]
+            },
+            {
+              "canonical": "Trapezoid",
+              "aliases": [
+                "Trapezoids"
+              ]
+            },
+            {
+              "canonical": "Kite",
+              "aliases": [
+                "Kites"
+              ]
+            },
+            {
+              "canonical": "Semicircle",
+              "aliases": [
+                "Semicircles",
+                "Semi circle",
+                "Half circle"
+              ]
+            },
+            {
+              "canonical": "Crescent",
+              "aliases": [
+                "Crescents"
+              ]
+            },
+            {
+              "canonical": "Star",
+              "aliases": [
+                "Stars"
+              ]
+            },
+            {
+              "canonical": "Cube",
+              "aliases": [
+                "Cubes"
+              ]
+            },
+            {
+              "canonical": "Sphere",
+              "aliases": [
+                "Spheres"
+              ]
+            },
+            {
+              "canonical": "Cylinder",
+              "aliases": [
+                "Cylinders"
+              ]
+            },
+            {
+              "canonical": "Cone",
+              "aliases": [
+                "Cones"
+              ]
+            },
+            {
+              "canonical": "Pyramid",
+              "aliases": [
+                "Pyramids",
+                "Square pyramid"
+              ]
+            },
+            {
+              "canonical": "Rectangular Prism",
+              "aliases": [
+                "Cuboid",
+                "Cuboids",
+                "Rectangular prisms",
+                "Box"
+              ]
+            },
+            {
+              "canonical": "Hemisphere",
+              "aliases": [
+                "Hemispheres"
+              ]
+            },
+            {
+              "canonical": "Triangular Prism",
+              "aliases": [
+                "Triangular prisms"
+              ]
+            },
+            {
+              "canonical": "Torus",
+              "aliases": [
+                "Toruses",
+                "Tori",
+                "Donut",
+                "Doughnut"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
