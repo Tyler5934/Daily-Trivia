@@ -33289,6 +33289,3375 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "questions": [
+        {
+          "id": "2026-12-29-history",
+          "category": "History",
+          "prompt": "List as many of Jesus's Twelve Apostles as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Peter",
+              "aliases": [
+                "Simon Peter",
+                "Saint Peter",
+                "St Peter",
+                "Cephas",
+                "Simon",
+                "Petros",
+                "Petrus"
+              ]
+            },
+            {
+              "canonical": "Andrew",
+              "aliases": [
+                "Saint Andrew",
+                "St Andrew",
+                "Andreas"
+              ]
+            },
+            {
+              "canonical": "James, Son of Zebedee",
+              "aliases": [
+                "James",
+                "Saint James",
+                "St James",
+                "James the Greater",
+                "James Zebedee",
+                "Jacob"
+              ]
+            },
+            {
+              "canonical": "John",
+              "aliases": [
+                "Saint John",
+                "St John",
+                "John the Apostle",
+                "John the Evangelist",
+                "John son of Zebedee",
+                "Beloved Disciple"
+              ]
+            },
+            {
+              "canonical": "Philip",
+              "aliases": [
+                "Saint Philip",
+                "St Philip",
+                "Phillip"
+              ]
+            },
+            {
+              "canonical": "Bartholomew",
+              "aliases": [
+                "Saint Bartholomew",
+                "St Bartholomew",
+                "Nathanael",
+                "Nathaniel",
+                "Bartholomeus"
+              ]
+            },
+            {
+              "canonical": "Thomas",
+              "aliases": [
+                "Saint Thomas",
+                "St Thomas",
+                "Doubting Thomas",
+                "Didymus",
+                "Thomas Didymus"
+              ]
+            },
+            {
+              "canonical": "Matthew",
+              "aliases": [
+                "Saint Matthew",
+                "St Matthew",
+                "Levi",
+                "Matthew the tax collector",
+                "Matthew the publican"
+              ]
+            },
+            {
+              "canonical": "James, Son of Alphaeus",
+              "aliases": [
+                "James the Less",
+                "James the Lesser",
+                "James Alphaeus",
+                "James of Alphaeus"
+              ]
+            },
+            {
+              "canonical": "Thaddaeus",
+              "aliases": [
+                "Saint Thaddaeus",
+                "St Thaddaeus",
+                "Jude",
+                "Saint Jude",
+                "St Jude",
+                "Judas Thaddaeus",
+                "Judas the Apostle",
+                "Judas son of James",
+                "Lebbaeus",
+                "Labbaeus",
+                "Thadeus"
+              ]
+            },
+            {
+              "canonical": "Simon the Zealot",
+              "aliases": [
+                "Simon the Canaanite",
+                "Simon the Cananaean",
+                "Simon Zelotes",
+                "Simon Kananaios",
+                "Simon the Patriot"
+              ]
+            },
+            {
+              "canonical": "Judas Iscariot",
+              "aliases": [
+                "Judas",
+                "Judas Escariot",
+                "Judas of Iscariot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-geography",
+          "category": "Geography",
+          "prompt": "List as many of the 50 United States as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Alabama",
+              "aliases": [
+                "al",
+                "a.l.",
+                "ala"
+              ]
+            },
+            {
+              "canonical": "Alaska",
+              "aliases": [
+                "ak",
+                "a.k.",
+                "alas"
+              ]
+            },
+            {
+              "canonical": "Arizona",
+              "aliases": [
+                "az",
+                "a.z.",
+                "ariz"
+              ]
+            },
+            {
+              "canonical": "Arkansas",
+              "aliases": [
+                "ar",
+                "a.r.",
+                "ark",
+                "arkansaw"
+              ]
+            },
+            {
+              "canonical": "California",
+              "aliases": [
+                "ca",
+                "c.a.",
+                "cal",
+                "calif",
+                "cali"
+              ]
+            },
+            {
+              "canonical": "Colorado",
+              "aliases": [
+                "co",
+                "c.o.",
+                "colo"
+              ]
+            },
+            {
+              "canonical": "Connecticut",
+              "aliases": [
+                "ct",
+                "c.t.",
+                "conn",
+                "conneticut"
+              ]
+            },
+            {
+              "canonical": "Delaware",
+              "aliases": [
+                "de",
+                "d.e.",
+                "del",
+                "delware"
+              ]
+            },
+            {
+              "canonical": "Florida",
+              "aliases": [
+                "fl",
+                "f.l.",
+                "fla",
+                "flordia"
+              ]
+            },
+            {
+              "canonical": "Georgia",
+              "aliases": [
+                "ga",
+                "g.a.",
+                "gerogia"
+              ]
+            },
+            {
+              "canonical": "Hawaii",
+              "aliases": [
+                "hi",
+                "h.i.",
+                "haw"
+              ]
+            },
+            {
+              "canonical": "Idaho",
+              "aliases": [
+                "id",
+                "i.d.",
+                "ida"
+              ]
+            },
+            {
+              "canonical": "Illinois",
+              "aliases": [
+                "il",
+                "i.l.",
+                "ill",
+                "ilinois"
+              ]
+            },
+            {
+              "canonical": "Indiana",
+              "aliases": [
+                "in",
+                "i.n.",
+                "ind"
+              ]
+            },
+            {
+              "canonical": "Iowa",
+              "aliases": [
+                "ia",
+                "i.a."
+              ]
+            },
+            {
+              "canonical": "Kansas",
+              "aliases": [
+                "ks",
+                "k.s.",
+                "kan",
+                "kans"
+              ]
+            },
+            {
+              "canonical": "Kentucky",
+              "aliases": [
+                "ky",
+                "k.y.",
+                "ken"
+              ]
+            },
+            {
+              "canonical": "Louisiana",
+              "aliases": [
+                "la",
+                "l.a."
+              ]
+            },
+            {
+              "canonical": "Maine",
+              "aliases": [
+                "me",
+                "m.e.",
+                "main"
+              ]
+            },
+            {
+              "canonical": "Maryland",
+              "aliases": [
+                "md",
+                "m.d.",
+                "mary land"
+              ]
+            },
+            {
+              "canonical": "Massachusetts",
+              "aliases": [
+                "ma",
+                "m.a.",
+                "mass",
+                "massachussetts",
+                "massachusets"
+              ]
+            },
+            {
+              "canonical": "Michigan",
+              "aliases": [
+                "mi",
+                "m.i.",
+                "mich"
+              ]
+            },
+            {
+              "canonical": "Minnesota",
+              "aliases": [
+                "mn",
+                "m.n.",
+                "minn"
+              ]
+            },
+            {
+              "canonical": "Mississippi",
+              "aliases": [
+                "ms",
+                "m.s.",
+                "miss",
+                "missisippi"
+              ]
+            },
+            {
+              "canonical": "Missouri",
+              "aliases": [
+                "mo",
+                "m.o.",
+                "missou"
+              ]
+            },
+            {
+              "canonical": "Montana",
+              "aliases": [
+                "mt",
+                "m.t.",
+                "mont"
+              ]
+            },
+            {
+              "canonical": "Nebraska",
+              "aliases": [
+                "ne",
+                "n.e.",
+                "neb",
+                "nebr"
+              ]
+            },
+            {
+              "canonical": "Nevada",
+              "aliases": [
+                "nv",
+                "n.v.",
+                "nev"
+              ]
+            },
+            {
+              "canonical": "New Hampshire",
+              "aliases": [
+                "nh",
+                "n.h.",
+                "n hampshire",
+                "new hampsire"
+              ]
+            },
+            {
+              "canonical": "New Jersey",
+              "aliases": [
+                "nj",
+                "n.j.",
+                "n jersey",
+                "new jersy"
+              ]
+            },
+            {
+              "canonical": "New Mexico",
+              "aliases": [
+                "nm",
+                "n.m.",
+                "n mex",
+                "new mex"
+              ]
+            },
+            {
+              "canonical": "New York",
+              "aliases": [
+                "ny",
+                "n.y.",
+                "n york",
+                "new yourk"
+              ]
+            },
+            {
+              "canonical": "North Carolina",
+              "aliases": [
+                "nc",
+                "n.c.",
+                "n carolina",
+                "north carolia"
+              ]
+            },
+            {
+              "canonical": "North Dakota",
+              "aliases": [
+                "nd",
+                "n.d.",
+                "n dakota",
+                "n dak"
+              ]
+            },
+            {
+              "canonical": "Ohio",
+              "aliases": [
+                "oh",
+                "o.h."
+              ]
+            },
+            {
+              "canonical": "Oklahoma",
+              "aliases": [
+                "ok",
+                "o.k.",
+                "okla"
+              ]
+            },
+            {
+              "canonical": "Oregon",
+              "aliases": [
+                "or",
+                "o.r.",
+                "ore",
+                "oreg"
+              ]
+            },
+            {
+              "canonical": "Pennsylvania",
+              "aliases": [
+                "pa",
+                "p.a.",
+                "penn",
+                "penna",
+                "pensylvania"
+              ]
+            },
+            {
+              "canonical": "Rhode Island",
+              "aliases": [
+                "ri",
+                "r.i.",
+                "road island"
+              ]
+            },
+            {
+              "canonical": "South Carolina",
+              "aliases": [
+                "sc",
+                "s.c.",
+                "s carolina",
+                "south carolia"
+              ]
+            },
+            {
+              "canonical": "South Dakota",
+              "aliases": [
+                "sd",
+                "s.d.",
+                "s dakota",
+                "s dak"
+              ]
+            },
+            {
+              "canonical": "Tennessee",
+              "aliases": [
+                "tn",
+                "t.n.",
+                "tenn"
+              ]
+            },
+            {
+              "canonical": "Texas",
+              "aliases": [
+                "tx",
+                "t.x.",
+                "tex"
+              ]
+            },
+            {
+              "canonical": "Utah",
+              "aliases": [
+                "ut",
+                "u.t."
+              ]
+            },
+            {
+              "canonical": "Vermont",
+              "aliases": [
+                "vt",
+                "v.t.",
+                "verm"
+              ]
+            },
+            {
+              "canonical": "Virginia",
+              "aliases": [
+                "va",
+                "v.a.",
+                "virgina"
+              ]
+            },
+            {
+              "canonical": "Washington",
+              "aliases": [
+                "wa",
+                "w.a.",
+                "wash"
+              ]
+            },
+            {
+              "canonical": "West Virginia",
+              "aliases": [
+                "wv",
+                "w.v.",
+                "w va",
+                "w virginia",
+                "west virgina"
+              ]
+            },
+            {
+              "canonical": "Wisconsin",
+              "aliases": [
+                "wi",
+                "w.i.",
+                "wis",
+                "wisc",
+                "wisconson"
+              ]
+            },
+            {
+              "canonical": "Wyoming",
+              "aliases": [
+                "wy",
+                "w.y.",
+                "wyo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of flowers as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Rose",
+              "aliases": [
+                "Roses",
+                "Rosa"
+              ]
+            },
+            {
+              "canonical": "Tulip",
+              "aliases": [
+                "Tulips",
+                "Tulipa"
+              ]
+            },
+            {
+              "canonical": "Daisy",
+              "aliases": [
+                "Daisies",
+                "English Daisy",
+                "Common Daisy"
+              ]
+            },
+            {
+              "canonical": "Sunflower",
+              "aliases": [
+                "Sunflowers",
+                "Helianthus"
+              ]
+            },
+            {
+              "canonical": "Lily",
+              "aliases": [
+                "Lilies",
+                "Lilium"
+              ]
+            },
+            {
+              "canonical": "Orchid",
+              "aliases": [
+                "Orchids"
+              ]
+            },
+            {
+              "canonical": "Daffodil",
+              "aliases": [
+                "Daffodils",
+                "Narcissus",
+                "Jonquil",
+                "Jonquils",
+                "Paperwhite",
+                "Paperwhites",
+                "Paperwhite Narcissus"
+              ]
+            },
+            {
+              "canonical": "Violet",
+              "aliases": [
+                "Violets",
+                "Sweet Violet",
+                "Viola"
+              ]
+            },
+            {
+              "canonical": "Carnation",
+              "aliases": [
+                "Carnations",
+                "Spray Carnation"
+              ]
+            },
+            {
+              "canonical": "Lavender",
+              "aliases": [
+                "Lavenders",
+                "Lavandula"
+              ]
+            },
+            {
+              "canonical": "Poppy",
+              "aliases": [
+                "Poppies"
+              ]
+            },
+            {
+              "canonical": "Iris",
+              "aliases": [
+                "Irises",
+                "Dutch Iris"
+              ]
+            },
+            {
+              "canonical": "Lotus",
+              "aliases": [
+                "Lotuses",
+                "Sacred Lotus"
+              ]
+            },
+            {
+              "canonical": "Jasmine",
+              "aliases": [
+                "Jasmin",
+                "Jessamine"
+              ]
+            },
+            {
+              "canonical": "Marigold",
+              "aliases": [
+                "Marigolds",
+                "French Marigold",
+                "Pot Marigold"
+              ]
+            },
+            {
+              "canonical": "Peony",
+              "aliases": [
+                "Peonies",
+                "Paeonia"
+              ]
+            },
+            {
+              "canonical": "Hibiscus",
+              "aliases": [
+                "Hibiscuses",
+                "Chinese Hibiscus"
+              ]
+            },
+            {
+              "canonical": "Cherry Blossom",
+              "aliases": [
+                "Cherry Blossoms",
+                "Sakura",
+                "Flowering Cherry"
+              ]
+            },
+            {
+              "canonical": "Dandelion",
+              "aliases": [
+                "Dandelions",
+                "Common Dandelion"
+              ]
+            },
+            {
+              "canonical": "Bluebell",
+              "aliases": [
+                "Bluebells"
+              ]
+            },
+            {
+              "canonical": "Buttercup",
+              "aliases": [
+                "Buttercups"
+              ]
+            },
+            {
+              "canonical": "Lilac",
+              "aliases": [
+                "Lilacs"
+              ]
+            },
+            {
+              "canonical": "Magnolia",
+              "aliases": [
+                "Magnolias"
+              ]
+            },
+            {
+              "canonical": "Hydrangea",
+              "aliases": [
+                "Hydrangeas"
+              ]
+            },
+            {
+              "canonical": "Chrysanthemum",
+              "aliases": [
+                "Chrysanthemums",
+                "Mum",
+                "Mums"
+              ]
+            },
+            {
+              "canonical": "Begonia",
+              "aliases": [
+                "Begonias",
+                "Tuberous Begonia",
+                "Wax Begonia"
+              ]
+            },
+            {
+              "canonical": "Petunia",
+              "aliases": [
+                "Petunias"
+              ]
+            },
+            {
+              "canonical": "Pansy",
+              "aliases": [
+                "Pansies"
+              ]
+            },
+            {
+              "canonical": "Snapdragon",
+              "aliases": [
+                "Snapdragons",
+                "Antirrhinum"
+              ]
+            },
+            {
+              "canonical": "Foxglove",
+              "aliases": [
+                "Foxgloves",
+                "Digitalis"
+              ]
+            },
+            {
+              "canonical": "Forget-me-not",
+              "aliases": [
+                "Forgetmenot",
+                "Forget-me-nots",
+                "Myosotis"
+              ]
+            },
+            {
+              "canonical": "Sweet Pea",
+              "aliases": [
+                "Sweet Peas"
+              ]
+            },
+            {
+              "canonical": "Morning Glory",
+              "aliases": [
+                "Morning Glories"
+              ]
+            },
+            {
+              "canonical": "Water Lily",
+              "aliases": [
+                "Water Lilies",
+                "Waterlily"
+              ]
+            },
+            {
+              "canonical": "Bird of Paradise",
+              "aliases": [
+                "Birds of Paradise"
+              ]
+            },
+            {
+              "canonical": "Protea",
+              "aliases": [
+                "Proteas",
+                "Sugarbush",
+                "King Protea"
+              ]
+            },
+            {
+              "canonical": "Anemone",
+              "aliases": [
+                "Anemones",
+                "Windflower",
+                "Windflowers"
+              ]
+            },
+            {
+              "canonical": "Camellia",
+              "aliases": [
+                "Camellias"
+              ]
+            },
+            {
+              "canonical": "Azalea",
+              "aliases": [
+                "Azaleas"
+              ]
+            },
+            {
+              "canonical": "Rhododendron",
+              "aliases": [
+                "Rhododendrons"
+              ]
+            },
+            {
+              "canonical": "Wisteria",
+              "aliases": [
+                "Wistaria"
+              ]
+            },
+            {
+              "canonical": "Honeysuckle",
+              "aliases": [
+                "Honeysuckles"
+              ]
+            },
+            {
+              "canonical": "Gardenia",
+              "aliases": [
+                "Gardenias"
+              ]
+            },
+            {
+              "canonical": "Poinsettia",
+              "aliases": [
+                "Poinsettias"
+              ]
+            },
+            {
+              "canonical": "Hollyhock",
+              "aliases": [
+                "Hollyhocks"
+              ]
+            },
+            {
+              "canonical": "Zinnia",
+              "aliases": [
+                "Zinnias"
+              ]
+            },
+            {
+              "canonical": "Cosmos",
+              "aliases": [
+                "Cosmos Flower"
+              ]
+            },
+            {
+              "canonical": "Aster",
+              "aliases": [
+                "Asters",
+                "Michaelmas Daisy",
+                "September Flower"
+              ]
+            },
+            {
+              "canonical": "Geranium",
+              "aliases": [
+                "Geraniums",
+                "Ivy Geranium"
+              ]
+            },
+            {
+              "canonical": "Impatiens",
+              "aliases": [
+                "Impatien",
+                "Busy Lizzie"
+              ]
+            },
+            {
+              "canonical": "Fuchsia",
+              "aliases": [
+                "Fuchsias"
+              ]
+            },
+            {
+              "canonical": "Primrose",
+              "aliases": [
+                "Primroses",
+                "Primula"
+              ]
+            },
+            {
+              "canonical": "Crocus",
+              "aliases": [
+                "Crocuses",
+                "Croci"
+              ]
+            },
+            {
+              "canonical": "Hyacinth",
+              "aliases": [
+                "Hyacinths"
+              ]
+            },
+            {
+              "canonical": "Dahlia",
+              "aliases": [
+                "Dahlias"
+              ]
+            },
+            {
+              "canonical": "Gladiolus",
+              "aliases": [
+                "Gladioli",
+                "Gladioluses",
+                "Sword Lily"
+              ]
+            },
+            {
+              "canonical": "Amaryllis",
+              "aliases": [
+                "Amaryllises"
+              ]
+            },
+            {
+              "canonical": "Freesia",
+              "aliases": [
+                "Freesias"
+              ]
+            },
+            {
+              "canonical": "Ranunculus",
+              "aliases": [
+                "Persian Buttercup",
+                "Turban Buttercup"
+              ]
+            },
+            {
+              "canonical": "Anthurium",
+              "aliases": [
+                "Anthuriums",
+                "Flamingo Flower",
+                "Painter's Palette",
+                "Laceleaf",
+                "Laceleaf Anthurium"
+              ]
+            },
+            {
+              "canonical": "Plumeria",
+              "aliases": [
+                "Plumerias",
+                "Frangipani"
+              ]
+            },
+            {
+              "canonical": "Bougainvillea",
+              "aliases": [
+                "Bougainvillaea",
+                "Bougainvilleas"
+              ]
+            },
+            {
+              "canonical": "Heather",
+              "aliases": [
+                "Heathers"
+              ]
+            },
+            {
+              "canonical": "Snowdrop",
+              "aliases": [
+                "Snowdrops"
+              ]
+            },
+            {
+              "canonical": "Calla Lily",
+              "aliases": [
+                "Calla Lilies",
+                "Calla",
+                "Arum Lily"
+              ]
+            },
+            {
+              "canonical": "Gerbera",
+              "aliases": [
+                "Gerbera Daisy",
+                "Gerberas",
+                "Barberton Daisy",
+                "Transvaal Daisy"
+              ]
+            },
+            {
+              "canonical": "Sweet William",
+              "aliases": [
+                "Sweet Williams"
+              ]
+            },
+            {
+              "canonical": "Larkspur",
+              "aliases": [
+                "Larkspurs"
+              ]
+            },
+            {
+              "canonical": "Delphinium",
+              "aliases": [
+                "Delphiniums"
+              ]
+            },
+            {
+              "canonical": "Lupine",
+              "aliases": [
+                "Lupin",
+                "Lupines",
+                "Lupins"
+              ]
+            },
+            {
+              "canonical": "Columbine",
+              "aliases": [
+                "Columbines",
+                "Aquilegia"
+              ]
+            },
+            {
+              "canonical": "Bleeding Heart",
+              "aliases": [
+                "Bleeding Hearts"
+              ]
+            },
+            {
+              "canonical": "Daylily",
+              "aliases": [
+                "Day Lily",
+                "Daylilies",
+                "Day Lilies"
+              ]
+            },
+            {
+              "canonical": "Tiger Lily",
+              "aliases": [
+                "Tiger Lilies"
+              ]
+            },
+            {
+              "canonical": "Easter Lily",
+              "aliases": [
+                "Easter Lilies"
+              ]
+            },
+            {
+              "canonical": "Passion Flower",
+              "aliases": [
+                "Passionflower",
+                "Passion Flowers"
+              ]
+            },
+            {
+              "canonical": "Nasturtium",
+              "aliases": [
+                "Nasturtiums",
+                "Garden Nasturtium"
+              ]
+            },
+            {
+              "canonical": "Calendula",
+              "aliases": [
+                "Calendulas"
+              ]
+            },
+            {
+              "canonical": "Coneflower",
+              "aliases": [
+                "Coneflowers",
+                "Echinacea",
+                "Purple Coneflower"
+              ]
+            },
+            {
+              "canonical": "Black-eyed Susan",
+              "aliases": [
+                "Blackeyed Susan",
+                "Rudbeckia"
+              ]
+            },
+            {
+              "canonical": "Yarrow",
+              "aliases": [
+                "Yarrows",
+                "Achillea"
+              ]
+            },
+            {
+              "canonical": "Goldenrod",
+              "aliases": [
+                "Goldenrods"
+              ]
+            },
+            {
+              "canonical": "Queen Anne's Lace",
+              "aliases": [
+                "Queen Annes Lace",
+                "Queen Anne Lace"
+              ]
+            },
+            {
+              "canonical": "Baby's Breath",
+              "aliases": [
+                "Babys Breath",
+                "Baby Breath",
+                "Gypsophila"
+              ]
+            },
+            {
+              "canonical": "Lisianthus",
+              "aliases": [
+                "Lisianthuses",
+                "Eustoma",
+                "Prairie Gentian"
+              ]
+            },
+            {
+              "canonical": "Alstroemeria",
+              "aliases": [
+                "Alstroemerias",
+                "Peruvian Lily",
+                "Jersey Lily"
+              ]
+            },
+            {
+              "canonical": "Waxflower",
+              "aliases": [
+                "Wax Flower",
+                "Waxflowers"
+              ]
+            },
+            {
+              "canonical": "Kangaroo Paw",
+              "aliases": [
+                "Kangaroo Paws"
+              ]
+            },
+            {
+              "canonical": "Jacaranda",
+              "aliases": [
+                "Jacarandas"
+              ]
+            },
+            {
+              "canonical": "Heliconia",
+              "aliases": [
+                "Heliconias",
+                "Lobster Claw"
+              ]
+            },
+            {
+              "canonical": "Lady's Slipper",
+              "aliases": [
+                "Ladys Slipper",
+                "Lady Slipper",
+                "Lady's Slipper Orchid"
+              ]
+            },
+            {
+              "canonical": "African Lily",
+              "aliases": [
+                "African Lilies",
+                "Agapanthus",
+                "Lily of the Nile"
+              ]
+            },
+            {
+              "canonical": "Balloon Flower",
+              "aliases": [
+                "Balloon Flowers",
+                "Chinese Bellflower",
+                "Platycodon"
+              ]
+            },
+            {
+              "canonical": "Bellflower",
+              "aliases": [
+                "Bellflowers",
+                "Campanula"
+              ]
+            },
+            {
+              "canonical": "Canterbury Bells",
+              "aliases": [
+                "Canterbury Bell"
+              ]
+            },
+            {
+              "canonical": "Cockscomb",
+              "aliases": [
+                "Cockscombs",
+                "Celosia"
+              ]
+            },
+            {
+              "canonical": "Cornflower",
+              "aliases": [
+                "Cornflowers",
+                "Bachelor Button",
+                "Bachelor's Button",
+                "Bachelor Buttons"
+              ]
+            },
+            {
+              "canonical": "Evening Primrose",
+              "aliases": [
+                "Evening Primroses"
+              ]
+            },
+            {
+              "canonical": "Feverfew",
+              "aliases": [
+                "Feverfews"
+              ]
+            },
+            {
+              "canonical": "Gentian",
+              "aliases": [
+                "Gentians"
+              ]
+            },
+            {
+              "canonical": "Grape Hyacinth",
+              "aliases": [
+                "Grape Hyacinths",
+                "Muscari"
+              ]
+            },
+            {
+              "canonical": "Lily of the Valley",
+              "aliases": [
+                "Lilies of the Valley"
+              ]
+            },
+            {
+              "canonical": "Love-in-a-mist",
+              "aliases": [
+                "Nigella"
+              ]
+            },
+            {
+              "canonical": "Monkshood",
+              "aliases": [
+                "Monkshoods",
+                "Aconitum",
+                "Wolfsbane"
+              ]
+            },
+            {
+              "canonical": "Red-hot Poker",
+              "aliases": [
+                "Redhot Poker",
+                "Kniphofia",
+                "Tritoma"
+              ]
+            },
+            {
+              "canonical": "Scabious",
+              "aliases": [
+                "Scabiosa",
+                "Pincushion Flower"
+              ]
+            },
+            {
+              "canonical": "Stock",
+              "aliases": [
+                "Stocks",
+                "Gillyflower",
+                "Matthiola"
+              ]
+            },
+            {
+              "canonical": "Tuberose",
+              "aliases": [
+                "Tuberoses"
+              ]
+            },
+            {
+              "canonical": "Clematis",
+              "aliases": [
+                "Clematises"
+              ]
+            },
+            {
+              "canonical": "Coreopsis",
+              "aliases": [
+                "Tickseed"
+              ]
+            },
+            {
+              "canonical": "Crocosmia",
+              "aliases": [
+                "Montbretia"
+              ]
+            },
+            {
+              "canonical": "Dianthus",
+              "aliases": [
+                "Pinks"
+              ]
+            },
+            {
+              "canonical": "Edelweiss",
+              "aliases": [
+                "Edelweiss Flower"
+              ]
+            },
+            {
+              "canonical": "Gaillardia",
+              "aliases": [
+                "Blanket Flower",
+                "Blanketflower"
+              ]
+            },
+            {
+              "canonical": "Gazania",
+              "aliases": [
+                "Gazanias",
+                "Treasure Flower"
+              ]
+            },
+            {
+              "canonical": "Hellebore",
+              "aliases": [
+                "Hellebores",
+                "Lenten Rose",
+                "Christmas Rose"
+              ]
+            },
+            {
+              "canonical": "Hosta",
+              "aliases": [
+                "Hostas",
+                "Plantain Lily"
+              ]
+            },
+            {
+              "canonical": "Lantana",
+              "aliases": [
+                "Lantanas"
+              ]
+            },
+            {
+              "canonical": "Liatris",
+              "aliases": [
+                "Blazing Star",
+                "Gayfeather",
+                "Gay Feather"
+              ]
+            },
+            {
+              "canonical": "Lobelia",
+              "aliases": [
+                "Lobelias"
+              ]
+            },
+            {
+              "canonical": "Mandevilla",
+              "aliases": [
+                "Mandevillas",
+                "Rocktrumpet"
+              ]
+            },
+            {
+              "canonical": "Mimosa",
+              "aliases": [
+                "Mimosas"
+              ]
+            },
+            {
+              "canonical": "Moonflower",
+              "aliases": [
+                "Moon Flower",
+                "Moonflowers"
+              ]
+            },
+            {
+              "canonical": "Oleander",
+              "aliases": [
+                "Oleanders"
+              ]
+            },
+            {
+              "canonical": "Oxeye Daisy",
+              "aliases": [
+                "Ox-eye Daisy",
+                "Oxeye Daisies"
+              ]
+            },
+            {
+              "canonical": "Penstemon",
+              "aliases": [
+                "Penstemons",
+                "Beardtongue"
+              ]
+            },
+            {
+              "canonical": "Periwinkle",
+              "aliases": [
+                "Periwinkles",
+                "Vinca"
+              ]
+            },
+            {
+              "canonical": "Phlox",
+              "aliases": [
+                "Phloxes"
+              ]
+            },
+            {
+              "canonical": "Portulaca",
+              "aliases": [
+                "Portulacas",
+                "Moss Rose",
+                "Moss Roses"
+              ]
+            },
+            {
+              "canonical": "Salvia",
+              "aliases": [
+                "Salvias"
+              ]
+            },
+            {
+              "canonical": "Shasta Daisy",
+              "aliases": [
+                "Shasta Daisies"
+              ]
+            },
+            {
+              "canonical": "Statice",
+              "aliases": [
+                "Statices",
+                "Sea Lavender",
+                "Limonium"
+              ]
+            },
+            {
+              "canonical": "Strawflower",
+              "aliases": [
+                "Strawflowers"
+              ]
+            },
+            {
+              "canonical": "Sweet Alyssum",
+              "aliases": [
+                "Alyssum",
+                "Alyssums"
+              ]
+            },
+            {
+              "canonical": "Verbena",
+              "aliases": [
+                "Verbenas"
+              ]
+            },
+            {
+              "canonical": "Wallflower",
+              "aliases": [
+                "Wallflowers"
+              ]
+            },
+            {
+              "canonical": "Allium",
+              "aliases": [
+                "Alliums",
+                "Flowering Onion",
+                "Ornamental Onion"
+              ]
+            },
+            {
+              "canonical": "Astilbe",
+              "aliases": [
+                "Astilbes",
+                "False Goat's Beard",
+                "False Spirea"
+              ]
+            },
+            {
+              "canonical": "Bee Balm",
+              "aliases": [
+                "Beebalm",
+                "Bergamot",
+                "Monarda"
+              ]
+            },
+            {
+              "canonical": "Candytuft",
+              "aliases": [
+                "Candytufts"
+              ]
+            },
+            {
+              "canonical": "Canna Lily",
+              "aliases": [
+                "Canna",
+                "Canna Lilies"
+              ]
+            },
+            {
+              "canonical": "Chamomile",
+              "aliases": [
+                "Camomile",
+                "Chamomile Flower"
+              ]
+            },
+            {
+              "canonical": "China Aster",
+              "aliases": [
+                "China Asters"
+              ]
+            },
+            {
+              "canonical": "Christmas Cactus",
+              "aliases": [
+                "Christmas Cacti"
+              ]
+            },
+            {
+              "canonical": "Clarkia",
+              "aliases": [
+                "Clarkias"
+              ]
+            },
+            {
+              "canonical": "Cleome",
+              "aliases": [
+                "Spider Flower",
+                "Spiderflower"
+              ]
+            },
+            {
+              "canonical": "Clivia",
+              "aliases": [
+                "Clivias",
+                "Kaffir Lily"
+              ]
+            },
+            {
+              "canonical": "Clover",
+              "aliases": [
+                "Clovers",
+                "Red Clover",
+                "White Clover"
+              ]
+            },
+            {
+              "canonical": "Coral Bells",
+              "aliases": [
+                "Coral Bell",
+                "Heuchera"
+              ]
+            },
+            {
+              "canonical": "Cyclamen",
+              "aliases": [
+                "Cyclamens"
+              ]
+            },
+            {
+              "canonical": "Forsythia",
+              "aliases": [
+                "Forsythias"
+              ]
+            },
+            {
+              "canonical": "Fritillaria",
+              "aliases": [
+                "Fritillary",
+                "Crown Imperial"
+              ]
+            },
+            {
+              "canonical": "Globe Thistle",
+              "aliases": [
+                "Globe Thistles",
+                "Echinops"
+              ]
+            },
+            {
+              "canonical": "Gloxinia",
+              "aliases": [
+                "Gloxinias"
+              ]
+            },
+            {
+              "canonical": "Heliotrope",
+              "aliases": [
+                "Heliotropes"
+              ]
+            },
+            {
+              "canonical": "Indian Paintbrush",
+              "aliases": [
+                "Paintbrush"
+              ]
+            },
+            {
+              "canonical": "Ixora",
+              "aliases": [
+                "Ixoras"
+              ]
+            },
+            {
+              "canonical": "Jacob's Ladder",
+              "aliases": [
+                "Jacobs Ladder"
+              ]
+            },
+            {
+              "canonical": "Mayflower",
+              "aliases": [
+                "Mayflowers",
+                "Trailing Arbutus"
+              ]
+            },
+            {
+              "canonical": "Milkweed",
+              "aliases": [
+                "Milkweeds"
+              ]
+            },
+            {
+              "canonical": "Mock Orange",
+              "aliases": [
+                "Mock Oranges"
+              ]
+            },
+            {
+              "canonical": "Orange Blossom",
+              "aliases": [
+                "Orange Blossoms"
+              ]
+            },
+            {
+              "canonical": "Peace Lily",
+              "aliases": [
+                "Peace Lilies"
+              ]
+            },
+            {
+              "canonical": "Phalaenopsis",
+              "aliases": [
+                "Moth Orchid",
+                "Moth Orchids"
+              ]
+            },
+            {
+              "canonical": "Shooting Star",
+              "aliases": [
+                "Shooting Stars"
+              ]
+            },
+            {
+              "canonical": "Spider Lily",
+              "aliases": [
+                "Spider Lilies"
+              ]
+            },
+            {
+              "canonical": "Star of Bethlehem",
+              "aliases": [
+                "Stars of Bethlehem"
+              ]
+            },
+            {
+              "canonical": "Stephanotis",
+              "aliases": [
+                "Madagascar Jasmine"
+              ]
+            },
+            {
+              "canonical": "Thistle",
+              "aliases": [
+                "Thistles"
+              ]
+            },
+            {
+              "canonical": "Trillium",
+              "aliases": [
+                "Trilliums",
+                "Wake Robin"
+              ]
+            },
+            {
+              "canonical": "Yucca",
+              "aliases": [
+                "Yuccas",
+                "Yucca Flower"
+              ]
+            },
+            {
+              "canonical": "Aconite",
+              "aliases": [
+                "Aconites",
+                "Winter Aconite"
+              ]
+            },
+            {
+              "canonical": "Ageratum",
+              "aliases": [
+                "Ageratums",
+                "Floss Flower"
+              ]
+            },
+            {
+              "canonical": "Amaranth",
+              "aliases": [
+                "Amaranthus",
+                "Love Lies Bleeding"
+              ]
+            },
+            {
+              "canonical": "Angelonia",
+              "aliases": [
+                "Angelonias",
+                "Summer Snapdragon"
+              ]
+            },
+            {
+              "canonical": "Apple Blossom",
+              "aliases": [
+                "Apple Blossoms"
+              ]
+            },
+            {
+              "canonical": "Borage",
+              "aliases": [
+                "Starflower"
+              ]
+            },
+            {
+              "canonical": "Bottlebrush",
+              "aliases": [
+                "Bottlebrushes"
+              ]
+            },
+            {
+              "canonical": "Cape Daisy",
+              "aliases": [
+                "Cape Daisies"
+              ]
+            },
+            {
+              "canonical": "Catmint",
+              "aliases": []
+            },
+            {
+              "canonical": "Chinese Lantern",
+              "aliases": [
+                "Chinese Lanterns"
+              ]
+            },
+            {
+              "canonical": "Cineraria",
+              "aliases": [
+                "Cinerarias"
+              ]
+            },
+            {
+              "canonical": "Dame's Rocket",
+              "aliases": [
+                "Dames Rocket",
+                "Dame Rocket"
+              ]
+            },
+            {
+              "canonical": "Dogwood",
+              "aliases": [
+                "Dogwood Blossom",
+                "Dogwood Flower"
+              ]
+            },
+            {
+              "canonical": "Fireweed",
+              "aliases": [
+                "Fireweeds"
+              ]
+            },
+            {
+              "canonical": "Flannel Flower",
+              "aliases": [
+                "Flannel Flowers"
+              ]
+            },
+            {
+              "canonical": "Harebell",
+              "aliases": [
+                "Harebells"
+              ]
+            },
+            {
+              "canonical": "Helenium",
+              "aliases": [
+                "Sneezeweed"
+              ]
+            },
+            {
+              "canonical": "Holly",
+              "aliases": [
+                "Holly Flower"
+              ]
+            },
+            {
+              "canonical": "Honesty",
+              "aliases": [
+                "Silver Dollar Plant"
+              ]
+            },
+            {
+              "canonical": "Hoya",
+              "aliases": [
+                "Wax Plant"
+              ]
+            },
+            {
+              "canonical": "Jack-in-the-Pulpit",
+              "aliases": []
+            },
+            {
+              "canonical": "Kalanchoe",
+              "aliases": [
+                "Kalanchoes"
+              ]
+            },
+            {
+              "canonical": "Linaria",
+              "aliases": [
+                "Toadflax"
+              ]
+            },
+            {
+              "canonical": "Marsh Marigold",
+              "aliases": [
+                "Marsh Marigolds"
+              ]
+            },
+            {
+              "canonical": "Mexican Sunflower",
+              "aliases": [
+                "Tithonia"
+              ]
+            },
+            {
+              "canonical": "Monkey Flower",
+              "aliases": [
+                "Monkeyflower",
+                "Mimulus"
+              ]
+            },
+            {
+              "canonical": "Mountain Laurel",
+              "aliases": []
+            },
+            {
+              "canonical": "Nemophila",
+              "aliases": [
+                "Baby Blue Eyes"
+              ]
+            },
+            {
+              "canonical": "Oxalis",
+              "aliases": [
+                "Wood Sorrel"
+              ]
+            },
+            {
+              "canonical": "Pasque Flower",
+              "aliases": [
+                "Pasqueflower"
+              ]
+            },
+            {
+              "canonical": "Peach Blossom",
+              "aliases": [
+                "Peach Blossoms"
+              ]
+            },
+            {
+              "canonical": "Pear Blossom",
+              "aliases": [
+                "Pear Blossoms"
+              ]
+            },
+            {
+              "canonical": "Pentas",
+              "aliases": [
+                "Egyptian Starcluster"
+              ]
+            },
+            {
+              "canonical": "Plumbago",
+              "aliases": []
+            },
+            {
+              "canonical": "Redbud",
+              "aliases": [
+                "Redbud Blossom"
+              ]
+            },
+            {
+              "canonical": "Rose of Sharon",
+              "aliases": []
+            },
+            {
+              "canonical": "Saffron Crocus",
+              "aliases": [
+                "Saffron"
+              ]
+            },
+            {
+              "canonical": "Sea Holly",
+              "aliases": [
+                "Sea Hollies"
+              ]
+            },
+            {
+              "canonical": "Sedum",
+              "aliases": [
+                "Stonecrop"
+              ]
+            },
+            {
+              "canonical": "Snowflake",
+              "aliases": [
+                "Spring Snowflake",
+                "Summer Snowflake"
+              ]
+            },
+            {
+              "canonical": "Solomon's Seal",
+              "aliases": [
+                "Solomons Seal"
+              ]
+            },
+            {
+              "canonical": "Speedwell",
+              "aliases": [
+                "Veronica"
+              ]
+            },
+            {
+              "canonical": "Spiderwort",
+              "aliases": [
+                "Spiderworts"
+              ]
+            },
+            {
+              "canonical": "Spirea",
+              "aliases": [
+                "Spiraea"
+              ]
+            },
+            {
+              "canonical": "Star Jasmine",
+              "aliases": [
+                "Star Jasmines"
+              ]
+            },
+            {
+              "canonical": "St. John's Wort",
+              "aliases": [
+                "St Johns Wort",
+                "Saint Johns Wort"
+              ]
+            },
+            {
+              "canonical": "Tansy",
+              "aliases": [
+                "Tansies"
+              ]
+            },
+            {
+              "canonical": "Toad Lily",
+              "aliases": [
+                "Toad Lilies"
+              ]
+            },
+            {
+              "canonical": "Trout Lily",
+              "aliases": [
+                "Trout Lilies"
+              ]
+            },
+            {
+              "canonical": "Turtlehead",
+              "aliases": [
+                "Turtle Head"
+              ]
+            },
+            {
+              "canonical": "Virginia Bluebell",
+              "aliases": [
+                "Virginia Bluebells"
+              ]
+            },
+            {
+              "canonical": "Water Hyacinth",
+              "aliases": [
+                "Water Hyacinths"
+              ]
+            },
+            {
+              "canonical": "Wild Rose",
+              "aliases": [
+                "Wild Roses"
+              ]
+            },
+            {
+              "canonical": "Wishbone Flower",
+              "aliases": [
+                "Torenia"
+              ]
+            },
+            {
+              "canonical": "Yellow Flag",
+              "aliases": [
+                "Yellow Flag Iris"
+              ]
+            },
+            {
+              "canonical": "Zephyr Lily",
+              "aliases": [
+                "Rain Lily",
+                "Zephyranthes"
+              ]
+            },
+            {
+              "canonical": "Calliopsis",
+              "aliases": []
+            },
+            {
+              "canonical": "Godetia",
+              "aliases": []
+            },
+            {
+              "canonical": "Hawkweed",
+              "aliases": []
+            },
+            {
+              "canonical": "Leopard Lily",
+              "aliases": [
+                "Leopard Lilies"
+              ]
+            },
+            {
+              "canonical": "Lungwort",
+              "aliases": []
+            },
+            {
+              "canonical": "Maltese Cross",
+              "aliases": []
+            },
+            {
+              "canonical": "Rose Campion",
+              "aliases": []
+            },
+            {
+              "canonical": "Saxifrage",
+              "aliases": []
+            },
+            {
+              "canonical": "Valerian",
+              "aliases": []
+            },
+            {
+              "canonical": "Watsonia",
+              "aliases": []
+            },
+            {
+              "canonical": "Weigela",
+              "aliases": []
+            },
+            {
+              "canonical": "Wood Anemone",
+              "aliases": []
+            },
+            {
+              "canonical": "Polyanthus",
+              "aliases": []
+            },
+            {
+              "canonical": "Rock Cress",
+              "aliases": [
+                "Rockcress"
+              ]
+            },
+            {
+              "canonical": "Stokes' Aster",
+              "aliases": [
+                "Stokesia"
+              ]
+            },
+            {
+              "canonical": "Sweet Sultan",
+              "aliases": []
+            },
+            {
+              "canonical": "Sweet Woodruff",
+              "aliases": [
+                "Woodruff"
+              ]
+            },
+            {
+              "canonical": "Thunbergia",
+              "aliases": [
+                "Black-eyed Susan Vine"
+              ]
+            },
+            {
+              "canonical": "Tidy Tips",
+              "aliases": []
+            },
+            {
+              "canonical": "Ursinia",
+              "aliases": []
+            },
+            {
+              "canonical": "Viburnum",
+              "aliases": []
+            },
+            {
+              "canonical": "Wandflower",
+              "aliases": []
+            },
+            {
+              "canonical": "Wild Geranium",
+              "aliases": []
+            },
+            {
+              "canonical": "Winter Jasmine",
+              "aliases": []
+            },
+            {
+              "canonical": "Gaura",
+              "aliases": [
+                "Wand Flower"
+              ]
+            },
+            {
+              "canonical": "Gilia",
+              "aliases": []
+            },
+            {
+              "canonical": "Hyacinth Bean",
+              "aliases": []
+            },
+            {
+              "canonical": "Ice Plant",
+              "aliases": []
+            },
+            {
+              "canonical": "Immortelle",
+              "aliases": []
+            },
+            {
+              "canonical": "Jade Vine",
+              "aliases": []
+            },
+            {
+              "canonical": "Meadow Rue",
+              "aliases": []
+            },
+            {
+              "canonical": "Moss Campion",
+              "aliases": []
+            },
+            {
+              "canonical": "Nierembergia",
+              "aliases": [
+                "Cup Flower"
+              ]
+            },
+            {
+              "canonical": "Painted Daisy",
+              "aliases": []
+            },
+            {
+              "canonical": "Pomegranate Flower",
+              "aliases": []
+            },
+            {
+              "canonical": "Prairie Smoke",
+              "aliases": []
+            },
+            {
+              "canonical": "Prickly Pear",
+              "aliases": [
+                "Prickly Pear Flower"
+              ]
+            },
+            {
+              "canonical": "Queen of the Night",
+              "aliases": []
+            },
+            {
+              "canonical": "Salpiglossis",
+              "aliases": [
+                "Painted Tongue"
+              ]
+            },
+            {
+              "canonical": "Soapwort",
+              "aliases": [
+                "Saponaria"
+              ]
+            },
+            {
+              "canonical": "Silene",
+              "aliases": [
+                "Catchfly"
+              ]
+            },
+            {
+              "canonical": "Sun Drop",
+              "aliases": [
+                "Sundrop"
+              ]
+            },
+            {
+              "canonical": "Swan River Daisy",
+              "aliases": []
+            },
+            {
+              "canonical": "Torch Lily",
+              "aliases": []
+            },
+            {
+              "canonical": "Tritonia",
+              "aliases": []
+            },
+            {
+              "canonical": "Wild Bergamot",
+              "aliases": []
+            },
+            {
+              "canonical": "Wild Indigo",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-sports",
+          "category": "Sports",
+          "prompt": "List as many current NHL teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Anaheim Ducks",
+              "aliases": [
+                "Ducks",
+                "Anaheim",
+                "Mighty Ducks",
+                "Anaheim Mighty Ducks"
+              ]
+            },
+            {
+              "canonical": "Boston Bruins",
+              "aliases": [
+                "Bruins",
+                "Boston",
+                "Bs"
+              ]
+            },
+            {
+              "canonical": "Buffalo Sabres",
+              "aliases": [
+                "Sabres",
+                "Sabers",
+                "Buffalo"
+              ]
+            },
+            {
+              "canonical": "Calgary Flames",
+              "aliases": [
+                "Flames",
+                "Calgary"
+              ]
+            },
+            {
+              "canonical": "Carolina Hurricanes",
+              "aliases": [
+                "Hurricanes",
+                "Canes",
+                "Carolina",
+                "Carolina Canes"
+              ]
+            },
+            {
+              "canonical": "Chicago Blackhawks",
+              "aliases": [
+                "Blackhawks",
+                "Black Hawks",
+                "Chicago Black Hawks",
+                "Chicago",
+                "Hawks"
+              ]
+            },
+            {
+              "canonical": "Colorado Avalanche",
+              "aliases": [
+                "Avalanche",
+                "Avs",
+                "Colorado",
+                "Colorado Avs"
+              ]
+            },
+            {
+              "canonical": "Columbus Blue Jackets",
+              "aliases": [
+                "Blue Jackets",
+                "Jackets",
+                "Columbus",
+                "CBJ"
+              ]
+            },
+            {
+              "canonical": "Dallas Stars",
+              "aliases": [
+                "Stars",
+                "Dallas"
+              ]
+            },
+            {
+              "canonical": "Detroit Red Wings",
+              "aliases": [
+                "Red Wings",
+                "Redwings",
+                "Wings",
+                "Detroit",
+                "Detroit Wings"
+              ]
+            },
+            {
+              "canonical": "Edmonton Oilers",
+              "aliases": [
+                "Oilers",
+                "Edmonton"
+              ]
+            },
+            {
+              "canonical": "Florida Panthers",
+              "aliases": [
+                "Panthers",
+                "Florida",
+                "Florida Cats"
+              ]
+            },
+            {
+              "canonical": "Los Angeles Kings",
+              "aliases": [
+                "Kings",
+                "LA Kings",
+                "L.A. Kings",
+                "Los Angeles",
+                "LA"
+              ]
+            },
+            {
+              "canonical": "Minnesota Wild",
+              "aliases": [
+                "Wild",
+                "Minnesota"
+              ]
+            },
+            {
+              "canonical": "Montreal Canadiens",
+              "aliases": [
+                "Canadiens",
+                "Habs",
+                "Montreal",
+                "Montreal Canadians",
+                "Canadiens de Montreal",
+                "Habbitants"
+              ]
+            },
+            {
+              "canonical": "Nashville Predators",
+              "aliases": [
+                "Predators",
+                "Preds",
+                "Nashville"
+              ]
+            },
+            {
+              "canonical": "New Jersey Devils",
+              "aliases": [
+                "Devils",
+                "New Jersey",
+                "NJ Devils",
+                "Jersey Devils"
+              ]
+            },
+            {
+              "canonical": "New York Islanders",
+              "aliases": [
+                "Islanders",
+                "Isles",
+                "NY Islanders",
+                "N.Y. Islanders"
+              ]
+            },
+            {
+              "canonical": "New York Rangers",
+              "aliases": [
+                "Rangers",
+                "NY Rangers",
+                "N.Y. Rangers",
+                "Broadway Blueshirts"
+              ]
+            },
+            {
+              "canonical": "Ottawa Senators",
+              "aliases": [
+                "Senators",
+                "Sens",
+                "Ottawa"
+              ]
+            },
+            {
+              "canonical": "Philadelphia Flyers",
+              "aliases": [
+                "Flyers",
+                "Philadelphia",
+                "Philly Flyers",
+                "Philly"
+              ]
+            },
+            {
+              "canonical": "Pittsburgh Penguins",
+              "aliases": [
+                "Penguins",
+                "Pens",
+                "Pittsburgh",
+                "Pittsburgh Pens"
+              ]
+            },
+            {
+              "canonical": "San Jose Sharks",
+              "aliases": [
+                "Sharks",
+                "San Jose",
+                "SJ Sharks"
+              ]
+            },
+            {
+              "canonical": "Seattle Kraken",
+              "aliases": [
+                "Kraken",
+                "Seattle"
+              ]
+            },
+            {
+              "canonical": "St. Louis Blues",
+              "aliases": [
+                "Blues",
+                "Saint Louis Blues",
+                "St Louis",
+                "Saint Louis",
+                "STL Blues"
+              ]
+            },
+            {
+              "canonical": "Tampa Bay Lightning",
+              "aliases": [
+                "Lightning",
+                "Bolts",
+                "Tampa",
+                "Tampa Bay",
+                "Tampa Lightning"
+              ]
+            },
+            {
+              "canonical": "Toronto Maple Leafs",
+              "aliases": [
+                "Maple Leafs",
+                "Leafs",
+                "Toronto",
+                "Toronto Maple Leaves",
+                "Maple Leaves"
+              ]
+            },
+            {
+              "canonical": "Utah Mammoth",
+              "aliases": [
+                "Mammoth",
+                "Utah",
+                "Utah Hockey Club",
+                "Utah HC"
+              ]
+            },
+            {
+              "canonical": "Vancouver Canucks",
+              "aliases": [
+                "Canucks",
+                "Vancouver",
+                "Nucks"
+              ]
+            },
+            {
+              "canonical": "Vegas Golden Knights",
+              "aliases": [
+                "Golden Knights",
+                "Knights",
+                "Vegas",
+                "Las Vegas",
+                "VGK",
+                "Las Vegas Golden Knights"
+              ]
+            },
+            {
+              "canonical": "Washington Capitals",
+              "aliases": [
+                "Capitals",
+                "Caps",
+                "Washington",
+                "Washington Caps"
+              ]
+            },
+            {
+              "canonical": "Winnipeg Jets",
+              "aliases": [
+                "Jets",
+                "Winnipeg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many Looney Tunes characters as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Bugs Bunny",
+              "aliases": [
+                "Bugs"
+              ]
+            },
+            {
+              "canonical": "Daffy Duck",
+              "aliases": [
+                "Daffy"
+              ]
+            },
+            {
+              "canonical": "Porky Pig",
+              "aliases": [
+                "Porky"
+              ]
+            },
+            {
+              "canonical": "Elmer Fudd",
+              "aliases": [
+                "Elmer",
+                "Fudd"
+              ]
+            },
+            {
+              "canonical": "Tweety",
+              "aliases": [
+                "Tweety Bird",
+                "Tweety Pie",
+                "Tweetypie"
+              ]
+            },
+            {
+              "canonical": "Sylvester",
+              "aliases": [
+                "Sylvester the Cat",
+                "Sylvester Cat",
+                "Sylvester J Pussycat"
+              ]
+            },
+            {
+              "canonical": "Yosemite Sam",
+              "aliases": [
+                "Yosemite"
+              ]
+            },
+            {
+              "canonical": "Foghorn Leghorn",
+              "aliases": [
+                "Foghorn"
+              ]
+            },
+            {
+              "canonical": "Tasmanian Devil",
+              "aliases": [
+                "Taz",
+                "Tazmanian Devil"
+              ]
+            },
+            {
+              "canonical": "Wile E. Coyote",
+              "aliases": [
+                "Wile Coyote",
+                "Coyote"
+              ]
+            },
+            {
+              "canonical": "Road Runner",
+              "aliases": [
+                "Roadrunner",
+                "The Road Runner"
+              ]
+            },
+            {
+              "canonical": "Pepé Le Pew",
+              "aliases": [
+                "Pepe LePew",
+                "Pepe"
+              ]
+            },
+            {
+              "canonical": "Marvin the Martian",
+              "aliases": [
+                "Marvin",
+                "Marvin Martian"
+              ]
+            },
+            {
+              "canonical": "Speedy Gonzales",
+              "aliases": [
+                "Speedy",
+                "Speedy Gonzalez"
+              ]
+            },
+            {
+              "canonical": "Granny",
+              "aliases": []
+            },
+            {
+              "canonical": "Lola Bunny",
+              "aliases": [
+                "Lola"
+              ]
+            },
+            {
+              "canonical": "Petunia Pig",
+              "aliases": [
+                "Petunia"
+              ]
+            },
+            {
+              "canonical": "Melissa Duck",
+              "aliases": [
+                "Melissa"
+              ]
+            },
+            {
+              "canonical": "Witch Hazel",
+              "aliases": []
+            },
+            {
+              "canonical": "Michigan J. Frog",
+              "aliases": [
+                "Michigan Frog"
+              ]
+            },
+            {
+              "canonical": "Gossamer",
+              "aliases": []
+            },
+            {
+              "canonical": "Beaky Buzzard",
+              "aliases": [
+                "Beaky"
+              ]
+            },
+            {
+              "canonical": "Barnyard Dawg",
+              "aliases": [
+                "Barnyard Dog"
+              ]
+            },
+            {
+              "canonical": "Henery Hawk",
+              "aliases": [
+                "Henery",
+                "Henry Hawk"
+              ]
+            },
+            {
+              "canonical": "Miss Prissy",
+              "aliases": [
+                "Prissy"
+              ]
+            },
+            {
+              "canonical": "Cecil Turtle",
+              "aliases": [
+                "Cecil"
+              ]
+            },
+            {
+              "canonical": "Charlie Dog",
+              "aliases": []
+            },
+            {
+              "canonical": "Claude Cat",
+              "aliases": [
+                "Claude"
+              ]
+            },
+            {
+              "canonical": "Hector the Bulldog",
+              "aliases": [
+                "Hector",
+                "Hector Bulldog",
+                "Spike the Bulldog"
+              ]
+            },
+            {
+              "canonical": "Marc Antony",
+              "aliases": [
+                "Marc Anthony",
+                "Marc Antony Bulldog"
+              ]
+            },
+            {
+              "canonical": "Pussyfoot",
+              "aliases": [
+                "Pussyfoot Kitten",
+                "Pussy Foot"
+              ]
+            },
+            {
+              "canonical": "Penelope Pussycat",
+              "aliases": [
+                "Penelope",
+                "Penelope Cat"
+              ]
+            },
+            {
+              "canonical": "Pete Puma",
+              "aliases": [
+                "Pete the Puma"
+              ]
+            },
+            {
+              "canonical": "Slowpoke Rodriguez",
+              "aliases": [
+                "Slowpoke",
+                "Slowpoke Rodriguez Mouse",
+                "Jose Slowpoke Rodriguez"
+              ]
+            },
+            {
+              "canonical": "Sniffles",
+              "aliases": [
+                "Sniffles Mouse"
+              ]
+            },
+            {
+              "canonical": "Hippety Hopper",
+              "aliases": [
+                "Hippety",
+                "Hippety Hopper Kangaroo"
+              ]
+            },
+            {
+              "canonical": "Sylvester Junior",
+              "aliases": [
+                "Sylvester Jr",
+                "Sylvester Junior Cat"
+              ]
+            },
+            {
+              "canonical": "K-9",
+              "aliases": [
+                "K9",
+                "Marvin's Dog"
+              ]
+            },
+            {
+              "canonical": "Hugo the Abominable Snowman",
+              "aliases": [
+                "Hugo",
+                "Abominable Snowman",
+                "Hugo Snowman"
+              ]
+            },
+            {
+              "canonical": "Nasty Canasta",
+              "aliases": [
+                "Nasty",
+                "Canasta"
+              ]
+            },
+            {
+              "canonical": "Blacque Jacque Shellacque",
+              "aliases": [
+                "Blacque Jacque",
+                "Black Jack Shellac"
+              ]
+            },
+            {
+              "canonical": "Rocky",
+              "aliases": [
+                "Rocky the Gangster"
+              ]
+            },
+            {
+              "canonical": "Mugsy",
+              "aliases": [
+                "Mugsy the Gangster"
+              ]
+            },
+            {
+              "canonical": "Ralph Wolf",
+              "aliases": [
+                "Ralph"
+              ]
+            },
+            {
+              "canonical": "Sam Sheepdog",
+              "aliases": [
+                "Sam the Sheepdog",
+                "Sheepdog Sam"
+              ]
+            },
+            {
+              "canonical": "Hubie",
+              "aliases": [
+                "Hubie Mouse"
+              ]
+            },
+            {
+              "canonical": "Bertie",
+              "aliases": [
+                "Bertie Mouse"
+              ]
+            },
+            {
+              "canonical": "Mac",
+              "aliases": [
+                "Mac Gopher",
+                "Goofy Gopher Mac"
+              ]
+            },
+            {
+              "canonical": "Tosh",
+              "aliases": [
+                "Tosh Gopher",
+                "Goofy Gopher Tosh"
+              ]
+            },
+            {
+              "canonical": "Papa Bear",
+              "aliases": [
+                "Henry Bear",
+                "Papa Bear Looney Tunes"
+              ]
+            },
+            {
+              "canonical": "Mama Bear",
+              "aliases": [
+                "Harrietta Bear",
+                "Ma Bear"
+              ]
+            },
+            {
+              "canonical": "Junior Bear",
+              "aliases": [
+                "Junyer Bear",
+                "Joonyer Bear"
+              ]
+            },
+            {
+              "canonical": "Bosko",
+              "aliases": []
+            },
+            {
+              "canonical": "Buddy",
+              "aliases": [
+                "Buddy Looney Tunes"
+              ]
+            },
+            {
+              "canonical": "Foxy",
+              "aliases": [
+                "Foxy Looney Tunes"
+              ]
+            },
+            {
+              "canonical": "Piggy",
+              "aliases": [
+                "Piggy Looney Tunes"
+              ]
+            },
+            {
+              "canonical": "Gabby Goat",
+              "aliases": [
+                "Gabby"
+              ]
+            },
+            {
+              "canonical": "Cool Cat",
+              "aliases": []
+            },
+            {
+              "canonical": "Merlin the Magic Mouse",
+              "aliases": [
+                "Merlin",
+                "Merlin Mouse",
+                "Magic Mouse"
+              ]
+            },
+            {
+              "canonical": "Playboy Penguin",
+              "aliases": [
+                "Playboy"
+              ]
+            },
+            {
+              "canonical": "Colonel Shuffle",
+              "aliases": []
+            },
+            {
+              "canonical": "Colonel Rimfire",
+              "aliases": []
+            },
+            {
+              "canonical": "Hatta Mari",
+              "aliases": []
+            },
+            {
+              "canonical": "Dr. Lorre",
+              "aliases": [
+                "Doctor Lorre"
+              ]
+            },
+            {
+              "canonical": "Angus MacRory",
+              "aliases": []
+            },
+            {
+              "canonical": "Bunny the Rabbit",
+              "aliases": [
+                "Bunny Rabbit"
+              ]
+            },
+            {
+              "canonical": "Claude the Rabbit",
+              "aliases": [
+                "Claude Rabbit"
+              ]
+            },
+            {
+              "canonical": "Chester the Terrier",
+              "aliases": [
+                "Chester",
+                "Chester Terrier"
+              ]
+            },
+            {
+              "canonical": "Yoyo Dodo",
+              "aliases": [
+                "Yoyo",
+                "Dodo Bird",
+                "The Dodo"
+              ]
+            },
+            {
+              "canonical": "Sam Cat",
+              "aliases": []
+            },
+            {
+              "canonical": "Conrad Cat",
+              "aliases": [
+                "Conrad"
+              ]
+            },
+            {
+              "canonical": "Goopy Geer",
+              "aliases": [
+                "Goopy"
+              ]
+            },
+            {
+              "canonical": "Owl Jolson",
+              "aliases": []
+            },
+            {
+              "canonical": "Egghead",
+              "aliases": [
+                "Egghead Looney Tunes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many characters from Charlie and the Chocolate Factory as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Willy Wonka",
+              "aliases": [
+                "Wonka",
+                "Willie Wonka",
+                "Willy Wonka Chocolate",
+                "Mr Wonka"
+              ]
+            },
+            {
+              "canonical": "Charlie Bucket",
+              "aliases": [
+                "Charlie"
+              ]
+            },
+            {
+              "canonical": "Grandpa Joe",
+              "aliases": [
+                "Joe",
+                "Grandpa Joe Bucket",
+                "Joe Bucket"
+              ]
+            },
+            {
+              "canonical": "Grandma Josephine",
+              "aliases": [
+                "Josephine",
+                "Grandma Josephine Bucket"
+              ]
+            },
+            {
+              "canonical": "Grandpa George",
+              "aliases": [
+                "George",
+                "Grandpa George Bucket"
+              ]
+            },
+            {
+              "canonical": "Grandma Georgina",
+              "aliases": [
+                "Georgina",
+                "Grandma Georgina Bucket"
+              ]
+            },
+            {
+              "canonical": "Mr. Bucket",
+              "aliases": [
+                "Charlie's Dad",
+                "Charlie's Father"
+              ]
+            },
+            {
+              "canonical": "Mrs. Bucket",
+              "aliases": [
+                "Charlie's Mom",
+                "Charlie's Mother"
+              ]
+            },
+            {
+              "canonical": "Augustus Gloop",
+              "aliases": [
+                "Augustus",
+                "Gloop"
+              ]
+            },
+            {
+              "canonical": "Mrs. Gloop",
+              "aliases": [
+                "Augustus's Mom",
+                "Augustus Mom"
+              ]
+            },
+            {
+              "canonical": "Mr. Gloop",
+              "aliases": [
+                "Augustus's Dad",
+                "Augustus Dad"
+              ]
+            },
+            {
+              "canonical": "Veruca Salt",
+              "aliases": [
+                "Veruca"
+              ]
+            },
+            {
+              "canonical": "Mr. Salt",
+              "aliases": [
+                "Veruca's Dad",
+                "Veruca Dad"
+              ]
+            },
+            {
+              "canonical": "Mrs. Salt",
+              "aliases": [
+                "Veruca's Mom",
+                "Veruca Mom"
+              ]
+            },
+            {
+              "canonical": "Violet Beauregarde",
+              "aliases": [
+                "Violet",
+                "Beauregarde",
+                "Violet Beauregard"
+              ]
+            },
+            {
+              "canonical": "Mrs. Beauregarde",
+              "aliases": [
+                "Mrs Beauregard",
+                "Scarlett Beauregarde",
+                "Violet's Mom"
+              ]
+            },
+            {
+              "canonical": "Mr. Beauregarde",
+              "aliases": [
+                "Mr Beauregard",
+                "Sam Beauregarde",
+                "Violet's Dad"
+              ]
+            },
+            {
+              "canonical": "Mike Teavee",
+              "aliases": [
+                "Mike",
+                "Teavee",
+                "Mike Teevee",
+                "Mike TV"
+              ]
+            },
+            {
+              "canonical": "Mrs. Teavee",
+              "aliases": [
+                "Mrs Teevee",
+                "Mike's Mom"
+              ]
+            },
+            {
+              "canonical": "Mr. Teavee",
+              "aliases": [
+                "Mr Teevee",
+                "Mike's Dad"
+              ]
+            },
+            {
+              "canonical": "Oompa-Loompa",
+              "aliases": [
+                "Oompa-Loompas",
+                "Oompaloompa"
+              ]
+            },
+            {
+              "canonical": "Arthur Slugworth",
+              "aliases": [
+                "Slugworth",
+                "Mr Slugworth"
+              ]
+            },
+            {
+              "canonical": "Mr. Wilkinson",
+              "aliases": [
+                "Wilkinson"
+              ]
+            },
+            {
+              "canonical": "Mr. Fickelgruber",
+              "aliases": [
+                "Fickelgruber",
+                "Mr Ficklegruber",
+                "Ficklegruber"
+              ]
+            },
+            {
+              "canonical": "Mr. Prodnose",
+              "aliases": [
+                "Prodnose"
+              ]
+            },
+            {
+              "canonical": "Prince Pondicherry",
+              "aliases": [
+                "Pondicherry",
+                "Prince Puducherry",
+                "Puducherry"
+              ]
+            },
+            {
+              "canonical": "Cornelia Prinzmetel",
+              "aliases": [
+                "Cornelia",
+                "Prinzmetel"
+              ]
+            },
+            {
+              "canonical": "Charlotte Russe",
+              "aliases": []
+            },
+            {
+              "canonical": "Squirrel",
+              "aliases": [
+                "Squirrels",
+                "Nut Sorting Squirrel",
+                "Nut-Sorting Squirrels"
+              ]
+            },
+            {
+              "canonical": "Mr. Turkentine",
+              "aliases": [
+                "Turkentine"
+              ]
+            },
+            {
+              "canonical": "Bill",
+              "aliases": [
+                "Bill the Candy Man",
+                "Candy Shop Owner",
+                "Bill the Shopkeeper"
+              ]
+            },
+            {
+              "canonical": "Alberto Minoleta",
+              "aliases": [
+                "Minoleta",
+                "Alberto"
+              ]
+            },
+            {
+              "canonical": "Dr. Wilbur Wonka",
+              "aliases": [
+                "Wilbur Wonka",
+                "Wonka's Dad",
+                "Wonka's Father",
+                "Dr Wonka"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many poker hand rankings as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Royal Flush",
+              "aliases": [
+                "Royal",
+                "Royal Straight Flush",
+                "Royal Flush Hand"
+              ]
+            },
+            {
+              "canonical": "Straight Flush",
+              "aliases": [
+                "Straightflush"
+              ]
+            },
+            {
+              "canonical": "Four of a Kind",
+              "aliases": [
+                "4 of a Kind",
+                "Quads",
+                "Quad",
+                "Four of Kind",
+                "Four Kind"
+              ]
+            },
+            {
+              "canonical": "Full House",
+              "aliases": [
+                "Fullhouse",
+                "Full Boat",
+                "Boat",
+                "Full Hand"
+              ]
+            },
+            {
+              "canonical": "Flush",
+              "aliases": [
+                "Flush Hand"
+              ]
+            },
+            {
+              "canonical": "Straight",
+              "aliases": [
+                "Straight Hand",
+                "Run"
+              ]
+            },
+            {
+              "canonical": "Three of a Kind",
+              "aliases": [
+                "3 of a Kind",
+                "Trips",
+                "Trip",
+                "Three of Kind",
+                "Set",
+                "Three Kind"
+              ]
+            },
+            {
+              "canonical": "Two Pair",
+              "aliases": [
+                "2 Pair",
+                "Two Pairs"
+              ]
+            },
+            {
+              "canonical": "One Pair",
+              "aliases": [
+                "Pair",
+                "1 Pair",
+                "A Pair"
+              ]
+            },
+            {
+              "canonical": "High Card",
+              "aliases": [
+                "Highcard",
+                "No Pair",
+                "Nothing",
+                "High Card Hand"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
