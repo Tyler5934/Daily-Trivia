@@ -36658,6 +36658,1817 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "questions": [
+        {
+          "id": "2026-12-30-history",
+          "category": "History",
+          "prompt": "List as many member countries of the European Union as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Austria",
+              "aliases": [
+                "AT",
+                "AUT",
+                "Osterreich",
+                "Republic of Austria"
+              ]
+            },
+            {
+              "canonical": "Belgium",
+              "aliases": [
+                "BE",
+                "BEL",
+                "Kingdom of Belgium",
+                "Belgique",
+                "Belgie"
+              ]
+            },
+            {
+              "canonical": "Bulgaria",
+              "aliases": [
+                "BG",
+                "BGR",
+                "Republic of Bulgaria"
+              ]
+            },
+            {
+              "canonical": "Croatia",
+              "aliases": [
+                "HR",
+                "HRV",
+                "Republic of Croatia",
+                "Hrvatska"
+              ]
+            },
+            {
+              "canonical": "Cyprus",
+              "aliases": [
+                "CY",
+                "CYP",
+                "Republic of Cyprus"
+              ]
+            },
+            {
+              "canonical": "Czech Republic",
+              "aliases": [
+                "CZ",
+                "CZE",
+                "Czechia",
+                "Czech"
+              ]
+            },
+            {
+              "canonical": "Denmark",
+              "aliases": [
+                "DK",
+                "DNK",
+                "Danmark",
+                "Kingdom of Denmark"
+              ]
+            },
+            {
+              "canonical": "Estonia",
+              "aliases": [
+                "EE",
+                "EST",
+                "Republic of Estonia",
+                "Eesti"
+              ]
+            },
+            {
+              "canonical": "Finland",
+              "aliases": [
+                "FI",
+                "FIN",
+                "Republic of Finland",
+                "Suomi"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "FR",
+                "FRA",
+                "French Republic",
+                "Republique Francaise"
+              ]
+            },
+            {
+              "canonical": "Germany",
+              "aliases": [
+                "DE",
+                "DEU",
+                "GER",
+                "Deutschland",
+                "Federal Republic of Germany"
+              ]
+            },
+            {
+              "canonical": "Greece",
+              "aliases": [
+                "GR",
+                "GRC",
+                "Hellenic Republic",
+                "Hellas"
+              ]
+            },
+            {
+              "canonical": "Hungary",
+              "aliases": [
+                "HU",
+                "HUN",
+                "Magyarorszag"
+              ]
+            },
+            {
+              "canonical": "Ireland",
+              "aliases": [
+                "IE",
+                "IRL",
+                "Republic of Ireland",
+                "Eire"
+              ]
+            },
+            {
+              "canonical": "Italy",
+              "aliases": [
+                "IT",
+                "ITA",
+                "Italian Republic",
+                "Italia"
+              ]
+            },
+            {
+              "canonical": "Latvia",
+              "aliases": [
+                "LV",
+                "LVA",
+                "Republic of Latvia",
+                "Latvija"
+              ]
+            },
+            {
+              "canonical": "Lithuania",
+              "aliases": [
+                "LT",
+                "LTU",
+                "Republic of Lithuania",
+                "Lietuva"
+              ]
+            },
+            {
+              "canonical": "Luxembourg",
+              "aliases": [
+                "LU",
+                "LUX",
+                "Grand Duchy of Luxembourg"
+              ]
+            },
+            {
+              "canonical": "Malta",
+              "aliases": [
+                "MT",
+                "MLT",
+                "Republic of Malta"
+              ]
+            },
+            {
+              "canonical": "Netherlands",
+              "aliases": [
+                "NL",
+                "NLD",
+                "Holland",
+                "The Netherlands",
+                "Kingdom of the Netherlands"
+              ]
+            },
+            {
+              "canonical": "Poland",
+              "aliases": [
+                "PL",
+                "POL",
+                "Republic of Poland",
+                "Polska"
+              ]
+            },
+            {
+              "canonical": "Portugal",
+              "aliases": [
+                "PT",
+                "PRT",
+                "Portuguese Republic"
+              ]
+            },
+            {
+              "canonical": "Romania",
+              "aliases": [
+                "RO",
+                "ROU",
+                "ROM",
+                "Republic of Romania"
+              ]
+            },
+            {
+              "canonical": "Slovakia",
+              "aliases": [
+                "SK",
+                "SVK",
+                "Slovak Republic",
+                "Slovak"
+              ]
+            },
+            {
+              "canonical": "Slovenia",
+              "aliases": [
+                "SI",
+                "SVN",
+                "Republic of Slovenia",
+                "Slovenija"
+              ]
+            },
+            {
+              "canonical": "Spain",
+              "aliases": [
+                "ES",
+                "ESP",
+                "Kingdom of Spain",
+                "Espana"
+              ]
+            },
+            {
+              "canonical": "Sweden",
+              "aliases": [
+                "SE",
+                "SWE",
+                "Kingdom of Sweden",
+                "Sverige"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-geography",
+          "category": "Geography",
+          "prompt": "List as many United Nations member countries in Asia as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Afghanistan",
+              "aliases": [
+                "AF",
+                "AFG",
+                "Islamic Emirate of Afghanistan"
+              ]
+            },
+            {
+              "canonical": "Armenia",
+              "aliases": [
+                "AM",
+                "ARM",
+                "Republic of Armenia",
+                "Hayastan"
+              ]
+            },
+            {
+              "canonical": "Azerbaijan",
+              "aliases": [
+                "AZ",
+                "AZE",
+                "Republic of Azerbaijan"
+              ]
+            },
+            {
+              "canonical": "Bahrain",
+              "aliases": [
+                "BH",
+                "BHR",
+                "Kingdom of Bahrain"
+              ]
+            },
+            {
+              "canonical": "Bangladesh",
+              "aliases": [
+                "BD",
+                "BGD",
+                "People's Republic of Bangladesh"
+              ]
+            },
+            {
+              "canonical": "Bhutan",
+              "aliases": [
+                "BT",
+                "BTN",
+                "Kingdom of Bhutan"
+              ]
+            },
+            {
+              "canonical": "Brunei",
+              "aliases": [
+                "BN",
+                "BRN",
+                "Brunei Darussalam"
+              ]
+            },
+            {
+              "canonical": "Cambodia",
+              "aliases": [
+                "KH",
+                "KHM",
+                "Kingdom of Cambodia",
+                "Kampuchea"
+              ]
+            },
+            {
+              "canonical": "China",
+              "aliases": [
+                "CN",
+                "CHN",
+                "People's Republic of China",
+                "PRC",
+                "Mainland China"
+              ]
+            },
+            {
+              "canonical": "Cyprus",
+              "aliases": [
+                "CY",
+                "CYP",
+                "Republic of Cyprus"
+              ]
+            },
+            {
+              "canonical": "Georgia",
+              "aliases": [
+                "GE",
+                "GEO",
+                "Sakartvelo"
+              ]
+            },
+            {
+              "canonical": "India",
+              "aliases": [
+                "IN",
+                "IND",
+                "Republic of India",
+                "Bharat"
+              ]
+            },
+            {
+              "canonical": "Indonesia",
+              "aliases": [
+                "ID",
+                "IDN",
+                "Republic of Indonesia"
+              ]
+            },
+            {
+              "canonical": "Iran",
+              "aliases": [
+                "IR",
+                "IRN",
+                "Islamic Republic of Iran",
+                "Persia"
+              ]
+            },
+            {
+              "canonical": "Iraq",
+              "aliases": [
+                "IQ",
+                "IRQ",
+                "Republic of Iraq"
+              ]
+            },
+            {
+              "canonical": "Israel",
+              "aliases": [
+                "IL",
+                "ISR",
+                "State of Israel"
+              ]
+            },
+            {
+              "canonical": "Japan",
+              "aliases": [
+                "JP",
+                "JPN",
+                "Nippon",
+                "Nihon"
+              ]
+            },
+            {
+              "canonical": "Jordan",
+              "aliases": [
+                "JO",
+                "JOR",
+                "Hashemite Kingdom of Jordan"
+              ]
+            },
+            {
+              "canonical": "Kazakhstan",
+              "aliases": [
+                "KZ",
+                "KAZ",
+                "Republic of Kazakhstan"
+              ]
+            },
+            {
+              "canonical": "Kuwait",
+              "aliases": [
+                "KW",
+                "KWT",
+                "State of Kuwait"
+              ]
+            },
+            {
+              "canonical": "Kyrgyzstan",
+              "aliases": [
+                "KG",
+                "KGZ",
+                "Kyrgyz Republic",
+                "Kirghizia",
+                "Kirgizstan"
+              ]
+            },
+            {
+              "canonical": "Laos",
+              "aliases": [
+                "LA",
+                "LAO",
+                "Lao PDR",
+                "Lao People's Democratic Republic"
+              ]
+            },
+            {
+              "canonical": "Lebanon",
+              "aliases": [
+                "LB",
+                "LBN",
+                "Lebanese Republic"
+              ]
+            },
+            {
+              "canonical": "Malaysia",
+              "aliases": [
+                "MY",
+                "MYS"
+              ]
+            },
+            {
+              "canonical": "Maldives",
+              "aliases": [
+                "MV",
+                "MDV",
+                "Republic of Maldives"
+              ]
+            },
+            {
+              "canonical": "Mongolia",
+              "aliases": [
+                "MN",
+                "MNG"
+              ]
+            },
+            {
+              "canonical": "Myanmar",
+              "aliases": [
+                "MM",
+                "MMR",
+                "Burma",
+                "Republic of the Union of Myanmar"
+              ]
+            },
+            {
+              "canonical": "Nepal",
+              "aliases": [
+                "NP",
+                "NPL",
+                "Federal Democratic Republic of Nepal"
+              ]
+            },
+            {
+              "canonical": "North Korea",
+              "aliases": [
+                "KP",
+                "PRK",
+                "DPRK",
+                "Democratic People's Republic of Korea"
+              ]
+            },
+            {
+              "canonical": "Oman",
+              "aliases": [
+                "OM",
+                "OMN",
+                "Sultanate of Oman"
+              ]
+            },
+            {
+              "canonical": "Pakistan",
+              "aliases": [
+                "PK",
+                "PAK",
+                "Islamic Republic of Pakistan"
+              ]
+            },
+            {
+              "canonical": "Philippines",
+              "aliases": [
+                "PH",
+                "PHL",
+                "Republic of the Philippines"
+              ]
+            },
+            {
+              "canonical": "Qatar",
+              "aliases": [
+                "QA",
+                "QAT",
+                "State of Qatar"
+              ]
+            },
+            {
+              "canonical": "Saudi Arabia",
+              "aliases": [
+                "SA",
+                "SAU",
+                "KSA",
+                "Kingdom of Saudi Arabia"
+              ]
+            },
+            {
+              "canonical": "Singapore",
+              "aliases": [
+                "SG",
+                "SGP",
+                "Republic of Singapore"
+              ]
+            },
+            {
+              "canonical": "South Korea",
+              "aliases": [
+                "KR",
+                "KOR",
+                "ROK",
+                "Republic of Korea"
+              ]
+            },
+            {
+              "canonical": "Sri Lanka",
+              "aliases": [
+                "LK",
+                "LKA",
+                "Ceylon"
+              ]
+            },
+            {
+              "canonical": "Syria",
+              "aliases": [
+                "SY",
+                "SYR",
+                "Syrian Arab Republic"
+              ]
+            },
+            {
+              "canonical": "Tajikistan",
+              "aliases": [
+                "TJ",
+                "TJK",
+                "Republic of Tajikistan"
+              ]
+            },
+            {
+              "canonical": "Thailand",
+              "aliases": [
+                "TH",
+                "THA",
+                "Siam",
+                "Kingdom of Thailand"
+              ]
+            },
+            {
+              "canonical": "Timor-Leste",
+              "aliases": [
+                "TL",
+                "TLS",
+                "East Timor"
+              ]
+            },
+            {
+              "canonical": "Turkey",
+              "aliases": [
+                "TR",
+                "TUR",
+                "Turkiye",
+                "Republic of Turkey",
+                "Republic of Turkiye"
+              ]
+            },
+            {
+              "canonical": "Turkmenistan",
+              "aliases": [
+                "TM",
+                "TKM"
+              ]
+            },
+            {
+              "canonical": "United Arab Emirates",
+              "aliases": [
+                "AE",
+                "ARE",
+                "UAE",
+                "Emirates"
+              ]
+            },
+            {
+              "canonical": "Uzbekistan",
+              "aliases": [
+                "UZ",
+                "UZB",
+                "Republic of Uzbekistan"
+              ]
+            },
+            {
+              "canonical": "Vietnam",
+              "aliases": [
+                "VN",
+                "VNM",
+                "Viet Nam",
+                "Socialist Republic of Vietnam"
+              ]
+            },
+            {
+              "canonical": "Yemen",
+              "aliases": [
+                "YE",
+                "YEM",
+                "Republic of Yemen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many whale species as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Blue Whale",
+              "aliases": [
+                "Blue",
+                "Sulfur-bottom whale",
+                "Balaenoptera musculus"
+              ]
+            },
+            {
+              "canonical": "Humpback Whale",
+              "aliases": [
+                "Humpback",
+                "Megaptera novaeangliae"
+              ]
+            },
+            {
+              "canonical": "Fin Whale",
+              "aliases": [
+                "Finback",
+                "Finback whale",
+                "Fin-backed whale",
+                "Balaenoptera physalus"
+              ]
+            },
+            {
+              "canonical": "Sei Whale",
+              "aliases": [
+                "Sei",
+                "Balaenoptera borealis"
+              ]
+            },
+            {
+              "canonical": "Gray Whale",
+              "aliases": [
+                "Grey Whale",
+                "Gray",
+                "Grey",
+                "Eschrichtius robustus"
+              ]
+            },
+            {
+              "canonical": "Bowhead Whale",
+              "aliases": [
+                "Bowhead",
+                "Greenland right whale",
+                "Balaena mysticetus"
+              ]
+            },
+            {
+              "canonical": "Sperm Whale",
+              "aliases": [
+                "Cachalot",
+                "Physeter macrocephalus"
+              ]
+            },
+            {
+              "canonical": "Beluga",
+              "aliases": [
+                "Beluga Whale",
+                "White whale",
+                "Delphinapterus leucas"
+              ]
+            },
+            {
+              "canonical": "Narwhal",
+              "aliases": [
+                "Narwhale",
+                "Narwal",
+                "Monodon monoceros"
+              ]
+            },
+            {
+              "canonical": "Killer Whale",
+              "aliases": [
+                "Orca",
+                "Orcinus orca"
+              ]
+            },
+            {
+              "canonical": "Common Minke Whale",
+              "aliases": [
+                "Northern minke whale",
+                "Balaenoptera acutorostrata"
+              ]
+            },
+            {
+              "canonical": "Antarctic Minke Whale",
+              "aliases": [
+                "Southern minke whale",
+                "Balaenoptera bonaerensis"
+              ]
+            },
+            {
+              "canonical": "Bryde's Whale",
+              "aliases": [
+                "Brydes Whale",
+                "Bryde Whale",
+                "Balaenoptera brydei"
+              ]
+            },
+            {
+              "canonical": "Eden's Whale",
+              "aliases": [
+                "Edens Whale",
+                "Eden Whale",
+                "Balaenoptera edeni"
+              ]
+            },
+            {
+              "canonical": "Rice's Whale",
+              "aliases": [
+                "Rices Whale",
+                "Rice Whale",
+                "Gulf of Mexico whale",
+                "Balaenoptera ricei"
+              ]
+            },
+            {
+              "canonical": "Omura's Whale",
+              "aliases": [
+                "Omuras Whale",
+                "Omura Whale",
+                "Balaenoptera omurai"
+              ]
+            },
+            {
+              "canonical": "North Atlantic Right Whale",
+              "aliases": [
+                "Atlantic right whale",
+                "Eubalaena glacialis"
+              ]
+            },
+            {
+              "canonical": "North Pacific Right Whale",
+              "aliases": [
+                "Pacific right whale",
+                "Eubalaena japonica"
+              ]
+            },
+            {
+              "canonical": "Southern Right Whale",
+              "aliases": [
+                "Eubalaena australis"
+              ]
+            },
+            {
+              "canonical": "Pygmy Right Whale",
+              "aliases": [
+                "Caperea marginata"
+              ]
+            },
+            {
+              "canonical": "Pygmy Sperm Whale",
+              "aliases": [
+                "Kogia breviceps"
+              ]
+            },
+            {
+              "canonical": "Dwarf Sperm Whale",
+              "aliases": [
+                "Kogia sima"
+              ]
+            },
+            {
+              "canonical": "Long-finned Pilot Whale",
+              "aliases": [
+                "Atlantic pilot whale",
+                "Globicephala melas"
+              ]
+            },
+            {
+              "canonical": "Short-finned Pilot Whale",
+              "aliases": [
+                "Pacific pilot whale",
+                "Globicephala macrorhynchus"
+              ]
+            },
+            {
+              "canonical": "False Killer Whale",
+              "aliases": [
+                "Pseudorca",
+                "Pseudorca crassidens"
+              ]
+            },
+            {
+              "canonical": "Pygmy Killer Whale",
+              "aliases": [
+                "Feresa attenuata"
+              ]
+            },
+            {
+              "canonical": "Melon-headed Whale",
+              "aliases": [
+                "Melonhead whale",
+                "Peponocephala electra"
+              ]
+            },
+            {
+              "canonical": "Northern Bottlenose Whale",
+              "aliases": [
+                "North Atlantic bottlenose whale",
+                "Hyperoodon ampullatus"
+              ]
+            },
+            {
+              "canonical": "Southern Bottlenose Whale",
+              "aliases": [
+                "Antarctic bottlenose whale",
+                "Hyperoodon planifrons"
+              ]
+            },
+            {
+              "canonical": "Tropical Bottlenose Whale",
+              "aliases": [
+                "Longman's beaked whale",
+                "Longmans beaked whale",
+                "Indopacetus pacificus"
+              ]
+            },
+            {
+              "canonical": "Cuvier's Beaked Whale",
+              "aliases": [
+                "Cuviers Beaked Whale",
+                "Goose-beaked whale",
+                "Ziphius cavirostris"
+              ]
+            },
+            {
+              "canonical": "Baird's Beaked Whale",
+              "aliases": [
+                "Bairds Beaked Whale",
+                "North Pacific giant bottlenose whale",
+                "Berardius bairdii"
+              ]
+            },
+            {
+              "canonical": "Arnoux's Beaked Whale",
+              "aliases": [
+                "Arnouxs Beaked Whale",
+                "Southern four-toothed whale",
+                "Berardius arnuxii"
+              ]
+            },
+            {
+              "canonical": "Sato's Beaked Whale",
+              "aliases": [
+                "Satos Beaked Whale",
+                "Berardius minimus"
+              ]
+            },
+            {
+              "canonical": "Shepherd's Beaked Whale",
+              "aliases": [
+                "Shepherds Beaked Whale",
+                "Tasman beaked whale",
+                "Tasmacetus shepherdi"
+              ]
+            },
+            {
+              "canonical": "Blainville's Beaked Whale",
+              "aliases": [
+                "Blainvilles Beaked Whale",
+                "Dense-beaked whale",
+                "Mesoplodon densirostris"
+              ]
+            },
+            {
+              "canonical": "Gervais' Beaked Whale",
+              "aliases": [
+                "Antillean beaked whale",
+                "Mesoplodon europaeus"
+              ]
+            },
+            {
+              "canonical": "Sowerby's Beaked Whale",
+              "aliases": [
+                "Sowerbys Beaked Whale",
+                "North Atlantic beaked whale",
+                "Mesoplodon bidens"
+              ]
+            },
+            {
+              "canonical": "True's Beaked Whale",
+              "aliases": [
+                "Trues Beaked Whale",
+                "Mesoplodon mirus"
+              ]
+            },
+            {
+              "canonical": "Gray's Beaked Whale",
+              "aliases": [
+                "Grays Beaked Whale",
+                "Scamperdown whale",
+                "Mesoplodon grayi"
+              ]
+            },
+            {
+              "canonical": "Hector's Beaked Whale",
+              "aliases": [
+                "Hectors Beaked Whale",
+                "Mesoplodon hectori"
+              ]
+            },
+            {
+              "canonical": "Hubbs' Beaked Whale",
+              "aliases": [
+                "Mesoplodon carlhubbsi"
+              ]
+            },
+            {
+              "canonical": "Stejneger's Beaked Whale",
+              "aliases": [
+                "Stejnegers Beaked Whale",
+                "Bering Sea beaked whale",
+                "Mesoplodon stejnegeri"
+              ]
+            },
+            {
+              "canonical": "Andrews' Beaked Whale",
+              "aliases": [
+                "Deep-crest beaked whale",
+                "Mesoplodon bowdoini"
+              ]
+            },
+            {
+              "canonical": "Strap-toothed Whale",
+              "aliases": [
+                "Layard's beaked whale",
+                "Layards beaked whale",
+                "Mesoplodon layardii"
+              ]
+            },
+            {
+              "canonical": "Ginkgo-toothed Beaked Whale",
+              "aliases": [
+                "Ginkgo-toothed whale",
+                "Mesoplodon ginkgodens"
+              ]
+            },
+            {
+              "canonical": "Pygmy Beaked Whale",
+              "aliases": [
+                "Lesser beaked whale",
+                "Peruvian beaked whale",
+                "Mesoplodon peruvianus"
+              ]
+            },
+            {
+              "canonical": "Perrin's Beaked Whale",
+              "aliases": [
+                "Perrins Beaked Whale",
+                "Mesoplodon perrini"
+              ]
+            },
+            {
+              "canonical": "Deraniyagala's Beaked Whale",
+              "aliases": [
+                "Deraniyagalas Beaked Whale",
+                "Mesoplodon hotaula"
+              ]
+            },
+            {
+              "canonical": "Ramari's Beaked Whale",
+              "aliases": [
+                "Ramaris Beaked Whale",
+                "Mesoplodon eueu"
+              ]
+            },
+            {
+              "canonical": "Spade-toothed Whale",
+              "aliases": [
+                "Spade-toothed beaked whale",
+                "Mesoplodon traversii"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-sports",
+          "category": "Sports",
+          "prompt": "List as many current Premier League teams as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Arsenal",
+              "aliases": [
+                "Arsenal FC",
+                "Gunners",
+                "AFC"
+              ]
+            },
+            {
+              "canonical": "Aston Villa",
+              "aliases": [
+                "Villa",
+                "Villans",
+                "AVFC"
+              ]
+            },
+            {
+              "canonical": "Bournemouth",
+              "aliases": [
+                "AFC Bournemouth",
+                "Cherries"
+              ]
+            },
+            {
+              "canonical": "Brentford",
+              "aliases": [
+                "Brentford FC",
+                "Bees"
+              ]
+            },
+            {
+              "canonical": "Brighton & Hove Albion",
+              "aliases": [
+                "Brighton",
+                "Seagulls",
+                "BHAFC"
+              ]
+            },
+            {
+              "canonical": "Chelsea",
+              "aliases": [
+                "Chelsea FC",
+                "Blues",
+                "CFC"
+              ]
+            },
+            {
+              "canonical": "Coventry City",
+              "aliases": [
+                "Coventry",
+                "Sky Blues",
+                "CCFC"
+              ]
+            },
+            {
+              "canonical": "Crystal Palace",
+              "aliases": [
+                "Palace",
+                "Eagles",
+                "CPFC"
+              ]
+            },
+            {
+              "canonical": "Everton",
+              "aliases": [
+                "Everton FC",
+                "Toffees",
+                "EFC"
+              ]
+            },
+            {
+              "canonical": "Fulham",
+              "aliases": [
+                "Fulham FC",
+                "Cottagers",
+                "FFC"
+              ]
+            },
+            {
+              "canonical": "Hull City",
+              "aliases": [
+                "Hull",
+                "Tigers",
+                "Hull City AFC"
+              ]
+            },
+            {
+              "canonical": "Ipswich Town",
+              "aliases": [
+                "Ipswich",
+                "Tractor Boys",
+                "ITFC"
+              ]
+            },
+            {
+              "canonical": "Leeds United",
+              "aliases": [
+                "Leeds",
+                "Leeds Utd",
+                "Whites",
+                "LUFC"
+              ]
+            },
+            {
+              "canonical": "Liverpool",
+              "aliases": [
+                "Liverpool FC",
+                "LFC"
+              ]
+            },
+            {
+              "canonical": "Manchester City",
+              "aliases": [
+                "Man City",
+                "MCFC",
+                "Citizens"
+              ]
+            },
+            {
+              "canonical": "Manchester United",
+              "aliases": [
+                "Man United",
+                "Man Utd",
+                "Man U",
+                "MUFC",
+                "Red Devils"
+              ]
+            },
+            {
+              "canonical": "Newcastle United",
+              "aliases": [
+                "Newcastle",
+                "Newcastle Utd",
+                "Magpies",
+                "NUFC"
+              ]
+            },
+            {
+              "canonical": "Nottingham Forest",
+              "aliases": [
+                "Forest",
+                "Nottm Forest",
+                "NFFC"
+              ]
+            },
+            {
+              "canonical": "Sunderland",
+              "aliases": [
+                "Sunderland AFC",
+                "Black Cats",
+                "SAFC"
+              ]
+            },
+            {
+              "canonical": "Tottenham Hotspur",
+              "aliases": [
+                "Tottenham",
+                "Spurs",
+                "THFC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from the Shrek films as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Shrek",
+              "aliases": [
+                "Shrek the Ogre"
+              ]
+            },
+            {
+              "canonical": "Donkey",
+              "aliases": [
+                "Donkey from Shrek"
+              ]
+            },
+            {
+              "canonical": "Princess Fiona",
+              "aliases": [
+                "Fiona",
+                "Princess Fiona of Far Far Away"
+              ]
+            },
+            {
+              "canonical": "Puss in Boots",
+              "aliases": [
+                "Puss"
+              ]
+            },
+            {
+              "canonical": "Dragon",
+              "aliases": [
+                "Donkey's Dragon"
+              ]
+            },
+            {
+              "canonical": "Gingerbread Man",
+              "aliases": [
+                "Gingy",
+                "Gingerbread",
+                "The Gingerbread Man"
+              ]
+            },
+            {
+              "canonical": "Pinocchio",
+              "aliases": [
+                "Pinnochio",
+                "Pinocio"
+              ]
+            },
+            {
+              "canonical": "Three Little Pigs",
+              "aliases": [
+                "Three Pigs",
+                "The Three Little Pigs",
+                "Little Pigs"
+              ]
+            },
+            {
+              "canonical": "Big Bad Wolf",
+              "aliases": [
+                "Wolf",
+                "The Big Bad Wolf",
+                "Big Bad Wolf in Grandma's Clothes"
+              ]
+            },
+            {
+              "canonical": "Three Blind Mice",
+              "aliases": [
+                "Blind Mice",
+                "The Three Blind Mice"
+              ]
+            },
+            {
+              "canonical": "Lord Farquaad",
+              "aliases": [
+                "Farquaad",
+                "Lord Farquad",
+                "Farquad"
+              ]
+            },
+            {
+              "canonical": "Magic Mirror",
+              "aliases": [
+                "The Magic Mirror",
+                "Mirror"
+              ]
+            },
+            {
+              "canonical": "Thelonious",
+              "aliases": [
+                "Thelonius",
+                "Farquaad's Executioner"
+              ]
+            },
+            {
+              "canonical": "Monsieur Hood",
+              "aliases": [
+                "Monsieur Hood the French Hero"
+              ]
+            },
+            {
+              "canonical": "Snow White",
+              "aliases": [
+                "Snowwhite"
+              ]
+            },
+            {
+              "canonical": "Cinderella",
+              "aliases": [
+                "Cinderrela"
+              ]
+            },
+            {
+              "canonical": "Pied Piper",
+              "aliases": [
+                "The Pied Piper"
+              ]
+            },
+            {
+              "canonical": "King Harold",
+              "aliases": [
+                "Harold",
+                "King Harold of Far Far Away",
+                "Frog Prince"
+              ]
+            },
+            {
+              "canonical": "Queen Lillian",
+              "aliases": [
+                "Lillian",
+                "Queen Lillian of Far Far Away"
+              ]
+            },
+            {
+              "canonical": "Fairy Godmother",
+              "aliases": [
+                "The Fairy Godmother"
+              ]
+            },
+            {
+              "canonical": "Prince Charming",
+              "aliases": [
+                "Charming",
+                "Prince Charming of Far Far Away"
+              ]
+            },
+            {
+              "canonical": "Doris",
+              "aliases": [
+                "Ugly Stepsister Doris"
+              ]
+            },
+            {
+              "canonical": "Captain Hook",
+              "aliases": [
+                "Hook"
+              ]
+            },
+            {
+              "canonical": "Headless Horseman",
+              "aliases": [
+                "The Headless Horseman"
+              ]
+            },
+            {
+              "canonical": "Cyclops",
+              "aliases": [
+                "The Cyclops"
+              ]
+            },
+            {
+              "canonical": "Mongo",
+              "aliases": [
+                "Mongo the Gingerbread Man",
+                "Giant Gingerbread Man"
+              ]
+            },
+            {
+              "canonical": "Sleeping Beauty",
+              "aliases": [
+                "Sleepingbeauty"
+              ]
+            },
+            {
+              "canonical": "Muffin Man",
+              "aliases": [
+                "The Muffin Man"
+              ]
+            },
+            {
+              "canonical": "Fergus",
+              "aliases": [
+                "Prince Fergus"
+              ]
+            },
+            {
+              "canonical": "Farkle",
+              "aliases": [
+                "Prince Farkle"
+              ]
+            },
+            {
+              "canonical": "Felicia",
+              "aliases": [
+                "Princess Felicia"
+              ]
+            },
+            {
+              "canonical": "Arthur Pendragon",
+              "aliases": [
+                "Artie",
+                "Arthur",
+                "Artie Pendragon"
+              ]
+            },
+            {
+              "canonical": "Merlin",
+              "aliases": [
+                "Merlin the Wizard"
+              ]
+            },
+            {
+              "canonical": "Rapunzel",
+              "aliases": [
+                "Rapunzal"
+              ]
+            },
+            {
+              "canonical": "Mabel",
+              "aliases": [
+                "Ugly Stepsister Mabel"
+              ]
+            },
+            {
+              "canonical": "Evil Queen",
+              "aliases": [
+                "The Evil Queen",
+                "Wicked Queen"
+              ]
+            },
+            {
+              "canonical": "Puppet Master",
+              "aliases": [
+                "Stromboli",
+                "The Puppet Master"
+              ]
+            },
+            {
+              "canonical": "Rumpelstiltskin",
+              "aliases": [
+                "Rumpelstilskin",
+                "Rumpel"
+              ]
+            },
+            {
+              "canonical": "Lancelot",
+              "aliases": [
+                "Lancelot du Lac"
+              ]
+            },
+            {
+              "canonical": "Brogan",
+              "aliases": [
+                "Brogan the Ogre"
+              ]
+            },
+            {
+              "canonical": "Cookie",
+              "aliases": [
+                "Cookie the Ogre"
+              ]
+            },
+            {
+              "canonical": "Gretched",
+              "aliases": [
+                "Gretched the Ogre"
+              ]
+            },
+            {
+              "canonical": "Fifi",
+              "aliases": [
+                "Fifi the Goose",
+                "Rumpelstiltskin's Goose"
+              ]
+            },
+            {
+              "canonical": "Dronkeys",
+              "aliases": [
+                "Dronkey",
+                "Donkey and Dragon's Children"
+              ]
+            },
+            {
+              "canonical": "Ogre Triplets",
+              "aliases": [
+                "Shrek's Triplets",
+                "Fiona's Triplets"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many characters from Peter Pan as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Peter Pan",
+              "aliases": [
+                "Peter",
+                "Pan"
+              ]
+            },
+            {
+              "canonical": "Wendy Darling",
+              "aliases": [
+                "Wendy",
+                "Wendy Moira Angela Darling"
+              ]
+            },
+            {
+              "canonical": "John Darling",
+              "aliases": [
+                "John"
+              ]
+            },
+            {
+              "canonical": "Michael Darling",
+              "aliases": [
+                "Michael"
+              ]
+            },
+            {
+              "canonical": "George Darling",
+              "aliases": [
+                "Mr. Darling",
+                "Father Darling"
+              ]
+            },
+            {
+              "canonical": "Mary Darling",
+              "aliases": [
+                "Mrs. Darling",
+                "Mother Darling"
+              ]
+            },
+            {
+              "canonical": "Nana",
+              "aliases": [
+                "Nana the Dog",
+                "Nana Darling"
+              ]
+            },
+            {
+              "canonical": "Liza",
+              "aliases": [
+                "Liza the Maid",
+                "Lisa"
+              ]
+            },
+            {
+              "canonical": "Tootles",
+              "aliases": [
+                "Toodles"
+              ]
+            },
+            {
+              "canonical": "Nibs",
+              "aliases": []
+            },
+            {
+              "canonical": "Slightly",
+              "aliases": [
+                "Slightly Soiled"
+              ]
+            },
+            {
+              "canonical": "Curly",
+              "aliases": [
+                "Cubby"
+              ]
+            },
+            {
+              "canonical": "First Twin",
+              "aliases": [
+                "Twin 1",
+                "1st Twin"
+              ]
+            },
+            {
+              "canonical": "Second Twin",
+              "aliases": [
+                "Twin 2",
+                "2nd Twin"
+              ]
+            },
+            {
+              "canonical": "Tiger Lily",
+              "aliases": [
+                "Tigerlily"
+              ]
+            },
+            {
+              "canonical": "Tinker Bell",
+              "aliases": [
+                "Tinkerbell",
+                "Tink",
+                "Tinker"
+              ]
+            },
+            {
+              "canonical": "Captain Hook",
+              "aliases": [
+                "Hook",
+                "Captain James Hook",
+                "James Hook"
+              ]
+            },
+            {
+              "canonical": "Mr. Smee",
+              "aliases": [
+                "Smee",
+                "Mister Smee"
+              ]
+            },
+            {
+              "canonical": "Gentleman Starkey",
+              "aliases": [
+                "Starkey",
+                "Mr. Starkey"
+              ]
+            },
+            {
+              "canonical": "The Crocodile",
+              "aliases": [
+                "Crocodile",
+                "Tick-Tock",
+                "Tick-Tock Croc",
+                "Croc"
+              ]
+            },
+            {
+              "canonical": "Jane",
+              "aliases": [
+                "Jane Darling"
+              ]
+            },
+            {
+              "canonical": "Margaret",
+              "aliases": [
+                "Margaret Darling"
+              ]
+            },
+            {
+              "canonical": "Great Big Little Panther",
+              "aliases": [
+                "Great Big Little Panther Chief"
+              ]
+            },
+            {
+              "canonical": "Never Bird",
+              "aliases": [
+                "Neverbird",
+                "The Never Bird"
+              ]
+            },
+            {
+              "canonical": "Cookson",
+              "aliases": []
+            },
+            {
+              "canonical": "Cecco",
+              "aliases": []
+            },
+            {
+              "canonical": "Mullins",
+              "aliases": []
+            },
+            {
+              "canonical": "Jukes",
+              "aliases": []
+            },
+            {
+              "canonical": "Noodler",
+              "aliases": []
+            },
+            {
+              "canonical": "Black Pirate",
+              "aliases": [
+                "The Black Pirate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-general",
+          "category": "General Knowledge",
+          "prompt": "List as many letters of the Greek alphabet as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Alpha",
+              "aliases": [
+                "Alfa"
+              ]
+            },
+            {
+              "canonical": "Beta",
+              "aliases": []
+            },
+            {
+              "canonical": "Gamma",
+              "aliases": []
+            },
+            {
+              "canonical": "Delta",
+              "aliases": []
+            },
+            {
+              "canonical": "Epsilon",
+              "aliases": []
+            },
+            {
+              "canonical": "Zeta",
+              "aliases": []
+            },
+            {
+              "canonical": "Eta",
+              "aliases": []
+            },
+            {
+              "canonical": "Theta",
+              "aliases": []
+            },
+            {
+              "canonical": "Iota",
+              "aliases": []
+            },
+            {
+              "canonical": "Kappa",
+              "aliases": []
+            },
+            {
+              "canonical": "Lambda",
+              "aliases": [
+                "Lamda"
+              ]
+            },
+            {
+              "canonical": "Mu",
+              "aliases": []
+            },
+            {
+              "canonical": "Nu",
+              "aliases": []
+            },
+            {
+              "canonical": "Xi",
+              "aliases": []
+            },
+            {
+              "canonical": "Omicron",
+              "aliases": []
+            },
+            {
+              "canonical": "Pi",
+              "aliases": []
+            },
+            {
+              "canonical": "Rho",
+              "aliases": []
+            },
+            {
+              "canonical": "Sigma",
+              "aliases": []
+            },
+            {
+              "canonical": "Tau",
+              "aliases": []
+            },
+            {
+              "canonical": "Upsilon",
+              "aliases": []
+            },
+            {
+              "canonical": "Phi",
+              "aliases": []
+            },
+            {
+              "canonical": "Chi",
+              "aliases": []
+            },
+            {
+              "canonical": "Psi",
+              "aliases": []
+            },
+            {
+              "canonical": "Omega",
+              "aliases": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
