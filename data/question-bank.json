@@ -38469,6 +38469,1044 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "questions": [
+        {
+          "id": "2026-12-31-history",
+          "category": "History",
+          "prompt": "List as many of the 15 current executive departments of the United States Cabinet as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Department of State",
+              "aliases": [
+                "State",
+                "State Department",
+                "DOS",
+                "United States Department of State",
+                "US Department of State"
+              ]
+            },
+            {
+              "canonical": "Department of the Treasury",
+              "aliases": [
+                "Treasury",
+                "Treasury Department",
+                "Department of Treasury",
+                "United States Department of the Treasury"
+              ]
+            },
+            {
+              "canonical": "Department of Defense",
+              "aliases": [
+                "Defense",
+                "Defense Department",
+                "DOD",
+                "Pentagon",
+                "Department of War",
+                "War Department",
+                "United States Department of Defense"
+              ]
+            },
+            {
+              "canonical": "Department of Justice",
+              "aliases": [
+                "Justice",
+                "Justice Department",
+                "DOJ",
+                "United States Department of Justice"
+              ]
+            },
+            {
+              "canonical": "Department of the Interior",
+              "aliases": [
+                "Interior",
+                "Interior Department",
+                "Department of Interior",
+                "DOI",
+                "United States Department of the Interior"
+              ]
+            },
+            {
+              "canonical": "Department of Agriculture",
+              "aliases": [
+                "Agriculture",
+                "Agriculture Department",
+                "USDA",
+                "United States Department of Agriculture"
+              ]
+            },
+            {
+              "canonical": "Department of Commerce",
+              "aliases": [
+                "Commerce",
+                "Commerce Department",
+                "DOC",
+                "United States Department of Commerce"
+              ]
+            },
+            {
+              "canonical": "Department of Labor",
+              "aliases": [
+                "Labor",
+                "Labor Department",
+                "Department of Labour",
+                "DOL",
+                "United States Department of Labor"
+              ]
+            },
+            {
+              "canonical": "Department of Health and Human Services",
+              "aliases": [
+                "Health and Human Services",
+                "HHS",
+                "Health Department",
+                "Department of Health",
+                "United States Department of Health and Human Services"
+              ]
+            },
+            {
+              "canonical": "Department of Housing and Urban Development",
+              "aliases": [
+                "Housing and Urban Development",
+                "HUD",
+                "Housing Department",
+                "United States Department of Housing and Urban Development"
+              ]
+            },
+            {
+              "canonical": "Department of Transportation",
+              "aliases": [
+                "Transportation",
+                "Transportation Department",
+                "DOT",
+                "United States Department of Transportation"
+              ]
+            },
+            {
+              "canonical": "Department of Energy",
+              "aliases": [
+                "Energy",
+                "Energy Department",
+                "DOE",
+                "United States Department of Energy"
+              ]
+            },
+            {
+              "canonical": "Department of Education",
+              "aliases": [
+                "Education",
+                "Education Department",
+                "ED",
+                "United States Department of Education"
+              ]
+            },
+            {
+              "canonical": "Department of Veterans Affairs",
+              "aliases": [
+                "Veterans Affairs",
+                "Veterans Affairs Department",
+                "VA",
+                "Veterans Department",
+                "United States Department of Veterans Affairs"
+              ]
+            },
+            {
+              "canonical": "Department of Homeland Security",
+              "aliases": [
+                "Homeland Security",
+                "Homeland Security Department",
+                "DHS",
+                "United States Department of Homeland Security"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-geography",
+          "category": "Geography",
+          "prompt": "List as many sovereign island countries in the Caribbean as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Antigua and Barbuda",
+              "aliases": [
+                "Antigua",
+                "Barbuda",
+                "AG",
+                "ATG"
+              ]
+            },
+            {
+              "canonical": "Bahamas",
+              "aliases": [
+                "The Bahamas",
+                "Commonwealth of The Bahamas",
+                "BS",
+                "BHM",
+                "Bahama"
+              ]
+            },
+            {
+              "canonical": "Barbados",
+              "aliases": [
+                "BB",
+                "BRB"
+              ]
+            },
+            {
+              "canonical": "Cuba",
+              "aliases": [
+                "Republic of Cuba",
+                "CU",
+                "CUB"
+              ]
+            },
+            {
+              "canonical": "Dominica",
+              "aliases": [
+                "Commonwealth of Dominica",
+                "DM",
+                "DMA",
+                "Dominique"
+              ]
+            },
+            {
+              "canonical": "Dominican Republic",
+              "aliases": [
+                "DR",
+                "DO",
+                "DOM",
+                "Republica Dominicana",
+                "The Dominican Republic"
+              ]
+            },
+            {
+              "canonical": "Grenada",
+              "aliases": [
+                "GD",
+                "GRD"
+              ]
+            },
+            {
+              "canonical": "Haiti",
+              "aliases": [
+                "Republic of Haiti",
+                "HT",
+                "HTI",
+                "Hayti"
+              ]
+            },
+            {
+              "canonical": "Jamaica",
+              "aliases": [
+                "JM",
+                "JAM"
+              ]
+            },
+            {
+              "canonical": "Saint Kitts and Nevis",
+              "aliases": [
+                "St Kitts and Nevis",
+                "Saint Kitts",
+                "St Kitts",
+                "Nevis",
+                "SKN",
+                "KN",
+                "KNA",
+                "Federation of Saint Christopher and Nevis",
+                "Saint Christopher and Nevis"
+              ]
+            },
+            {
+              "canonical": "Saint Lucia",
+              "aliases": [
+                "St Lucia",
+                "LC",
+                "LCA"
+              ]
+            },
+            {
+              "canonical": "Saint Vincent and the Grenadines",
+              "aliases": [
+                "St Vincent and the Grenadines",
+                "Saint Vincent",
+                "St Vincent",
+                "VC",
+                "VCT",
+                "SVG",
+                "Grenadines"
+              ]
+            },
+            {
+              "canonical": "Trinidad and Tobago",
+              "aliases": [
+                "Trinidad",
+                "Tobago",
+                "TT",
+                "TTO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many of the six classical simple machines as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Lever",
+              "aliases": [
+                "Levers",
+                "Simple lever"
+              ]
+            },
+            {
+              "canonical": "Wheel and Axle",
+              "aliases": [
+                "Wheel",
+                "Axle",
+                "Wheel and Axel",
+                "Wheels and Axles"
+              ]
+            },
+            {
+              "canonical": "Pulley",
+              "aliases": [
+                "Pulleys",
+                "Simple pulley"
+              ]
+            },
+            {
+              "canonical": "Inclined Plane",
+              "aliases": [
+                "Incline",
+                "Ramp",
+                "Inclined planes",
+                "Incline plane"
+              ]
+            },
+            {
+              "canonical": "Wedge",
+              "aliases": [
+                "Wedges"
+              ]
+            },
+            {
+              "canonical": "Screw",
+              "aliases": [
+                "Screws"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-sports",
+          "category": "Sports",
+          "prompt": "Name as many racket or paddle sports as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Air Badminton",
+              "aliases": [
+                "AirBadminton"
+              ]
+            },
+            {
+              "canonical": "Badminton",
+              "aliases": [
+                "Badmington"
+              ]
+            },
+            {
+              "canonical": "Ball Badminton",
+              "aliases": []
+            },
+            {
+              "canonical": "Battledore and Shuttlecock",
+              "aliases": [
+                "Battledore",
+                "Shuttlecock"
+              ]
+            },
+            {
+              "canonical": "Crossminton",
+              "aliases": [
+                "Speedminton",
+                "Speed badminton"
+              ]
+            },
+            {
+              "canonical": "Frontenis",
+              "aliases": []
+            },
+            {
+              "canonical": "Longue Paume",
+              "aliases": [
+                "Long palm"
+              ]
+            },
+            {
+              "canonical": "Qianball",
+              "aliases": [
+                "Qian ball"
+              ]
+            },
+            {
+              "canonical": "Rackets",
+              "aliases": [
+                "Racquets",
+                "Hard rackets",
+                "Hard racquets"
+              ]
+            },
+            {
+              "canonical": "Racquetball",
+              "aliases": [
+                "Racketball",
+                "Racket ball",
+                "Racquet ball"
+              ]
+            },
+            {
+              "canonical": "Rapidball",
+              "aliases": [
+                "Rapid ball"
+              ]
+            },
+            {
+              "canonical": "Real Tennis",
+              "aliases": [
+                "Court tennis",
+                "Royal tennis",
+                "Jeu de paume"
+              ]
+            },
+            {
+              "canonical": "Soft Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Speed-Ball",
+              "aliases": [
+                "Speedball"
+              ]
+            },
+            {
+              "canonical": "Squash",
+              "aliases": [
+                "Squash rackets",
+                "Squash racquets"
+              ]
+            },
+            {
+              "canonical": "Hardball Squash",
+              "aliases": [
+                "Hardball"
+              ]
+            },
+            {
+              "canonical": "Squash Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Squash 57",
+              "aliases": [
+                "Squash57",
+                "Racketball 57"
+              ]
+            },
+            {
+              "canonical": "Stické",
+              "aliases": [
+                "Stickee"
+              ]
+            },
+            {
+              "canonical": "Tennis",
+              "aliases": [
+                "Lawn tennis",
+                "Field tennis"
+              ]
+            },
+            {
+              "canonical": "Touchtennis",
+              "aliases": [
+                "Touch tennis"
+              ]
+            },
+            {
+              "canonical": "Tennis Polo",
+              "aliases": []
+            },
+            {
+              "canonical": "Typti",
+              "aliases": []
+            },
+            {
+              "canonical": "Xare",
+              "aliases": []
+            },
+            {
+              "canonical": "Basque Pelota",
+              "aliases": [
+                "Pelota",
+                "Jai alai",
+                "Cesta punta",
+                "Pelota vasca"
+              ]
+            },
+            {
+              "canonical": "Beach Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Chaza",
+              "aliases": []
+            },
+            {
+              "canonical": "Creole Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Downside Ball Game",
+              "aliases": [
+                "Downside ball"
+              ]
+            },
+            {
+              "canonical": "Four Wall Paddleball",
+              "aliases": [
+                "Four wall paddle ball"
+              ]
+            },
+            {
+              "canonical": "Frescobol",
+              "aliases": []
+            },
+            {
+              "canonical": "Frescotennis",
+              "aliases": [
+                "Fresco tennis"
+              ]
+            },
+            {
+              "canonical": "Hanetsuki",
+              "aliases": [
+                "Japanese badminton"
+              ]
+            },
+            {
+              "canonical": "Jokari",
+              "aliases": []
+            },
+            {
+              "canonical": "Jombola",
+              "aliases": []
+            },
+            {
+              "canonical": "Matkot",
+              "aliases": [
+                "Matkot beach paddle",
+                "Matkot paddle"
+              ]
+            },
+            {
+              "canonical": "Miniten",
+              "aliases": [
+                "Mini ten"
+              ]
+            },
+            {
+              "canonical": "One Wall Paddleball",
+              "aliases": [
+                "One wall paddle ball"
+              ]
+            },
+            {
+              "canonical": "Paddle Ball",
+              "aliases": [
+                "Paddleball"
+              ]
+            },
+            {
+              "canonical": "Paddle Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Padel",
+              "aliases": [
+                "Paddle tennis padel",
+                "Padel tennis"
+              ]
+            },
+            {
+              "canonical": "Paleta Frontón",
+              "aliases": [
+                "Paleta",
+                "Fronton paleta"
+              ]
+            },
+            {
+              "canonical": "Pang Pong",
+              "aliases": []
+            },
+            {
+              "canonical": "Pelota Mixteca",
+              "aliases": [
+                "Mixtec pelota"
+              ]
+            },
+            {
+              "canonical": "Pickleball",
+              "aliases": [
+                "Pickle ball"
+              ]
+            },
+            {
+              "canonical": "Platform Tennis",
+              "aliases": [
+                "Platform paddle",
+                "Paddle platform tennis"
+              ]
+            },
+            {
+              "canonical": "Queensball",
+              "aliases": [
+                "Queens ball"
+              ]
+            },
+            {
+              "canonical": "Road Tennis",
+              "aliases": []
+            },
+            {
+              "canonical": "Roliball",
+              "aliases": [
+                "Roli ball"
+              ]
+            },
+            {
+              "canonical": "Spectennis",
+              "aliases": [
+                "Spec tennis"
+              ]
+            },
+            {
+              "canonical": "Sphairee",
+              "aliases": []
+            },
+            {
+              "canonical": "Stoolball",
+              "aliases": [
+                "Stool ball"
+              ]
+            },
+            {
+              "canonical": "Table Squash",
+              "aliases": []
+            },
+            {
+              "canonical": "Table Tennis",
+              "aliases": [
+                "Ping pong",
+                "Pingpong",
+                "Hardbat",
+                "Hardbat table tennis",
+                "Wiff waff",
+                "Whiff whaff"
+              ]
+            },
+            {
+              "canonical": "Tamburello",
+              "aliases": [
+                "Tambourine ball"
+              ]
+            },
+            {
+              "canonical": "Tambourelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Totem Tennis",
+              "aliases": [
+                "Swingball",
+                "Swing ball"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from the film Finding Nemo as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Marlin",
+              "aliases": [
+                "Marlin the clownfish",
+                "Nemo's dad",
+                "Nemos dad"
+              ]
+            },
+            {
+              "canonical": "Dory",
+              "aliases": [
+                "Dory the blue tang",
+                "Dory fish"
+              ]
+            },
+            {
+              "canonical": "Nemo",
+              "aliases": [
+                "Nemo the clownfish"
+              ]
+            },
+            {
+              "canonical": "Gill",
+              "aliases": [
+                "Gill the Moorish idol"
+              ]
+            },
+            {
+              "canonical": "Bloat",
+              "aliases": [
+                "Bloat the pufferfish",
+                "Pufferfish"
+              ]
+            },
+            {
+              "canonical": "Peach",
+              "aliases": [
+                "Peach the starfish",
+                "Starfish"
+              ]
+            },
+            {
+              "canonical": "Bubbles",
+              "aliases": [
+                "Bubbles the yellow tang"
+              ]
+            },
+            {
+              "canonical": "Gurgle",
+              "aliases": [
+                "Gurgle the royal gramma"
+              ]
+            },
+            {
+              "canonical": "Deb",
+              "aliases": [
+                "Deb the damselfish",
+                "Flo",
+                "Deb and Flo"
+              ]
+            },
+            {
+              "canonical": "Jacques",
+              "aliases": [
+                "Jacques the shrimp",
+                "Cleaner shrimp"
+              ]
+            },
+            {
+              "canonical": "Nigel",
+              "aliases": [
+                "Nigel the pelican",
+                "Pelican"
+              ]
+            },
+            {
+              "canonical": "Crush",
+              "aliases": [
+                "Crush the turtle",
+                "Crush the sea turtle"
+              ]
+            },
+            {
+              "canonical": "Coral",
+              "aliases": [
+                "Coral the clownfish",
+                "Nemo's mom",
+                "Nemos mom"
+              ]
+            },
+            {
+              "canonical": "Squirt",
+              "aliases": [
+                "Squirt the turtle"
+              ]
+            },
+            {
+              "canonical": "Mr. Ray",
+              "aliases": [
+                "Mister Ray",
+                "Ray"
+              ]
+            },
+            {
+              "canonical": "Bruce",
+              "aliases": [
+                "Bruce the shark",
+                "Bruce the great white"
+              ]
+            },
+            {
+              "canonical": "Anchor",
+              "aliases": [
+                "Anchor the hammerhead"
+              ]
+            },
+            {
+              "canonical": "Chum",
+              "aliases": [
+                "Chum the mako"
+              ]
+            },
+            {
+              "canonical": "Philip Sherman",
+              "aliases": [
+                "P. Sherman",
+                "Dr. Sherman",
+                "Sherman",
+                "The Dentist",
+                "Dentist",
+                "Philip Sherman DDS"
+              ]
+            },
+            {
+              "canonical": "Darla",
+              "aliases": [
+                "Darla Sherman",
+                "Sherman's niece"
+              ]
+            },
+            {
+              "canonical": "Tad",
+              "aliases": [
+                "Tad the butterflyfish"
+              ]
+            },
+            {
+              "canonical": "Pearl",
+              "aliases": [
+                "Pearl the octopus"
+              ]
+            },
+            {
+              "canonical": "Sheldon",
+              "aliases": [
+                "Sheldon the seahorse"
+              ]
+            },
+            {
+              "canonical": "Barracuda",
+              "aliases": [
+                "The Barracuda"
+              ]
+            },
+            {
+              "canonical": "Anglerfish",
+              "aliases": [
+                "Angler fish",
+                "The Anglerfish"
+              ]
+            },
+            {
+              "canonical": "Seagulls",
+              "aliases": [
+                "Seagull",
+                "The Seagulls"
+              ]
+            },
+            {
+              "canonical": "Gerald",
+              "aliases": [
+                "Gerald the pelican"
+              ]
+            },
+            {
+              "canonical": "Whale",
+              "aliases": [
+                "Blue whale",
+                "The Whale"
+              ]
+            },
+            {
+              "canonical": "Moonfish",
+              "aliases": [
+                "School of moonfish",
+                "Moon fish"
+              ]
+            },
+            {
+              "canonical": "Jellyfish",
+              "aliases": [
+                "Jelly fish",
+                "Jellyfishes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-arts",
+          "category": "Arts & Literature",
+          "prompt": "List as many books in The Hunger Games series as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "The Hunger Games",
+              "aliases": [
+                "Hunger Games",
+                "The Hunger Games novel",
+                "Hunger Games book"
+              ]
+            },
+            {
+              "canonical": "Catching Fire",
+              "aliases": [
+                "Catching Fire novel",
+                "The Hunger Games Catching Fire"
+              ]
+            },
+            {
+              "canonical": "Mockingjay",
+              "aliases": [
+                "Mocking Jay",
+                "Mockingjay novel",
+                "The Hunger Games Mockingjay"
+              ]
+            },
+            {
+              "canonical": "The Ballad of Songbirds and Snakes",
+              "aliases": [
+                "Ballad of Songbirds and Snakes",
+                "Songbirds and Snakes",
+                "TBOSAS",
+                "Ballad"
+              ]
+            },
+            {
+              "canonical": "Sunrise on the Reaping",
+              "aliases": [
+                "Sunrise on the Reaping novel",
+                "SOTR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-general",
+          "category": "General Knowledge",
+          "prompt": "List as many U.S. federal holidays as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "New Year's Day",
+              "aliases": [
+                "New Years Day",
+                "New Year Day",
+                "New Years",
+                "January 1",
+                "Jan 1",
+                "New Year's"
+              ]
+            },
+            {
+              "canonical": "Martin Luther King Jr. Day",
+              "aliases": [
+                "MLK Day",
+                "Martin Luther King Day",
+                "MLK",
+                "Martin Luther King Birthday",
+                "Birthday of Martin Luther King Jr"
+              ]
+            },
+            {
+              "canonical": "Washington's Birthday",
+              "aliases": [
+                "Presidents Day",
+                "President's Day",
+                "Presidents Day Holiday",
+                "Washingtons Birthday",
+                "George Washington's Birthday"
+              ]
+            },
+            {
+              "canonical": "Memorial Day",
+              "aliases": [
+                "Decoration Day",
+                "Memorial Day Holiday"
+              ]
+            },
+            {
+              "canonical": "Juneteenth",
+              "aliases": [
+                "Juneteenth National Independence Day",
+                "June 19",
+                "Juneteenth Day"
+              ]
+            },
+            {
+              "canonical": "Independence Day",
+              "aliases": [
+                "July 4th",
+                "Fourth of July",
+                "4th of July",
+                "July Fourth",
+                "July 4",
+                "The Fourth of July",
+                "America's Birthday"
+              ]
+            },
+            {
+              "canonical": "Labor Day",
+              "aliases": [
+                "Labour Day",
+                "Labor Day Holiday"
+              ]
+            },
+            {
+              "canonical": "Columbus Day",
+              "aliases": [
+                "Indigenous Peoples Day",
+                "Indigenous People's Day",
+                "Discoverers Day"
+              ]
+            },
+            {
+              "canonical": "Veterans Day",
+              "aliases": [
+                "Veteran Day",
+                "Armistice Day",
+                "November 11",
+                "Nov 11"
+              ]
+            },
+            {
+              "canonical": "Thanksgiving",
+              "aliases": [
+                "Thanksgiving Day",
+                "Turkey Day"
+              ]
+            },
+            {
+              "canonical": "Christmas",
+              "aliases": [
+                "Christmas Day",
+                "Xmas",
+                "X-mas",
+                "December 25",
+                "Dec 25"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
