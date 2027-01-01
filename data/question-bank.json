@@ -39507,6 +39507,2956 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "id": "2027-01-01-history",
+          "category": "History",
+          "prompt": "List as many of the five permanent members of the United Nations Security Council as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "China",
+              "aliases": [
+                "PRC",
+                "People's Republic of China",
+                "Peoples Republic of China",
+                "Mainland China"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "French Republic",
+                "FR",
+                "FRA"
+              ]
+            },
+            {
+              "canonical": "Russia",
+              "aliases": [
+                "Russian Federation"
+              ]
+            },
+            {
+              "canonical": "United Kingdom",
+              "aliases": [
+                "UK",
+                "U.K.",
+                "Britain",
+                "Great Britain",
+                "GB",
+                "United Kingdom of Great Britain and Northern Ireland"
+              ]
+            },
+            {
+              "canonical": "United States",
+              "aliases": [
+                "USA",
+                "U.S.A.",
+                "US",
+                "U.S.",
+                "America",
+                "United States of America"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-geography",
+          "category": "Geography",
+          "prompt": "List as many US states that border Canada as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Alaska",
+              "aliases": [
+                "ak",
+                "a.k.",
+                "alas"
+              ]
+            },
+            {
+              "canonical": "Washington",
+              "aliases": [
+                "wa",
+                "w.a.",
+                "wash"
+              ]
+            },
+            {
+              "canonical": "Idaho",
+              "aliases": [
+                "id",
+                "i.d.",
+                "ida"
+              ]
+            },
+            {
+              "canonical": "Montana",
+              "aliases": [
+                "mt",
+                "m.t.",
+                "mont"
+              ]
+            },
+            {
+              "canonical": "North Dakota",
+              "aliases": [
+                "nd",
+                "n.d.",
+                "n dakota",
+                "n dak"
+              ]
+            },
+            {
+              "canonical": "Minnesota",
+              "aliases": [
+                "mn",
+                "m.n.",
+                "minn"
+              ]
+            },
+            {
+              "canonical": "Michigan",
+              "aliases": [
+                "mi",
+                "m.i.",
+                "mich"
+              ]
+            },
+            {
+              "canonical": "Ohio",
+              "aliases": [
+                "oh",
+                "o.h."
+              ]
+            },
+            {
+              "canonical": "Pennsylvania",
+              "aliases": [
+                "pa",
+                "p.a.",
+                "penn",
+                "penna",
+                "pensylvania"
+              ]
+            },
+            {
+              "canonical": "New York",
+              "aliases": [
+                "ny",
+                "n.y.",
+                "n york",
+                "new yourk"
+              ]
+            },
+            {
+              "canonical": "Vermont",
+              "aliases": [
+                "vt",
+                "v.t.",
+                "verm"
+              ]
+            },
+            {
+              "canonical": "New Hampshire",
+              "aliases": [
+                "nh",
+                "n.h.",
+                "n hampshire",
+                "new hampsire"
+              ]
+            },
+            {
+              "canonical": "Maine",
+              "aliases": [
+                "me",
+                "m.e.",
+                "main"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many types of insects as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Ant",
+              "aliases": [
+                "Ants"
+              ]
+            },
+            {
+              "canonical": "Fire Ant",
+              "aliases": [
+                "Fire Ants",
+                "Red Imported Fire Ant"
+              ]
+            },
+            {
+              "canonical": "Carpenter Ant",
+              "aliases": [
+                "Carpenter Ants"
+              ]
+            },
+            {
+              "canonical": "Army Ant",
+              "aliases": [
+                "Army Ants"
+              ]
+            },
+            {
+              "canonical": "Leafcutter Ant",
+              "aliases": [
+                "Leaf Cutter Ant",
+                "Leafcutter Ants",
+                "Leaf-cutter Ant"
+              ]
+            },
+            {
+              "canonical": "Bullet Ant",
+              "aliases": [
+                "Bullet Ants"
+              ]
+            },
+            {
+              "canonical": "Weaver Ant",
+              "aliases": [
+                "Weaver Ants"
+              ]
+            },
+            {
+              "canonical": "Pharaoh Ant",
+              "aliases": [
+                "Pharaoh Ants",
+                "Pharoah Ant"
+              ]
+            },
+            {
+              "canonical": "Pavement Ant",
+              "aliases": [
+                "Pavement Ants"
+              ]
+            },
+            {
+              "canonical": "Harvester Ant",
+              "aliases": [
+                "Harvester Ants"
+              ]
+            },
+            {
+              "canonical": "Odorous House Ant",
+              "aliases": [
+                "Sugar Ant",
+                "Odorous Ant"
+              ]
+            },
+            {
+              "canonical": "Acrobat Ant",
+              "aliases": [
+                "Acrobat Ants"
+              ]
+            },
+            {
+              "canonical": "Crazy Ant",
+              "aliases": [
+                "Crazy Ants",
+                "Raspberry Crazy Ant"
+              ]
+            },
+            {
+              "canonical": "Ghost Ant",
+              "aliases": [
+                "Ghost Ants"
+              ]
+            },
+            {
+              "canonical": "Bee",
+              "aliases": [
+                "Bees"
+              ]
+            },
+            {
+              "canonical": "Honeybee",
+              "aliases": [
+                "Honey Bee",
+                "Honeybees",
+                "Honey Bees"
+              ]
+            },
+            {
+              "canonical": "Bumblebee",
+              "aliases": [
+                "Bumble Bee",
+                "Bumblebees",
+                "Bumble Bees"
+              ]
+            },
+            {
+              "canonical": "Carpenter Bee",
+              "aliases": [
+                "Carpenter Bees"
+              ]
+            },
+            {
+              "canonical": "Mason Bee",
+              "aliases": [
+                "Mason Bees"
+              ]
+            },
+            {
+              "canonical": "Sweat Bee",
+              "aliases": [
+                "Sweat Bees"
+              ]
+            },
+            {
+              "canonical": "Killer Bee",
+              "aliases": [
+                "Killer Bees",
+                "Africanized Bee",
+                "Africanized Honeybee",
+                "Africanized Honey Bee"
+              ]
+            },
+            {
+              "canonical": "Mining Bee",
+              "aliases": [
+                "Mining Bees",
+                "Miner Bee"
+              ]
+            },
+            {
+              "canonical": "Leafcutter Bee",
+              "aliases": [
+                "Leaf Cutter Bee",
+                "Leafcutter Bees"
+              ]
+            },
+            {
+              "canonical": "Orchid Bee",
+              "aliases": [
+                "Orchid Bees"
+              ]
+            },
+            {
+              "canonical": "Cuckoo Bee",
+              "aliases": [
+                "Cuckoo Bees"
+              ]
+            },
+            {
+              "canonical": "Squash Bee",
+              "aliases": [
+                "Squash Bees"
+              ]
+            },
+            {
+              "canonical": "Wasp",
+              "aliases": [
+                "Wasps"
+              ]
+            },
+            {
+              "canonical": "Paper Wasp",
+              "aliases": [
+                "Paper Wasps"
+              ]
+            },
+            {
+              "canonical": "Yellowjacket",
+              "aliases": [
+                "Yellow Jacket",
+                "Yellowjackets",
+                "Yellow Jackets"
+              ]
+            },
+            {
+              "canonical": "Hornet",
+              "aliases": [
+                "Hornets"
+              ]
+            },
+            {
+              "canonical": "Mud Dauber",
+              "aliases": [
+                "Mud Daubers",
+                "Mud-dauber",
+                "Mud Dauber Wasp"
+              ]
+            },
+            {
+              "canonical": "Cicada Killer",
+              "aliases": [
+                "Cicada Killers",
+                "Cicada Killer Wasp"
+              ]
+            },
+            {
+              "canonical": "Tarantula Hawk",
+              "aliases": [
+                "Tarantula Hawks",
+                "Tarantula Hawk Wasp"
+              ]
+            },
+            {
+              "canonical": "Potter Wasp",
+              "aliases": [
+                "Potter Wasps"
+              ]
+            },
+            {
+              "canonical": "Fig Wasp",
+              "aliases": [
+                "Fig Wasps"
+              ]
+            },
+            {
+              "canonical": "Gall Wasp",
+              "aliases": [
+                "Gall Wasps"
+              ]
+            },
+            {
+              "canonical": "Ichneumon Wasp",
+              "aliases": [
+                "Ichneumon",
+                "Ichneumon Wasps"
+              ]
+            },
+            {
+              "canonical": "Bald-faced Hornet",
+              "aliases": [
+                "Bald Faced Hornet",
+                "Baldfaced Hornet"
+              ]
+            },
+            {
+              "canonical": "European Hornet",
+              "aliases": [
+                "European Hornets"
+              ]
+            },
+            {
+              "canonical": "Butterfly",
+              "aliases": [
+                "Butterflies"
+              ]
+            },
+            {
+              "canonical": "Monarch Butterfly",
+              "aliases": [
+                "Monarch",
+                "Monarchs",
+                "Monarch Butterflies"
+              ]
+            },
+            {
+              "canonical": "Swallowtail",
+              "aliases": [
+                "Swallowtails",
+                "Swallowtail Butterfly"
+              ]
+            },
+            {
+              "canonical": "Tiger Swallowtail",
+              "aliases": [
+                "Tiger Swallowtails",
+                "Eastern Tiger Swallowtail"
+              ]
+            },
+            {
+              "canonical": "Black Swallowtail",
+              "aliases": [
+                "Black Swallowtails"
+              ]
+            },
+            {
+              "canonical": "Giant Swallowtail",
+              "aliases": [
+                "Giant Swallowtails"
+              ]
+            },
+            {
+              "canonical": "Pipevine Swallowtail",
+              "aliases": [
+                "Pipevine Swallowtails"
+              ]
+            },
+            {
+              "canonical": "Spicebush Swallowtail",
+              "aliases": [
+                "Spicebush Swallowtails"
+              ]
+            },
+            {
+              "canonical": "Painted Lady",
+              "aliases": [
+                "Painted Ladies",
+                "Painted Lady Butterfly"
+              ]
+            },
+            {
+              "canonical": "Cabbage White",
+              "aliases": [
+                "Cabbage Whites",
+                "Cabbage Butterfly",
+                "Small White"
+              ]
+            },
+            {
+              "canonical": "Morpho Butterfly",
+              "aliases": [
+                "Morpho",
+                "Blue Morpho",
+                "Morpho Butterflies"
+              ]
+            },
+            {
+              "canonical": "Birdwing",
+              "aliases": [
+                "Birdwings",
+                "Birdwing Butterfly"
+              ]
+            },
+            {
+              "canonical": "Red Admiral",
+              "aliases": [
+                "Red Admirals",
+                "Red Admiral Butterfly"
+              ]
+            },
+            {
+              "canonical": "Viceroy",
+              "aliases": [
+                "Viceroy Butterfly",
+                "Viceroys"
+              ]
+            },
+            {
+              "canonical": "Mourning Cloak",
+              "aliases": [
+                "Mourning Cloaks",
+                "Mourning Cloak Butterfly"
+              ]
+            },
+            {
+              "canonical": "Buckeye Butterfly",
+              "aliases": [
+                "Buckeye",
+                "Common Buckeye"
+              ]
+            },
+            {
+              "canonical": "Gulf Fritillary",
+              "aliases": [
+                "Gulf Fritillaries"
+              ]
+            },
+            {
+              "canonical": "Zebra Longwing",
+              "aliases": [
+                "Zebra Longwings",
+                "Zebra Heliconian"
+              ]
+            },
+            {
+              "canonical": "Glasswing Butterfly",
+              "aliases": [
+                "Glasswing",
+                "Glasswing Butterflies"
+              ]
+            },
+            {
+              "canonical": "Owl Butterfly",
+              "aliases": [
+                "Owl Butterflies"
+              ]
+            },
+            {
+              "canonical": "Skipper Butterfly",
+              "aliases": [
+                "Skipper",
+                "Skippers"
+              ]
+            },
+            {
+              "canonical": "Blue Butterfly",
+              "aliases": [
+                "Blues",
+                "Blue Butterflies"
+              ]
+            },
+            {
+              "canonical": "Sulphur Butterfly",
+              "aliases": [
+                "Sulfur Butterfly",
+                "Sulphurs",
+                "Sulfurs"
+              ]
+            },
+            {
+              "canonical": "Hairstreak",
+              "aliases": [
+                "Hairstreaks",
+                "Hairstreak Butterfly"
+              ]
+            },
+            {
+              "canonical": "Admiral Butterfly",
+              "aliases": [
+                "Admiral",
+                "Admirals"
+              ]
+            },
+            {
+              "canonical": "Moth",
+              "aliases": [
+                "Moths"
+              ]
+            },
+            {
+              "canonical": "Luna Moth",
+              "aliases": [
+                "Luna Moths"
+              ]
+            },
+            {
+              "canonical": "Atlas Moth",
+              "aliases": [
+                "Atlas Moths"
+              ]
+            },
+            {
+              "canonical": "Cecropia Moth",
+              "aliases": [
+                "Cecropia",
+                "Cecropia Moths"
+              ]
+            },
+            {
+              "canonical": "Polyphemus Moth",
+              "aliases": [
+                "Polyphemus",
+                "Polyphemus Moths"
+              ]
+            },
+            {
+              "canonical": "Io Moth",
+              "aliases": [
+                "Io Moths"
+              ]
+            },
+            {
+              "canonical": "Silkworm",
+              "aliases": [
+                "Silkworms",
+                "Silk Moth",
+                "Silkmoth"
+              ]
+            },
+            {
+              "canonical": "Clothes Moth",
+              "aliases": [
+                "Clothes Moths",
+                "Clothing Moth"
+              ]
+            },
+            {
+              "canonical": "Gypsy Moth",
+              "aliases": [
+                "Gypsy Moths",
+                "Spongy Moth"
+              ]
+            },
+            {
+              "canonical": "Hawk Moth",
+              "aliases": [
+                "Hawkmoth",
+                "Hawk Moths",
+                "Sphinx Moth",
+                "Sphinx Moths"
+              ]
+            },
+            {
+              "canonical": "Hummingbird Moth",
+              "aliases": [
+                "Hummingbird Moths"
+              ]
+            },
+            {
+              "canonical": "Death's-head Hawkmoth",
+              "aliases": [
+                "Deaths Head Hawkmoth",
+                "Death's Head Moth",
+                "Deaths-head Hawkmoth"
+              ]
+            },
+            {
+              "canonical": "Isabella Tiger Moth",
+              "aliases": [
+                "Isabella Moth"
+              ]
+            },
+            {
+              "canonical": "Woolly Bear",
+              "aliases": [
+                "Woollybear",
+                "Wooly Bear",
+                "Woolly Bear Caterpillar"
+              ]
+            },
+            {
+              "canonical": "Tent Caterpillar",
+              "aliases": [
+                "Tent Caterpillars"
+              ]
+            },
+            {
+              "canonical": "Cutworm",
+              "aliases": [
+                "Cutworms"
+              ]
+            },
+            {
+              "canonical": "Armyworm",
+              "aliases": [
+                "Army Worm",
+                "Armyworms"
+              ]
+            },
+            {
+              "canonical": "Bagworm",
+              "aliases": [
+                "Bag Worm",
+                "Bagworms"
+              ]
+            },
+            {
+              "canonical": "Waxworm",
+              "aliases": [
+                "Wax Worm",
+                "Waxworms"
+              ]
+            },
+            {
+              "canonical": "Tomato Hornworm",
+              "aliases": [
+                "Hornworm",
+                "Hornworms",
+                "Tomato Hornworms"
+              ]
+            },
+            {
+              "canonical": "Tobacco Hornworm",
+              "aliases": [
+                "Tobacco Hornworms"
+              ]
+            },
+            {
+              "canonical": "Cabbage Worm",
+              "aliases": [
+                "Cabbage Worms",
+                "Imported Cabbageworm"
+              ]
+            },
+            {
+              "canonical": "Inchworm",
+              "aliases": [
+                "Inch Worm",
+                "Inchworms",
+                "Measuring Worm"
+              ]
+            },
+            {
+              "canonical": "Cankerworm",
+              "aliases": [
+                "Canker Worm",
+                "Cankerworms"
+              ]
+            },
+            {
+              "canonical": "Caterpillar",
+              "aliases": [
+                "Caterpillars"
+              ]
+            },
+            {
+              "canonical": "Fly",
+              "aliases": [
+                "Flies"
+              ]
+            },
+            {
+              "canonical": "Housefly",
+              "aliases": [
+                "House Fly",
+                "Houseflies",
+                "House Flies"
+              ]
+            },
+            {
+              "canonical": "Fruit Fly",
+              "aliases": [
+                "Fruit Flies",
+                "Vinegar Fly"
+              ]
+            },
+            {
+              "canonical": "Horsefly",
+              "aliases": [
+                "Horse Fly",
+                "Horseflies",
+                "Horse Flies"
+              ]
+            },
+            {
+              "canonical": "Deer Fly",
+              "aliases": [
+                "Deer Flies",
+                "Deerfly"
+              ]
+            },
+            {
+              "canonical": "Tsetse Fly",
+              "aliases": [
+                "Tsetse",
+                "Tsetse Flies",
+                "Tzetze Fly"
+              ]
+            },
+            {
+              "canonical": "Botfly",
+              "aliases": [
+                "Bot Fly",
+                "Botflies",
+                "Bot Flies"
+              ]
+            },
+            {
+              "canonical": "Hoverfly",
+              "aliases": [
+                "Hover Fly",
+                "Hoverflies",
+                "Hover Flies",
+                "Syrphid Fly",
+                "Flower Fly"
+              ]
+            },
+            {
+              "canonical": "Crane Fly",
+              "aliases": [
+                "Crane Flies"
+              ]
+            },
+            {
+              "canonical": "Drain Fly",
+              "aliases": [
+                "Drain Flies",
+                "Moth Fly",
+                "Sink Fly"
+              ]
+            },
+            {
+              "canonical": "Sandfly",
+              "aliases": [
+                "Sand Fly",
+                "Sandflies",
+                "Sand Flies"
+              ]
+            },
+            {
+              "canonical": "Black Fly",
+              "aliases": [
+                "Blackfly",
+                "Black Flies",
+                "Blackflies"
+              ]
+            },
+            {
+              "canonical": "Stable Fly",
+              "aliases": [
+                "Stable Flies"
+              ]
+            },
+            {
+              "canonical": "Blowfly",
+              "aliases": [
+                "Blow Fly",
+                "Blowflies",
+                "Blow Flies"
+              ]
+            },
+            {
+              "canonical": "Bottle Fly",
+              "aliases": [
+                "Bottlefly"
+              ]
+            },
+            {
+              "canonical": "Green Bottle Fly",
+              "aliases": [
+                "Greenbottle",
+                "Greenbottle Fly"
+              ]
+            },
+            {
+              "canonical": "Bluebottle Fly",
+              "aliases": [
+                "Bluebottle",
+                "Blue Bottle Fly",
+                "Blue Bottle"
+              ]
+            },
+            {
+              "canonical": "Flesh Fly",
+              "aliases": [
+                "Flesh Flies",
+                "Fleshfly"
+              ]
+            },
+            {
+              "canonical": "Tachinid Fly",
+              "aliases": [
+                "Tachinid",
+                "Tachinid Flies"
+              ]
+            },
+            {
+              "canonical": "Robber Fly",
+              "aliases": [
+                "Robber Flies"
+              ]
+            },
+            {
+              "canonical": "Bee Fly",
+              "aliases": [
+                "Bee Flies"
+              ]
+            },
+            {
+              "canonical": "Lovebug",
+              "aliases": [
+                "Love Bug",
+                "Lovebugs",
+                "Love Bugs"
+              ]
+            },
+            {
+              "canonical": "Hessian Fly",
+              "aliases": [
+                "Hessian Flies"
+              ]
+            },
+            {
+              "canonical": "Mediterranean Fruit Fly",
+              "aliases": [
+                "Medfly",
+                "Med Fly"
+              ]
+            },
+            {
+              "canonical": "Mosquito",
+              "aliases": [
+                "Mosquitoes",
+                "Mosquitos",
+                "Skeeter",
+                "Skeeters"
+              ]
+            },
+            {
+              "canonical": "Gnat",
+              "aliases": [
+                "Gnats"
+              ]
+            },
+            {
+              "canonical": "Midge",
+              "aliases": [
+                "Midges"
+              ]
+            },
+            {
+              "canonical": "Fungus Gnat",
+              "aliases": [
+                "Fungus Gnats"
+              ]
+            },
+            {
+              "canonical": "No-see-um",
+              "aliases": [
+                "No See Um",
+                "Noseeum",
+                "Biting Midge",
+                "Punkie"
+              ]
+            },
+            {
+              "canonical": "Beetle",
+              "aliases": [
+                "Beetles"
+              ]
+            },
+            {
+              "canonical": "Ladybug",
+              "aliases": [
+                "Lady Bug",
+                "Ladybugs",
+                "Lady Bugs",
+                "Ladybird",
+                "Ladybird Beetle",
+                "Lady Beetle"
+              ]
+            },
+            {
+              "canonical": "Firefly",
+              "aliases": [
+                "Fire Fly",
+                "Fireflies",
+                "Fire Flies",
+                "Lightning Bug",
+                "Lightning Bugs"
+              ]
+            },
+            {
+              "canonical": "June Bug",
+              "aliases": [
+                "June Bugs",
+                "Junebug",
+                "Junebugs",
+                "May Beetle"
+              ]
+            },
+            {
+              "canonical": "Japanese Beetle",
+              "aliases": [
+                "Japanese Beetles"
+              ]
+            },
+            {
+              "canonical": "Dung Beetle",
+              "aliases": [
+                "Dung Beetles"
+              ]
+            },
+            {
+              "canonical": "Scarab Beetle",
+              "aliases": [
+                "Scarab",
+                "Scarabs",
+                "Scarab Beetles"
+              ]
+            },
+            {
+              "canonical": "Stag Beetle",
+              "aliases": [
+                "Stag Beetles"
+              ]
+            },
+            {
+              "canonical": "Rhinoceros Beetle",
+              "aliases": [
+                "Rhino Beetle",
+                "Rhinoceros Beetles"
+              ]
+            },
+            {
+              "canonical": "Hercules Beetle",
+              "aliases": [
+                "Hercules Beetles"
+              ]
+            },
+            {
+              "canonical": "Goliath Beetle",
+              "aliases": [
+                "Goliath Beetles"
+              ]
+            },
+            {
+              "canonical": "Click Beetle",
+              "aliases": [
+                "Click Beetles",
+                "Skipjack Beetle"
+              ]
+            },
+            {
+              "canonical": "Colorado Potato Beetle",
+              "aliases": [
+                "Potato Beetle",
+                "Colorado Beetle"
+              ]
+            },
+            {
+              "canonical": "Cucumber Beetle",
+              "aliases": [
+                "Cucumber Beetles"
+              ]
+            },
+            {
+              "canonical": "Bark Beetle",
+              "aliases": [
+                "Bark Beetles"
+              ]
+            },
+            {
+              "canonical": "Weevil",
+              "aliases": [
+                "Weevils"
+              ]
+            },
+            {
+              "canonical": "Boll Weevil",
+              "aliases": [
+                "Boll Weevils"
+              ]
+            },
+            {
+              "canonical": "Carpet Beetle",
+              "aliases": [
+                "Carpet Beetles"
+              ]
+            },
+            {
+              "canonical": "Flour Beetle",
+              "aliases": [
+                "Flour Beetles"
+              ]
+            },
+            {
+              "canonical": "Diving Beetle",
+              "aliases": [
+                "Diving Beetles",
+                "Predaceous Diving Beetle"
+              ]
+            },
+            {
+              "canonical": "Whirligig Beetle",
+              "aliases": [
+                "Whirligig",
+                "Whirligig Beetles"
+              ]
+            },
+            {
+              "canonical": "Tiger Beetle",
+              "aliases": [
+                "Tiger Beetles"
+              ]
+            },
+            {
+              "canonical": "Ground Beetle",
+              "aliases": [
+                "Ground Beetles"
+              ]
+            },
+            {
+              "canonical": "Bombardier Beetle",
+              "aliases": [
+                "Bombardier Beetles"
+              ]
+            },
+            {
+              "canonical": "Jewel Beetle",
+              "aliases": [
+                "Jewel Beetles",
+                "Metallic Wood-boring Beetle"
+              ]
+            },
+            {
+              "canonical": "Longhorn Beetle",
+              "aliases": [
+                "Long Horn Beetle",
+                "Longhorn Beetles",
+                "Long-horned Beetle"
+              ]
+            },
+            {
+              "canonical": "Asian Longhorn Beetle",
+              "aliases": [
+                "Asian Long Horned Beetle",
+                "Asian Long-horned Beetle"
+              ]
+            },
+            {
+              "canonical": "Sawyer Beetle",
+              "aliases": [
+                "Sawyer",
+                "Pine Sawyer"
+              ]
+            },
+            {
+              "canonical": "Ambrosia Beetle",
+              "aliases": [
+                "Ambrosia Beetles"
+              ]
+            },
+            {
+              "canonical": "Rove Beetle",
+              "aliases": [
+                "Rove Beetles"
+              ]
+            },
+            {
+              "canonical": "Carrion Beetle",
+              "aliases": [
+                "Carrion Beetles"
+              ]
+            },
+            {
+              "canonical": "Burying Beetle",
+              "aliases": [
+                "Burying Beetles",
+                "Sexton Beetle"
+              ]
+            },
+            {
+              "canonical": "Blister Beetle",
+              "aliases": [
+                "Blister Beetles"
+              ]
+            },
+            {
+              "canonical": "Soldier Beetle",
+              "aliases": [
+                "Soldier Beetles"
+              ]
+            },
+            {
+              "canonical": "Leaf Beetle",
+              "aliases": [
+                "Leaf Beetles"
+              ]
+            },
+            {
+              "canonical": "Flea Beetle",
+              "aliases": [
+                "Flea Beetles"
+              ]
+            },
+            {
+              "canonical": "Tortoise Beetle",
+              "aliases": [
+                "Tortoise Beetles"
+              ]
+            },
+            {
+              "canonical": "Asparagus Beetle",
+              "aliases": [
+                "Asparagus Beetles"
+              ]
+            },
+            {
+              "canonical": "Cigarette Beetle",
+              "aliases": [
+                "Cigarette Beetles"
+              ]
+            },
+            {
+              "canonical": "Drugstore Beetle",
+              "aliases": [
+                "Drugstore Beetles"
+              ]
+            },
+            {
+              "canonical": "Powderpost Beetle",
+              "aliases": [
+                "Powder Post Beetle",
+                "Powderpost Beetles"
+              ]
+            },
+            {
+              "canonical": "Deathwatch Beetle",
+              "aliases": [
+                "Death Watch Beetle",
+                "Deathwatch Beetles"
+              ]
+            },
+            {
+              "canonical": "Furniture Beetle",
+              "aliases": [
+                "Furniture Beetles"
+              ]
+            },
+            {
+              "canonical": "Elm Bark Beetle",
+              "aliases": [
+                "Elm Bark Beetles"
+              ]
+            },
+            {
+              "canonical": "Mountain Pine Beetle",
+              "aliases": [
+                "Mountain Pine Beetles"
+              ]
+            },
+            {
+              "canonical": "Emerald Ash Borer",
+              "aliases": [
+                "Ash Borer",
+                "Emerald Ash Borers"
+              ]
+            },
+            {
+              "canonical": "Mealworm",
+              "aliases": [
+                "Meal Worm",
+                "Mealworms",
+                "Meal Worms"
+              ]
+            },
+            {
+              "canonical": "Superworm",
+              "aliases": [
+                "Super Worm",
+                "Superworms"
+              ]
+            },
+            {
+              "canonical": "Wireworm",
+              "aliases": [
+                "Wire Worm",
+                "Wireworms"
+              ]
+            },
+            {
+              "canonical": "Grub",
+              "aliases": [
+                "Grubs",
+                "White Grub"
+              ]
+            },
+            {
+              "canonical": "Grasshopper",
+              "aliases": [
+                "Grasshoppers"
+              ]
+            },
+            {
+              "canonical": "Cricket",
+              "aliases": [
+                "Crickets"
+              ]
+            },
+            {
+              "canonical": "Locust",
+              "aliases": [
+                "Locusts"
+              ]
+            },
+            {
+              "canonical": "Katydid",
+              "aliases": [
+                "Katydids",
+                "Bush Cricket",
+                "Bush-cricket"
+              ]
+            },
+            {
+              "canonical": "Mole Cricket",
+              "aliases": [
+                "Mole Crickets"
+              ]
+            },
+            {
+              "canonical": "Camel Cricket",
+              "aliases": [
+                "Camel Crickets",
+                "Cave Cricket",
+                "Spider Cricket"
+              ]
+            },
+            {
+              "canonical": "Jerusalem Cricket",
+              "aliases": [
+                "Jerusalem Crickets",
+                "Potato Bug"
+              ]
+            },
+            {
+              "canonical": "Field Cricket",
+              "aliases": [
+                "Field Crickets"
+              ]
+            },
+            {
+              "canonical": "House Cricket",
+              "aliases": [
+                "House Crickets"
+              ]
+            },
+            {
+              "canonical": "Mormon Cricket",
+              "aliases": [
+                "Mormon Crickets"
+              ]
+            },
+            {
+              "canonical": "Weta",
+              "aliases": [
+                "Wētā",
+                "Giant Weta"
+              ]
+            },
+            {
+              "canonical": "Cockroach",
+              "aliases": [
+                "Cockroaches",
+                "Roach",
+                "Roaches"
+              ]
+            },
+            {
+              "canonical": "American Cockroach",
+              "aliases": [
+                "American Cockroaches",
+                "Palmetto Bug"
+              ]
+            },
+            {
+              "canonical": "German Cockroach",
+              "aliases": [
+                "German Cockroaches"
+              ]
+            },
+            {
+              "canonical": "Oriental Cockroach",
+              "aliases": [
+                "Oriental Cockroaches"
+              ]
+            },
+            {
+              "canonical": "Madagascar Hissing Cockroach",
+              "aliases": [
+                "Hissing Cockroach",
+                "Madagascar Cockroach"
+              ]
+            },
+            {
+              "canonical": "Termite",
+              "aliases": [
+                "Termites",
+                "White Ant"
+              ]
+            },
+            {
+              "canonical": "Dragonfly",
+              "aliases": [
+                "Dragon Fly",
+                "Dragonflies",
+                "Dragon Flies"
+              ]
+            },
+            {
+              "canonical": "Damselfly",
+              "aliases": [
+                "Damsel Fly",
+                "Damselflies",
+                "Damsel Flies"
+              ]
+            },
+            {
+              "canonical": "Praying Mantis",
+              "aliases": [
+                "Praying Mantid",
+                "Mantis",
+                "Mantid",
+                "Mantids",
+                "Praying Mantises"
+              ]
+            },
+            {
+              "canonical": "Stick Insect",
+              "aliases": [
+                "Stick Insects",
+                "Walking Stick",
+                "Walkingstick",
+                "Walking Sticks"
+              ]
+            },
+            {
+              "canonical": "Leaf Insect",
+              "aliases": [
+                "Leaf Insects",
+                "Walking Leaf"
+              ]
+            },
+            {
+              "canonical": "Earwig",
+              "aliases": [
+                "Earwigs"
+              ]
+            },
+            {
+              "canonical": "Flea",
+              "aliases": [
+                "Fleas"
+              ]
+            },
+            {
+              "canonical": "Cat Flea",
+              "aliases": [
+                "Cat Fleas"
+              ]
+            },
+            {
+              "canonical": "Dog Flea",
+              "aliases": [
+                "Dog Fleas"
+              ]
+            },
+            {
+              "canonical": "Rat Flea",
+              "aliases": [
+                "Rat Fleas"
+              ]
+            },
+            {
+              "canonical": "Louse",
+              "aliases": [
+                "Lice"
+              ]
+            },
+            {
+              "canonical": "Head Louse",
+              "aliases": [
+                "Head Lice"
+              ]
+            },
+            {
+              "canonical": "Body Louse",
+              "aliases": [
+                "Body Lice"
+              ]
+            },
+            {
+              "canonical": "Crab Louse",
+              "aliases": [
+                "Crab Lice",
+                "Pubic Louse",
+                "Pubic Lice"
+              ]
+            },
+            {
+              "canonical": "Booklouse",
+              "aliases": [
+                "Book Louse",
+                "Booklice",
+                "Book Lice"
+              ]
+            },
+            {
+              "canonical": "Bedbug",
+              "aliases": [
+                "Bed Bug",
+                "Bedbugs",
+                "Bed Bugs"
+              ]
+            },
+            {
+              "canonical": "Bat Bug",
+              "aliases": [
+                "Bat Bugs"
+              ]
+            },
+            {
+              "canonical": "Aphid",
+              "aliases": [
+                "Aphids",
+                "Plant Louse",
+                "Plant Lice"
+              ]
+            },
+            {
+              "canonical": "Greenfly",
+              "aliases": [
+                "Green Fly",
+                "Greenflies",
+                "Green Flies"
+              ]
+            },
+            {
+              "canonical": "Whitefly",
+              "aliases": [
+                "White Fly",
+                "Whiteflies",
+                "White Flies"
+              ]
+            },
+            {
+              "canonical": "Scale Insect",
+              "aliases": [
+                "Scale Insects",
+                "Scale Bug"
+              ]
+            },
+            {
+              "canonical": "Mealybug",
+              "aliases": [
+                "Mealy Bug",
+                "Mealybugs",
+                "Mealy Bugs"
+              ]
+            },
+            {
+              "canonical": "Cicada",
+              "aliases": [
+                "Cicadas"
+              ]
+            },
+            {
+              "canonical": "Periodical Cicada",
+              "aliases": [
+                "Periodical Cicadas",
+                "17 Year Cicada",
+                "13 Year Cicada"
+              ]
+            },
+            {
+              "canonical": "Leafhopper",
+              "aliases": [
+                "Leaf Hopper",
+                "Leafhoppers",
+                "Leaf Hoppers"
+              ]
+            },
+            {
+              "canonical": "Planthopper",
+              "aliases": [
+                "Plant Hopper",
+                "Planthoppers"
+              ]
+            },
+            {
+              "canonical": "Treehopper",
+              "aliases": [
+                "Tree Hopper",
+                "Treehoppers"
+              ]
+            },
+            {
+              "canonical": "Spittlebug",
+              "aliases": [
+                "Spittle Bug",
+                "Spittlebugs",
+                "Froghopper",
+                "Frog Hopper"
+              ]
+            },
+            {
+              "canonical": "Shield Bug",
+              "aliases": [
+                "Shield Bugs",
+                "Stinkbug",
+                "Stink Bug",
+                "Stink Bugs"
+              ]
+            },
+            {
+              "canonical": "Assassin Bug",
+              "aliases": [
+                "Assassin Bugs"
+              ]
+            },
+            {
+              "canonical": "Kissing Bug",
+              "aliases": [
+                "Kissing Bugs"
+              ]
+            },
+            {
+              "canonical": "Water Strider",
+              "aliases": [
+                "Water Striders",
+                "Pond Skater",
+                "Jesus Bug"
+              ]
+            },
+            {
+              "canonical": "Water Boatman",
+              "aliases": [
+                "Water Boatmen"
+              ]
+            },
+            {
+              "canonical": "Backswimmer",
+              "aliases": [
+                "Back Swimmer",
+                "Backswimmers"
+              ]
+            },
+            {
+              "canonical": "Giant Water Bug",
+              "aliases": [
+                "Giant Water Bugs",
+                "Toe-biter",
+                "Toe Biter",
+                "Electric Light Bug"
+              ]
+            },
+            {
+              "canonical": "Chinch Bug",
+              "aliases": [
+                "Chinch Bugs"
+              ]
+            },
+            {
+              "canonical": "Squash Bug",
+              "aliases": [
+                "Squash Bugs"
+              ]
+            },
+            {
+              "canonical": "Milkweed Bug",
+              "aliases": [
+                "Milkweed Bugs"
+              ]
+            },
+            {
+              "canonical": "Boxelder Bug",
+              "aliases": [
+                "Box Elder Bug",
+                "Boxelder Bugs",
+                "Box Elder Bugs"
+              ]
+            },
+            {
+              "canonical": "Silverfish",
+              "aliases": [
+                "Silver Fish"
+              ]
+            },
+            {
+              "canonical": "Firebrat",
+              "aliases": [
+                "Firebrats"
+              ]
+            },
+            {
+              "canonical": "Mayfly",
+              "aliases": [
+                "May Fly",
+                "Mayflies",
+                "May Flies"
+              ]
+            },
+            {
+              "canonical": "Stonefly",
+              "aliases": [
+                "Stone Fly",
+                "Stoneflies",
+                "Stone Flies"
+              ]
+            },
+            {
+              "canonical": "Caddisfly",
+              "aliases": [
+                "Caddis Fly",
+                "Caddisflies",
+                "Caddis Flies",
+                "Caddis"
+              ]
+            },
+            {
+              "canonical": "Lacewing",
+              "aliases": [
+                "Lacewings",
+                "Lace Wing"
+              ]
+            },
+            {
+              "canonical": "Antlion",
+              "aliases": [
+                "Ant Lion",
+                "Antlions",
+                "Ant Lions"
+              ]
+            },
+            {
+              "canonical": "Dobsonfly",
+              "aliases": [
+                "Dobson Fly",
+                "Dobsonflies",
+                "Hellgrammite"
+              ]
+            },
+            {
+              "canonical": "Alderfly",
+              "aliases": [
+                "Alder Fly",
+                "Alderflies"
+              ]
+            },
+            {
+              "canonical": "Fishfly",
+              "aliases": [
+                "Fish Fly",
+                "Fishflies"
+              ]
+            },
+            {
+              "canonical": "Snakefly",
+              "aliases": [
+                "Snake Fly",
+                "Snakeflies"
+              ]
+            },
+            {
+              "canonical": "Owlfly",
+              "aliases": [
+                "Owl Fly",
+                "Owlflies"
+              ]
+            },
+            {
+              "canonical": "Mantisfly",
+              "aliases": [
+                "Mantis Fly",
+                "Mantisflies"
+              ]
+            },
+            {
+              "canonical": "Thrips",
+              "aliases": [
+                "Thunderfly",
+                "Thunder Fly"
+              ]
+            },
+            {
+              "canonical": "Scorpionfly",
+              "aliases": [
+                "Scorpion Fly",
+                "Scorpionflies"
+              ]
+            },
+            {
+              "canonical": "Webspinner",
+              "aliases": [
+                "Web Spinner",
+                "Webspinners"
+              ]
+            },
+            {
+              "canonical": "Glowworm",
+              "aliases": [
+                "Glow Worm",
+                "Glowworms",
+                "Glow Worms"
+              ]
+            },
+            {
+              "canonical": "Maggot",
+              "aliases": [
+                "Maggots"
+              ]
+            },
+            {
+              "canonical": "Bristletail",
+              "aliases": [
+                "Bristletails"
+              ]
+            },
+            {
+              "canonical": "Sawfly",
+              "aliases": [
+                "Saw Fly",
+                "Sawflies",
+                "Saw Flies"
+              ]
+            },
+            {
+              "canonical": "Horntail",
+              "aliases": [
+                "Horntails",
+                "Wood Wasp"
+              ]
+            },
+            {
+              "canonical": "Velvet Ant",
+              "aliases": [
+                "Velvet Ants",
+                "Cow Killer"
+              ]
+            },
+            {
+              "canonical": "Lanternfly",
+              "aliases": [
+                "Lantern Fly",
+                "Spotted Lanternfly",
+                "Spotted Lantern Fly"
+              ]
+            },
+            {
+              "canonical": "Sharpshooter",
+              "aliases": [
+                "Sharpshooters",
+                "Glassy-winged Sharpshooter"
+              ]
+            },
+            {
+              "canonical": "Twig Borer",
+              "aliases": [
+                "Twigborer",
+                "Twig-borer"
+              ]
+            },
+            {
+              "canonical": "Bark Louse",
+              "aliases": [
+                "Barklice",
+                "Bark Lice",
+                "Psocid"
+              ]
+            },
+            {
+              "canonical": "Human Flea",
+              "aliases": [
+                "Human Fleas"
+              ]
+            },
+            {
+              "canonical": "Oriental Fruit Fly",
+              "aliases": [
+                "Oriental Fruit Flies"
+              ]
+            },
+            {
+              "canonical": "Olive Fruit Fly",
+              "aliases": [
+                "Olive Fruit Flies"
+              ]
+            },
+            {
+              "canonical": "Kelp Fly",
+              "aliases": [
+                "Kelp Flies"
+              ]
+            },
+            {
+              "canonical": "Nairobi Fly",
+              "aliases": [
+                "Nairobi Flies"
+              ]
+            },
+            {
+              "canonical": "Mydas Fly",
+              "aliases": [
+                "Mydas Flies"
+              ]
+            },
+            {
+              "canonical": "Snipe Fly",
+              "aliases": [
+                "Snipe Flies"
+              ]
+            },
+            {
+              "canonical": "March Fly",
+              "aliases": [
+                "March Flies"
+              ]
+            },
+            {
+              "canonical": "Wheel Bug",
+              "aliases": [
+                "Wheel Bugs"
+              ]
+            },
+            {
+              "canonical": "Ambush Bug",
+              "aliases": [
+                "Ambush Bugs"
+              ]
+            },
+            {
+              "canonical": "Damsel Bug",
+              "aliases": [
+                "Damsel Bugs"
+              ]
+            },
+            {
+              "canonical": "Minute Pirate Bug",
+              "aliases": [
+                "Pirate Bug",
+                "Insidious Flower Bug"
+              ]
+            },
+            {
+              "canonical": "Seed Bug",
+              "aliases": [
+                "Seed Bugs"
+              ]
+            },
+            {
+              "canonical": "Plant Bug",
+              "aliases": [
+                "Plant Bugs"
+              ]
+            },
+            {
+              "canonical": "Leaf-footed Bug",
+              "aliases": [
+                "Leaf Footed Bug",
+                "Leaffooted Bug"
+              ]
+            },
+            {
+              "canonical": "Water Scorpion",
+              "aliases": [
+                "Water Scorpions"
+              ]
+            },
+            {
+              "canonical": "Creeping Water Bug",
+              "aliases": [
+                "Creeping Water Bugs"
+              ]
+            },
+            {
+              "canonical": "Toad Bug",
+              "aliases": [
+                "Toad Bugs"
+              ]
+            },
+            {
+              "canonical": "Shore Bug",
+              "aliases": [
+                "Shore Bugs"
+              ]
+            },
+            {
+              "canonical": "Velvet Water Bug",
+              "aliases": [
+                "Velvet Water Bugs"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-sports",
+          "category": "Sports",
+          "prompt": "List as many countries that have hosted the Summer Olympic Games as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Greece",
+              "aliases": [
+                "GR",
+                "GRC",
+                "Hellas",
+                "Hellenic Republic"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "FR",
+                "FRA",
+                "French Republic"
+              ]
+            },
+            {
+              "canonical": "United States",
+              "aliases": [
+                "USA",
+                "U.S.A.",
+                "US",
+                "U.S.",
+                "America",
+                "United States of America"
+              ]
+            },
+            {
+              "canonical": "United Kingdom",
+              "aliases": [
+                "UK",
+                "U.K.",
+                "Britain",
+                "Great Britain",
+                "GB"
+              ]
+            },
+            {
+              "canonical": "Sweden",
+              "aliases": [
+                "SE",
+                "SWE",
+                "Kingdom of Sweden"
+              ]
+            },
+            {
+              "canonical": "Belgium",
+              "aliases": [
+                "BE",
+                "BEL",
+                "Kingdom of Belgium"
+              ]
+            },
+            {
+              "canonical": "Netherlands",
+              "aliases": [
+                "NL",
+                "NLD",
+                "Holland",
+                "The Netherlands",
+                "Kingdom of the Netherlands"
+              ]
+            },
+            {
+              "canonical": "Germany",
+              "aliases": [
+                "DE",
+                "DEU",
+                "Deutschland",
+                "Federal Republic of Germany",
+                "West Germany"
+              ]
+            },
+            {
+              "canonical": "Finland",
+              "aliases": [
+                "FI",
+                "FIN",
+                "Republic of Finland"
+              ]
+            },
+            {
+              "canonical": "Australia",
+              "aliases": [
+                "AU",
+                "AUS",
+                "Commonwealth of Australia"
+              ]
+            },
+            {
+              "canonical": "Italy",
+              "aliases": [
+                "IT",
+                "ITA",
+                "Italian Republic"
+              ]
+            },
+            {
+              "canonical": "Japan",
+              "aliases": [
+                "JP",
+                "JPN"
+              ]
+            },
+            {
+              "canonical": "Mexico",
+              "aliases": [
+                "MX",
+                "MEX",
+                "United Mexican States"
+              ]
+            },
+            {
+              "canonical": "Canada",
+              "aliases": [
+                "CA",
+                "CAN"
+              ]
+            },
+            {
+              "canonical": "Soviet Union",
+              "aliases": [
+                "USSR",
+                "CCCP",
+                "Union of Soviet Socialist Republics"
+              ]
+            },
+            {
+              "canonical": "South Korea",
+              "aliases": [
+                "Korea",
+                "Republic of Korea",
+                "ROK",
+                "KR",
+                "KOR"
+              ]
+            },
+            {
+              "canonical": "Spain",
+              "aliases": [
+                "ES",
+                "ESP",
+                "Espana",
+                "España",
+                "Kingdom of Spain"
+              ]
+            },
+            {
+              "canonical": "China",
+              "aliases": [
+                "PRC",
+                "People's Republic of China",
+                "Peoples Republic of China"
+              ]
+            },
+            {
+              "canonical": "Brazil",
+              "aliases": [
+                "BR",
+                "BRA",
+                "Brasil",
+                "Federative Republic of Brazil"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many Walt Disney Animation Studios films as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Snow White and the Seven Dwarfs",
+              "aliases": [
+                "Snow White",
+                "Snow White and the Seven Dwarves",
+                "Snow White Seven Dwarfs"
+              ]
+            },
+            {
+              "canonical": "Pinocchio",
+              "aliases": [
+                "Pinnochio",
+                "Pinochio"
+              ]
+            },
+            {
+              "canonical": "Fantasia",
+              "aliases": []
+            },
+            {
+              "canonical": "Dumbo",
+              "aliases": []
+            },
+            {
+              "canonical": "Bambi",
+              "aliases": []
+            },
+            {
+              "canonical": "Saludos Amigos",
+              "aliases": [
+                "Saludos"
+              ]
+            },
+            {
+              "canonical": "The Three Caballeros",
+              "aliases": [
+                "Three Caballeros",
+                "3 Caballeros"
+              ]
+            },
+            {
+              "canonical": "Make Mine Music",
+              "aliases": []
+            },
+            {
+              "canonical": "Fun and Fancy Free",
+              "aliases": [
+                "Fun & Fancy Free"
+              ]
+            },
+            {
+              "canonical": "Melody Time",
+              "aliases": []
+            },
+            {
+              "canonical": "The Adventures of Ichabod and Mr. Toad",
+              "aliases": [
+                "Ichabod and Mr Toad",
+                "Ichabod and Mr. Toad",
+                "Adventures of Ichabod and Mr Toad",
+                "Ichabod Crane and Mr Toad"
+              ]
+            },
+            {
+              "canonical": "Cinderella",
+              "aliases": [
+                "Cinderrela",
+                "Cindrella"
+              ]
+            },
+            {
+              "canonical": "Alice in Wonderland",
+              "aliases": [
+                "Alice In Wonderland"
+              ]
+            },
+            {
+              "canonical": "Peter Pan",
+              "aliases": [
+                "PeterPan"
+              ]
+            },
+            {
+              "canonical": "Lady and the Tramp",
+              "aliases": [
+                "Lady & the Tramp",
+                "Lady and Tramp"
+              ]
+            },
+            {
+              "canonical": "Sleeping Beauty",
+              "aliases": []
+            },
+            {
+              "canonical": "One Hundred and One Dalmatians",
+              "aliases": [
+                "101 Dalmatians",
+                "101 Dalmations",
+                "Hundred and One Dalmatians",
+                "One Hundred One Dalmatians"
+              ]
+            },
+            {
+              "canonical": "The Sword in the Stone",
+              "aliases": [
+                "Sword in the Stone"
+              ]
+            },
+            {
+              "canonical": "The Jungle Book",
+              "aliases": [
+                "Jungle Book"
+              ]
+            },
+            {
+              "canonical": "The Aristocats",
+              "aliases": [
+                "Aristocats"
+              ]
+            },
+            {
+              "canonical": "Robin Hood",
+              "aliases": [
+                "RobinHood"
+              ]
+            },
+            {
+              "canonical": "The Many Adventures of Winnie the Pooh",
+              "aliases": [
+                "Many Adventures of Winnie the Pooh",
+                "Many Adventures of Winnie-the-Pooh"
+              ]
+            },
+            {
+              "canonical": "The Rescuers",
+              "aliases": [
+                "Rescuers"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Hound",
+              "aliases": [
+                "Fox and the Hound",
+                "Fox & the Hound"
+              ]
+            },
+            {
+              "canonical": "The Black Cauldron",
+              "aliases": [
+                "Black Cauldron"
+              ]
+            },
+            {
+              "canonical": "The Great Mouse Detective",
+              "aliases": [
+                "Great Mouse Detective",
+                "Basil the Great Mouse Detective"
+              ]
+            },
+            {
+              "canonical": "Oliver & Company",
+              "aliases": [
+                "Oliver and Company",
+                "Oliver Company"
+              ]
+            },
+            {
+              "canonical": "The Little Mermaid",
+              "aliases": [
+                "Little Mermaid"
+              ]
+            },
+            {
+              "canonical": "The Rescuers Down Under",
+              "aliases": [
+                "Rescuers Down Under"
+              ]
+            },
+            {
+              "canonical": "Beauty and the Beast",
+              "aliases": [
+                "Beauty & the Beast",
+                "Beauty and Beast"
+              ]
+            },
+            {
+              "canonical": "Aladdin",
+              "aliases": [
+                "Aladin",
+                "Alladin"
+              ]
+            },
+            {
+              "canonical": "The Lion King",
+              "aliases": [
+                "Lion King"
+              ]
+            },
+            {
+              "canonical": "Pocahontas",
+              "aliases": [
+                "Pocahantas",
+                "Pocahontus"
+              ]
+            },
+            {
+              "canonical": "The Hunchback of Notre Dame",
+              "aliases": [
+                "Hunchback of Notre Dame",
+                "Hunchback"
+              ]
+            },
+            {
+              "canonical": "Hercules",
+              "aliases": []
+            },
+            {
+              "canonical": "Mulan",
+              "aliases": [
+                "Mulan 1"
+              ]
+            },
+            {
+              "canonical": "Tarzan",
+              "aliases": []
+            },
+            {
+              "canonical": "Fantasia 2000",
+              "aliases": [
+                "Fantasia 2",
+                "Fantasia Two"
+              ]
+            },
+            {
+              "canonical": "Dinosaur",
+              "aliases": [
+                "Disney Dinosaur"
+              ]
+            },
+            {
+              "canonical": "The Emperor's New Groove",
+              "aliases": [
+                "Emperors New Groove",
+                "Emperor's New Groove",
+                "The Emperors New Groove"
+              ]
+            },
+            {
+              "canonical": "Atlantis: The Lost Empire",
+              "aliases": [
+                "Atlantis",
+                "Atlantis The Lost Empire",
+                "Atlantis the Lost Empire"
+              ]
+            },
+            {
+              "canonical": "Lilo & Stitch",
+              "aliases": [
+                "Lilo and Stitch",
+                "Lilo Stitch"
+              ]
+            },
+            {
+              "canonical": "Treasure Planet",
+              "aliases": []
+            },
+            {
+              "canonical": "Brother Bear",
+              "aliases": []
+            },
+            {
+              "canonical": "Home on the Range",
+              "aliases": []
+            },
+            {
+              "canonical": "Chicken Little",
+              "aliases": []
+            },
+            {
+              "canonical": "Meet the Robinsons",
+              "aliases": [
+                "Meet the Robinson",
+                "Robinsons"
+              ]
+            },
+            {
+              "canonical": "Bolt",
+              "aliases": []
+            },
+            {
+              "canonical": "The Princess and the Frog",
+              "aliases": [
+                "Princess and the Frog",
+                "Princess & the Frog"
+              ]
+            },
+            {
+              "canonical": "Tangled",
+              "aliases": []
+            },
+            {
+              "canonical": "Winnie the Pooh",
+              "aliases": [
+                "Winnie-the-Pooh",
+                "Winnie the Pooh 2011"
+              ]
+            },
+            {
+              "canonical": "Wreck-It Ralph",
+              "aliases": [
+                "Wreck It Ralph",
+                "Wreckit Ralph",
+                "Wreck-it Ralph"
+              ]
+            },
+            {
+              "canonical": "Frozen",
+              "aliases": [
+                "Frozen 1"
+              ]
+            },
+            {
+              "canonical": "Big Hero 6",
+              "aliases": [
+                "Big Hero Six",
+                "BigHero6"
+              ]
+            },
+            {
+              "canonical": "Zootopia",
+              "aliases": [
+                "Zootropolis"
+              ]
+            },
+            {
+              "canonical": "Moana",
+              "aliases": [
+                "Moana 1"
+              ]
+            },
+            {
+              "canonical": "Ralph Breaks the Internet",
+              "aliases": [
+                "Ralph Breaks The Internet",
+                "Wreck-It Ralph 2",
+                "Wreck It Ralph 2"
+              ]
+            },
+            {
+              "canonical": "Frozen 2",
+              "aliases": [
+                "Frozen II",
+                "Frozen Two",
+                "Frozen2"
+              ]
+            },
+            {
+              "canonical": "Raya and the Last Dragon",
+              "aliases": [
+                "Raya",
+                "Raya Last Dragon"
+              ]
+            },
+            {
+              "canonical": "Encanto",
+              "aliases": []
+            },
+            {
+              "canonical": "Strange World",
+              "aliases": []
+            },
+            {
+              "canonical": "Wish",
+              "aliases": [
+                "Disney Wish"
+              ]
+            },
+            {
+              "canonical": "Moana 2",
+              "aliases": [
+                "Moana II",
+                "Moana Two",
+                "Moana2"
+              ]
+            },
+            {
+              "canonical": "Zootopia 2",
+              "aliases": [
+                "Zootopia II",
+                "Zootopia Two",
+                "Zootropolis 2"
+              ]
+            },
+            {
+              "canonical": "Hexed",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-arts",
+          "category": "Arts & Literature",
+          "prompt": "List as many books of the New Testament as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Matthew",
+              "aliases": [
+                "Gospel of Matthew",
+                "Book of Matthew",
+                "Matt",
+                "Mt"
+              ]
+            },
+            {
+              "canonical": "Mark",
+              "aliases": [
+                "Gospel of Mark",
+                "Book of Mark",
+                "Mk"
+              ]
+            },
+            {
+              "canonical": "Luke",
+              "aliases": [
+                "Gospel of Luke",
+                "Book of Luke",
+                "Lk"
+              ]
+            },
+            {
+              "canonical": "John",
+              "aliases": [
+                "Gospel of John",
+                "Book of John",
+                "Jn"
+              ]
+            },
+            {
+              "canonical": "Acts",
+              "aliases": [
+                "Acts of the Apostles",
+                "Book of Acts",
+                "Acts of Apostles"
+              ]
+            },
+            {
+              "canonical": "Romans",
+              "aliases": [
+                "Book of Romans",
+                "Epistle to the Romans",
+                "Rom"
+              ]
+            },
+            {
+              "canonical": "1 Corinthians",
+              "aliases": [
+                "First Corinthians",
+                "I Corinthians",
+                "1st Corinthians",
+                "1 Cor",
+                "Corinthians 1"
+              ]
+            },
+            {
+              "canonical": "2 Corinthians",
+              "aliases": [
+                "Second Corinthians",
+                "II Corinthians",
+                "2nd Corinthians",
+                "2 Cor",
+                "Corinthians 2"
+              ]
+            },
+            {
+              "canonical": "Galatians",
+              "aliases": [
+                "Book of Galatians",
+                "Epistle to the Galatians",
+                "Gal"
+              ]
+            },
+            {
+              "canonical": "Ephesians",
+              "aliases": [
+                "Book of Ephesians",
+                "Epistle to the Ephesians",
+                "Eph"
+              ]
+            },
+            {
+              "canonical": "Philippians",
+              "aliases": [
+                "Book of Philippians",
+                "Epistle to the Philippians",
+                "Phil"
+              ]
+            },
+            {
+              "canonical": "Colossians",
+              "aliases": [
+                "Book of Colossians",
+                "Epistle to the Colossians",
+                "Col"
+              ]
+            },
+            {
+              "canonical": "1 Thessalonians",
+              "aliases": [
+                "First Thessalonians",
+                "I Thessalonians",
+                "1st Thessalonians",
+                "1 Thess",
+                "Thessalonians 1"
+              ]
+            },
+            {
+              "canonical": "2 Thessalonians",
+              "aliases": [
+                "Second Thessalonians",
+                "II Thessalonians",
+                "2nd Thessalonians",
+                "2 Thess",
+                "Thessalonians 2"
+              ]
+            },
+            {
+              "canonical": "1 Timothy",
+              "aliases": [
+                "First Timothy",
+                "I Timothy",
+                "1st Timothy",
+                "1 Tim",
+                "Timothy 1"
+              ]
+            },
+            {
+              "canonical": "2 Timothy",
+              "aliases": [
+                "Second Timothy",
+                "II Timothy",
+                "2nd Timothy",
+                "2 Tim",
+                "Timothy 2"
+              ]
+            },
+            {
+              "canonical": "Titus",
+              "aliases": [
+                "Book of Titus",
+                "Epistle to Titus"
+              ]
+            },
+            {
+              "canonical": "Philemon",
+              "aliases": [
+                "Book of Philemon",
+                "Epistle to Philemon",
+                "Phlm"
+              ]
+            },
+            {
+              "canonical": "Hebrews",
+              "aliases": [
+                "Book of Hebrews",
+                "Epistle to the Hebrews",
+                "Heb"
+              ]
+            },
+            {
+              "canonical": "James",
+              "aliases": [
+                "Book of James",
+                "Epistle of James",
+                "Jas"
+              ]
+            },
+            {
+              "canonical": "1 Peter",
+              "aliases": [
+                "First Peter",
+                "I Peter",
+                "1st Peter",
+                "1 Pet",
+                "Peter 1"
+              ]
+            },
+            {
+              "canonical": "2 Peter",
+              "aliases": [
+                "Second Peter",
+                "II Peter",
+                "2nd Peter",
+                "2 Pet",
+                "Peter 2"
+              ]
+            },
+            {
+              "canonical": "1 John",
+              "aliases": [
+                "First John",
+                "I John",
+                "1st John",
+                "1 Jn",
+                "John 1"
+              ]
+            },
+            {
+              "canonical": "2 John",
+              "aliases": [
+                "Second John",
+                "II John",
+                "2nd John",
+                "2 Jn",
+                "John 2"
+              ]
+            },
+            {
+              "canonical": "3 John",
+              "aliases": [
+                "Third John",
+                "III John",
+                "3rd John",
+                "3 Jn",
+                "John 3"
+              ]
+            },
+            {
+              "canonical": "Jude",
+              "aliases": [
+                "Book of Jude",
+                "Epistle of Jude"
+              ]
+            },
+            {
+              "canonical": "Revelation",
+              "aliases": [
+                "Book of Revelation",
+                "Revelations",
+                "Apocalypse",
+                "Revelation of John",
+                "Rev"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-general",
+          "category": "General Knowledge",
+          "prompt": "List as many of the 12 animals of the Chinese zodiac as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Rat",
+              "aliases": [
+                "Mouse",
+                "Rats"
+              ]
+            },
+            {
+              "canonical": "Ox",
+              "aliases": [
+                "Cow",
+                "Bull",
+                "Buffalo",
+                "Oxen"
+              ]
+            },
+            {
+              "canonical": "Tiger",
+              "aliases": [
+                "Tigers"
+              ]
+            },
+            {
+              "canonical": "Rabbit",
+              "aliases": [
+                "Hare",
+                "Bunny",
+                "Rabbits"
+              ]
+            },
+            {
+              "canonical": "Dragon",
+              "aliases": [
+                "Dragons"
+              ]
+            },
+            {
+              "canonical": "Snake",
+              "aliases": [
+                "Serpent",
+                "Snakes"
+              ]
+            },
+            {
+              "canonical": "Horse",
+              "aliases": [
+                "Horses"
+              ]
+            },
+            {
+              "canonical": "Goat",
+              "aliases": [
+                "Sheep",
+                "Ram",
+                "Goats"
+              ]
+            },
+            {
+              "canonical": "Monkey",
+              "aliases": [
+                "Monkeys"
+              ]
+            },
+            {
+              "canonical": "Rooster",
+              "aliases": [
+                "Chicken",
+                "Cock",
+                "Hen",
+                "Roosters"
+              ]
+            },
+            {
+              "canonical": "Dog",
+              "aliases": [
+                "Dogs"
+              ]
+            },
+            {
+              "canonical": "Pig",
+              "aliases": [
+                "Boar",
+                "Hog",
+                "Pigs",
+                "Swine"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
