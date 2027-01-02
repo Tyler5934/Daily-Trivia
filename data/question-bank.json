@@ -42457,6 +42457,3237 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "questions": [
+        {
+          "id": "2027-01-02-history",
+          "category": "History",
+          "prompt": "List as many branches of the United States Armed Forces as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Army",
+              "aliases": [
+                "US Army",
+                "U.S. Army",
+                "United States Army",
+                "the Army"
+              ]
+            },
+            {
+              "canonical": "Marine Corps",
+              "aliases": [
+                "Marines",
+                "US Marines",
+                "U.S. Marines",
+                "USMC",
+                "United States Marine Corps",
+                "US Marine Corps",
+                "U.S. Marine Corps",
+                "the Marines",
+                "Marine"
+              ]
+            },
+            {
+              "canonical": "Navy",
+              "aliases": [
+                "US Navy",
+                "U.S. Navy",
+                "United States Navy",
+                "USN",
+                "the Navy"
+              ]
+            },
+            {
+              "canonical": "Air Force",
+              "aliases": [
+                "US Air Force",
+                "U.S. Air Force",
+                "United States Air Force",
+                "USAF",
+                "the Air Force",
+                "Airforce"
+              ]
+            },
+            {
+              "canonical": "Space Force",
+              "aliases": [
+                "US Space Force",
+                "U.S. Space Force",
+                "United States Space Force",
+                "USSF",
+                "the Space Force"
+              ]
+            },
+            {
+              "canonical": "Coast Guard",
+              "aliases": [
+                "US Coast Guard",
+                "U.S. Coast Guard",
+                "United States Coast Guard",
+                "USCG",
+                "the Coast Guard",
+                "Coastguard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-geography",
+          "category": "Geography",
+          "prompt": "List as many UN member countries with a coastline on the Mediterranean Sea as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Spain",
+              "aliases": [
+                "ES",
+                "ESP",
+                "Kingdom of Spain",
+                "Espana"
+              ]
+            },
+            {
+              "canonical": "France",
+              "aliases": [
+                "FR",
+                "FRA",
+                "French Republic",
+                "Republique Francaise"
+              ]
+            },
+            {
+              "canonical": "Monaco",
+              "aliases": [
+                "MC",
+                "MCO",
+                "Principality of Monaco"
+              ]
+            },
+            {
+              "canonical": "Italy",
+              "aliases": [
+                "IT",
+                "ITA",
+                "Italian Republic",
+                "Italia"
+              ]
+            },
+            {
+              "canonical": "Malta",
+              "aliases": [
+                "MT",
+                "MLT",
+                "Republic of Malta"
+              ]
+            },
+            {
+              "canonical": "Slovenia",
+              "aliases": [
+                "SI",
+                "SVN",
+                "SLO",
+                "Republic of Slovenia",
+                "Slovenija"
+              ]
+            },
+            {
+              "canonical": "Croatia",
+              "aliases": [
+                "HR",
+                "HRV",
+                "Republic of Croatia",
+                "Hrvatska"
+              ]
+            },
+            {
+              "canonical": "Bosnia and Herzegovina",
+              "aliases": [
+                "BA",
+                "BIH",
+                "Bosnia",
+                "Bosnia-Herzegovina"
+              ]
+            },
+            {
+              "canonical": "Montenegro",
+              "aliases": [
+                "ME",
+                "MNE",
+                "Republic of Montenegro",
+                "Crna Gora"
+              ]
+            },
+            {
+              "canonical": "Albania",
+              "aliases": [
+                "AL",
+                "ALB",
+                "Republic of Albania",
+                "Shqiperia"
+              ]
+            },
+            {
+              "canonical": "Greece",
+              "aliases": [
+                "GR",
+                "GRC",
+                "Hellenic Republic",
+                "Hellas"
+              ]
+            },
+            {
+              "canonical": "Turkey",
+              "aliases": [
+                "TR",
+                "TUR",
+                "Turkiye",
+                "Republic of Turkey",
+                "Republic of Turkiye"
+              ]
+            },
+            {
+              "canonical": "Cyprus",
+              "aliases": [
+                "CY",
+                "CYP",
+                "Republic of Cyprus"
+              ]
+            },
+            {
+              "canonical": "Syria",
+              "aliases": [
+                "SY",
+                "SYR",
+                "Syrian Arab Republic"
+              ]
+            },
+            {
+              "canonical": "Lebanon",
+              "aliases": [
+                "LB",
+                "LBN",
+                "Lebanese Republic"
+              ]
+            },
+            {
+              "canonical": "Israel",
+              "aliases": [
+                "IL",
+                "ISR",
+                "State of Israel"
+              ]
+            },
+            {
+              "canonical": "Egypt",
+              "aliases": [
+                "EG",
+                "EGY",
+                "Arab Republic of Egypt"
+              ]
+            },
+            {
+              "canonical": "Libya",
+              "aliases": [
+                "LY",
+                "LBY",
+                "State of Libya"
+              ]
+            },
+            {
+              "canonical": "Tunisia",
+              "aliases": [
+                "TN",
+                "TUN",
+                "Republic of Tunisia"
+              ]
+            },
+            {
+              "canonical": "Algeria",
+              "aliases": [
+                "DZ",
+                "DZA",
+                "People's Democratic Republic of Algeria"
+              ]
+            },
+            {
+              "canonical": "Morocco",
+              "aliases": [
+                "MA",
+                "MAR",
+                "Kingdom of Morocco",
+                "Maroc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-science",
+          "category": "Science & Nature",
+          "prompt": "Name as many big cat species in the genus Panthera as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Lion",
+              "aliases": [
+                "Lions",
+                "Panthera leo",
+                "African lion"
+              ]
+            },
+            {
+              "canonical": "Tiger",
+              "aliases": [
+                "Tigers",
+                "Panthera tigris"
+              ]
+            },
+            {
+              "canonical": "Jaguar",
+              "aliases": [
+                "Jaguars",
+                "Panthera onca"
+              ]
+            },
+            {
+              "canonical": "Leopard",
+              "aliases": [
+                "Leopards",
+                "Panthera pardus"
+              ]
+            },
+            {
+              "canonical": "Snow Leopard",
+              "aliases": [
+                "Snow Leopards",
+                "Snowleopard",
+                "Ounce",
+                "Panthera uncia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-sports",
+          "category": "Sports",
+          "prompt": "Name as many standard positions in American football as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Quarterback",
+              "aliases": [
+                "QB",
+                "Q.B.",
+                "Quarterbacks"
+              ]
+            },
+            {
+              "canonical": "Running Back",
+              "aliases": [
+                "RB",
+                "R.B.",
+                "Halfback",
+                "Half Back",
+                "HB",
+                "Tailback",
+                "Tail Back",
+                "TB",
+                "Running backs"
+              ]
+            },
+            {
+              "canonical": "Fullback",
+              "aliases": [
+                "FB",
+                "F.B.",
+                "Full Back",
+                "Fullbacks"
+              ]
+            },
+            {
+              "canonical": "Wide Receiver",
+              "aliases": [
+                "WR",
+                "W.R.",
+                "Wide Receivers",
+                "Wideout",
+                "Wide out",
+                "Receiver",
+                "Split End",
+                "Flanker"
+              ]
+            },
+            {
+              "canonical": "Tight End",
+              "aliases": [
+                "TE",
+                "T.E.",
+                "Tight Ends"
+              ]
+            },
+            {
+              "canonical": "Center",
+              "aliases": [
+                "C",
+                "Centre",
+                "Offensive Center",
+                "Offensive Centre"
+              ]
+            },
+            {
+              "canonical": "Offensive Guard",
+              "aliases": [
+                "OG",
+                "O.G.",
+                "Guard",
+                "Guards",
+                "Offensive Guards",
+                "Left Guard",
+                "Right Guard"
+              ]
+            },
+            {
+              "canonical": "Offensive Tackle",
+              "aliases": [
+                "OT",
+                "O.T.",
+                "Offensive Tackles",
+                "Left Tackle",
+                "Right Tackle"
+              ]
+            },
+            {
+              "canonical": "Defensive End",
+              "aliases": [
+                "DE",
+                "D.E.",
+                "Defensive Ends"
+              ]
+            },
+            {
+              "canonical": "Defensive Tackle",
+              "aliases": [
+                "DT",
+                "D.T.",
+                "Defensive Tackles",
+                "Defensive Guard"
+              ]
+            },
+            {
+              "canonical": "Nose Tackle",
+              "aliases": [
+                "NT",
+                "N.T.",
+                "Nose Guard",
+                "Middle Guard",
+                "Nose Tackles"
+              ]
+            },
+            {
+              "canonical": "Linebacker",
+              "aliases": [
+                "LB",
+                "L.B.",
+                "Linebackers",
+                "Middle Linebacker",
+                "MLB",
+                "Inside Linebacker",
+                "ILB",
+                "Outside Linebacker",
+                "OLB",
+                "Mike Linebacker"
+              ]
+            },
+            {
+              "canonical": "Cornerback",
+              "aliases": [
+                "CB",
+                "C.B.",
+                "Cornerbacks",
+                "Corner Back",
+                "Corner"
+              ]
+            },
+            {
+              "canonical": "Safety",
+              "aliases": [
+                "S",
+                "Safeties",
+                "Free Safety",
+                "FS",
+                "Strong Safety",
+                "SS"
+              ]
+            },
+            {
+              "canonical": "Nickelback",
+              "aliases": [
+                "Nickel Back",
+                "Nickel",
+                "NB"
+              ]
+            },
+            {
+              "canonical": "Kicker",
+              "aliases": [
+                "Placekicker",
+                "Place Kicker",
+                "PK",
+                "K",
+                "Kickers"
+              ]
+            },
+            {
+              "canonical": "Punter",
+              "aliases": [
+                "P",
+                "Punters"
+              ]
+            },
+            {
+              "canonical": "Holder",
+              "aliases": [
+                "Holders",
+                "H"
+              ]
+            },
+            {
+              "canonical": "Long Snapper",
+              "aliases": [
+                "LS",
+                "Longsnapper",
+                "Snapper"
+              ]
+            },
+            {
+              "canonical": "Kick Returner",
+              "aliases": [
+                "KR",
+                "Kick Returners",
+                "Kickoff Returner"
+              ]
+            },
+            {
+              "canonical": "Punt Returner",
+              "aliases": [
+                "PR",
+                "Punt Returners"
+              ]
+            },
+            {
+              "canonical": "Upback",
+              "aliases": [
+                "Personal Protector",
+                "Up Back"
+              ]
+            },
+            {
+              "canonical": "Gunner",
+              "aliases": [
+                "Gunners"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-entertainment",
+          "category": "Entertainment",
+          "prompt": "Name as many characters from the Toy Story films as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Woody",
+              "aliases": [
+                "Sheriff Woody",
+                "Woody Pride",
+                "Sheriff Woody Pride"
+              ]
+            },
+            {
+              "canonical": "Buzz Lightyear",
+              "aliases": [
+                "Buzz",
+                "Lightyear"
+              ]
+            },
+            {
+              "canonical": "Jessie",
+              "aliases": [
+                "Jessie Pride",
+                "Cowgirl Jessie"
+              ]
+            },
+            {
+              "canonical": "Bo Peep",
+              "aliases": [
+                "Bopeep",
+                "Little Bo Peep"
+              ]
+            },
+            {
+              "canonical": "Bullseye",
+              "aliases": [
+                "Bulls Eye",
+                "Bull's-eye"
+              ]
+            },
+            {
+              "canonical": "Slinky Dog",
+              "aliases": [
+                "Slinky",
+                "SlinkyDog"
+              ]
+            },
+            {
+              "canonical": "Rex",
+              "aliases": [
+                "Rex the Dinosaur"
+              ]
+            },
+            {
+              "canonical": "Hamm",
+              "aliases": [
+                "Hamm the Piggy Bank"
+              ]
+            },
+            {
+              "canonical": "Mr. Potato Head",
+              "aliases": [
+                "Potato Head",
+                "Mister Potato Head"
+              ]
+            },
+            {
+              "canonical": "Mrs. Potato Head",
+              "aliases": [
+                "Missus Potato Head"
+              ]
+            },
+            {
+              "canonical": "Aliens",
+              "aliases": [
+                "Little Green Men",
+                "Squeeze Toy Aliens",
+                "The Claw Aliens",
+                "LGMs",
+                "Alien"
+              ]
+            },
+            {
+              "canonical": "Forky",
+              "aliases": []
+            },
+            {
+              "canonical": "Sid Phillips",
+              "aliases": [
+                "Sid"
+              ]
+            },
+            {
+              "canonical": "Scud",
+              "aliases": [
+                "Sid's Dog"
+              ]
+            },
+            {
+              "canonical": "Stinky Pete",
+              "aliases": [
+                "The Prospector",
+                "Prospector",
+                "Stinky Pete the Prospector"
+              ]
+            },
+            {
+              "canonical": "Emperor Zurg",
+              "aliases": [
+                "Zurg",
+                "Evil Emperor Zurg"
+              ]
+            },
+            {
+              "canonical": "Al McWhiggin",
+              "aliases": [
+                "Al",
+                "Chicken Man",
+                "The Chicken Man"
+              ]
+            },
+            {
+              "canonical": "Lots-o'-Huggin' Bear",
+              "aliases": [
+                "Lotso",
+                "Lotso Bear"
+              ]
+            },
+            {
+              "canonical": "Billy, Goat, and Gruff",
+              "aliases": [
+                "Bo Peep's Sheep"
+              ]
+            },
+            {
+              "canonical": "Sarge",
+              "aliases": [
+                "Sergeant",
+                "Sarge and the Bucket o Soldiers"
+              ]
+            },
+            {
+              "canonical": "RC",
+              "aliases": [
+                "RC Car",
+                "R.C.",
+                "RC Racer"
+              ]
+            },
+            {
+              "canonical": "Rocky Gibraltar",
+              "aliases": [
+                "Rocky"
+              ]
+            },
+            {
+              "canonical": "Etch",
+              "aliases": [
+                "Etch A Sketch"
+              ]
+            },
+            {
+              "canonical": "Lenny",
+              "aliases": [
+                "Lenny the Binoculars"
+              ]
+            },
+            {
+              "canonical": "Magic 8 Ball",
+              "aliases": [
+                "Magic Eight Ball",
+                "8 Ball"
+              ]
+            },
+            {
+              "canonical": "Mike",
+              "aliases": [
+                "Mike the Microphone"
+              ]
+            },
+            {
+              "canonical": "See 'n Say",
+              "aliases": [
+                "Farmer Says See n Say",
+                "See and Say"
+              ]
+            },
+            {
+              "canonical": "Mr. Shark",
+              "aliases": []
+            },
+            {
+              "canonical": "Mr. Spell",
+              "aliases": []
+            },
+            {
+              "canonical": "Robot",
+              "aliases": [
+                "Andy's Robot"
+              ]
+            },
+            {
+              "canonical": "Snake",
+              "aliases": [
+                "Toy Snake"
+              ]
+            },
+            {
+              "canonical": "Troikas",
+              "aliases": [
+                "Nesting Toys"
+              ]
+            },
+            {
+              "canonical": "Toddle Tots",
+              "aliases": [
+                "Toddletots"
+              ]
+            },
+            {
+              "canonical": "Troll Doll",
+              "aliases": [
+                "Troll"
+              ]
+            },
+            {
+              "canonical": "Barrel of Monkeys",
+              "aliases": [
+                "Barrel of Monkey"
+              ]
+            },
+            {
+              "canonical": "Roly-Poly Clown",
+              "aliases": []
+            },
+            {
+              "canonical": "Hockey Puck",
+              "aliases": [
+                "Hockeypuck"
+              ]
+            },
+            {
+              "canonical": "Andy Davis",
+              "aliases": [
+                "Andy"
+              ]
+            },
+            {
+              "canonical": "Mrs. Davis",
+              "aliases": [
+                "Andy's Mom",
+                "Andy's Mother"
+              ]
+            },
+            {
+              "canonical": "Molly Davis",
+              "aliases": [
+                "Molly",
+                "Andy's Sister"
+              ]
+            },
+            {
+              "canonical": "Hannah Phillips",
+              "aliases": [
+                "Hannah"
+              ]
+            },
+            {
+              "canonical": "Mrs. Phillips",
+              "aliases": []
+            },
+            {
+              "canonical": "Babyface",
+              "aliases": [
+                "Baby Face"
+              ]
+            },
+            {
+              "canonical": "Legs",
+              "aliases": [
+                "Fishing Pole Legs"
+              ]
+            },
+            {
+              "canonical": "Hand-in-the-Box",
+              "aliases": []
+            },
+            {
+              "canonical": "Roller Bob",
+              "aliases": [
+                "Rollerbob"
+              ]
+            },
+            {
+              "canonical": "Rockmobile",
+              "aliases": [
+                "Rock Mobile"
+              ]
+            },
+            {
+              "canonical": "Pump Boy",
+              "aliases": [
+                "Pumpboy"
+              ]
+            },
+            {
+              "canonical": "Tin Wind-up Frog",
+              "aliases": [
+                "Wind-up Frog"
+              ]
+            },
+            {
+              "canonical": "Ducky",
+              "aliases": [
+                "Pez Ducky",
+                "Carnival Ducky"
+              ]
+            },
+            {
+              "canonical": "Jingle Joe",
+              "aliases": [
+                "JingleJoe"
+              ]
+            },
+            {
+              "canonical": "Combat Carl",
+              "aliases": [
+                "Combat Carl Sr"
+              ]
+            },
+            {
+              "canonical": "Marie Antoinette",
+              "aliases": [
+                "Hannah's Doll"
+              ]
+            },
+            {
+              "canonical": "Ultra Buzz Lightyear",
+              "aliases": [
+                "Utility Belt Buzz",
+                "New Buzz"
+              ]
+            },
+            {
+              "canonical": "Tour Guide Barbie",
+              "aliases": [
+                "Tour Barbie"
+              ]
+            },
+            {
+              "canonical": "Rock 'em Sock 'em Robots",
+              "aliases": [
+                "Rock'em Sock'em"
+              ]
+            },
+            {
+              "canonical": "Wheezy",
+              "aliases": [
+                "Wheezy the Penguin"
+              ]
+            },
+            {
+              "canonical": "The Cleaner",
+              "aliases": [
+                "Cleaner",
+                "Geri"
+              ]
+            },
+            {
+              "canonical": "Emily",
+              "aliases": [
+                "Jessie's Owner"
+              ]
+            },
+            {
+              "canonical": "Buster",
+              "aliases": [
+                "Andy's Dog",
+                "Buster the Dog"
+              ]
+            },
+            {
+              "canonical": "Barbie",
+              "aliases": [
+                "Barbie Roberts",
+                "Great Shape Barbie"
+              ]
+            },
+            {
+              "canonical": "Ken",
+              "aliases": [
+                "Ken Carson"
+              ]
+            },
+            {
+              "canonical": "Big Baby",
+              "aliases": [
+                "BigBaby"
+              ]
+            },
+            {
+              "canonical": "Twitch",
+              "aliases": [
+                "Twitch the Bug"
+              ]
+            },
+            {
+              "canonical": "Stretch",
+              "aliases": [
+                "Stretch the Octopus"
+              ]
+            },
+            {
+              "canonical": "Chunk",
+              "aliases": [
+                "Chunk the Rock"
+              ]
+            },
+            {
+              "canonical": "Sparks",
+              "aliases": [
+                "Sparks the Robot"
+              ]
+            },
+            {
+              "canonical": "Chatter Telephone",
+              "aliases": [
+                "Chatter Phone"
+              ]
+            },
+            {
+              "canonical": "Bookworm",
+              "aliases": [
+                "Book Worm"
+              ]
+            },
+            {
+              "canonical": "Monkey",
+              "aliases": [
+                "Jolly Chimp",
+                "Cymbal Monkey"
+              ]
+            },
+            {
+              "canonical": "Bonnie Anderson",
+              "aliases": [
+                "Bonnie"
+              ]
+            },
+            {
+              "canonical": "Mrs. Anderson",
+              "aliases": [
+                "Bonnie's Mom"
+              ]
+            },
+            {
+              "canonical": "Chuckles",
+              "aliases": [
+                "Chuckles the Clown"
+              ]
+            },
+            {
+              "canonical": "Mr. Pricklepants",
+              "aliases": [
+                "Pricklepants"
+              ]
+            },
+            {
+              "canonical": "Trixie",
+              "aliases": [
+                "Trixie the Triceratops"
+              ]
+            },
+            {
+              "canonical": "Buttercup",
+              "aliases": [
+                "Buttercup the Unicorn"
+              ]
+            },
+            {
+              "canonical": "Dolly",
+              "aliases": [
+                "Dolly the Rag Doll"
+              ]
+            },
+            {
+              "canonical": "Peas-in-a-Pod",
+              "aliases": [
+                "Peas-in-a-Pod Toys",
+                "Peaty",
+                "Peatrice",
+                "Peanelope"
+              ]
+            },
+            {
+              "canonical": "Totoro",
+              "aliases": [
+                "My Neighbor Totoro"
+              ]
+            },
+            {
+              "canonical": "Daisy",
+              "aliases": [
+                "Lotso's Owner"
+              ]
+            },
+            {
+              "canonical": "Mr. Anderson",
+              "aliases": [
+                "Bonnie's Dad",
+                "Walter Anderson"
+              ]
+            },
+            {
+              "canonical": "Karen Beverly",
+              "aliases": [
+                "Karen"
+              ]
+            },
+            {
+              "canonical": "Melephant Brooks",
+              "aliases": [
+                "Melephant"
+              ]
+            },
+            {
+              "canonical": "Chairol Burnett",
+              "aliases": [
+                "Chairol"
+              ]
+            },
+            {
+              "canonical": "Bitey White",
+              "aliases": [
+                "Bitey"
+              ]
+            },
+            {
+              "canonical": "Carl Reineroceros",
+              "aliases": [
+                "Carl Reineroceros Toy"
+              ]
+            },
+            {
+              "canonical": "Giggle McDimples",
+              "aliases": [
+                "Giggle",
+                "Officer Giggle McDimples"
+              ]
+            },
+            {
+              "canonical": "Bunny",
+              "aliases": [
+                "Carnival Bunny"
+              ]
+            },
+            {
+              "canonical": "Duke Caboom",
+              "aliases": [
+                "Duke",
+                "Caboom"
+              ]
+            },
+            {
+              "canonical": "Margaret",
+              "aliases": [
+                "Antique Store Owner"
+              ]
+            },
+            {
+              "canonical": "Gabby Gabby",
+              "aliases": [
+                "Gabby"
+              ]
+            },
+            {
+              "canonical": "The Dummies",
+              "aliases": [
+                "Dummies",
+                "Ventriloquist Dummies",
+                "Benson"
+              ]
+            },
+            {
+              "canonical": "Tinny",
+              "aliases": [
+                "Tin Toy"
+              ]
+            },
+            {
+              "canonical": "Harmony",
+              "aliases": [
+                "Margaret's Granddaughter"
+              ]
+            },
+            {
+              "canonical": "Rejean",
+              "aliases": [
+                "Duke's Owner"
+              ]
+            },
+            {
+              "canonical": "Lilypad",
+              "aliases": [
+                "Lily Pad"
+              ]
+            },
+            {
+              "canonical": "Smarty Pants",
+              "aliases": [
+                "Smartypants"
+              ]
+            },
+            {
+              "canonical": "Atlas",
+              "aliases": [
+                "Atlas the Hippo"
+              ]
+            },
+            {
+              "canonical": "Snappy",
+              "aliases": [
+                "Snappy the Camera"
+              ]
+            },
+            {
+              "canonical": "Dr. Nutcase",
+              "aliases": [
+                "Nutcase"
+              ]
+            },
+            {
+              "canonical": "Blaze Manoukian",
+              "aliases": [
+                "Blaze"
+              ]
+            },
+            {
+              "canonical": "Jimmy Dean",
+              "aliases": [
+                "Blaze's Pig"
+              ]
+            },
+            {
+              "canonical": "Chelsea",
+              "aliases": [
+                "Chelsea the Neighbor"
+              ]
+            },
+            {
+              "canonical": "Heidi",
+              "aliases": [
+                "Heidi the Neighbor"
+              ]
+            },
+            {
+              "canonical": "Kara",
+              "aliases": [
+                "Kara the Neighbor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-arts",
+          "category": "Arts & Literature",
+          "prompt": "Name as many of Aesop's fables as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Aesop and the Ferryman",
+              "aliases": []
+            },
+            {
+              "canonical": "The Ant and the Grasshopper",
+              "aliases": [
+                "Ant and Grasshopper",
+                "The Grasshopper and the Ants",
+                "Grasshopper and the Ants",
+                "The Ant and the Grasshopper Fable",
+                "Ant and the Grasshopper"
+              ]
+            },
+            {
+              "canonical": "The Ape and the Dolphin",
+              "aliases": [
+                "Ape and the Dolphin"
+              ]
+            },
+            {
+              "canonical": "The Ape and the Fox",
+              "aliases": [
+                "Ape and the Fox"
+              ]
+            },
+            {
+              "canonical": "The Ass and His Masters",
+              "aliases": [
+                "Ass and His Masters"
+              ]
+            },
+            {
+              "canonical": "The Ass and the Pig",
+              "aliases": [
+                "Ass and the Pig"
+              ]
+            },
+            {
+              "canonical": "The Ass Carrying an Image",
+              "aliases": [
+                "Ass Carrying an Image"
+              ]
+            },
+            {
+              "canonical": "The Ass in the Lion's Skin",
+              "aliases": [
+                "Ass in the Lion's Skin",
+                "Donkey in the Lion's Skin"
+              ]
+            },
+            {
+              "canonical": "The Astrologer Who Fell into a Well",
+              "aliases": [
+                "Astrologer Who Fell into a Well"
+              ]
+            },
+            {
+              "canonical": "The Bald Man and the Fly",
+              "aliases": [
+                "Bald Man and the Fly"
+              ]
+            },
+            {
+              "canonical": "The Bear and the Travelers",
+              "aliases": [
+                "The Bear and the Travellers",
+                "Bear and the Travelers"
+              ]
+            },
+            {
+              "canonical": "The Beaver",
+              "aliases": [
+                "Beaver"
+              ]
+            },
+            {
+              "canonical": "The Belly and the Other Members",
+              "aliases": [
+                "Belly and the Other Members"
+              ]
+            },
+            {
+              "canonical": "The Bird-catcher and the Blackbird",
+              "aliases": [
+                "Bird-catcher and the Blackbird"
+              ]
+            },
+            {
+              "canonical": "The Bird in Borrowed Feathers",
+              "aliases": [
+                "Bird in Borrowed Feathers"
+              ]
+            },
+            {
+              "canonical": "The Boy Who Cried Wolf",
+              "aliases": [
+                "Boy Who Cried Wolf",
+                "The Boy Who Cried Wolf Fable",
+                "Cry Wolf"
+              ]
+            },
+            {
+              "canonical": "The Bulls and the Lion",
+              "aliases": [
+                "Bulls and the Lion"
+              ]
+            },
+            {
+              "canonical": "The Cat and the Mice",
+              "aliases": [
+                "Cat and the Mice"
+              ]
+            },
+            {
+              "canonical": "The Crab and the Fox",
+              "aliases": [
+                "Crab and the Fox"
+              ]
+            },
+            {
+              "canonical": "The Cock and the Jewel",
+              "aliases": [
+                "Cock and the Jewel"
+              ]
+            },
+            {
+              "canonical": "The Cock, the Dog and the Fox",
+              "aliases": [
+                "Cock, the Dog and the Fox"
+              ]
+            },
+            {
+              "canonical": "The Crow and the Pitcher",
+              "aliases": [
+                "Crow and the Pitcher",
+                "Crow and Pitcher"
+              ]
+            },
+            {
+              "canonical": "The Crow and the Sheep",
+              "aliases": [
+                "Crow and the Sheep"
+              ]
+            },
+            {
+              "canonical": "The Crow and the Snake",
+              "aliases": [
+                "Crow and the Snake"
+              ]
+            },
+            {
+              "canonical": "The Deer Without a Heart",
+              "aliases": [
+                "Deer Without a Heart"
+              ]
+            },
+            {
+              "canonical": "The Dog and Its Reflection",
+              "aliases": [
+                "Dog and Its Reflection",
+                "The Dog and His Reflection"
+              ]
+            },
+            {
+              "canonical": "The Dog and the Sheep",
+              "aliases": [
+                "Dog and the Sheep"
+              ]
+            },
+            {
+              "canonical": "The Dog and the Wolf",
+              "aliases": [
+                "Dog and the Wolf"
+              ]
+            },
+            {
+              "canonical": "The Dogs and the Lion's Skin",
+              "aliases": [
+                "Dogs and the Lion's Skin"
+              ]
+            },
+            {
+              "canonical": "The Dove and the Ant",
+              "aliases": [
+                "Dove and the Ant"
+              ]
+            },
+            {
+              "canonical": "The Eagle and the Beetle",
+              "aliases": [
+                "Eagle and the Beetle"
+              ]
+            },
+            {
+              "canonical": "The Eagle and the Fox",
+              "aliases": [
+                "Eagle and the Fox"
+              ]
+            },
+            {
+              "canonical": "The Eagle Wounded by an Arrow",
+              "aliases": [
+                "Eagle Wounded by an Arrow"
+              ]
+            },
+            {
+              "canonical": "Elpis",
+              "aliases": []
+            },
+            {
+              "canonical": "The Farmer and His Sons",
+              "aliases": [
+                "Farmer and His Sons"
+              ]
+            },
+            {
+              "canonical": "The Farmer and the Sea",
+              "aliases": [
+                "Farmer and the Sea"
+              ]
+            },
+            {
+              "canonical": "The Farmer and the Stork",
+              "aliases": [
+                "Farmer and the Stork"
+              ]
+            },
+            {
+              "canonical": "The Farmer and the Viper",
+              "aliases": [
+                "Farmer and the Viper"
+              ]
+            },
+            {
+              "canonical": "The Fir and the Bramble",
+              "aliases": [
+                "Fir and the Bramble"
+              ]
+            },
+            {
+              "canonical": "The Fisherman and His Flute",
+              "aliases": [
+                "Fisherman and His Flute"
+              ]
+            },
+            {
+              "canonical": "The Fisherman and the Little Fish",
+              "aliases": [
+                "Fisherman and the Little Fish"
+              ]
+            },
+            {
+              "canonical": "The Fly and the Ant",
+              "aliases": [
+                "Fly and the Ant"
+              ]
+            },
+            {
+              "canonical": "The Fly in the Soup",
+              "aliases": [
+                "Fly in the Soup"
+              ]
+            },
+            {
+              "canonical": "The Fowler and the Snake",
+              "aliases": [
+                "Fowler and the Snake"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Crow",
+              "aliases": [
+                "Fox and the Crow"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Grapes",
+              "aliases": [
+                "Fox and the Grapes",
+                "Fox and Grapes",
+                "Sour Grapes"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Lion",
+              "aliases": [
+                "Fox and the Lion"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Mask",
+              "aliases": [
+                "Fox and the Mask"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Sick Lion",
+              "aliases": [
+                "Fox and the Sick Lion"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Stork",
+              "aliases": [
+                "Fox and the Stork"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Weasel",
+              "aliases": [
+                "Fox and the Weasel"
+              ]
+            },
+            {
+              "canonical": "The Fox and the Woodman",
+              "aliases": [
+                "Fox and the Woodman"
+              ]
+            },
+            {
+              "canonical": "The Fox, the Flies and the Hedgehog",
+              "aliases": [
+                "Fox, the Flies and the Hedgehog"
+              ]
+            },
+            {
+              "canonical": "The Frightened Hares",
+              "aliases": [
+                "Frightened Hares"
+              ]
+            },
+            {
+              "canonical": "The Frog and the Fox",
+              "aliases": [
+                "Frog and the Fox"
+              ]
+            },
+            {
+              "canonical": "The Frog and the Mouse",
+              "aliases": [
+                "Frog and the Mouse"
+              ]
+            },
+            {
+              "canonical": "The Frog and the Ox",
+              "aliases": [
+                "Frog and the Ox"
+              ]
+            },
+            {
+              "canonical": "The Frogs and the Sun",
+              "aliases": [
+                "Frogs and the Sun"
+              ]
+            },
+            {
+              "canonical": "The Frogs Who Desired a King",
+              "aliases": [
+                "Frogs Who Desired a King"
+              ]
+            },
+            {
+              "canonical": "The Fuller and the Charcoal Burner",
+              "aliases": [
+                "Fuller and the Charcoal Burner"
+              ]
+            },
+            {
+              "canonical": "The Goat and the Vine",
+              "aliases": [
+                "Goat and the Vine"
+              ]
+            },
+            {
+              "canonical": "The Goose That Laid the Golden Eggs",
+              "aliases": [
+                "Goose That Laid the Golden Eggs",
+                "Goose with the Golden Eggs",
+                "Golden Goose Eggs"
+              ]
+            },
+            {
+              "canonical": "The Hare in Flight",
+              "aliases": [
+                "Hare in Flight"
+              ]
+            },
+            {
+              "canonical": "Hercules and the Wagoner",
+              "aliases": []
+            },
+            {
+              "canonical": "The Honest Woodcutter",
+              "aliases": [
+                "Honest Woodcutter",
+                "The Honest Woodman"
+              ]
+            },
+            {
+              "canonical": "Horkos, the God of Oaths",
+              "aliases": []
+            },
+            {
+              "canonical": "The Horse and the Donkey",
+              "aliases": [
+                "Horse and the Donkey"
+              ]
+            },
+            {
+              "canonical": "The Horse That Lost Its Liberty",
+              "aliases": [
+                "Horse That Lost Its Liberty"
+              ]
+            },
+            {
+              "canonical": "The Impertinent Insect",
+              "aliases": [
+                "Impertinent Insect"
+              ]
+            },
+            {
+              "canonical": "The Jar of Blessings",
+              "aliases": [
+                "Jar of Blessings"
+              ]
+            },
+            {
+              "canonical": "The Kite and the Doves",
+              "aliases": [
+                "Kite and the Doves"
+              ]
+            },
+            {
+              "canonical": "The Lion and the Mouse",
+              "aliases": [
+                "Lion and the Mouse",
+                "Lion and Mouse"
+              ]
+            },
+            {
+              "canonical": "The Lion Grown Old",
+              "aliases": [
+                "Lion Grown Old"
+              ]
+            },
+            {
+              "canonical": "The Lion in Love",
+              "aliases": [
+                "Lion in Love"
+              ]
+            },
+            {
+              "canonical": "The Lion's Share",
+              "aliases": [
+                "Lion's Share"
+              ]
+            },
+            {
+              "canonical": "The Lion, the Bear and the Fox",
+              "aliases": [
+                "Lion, the Bear and the Fox"
+              ]
+            },
+            {
+              "canonical": "The Lion, the Boar and the Vultures",
+              "aliases": [
+                "Lion, the Boar and the Vultures"
+              ]
+            },
+            {
+              "canonical": "The Man and the Lion",
+              "aliases": [
+                "Man and the Lion"
+              ]
+            },
+            {
+              "canonical": "The Man with Two Mistresses",
+              "aliases": [
+                "Man with Two Mistresses"
+              ]
+            },
+            {
+              "canonical": "The Mischievous Dog",
+              "aliases": [
+                "Mischievous Dog"
+              ]
+            },
+            {
+              "canonical": "The Miser and His Gold",
+              "aliases": [
+                "Miser and His Gold"
+              ]
+            },
+            {
+              "canonical": "Momus Criticizes the Creations of the Gods",
+              "aliases": []
+            },
+            {
+              "canonical": "The Moon and Her Mother",
+              "aliases": [
+                "Moon and Her Mother"
+              ]
+            },
+            {
+              "canonical": "The Mountain in Labour",
+              "aliases": [
+                "The Mountain in Labor",
+                "Mountain in Labor",
+                "Mountain in Labour"
+              ]
+            },
+            {
+              "canonical": "The Mouse and the Oyster",
+              "aliases": [
+                "Mouse and the Oyster"
+              ]
+            },
+            {
+              "canonical": "The North Wind and the Sun",
+              "aliases": [
+                "North Wind and the Sun",
+                "North Wind and Sun"
+              ]
+            },
+            {
+              "canonical": "The Oak and the Reed",
+              "aliases": [
+                "Oak and the Reed"
+              ]
+            },
+            {
+              "canonical": "The Old Man and Death",
+              "aliases": [
+                "Old Man and Death"
+              ]
+            },
+            {
+              "canonical": "The Old Man and His Sons",
+              "aliases": [
+                "Old Man and His Sons"
+              ]
+            },
+            {
+              "canonical": "The Old Man and the Ass",
+              "aliases": [
+                "Old Man and the Ass"
+              ]
+            },
+            {
+              "canonical": "The Old Woman and the Doctor",
+              "aliases": [
+                "Old Woman and the Doctor"
+              ]
+            },
+            {
+              "canonical": "The Old Woman and the Wine-jar",
+              "aliases": [
+                "Old Woman and the Wine-jar"
+              ]
+            },
+            {
+              "canonical": "The Oxen and the Creaking Cart",
+              "aliases": [
+                "Oxen and the Creaking Cart"
+              ]
+            },
+            {
+              "canonical": "The Rivers and the Sea",
+              "aliases": [
+                "Rivers and the Sea"
+              ]
+            },
+            {
+              "canonical": "The Rose and the Amaranth",
+              "aliases": [
+                "Rose and the Amaranth"
+              ]
+            },
+            {
+              "canonical": "The Satyr and the Traveller",
+              "aliases": [
+                "The Satyr and the Traveler",
+                "Satyr and the Traveller"
+              ]
+            },
+            {
+              "canonical": "The Shepherd and the Sea",
+              "aliases": [
+                "Shepherd and the Sea"
+              ]
+            },
+            {
+              "canonical": "The Shipwrecked Man and the Sea",
+              "aliases": [
+                "Shipwrecked Man and the Sea"
+              ]
+            },
+            {
+              "canonical": "The Sick Kite",
+              "aliases": [
+                "Sick Kite"
+              ]
+            },
+            {
+              "canonical": "The Snake and the Crab",
+              "aliases": [
+                "Snake and the Crab"
+              ]
+            },
+            {
+              "canonical": "The Snake and the Farmer",
+              "aliases": [
+                "Snake and the Farmer"
+              ]
+            },
+            {
+              "canonical": "The Snake in the Thorn Bush",
+              "aliases": [
+                "Snake in the Thorn Bush"
+              ]
+            },
+            {
+              "canonical": "The Stag and the Vine",
+              "aliases": [
+                "Stag and the Vine"
+              ]
+            },
+            {
+              "canonical": "The Statue of Hermes",
+              "aliases": [
+                "Statue of Hermes"
+              ]
+            },
+            {
+              "canonical": "The Swan and the Goose",
+              "aliases": [
+                "Swan and the Goose"
+              ]
+            },
+            {
+              "canonical": "The Tortoise and the Birds",
+              "aliases": [
+                "Tortoise and the Birds"
+              ]
+            },
+            {
+              "canonical": "The Tortoise and the Hare",
+              "aliases": [
+                "Tortoise and the Hare",
+                "Tortoise and Hare",
+                "The Turtle and the Hare",
+                "Turtle and the Hare"
+              ]
+            },
+            {
+              "canonical": "The Town Mouse and the Country Mouse",
+              "aliases": [
+                "Town Mouse and Country Mouse",
+                "City Mouse and Country Mouse",
+                "The City Mouse and the Country Mouse",
+                "Town Mouse and the Country Mouse"
+              ]
+            },
+            {
+              "canonical": "The Travellers and the Plane Tree",
+              "aliases": [
+                "The Travelers and the Plane Tree",
+                "Travellers and the Plane Tree"
+              ]
+            },
+            {
+              "canonical": "The Trees and the Bramble",
+              "aliases": [
+                "Trees and the Bramble"
+              ]
+            },
+            {
+              "canonical": "The Trumpeter Taken Captive",
+              "aliases": [
+                "Trumpeter Taken Captive"
+              ]
+            },
+            {
+              "canonical": "The Two Pots",
+              "aliases": [
+                "Two Pots"
+              ]
+            },
+            {
+              "canonical": "The Walnut Tree",
+              "aliases": [
+                "Walnut Tree"
+              ]
+            },
+            {
+              "canonical": "War and His Bride",
+              "aliases": []
+            },
+            {
+              "canonical": "Washing the Ethiopian White",
+              "aliases": []
+            },
+            {
+              "canonical": "The Weasel and Aphrodite",
+              "aliases": [
+                "Weasel and Aphrodite"
+              ]
+            },
+            {
+              "canonical": "The Wolf and the Crane",
+              "aliases": [
+                "Wolf and the Crane",
+                "Wolf and Crane"
+              ]
+            },
+            {
+              "canonical": "The Wolf and the Lamb",
+              "aliases": [
+                "Wolf and the Lamb",
+                "Wolf and Lamb"
+              ]
+            },
+            {
+              "canonical": "The Wolf and the Shepherds",
+              "aliases": [
+                "Wolf and the Shepherds"
+              ]
+            },
+            {
+              "canonical": "The Woodcutter and the Trees",
+              "aliases": [
+                "Woodcutter and the Trees"
+              ]
+            },
+            {
+              "canonical": "The Young Man and the Swallow",
+              "aliases": [
+                "Young Man and the Swallow"
+              ]
+            },
+            {
+              "canonical": "Zeus and the Tortoise",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-general",
+          "category": "General Knowledge",
+          "prompt": "Name as many types of pasta as you can.",
+          "timeLimit": 30,
+          "answers": [
+            {
+              "canonical": "Barbine",
+              "aliases": [
+                "Barbina"
+              ]
+            },
+            {
+              "canonical": "Bavette",
+              "aliases": [
+                "Baverine",
+                "bavettine",
+                "lasagneddi (in Sicily)"
+              ]
+            },
+            {
+              "canonical": "Bigoli",
+              "aliases": [
+                "Fusarioi"
+              ]
+            },
+            {
+              "canonical": "Bucatini",
+              "aliases": [
+                "Boccolotti",
+                "perciatellini",
+                "foratini",
+                "fidelini bucati",
+                "fide bucate",
+                "agoni bucati",
+                "spilloni bucati",
+                "Bucatini Pasta"
+              ]
+            },
+            {
+              "canonical": "Busiate",
+              "aliases": [
+                "Busiate (or busiati)",
+                "Subioti",
+                "maccheroni bobbesi",
+                "busa",
+                "ciuffolitti (Abruzzo)",
+                "gnocchi del ferro",
+                "Busiati"
+              ]
+            },
+            {
+              "canonical": "Capellini",
+              "aliases": [
+                "Angel Hair",
+                "Capelli d'angelo",
+                "cabellos de angel",
+                "capelvenere",
+                "fidelini",
+                "cappellini",
+                "sopracappellini",
+                "capellini fini",
+                "bassetti",
+                "tagliolini a nido",
+                "barbine a nido",
+                "ramicia",
+                "vrimiciddi",
+                "Angel Hair Pasta"
+              ]
+            },
+            {
+              "canonical": "Fedelini",
+              "aliases": []
+            },
+            {
+              "canonical": "Ferrazzuoli",
+              "aliases": [
+                "Cannucce"
+              ]
+            },
+            {
+              "canonical": "Fettuccine",
+              "aliases": [
+                "fettucce",
+                "ramicce",
+                "sagne",
+                "Fettuccini",
+                "Fetuccini",
+                "Fetuccine"
+              ]
+            },
+            {
+              "canonical": "Fileja",
+              "aliases": [
+                "filleda",
+                "filateddhi",
+                "filatelli",
+                "fusilli avellinesi",
+                "maccaruni aru ferru",
+                "ricci di donna"
+              ]
+            },
+            {
+              "canonical": "Lagane",
+              "aliases": [
+                "Lasagnoni",
+                "Bardele"
+              ]
+            },
+            {
+              "canonical": "Lasagne",
+              "aliases": [
+                "lasagnoni (Veneto)",
+                "capellasci (Liguria)",
+                "sagne (Salento)",
+                "lagana (Apulia)",
+                "the fluted version can also be doppio festone",
+                "sciabo",
+                "sciablo",
+                "Lasagna",
+                "Lasagne Pasta"
+              ]
+            },
+            {
+              "canonical": "Lasagnette",
+              "aliases": []
+            },
+            {
+              "canonical": "Lasagnotte",
+              "aliases": []
+            },
+            {
+              "canonical": "Linguine",
+              "aliases": [
+                "bavette fini",
+                "radichini",
+                "linguettine",
+                "Linguini"
+              ]
+            },
+            {
+              "canonical": "Maccheroni alla Molinara",
+              "aliases": []
+            },
+            {
+              "canonical": "Maccheroncini di Campofilone",
+              "aliases": []
+            },
+            {
+              "canonical": "Mafalde",
+              "aliases": [
+                "Reginette",
+                "frese",
+                "tagliatelle nervate",
+                "signorine",
+                "trinette",
+                "ricciarelle",
+                "sfresatine",
+                "nastri",
+                "nastrini"
+              ]
+            },
+            {
+              "canonical": "Matriciani",
+              "aliases": []
+            },
+            {
+              "canonical": "Pappardelle",
+              "aliases": [
+                "Papparelle",
+                "paparele (Veneto)",
+                "paspardelle (Marche)",
+                "Pappardelle Pasta"
+              ]
+            },
+            {
+              "canonical": "Perciatelli",
+              "aliases": [
+                "Maccheroncini",
+                "Mezzanelli",
+                "Long Macaroni"
+              ]
+            },
+            {
+              "canonical": "Picagge",
+              "aliases": [
+                "Picaje or piccagge"
+              ]
+            },
+            {
+              "canonical": "Pici",
+              "aliases": [
+                "Lunghetti (Montalcino)",
+                "pinci (Montepulciano)",
+                "umbrici/ciriole (Umbria)"
+              ]
+            },
+            {
+              "canonical": "Pillus",
+              "aliases": [
+                "Lisanzedas",
+                "a variation",
+                "large discs in lasagne-like layers"
+              ]
+            },
+            {
+              "canonical": "Rustiche",
+              "aliases": []
+            },
+            {
+              "canonical": "Sagne 'ncannulate",
+              "aliases": []
+            },
+            {
+              "canonical": "Scialatielli",
+              "aliases": [
+                "Scialatelli or scialatielli",
+                "Scialatelli"
+              ]
+            },
+            {
+              "canonical": "Spaghetti",
+              "aliases": [
+                "Fide/fidi",
+                "ristoranti",
+                "vermicelloni",
+                "vermicelloni giganti",
+                "Spagetti",
+                "Spagetti Pasta"
+              ]
+            },
+            {
+              "canonical": "Spaghetti alla Chitarra",
+              "aliases": [
+                "Tonnarelli",
+                "maccheroni alla chitarra"
+              ]
+            },
+            {
+              "canonical": "Spaghettini",
+              "aliases": [
+                "Thin spaghetti"
+              ]
+            },
+            {
+              "canonical": "Spaghettoni",
+              "aliases": [
+                "Spaghetti spessi"
+              ]
+            },
+            {
+              "canonical": "Stringozzi",
+              "aliases": []
+            },
+            {
+              "canonical": "Su Filindeu",
+              "aliases": []
+            },
+            {
+              "canonical": "Tagliatelle",
+              "aliases": [
+                "Tagliarelli",
+                "reginelle",
+                "fresine",
+                "fettuccelle",
+                "fettucce romane",
+                "fiadi",
+                "tagliatelle smalzade (Trentino)",
+                "lesagnetes (Veneto)",
+                "bardele (Lombardia)",
+                "fettuccine (Lazio)",
+                "pincinelle (Colonna)",
+                "tagghiarini (Sicily)",
+                "taddarini (Sardinia)",
+                "Tagliatelle Pasta"
+              ]
+            },
+            {
+              "canonical": "Tagliolini",
+              "aliases": [
+                "tagliatini (Tuscany)",
+                "tajarin (Piedmont)"
+              ]
+            },
+            {
+              "canonical": "Trenette",
+              "aliases": []
+            },
+            {
+              "canonical": "Tripoline",
+              "aliases": []
+            },
+            {
+              "canonical": "Vermicelli",
+              "aliases": [
+                "Vermicelli Pasta"
+              ]
+            },
+            {
+              "canonical": "Ziti",
+              "aliases": [
+                "zitoni",
+                "zituane",
+                "candele",
+                "ziti candelati",
+                "Ziti Pasta"
+              ]
+            },
+            {
+              "canonical": "Anelli",
+              "aliases": [
+                "Anelloni",
+                "anelletti",
+                "anelloni d'Africa (large rings)"
+              ]
+            },
+            {
+              "canonical": "Boccoli",
+              "aliases": []
+            },
+            {
+              "canonical": "Calamarata",
+              "aliases": [
+                "Calamari"
+              ]
+            },
+            {
+              "canonical": "Campanelle",
+              "aliases": [
+                "Campanelle or torchio",
+                "Gigli",
+                "cornetti",
+                "corni di bue",
+                "Torchio"
+              ]
+            },
+            {
+              "canonical": "Cappelli da Chef",
+              "aliases": [
+                "Chef's hats"
+              ]
+            },
+            {
+              "canonical": "Casarecce",
+              "aliases": [
+                "Casarecci",
+                "Cesariccia"
+              ]
+            },
+            {
+              "canonical": "Cascatelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Castellane",
+              "aliases": []
+            },
+            {
+              "canonical": "Cavatappi",
+              "aliases": [
+                "Cellentani",
+                "amori",
+                "spirali",
+                "fusilli rigati",
+                "curly mac.",
+                "Corkscrew Pasta"
+              ]
+            },
+            {
+              "canonical": "Cavatelli",
+              "aliases": [
+                "Cortecce",
+                "gnocchetti",
+                "manatelli",
+                "orecchie di prete",
+                "strascinati",
+                "truoccoli",
+                "capunti",
+                "cingule",
+                "minuich",
+                "rascatelli",
+                "zinnezinne (Basilicata)",
+                "cantaroggini",
+                "cavatieddi",
+                "cecatelli/cicatelli",
+                "cecatidde",
+                "mignuicchi",
+                "strascenate",
+                "tagghjunghele (Apulia and Campania)",
+                "pincinelle (Marche)",
+                "cavatielle",
+                "'ncatenate",
+                "cazzarille",
+                "ciufele (Molise)",
+                "cavasuneddi",
+                "cavatuneddi",
+                "gnucchitti",
+                "gnocculi (Sicily)",
+                "pizzicarieddi (Apulia). Pictured is dry capunti",
+                "a variety of cavatelli from Apulia."
+              ]
+            },
+            {
+              "canonical": "Chifferi",
+              "aliases": []
+            },
+            {
+              "canonical": "Cicioneddos",
+              "aliases": []
+            },
+            {
+              "canonical": "Conchiglie",
+              "aliases": [
+                "Arselle",
+                "abissini",
+                "coccioline",
+                "tofettine",
+                "cinesini",
+                "margaritine",
+                "cinesi rigati",
+                "mezzi cocci",
+                "margherite rigate",
+                "cappettine",
+                "Shells",
+                "Shell Pasta",
+                "Pasta Shells"
+              ]
+            },
+            {
+              "canonical": "Creste di Gallo",
+              "aliases": [
+                "Grui"
+              ]
+            },
+            {
+              "canonical": "Fagioloni",
+              "aliases": []
+            },
+            {
+              "canonical": "Farfalle",
+              "aliases": [
+                "fiochetti",
+                "fiocconi",
+                "farfalloni",
+                "galla genovese",
+                "strichetti (Modena)",
+                "nocchette (Apulia and Abruzzo)",
+                "Bow Tie Pasta",
+                "Bowtie Pasta",
+                "Bow Ties",
+                "Butterfly Pasta"
+              ]
+            },
+            {
+              "canonical": "Fazzoletti",
+              "aliases": [
+                "Fazzoletti di seta",
+                "mandilli di sea (Ligurian dialect)"
+              ]
+            },
+            {
+              "canonical": "Festoni",
+              "aliases": []
+            },
+            {
+              "canonical": "Fiorentine",
+              "aliases": []
+            },
+            {
+              "canonical": "Fiori",
+              "aliases": []
+            },
+            {
+              "canonical": "Fusilli",
+              "aliases": [
+                "Eliche",
+                "girandole",
+                "Fusili",
+                "Rotini Pasta"
+              ]
+            },
+            {
+              "canonical": "Fusilli Bucati",
+              "aliases": [
+                "Busiata",
+                "maccaruna di casa",
+                "pirciati",
+                "filati cu lu pirtuso",
+                "fusilli col buco."
+              ]
+            },
+            {
+              "canonical": "Garganelli",
+              "aliases": [
+                "Maccheroni al pettine (Marche)",
+                "fischioni"
+              ]
+            },
+            {
+              "canonical": "Gemelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Gnocchi",
+              "aliases": [
+                "Gnocchi Pasta",
+                "Potato Gnocchi"
+              ]
+            },
+            {
+              "canonical": "Gomiti",
+              "aliases": [
+                "Elbow Macaroni",
+                "Elbows",
+                "Elbow Pasta"
+              ]
+            },
+            {
+              "canonical": "Lanterne",
+              "aliases": []
+            },
+            {
+              "canonical": "Lorighittas",
+              "aliases": []
+            },
+            {
+              "canonical": "Macaroni",
+              "aliases": [
+                "Macaroni (outside of Italy)",
+                "Maccheroni"
+              ]
+            },
+            {
+              "canonical": "Maccheroncelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Mafaldine",
+              "aliases": [
+                "Mafalda corta",
+                "Biricci"
+              ]
+            },
+            {
+              "canonical": "Maltagliati",
+              "aliases": [
+                "Strengozze",
+                "malmaritati",
+                "blecs",
+                "pizzocherini (Valtellina)",
+                "straciamus/spruzzamusi (Mantua)",
+                "gasse",
+                "martaliai (Liguria)",
+                "begnamusi/sguazzabarbuz (Emilia-Romagna)",
+                "strengozze (Marche)",
+                "sagne 'mpezze (Latium)",
+                "pizzelle (Apulia)",
+                "foglie di salice (Piedmont)"
+              ]
+            },
+            {
+              "canonical": "Malloreddus",
+              "aliases": [
+                "Gnocchetti sardi",
+                "caidos",
+                "macarones cravaos",
+                "maccaronis de orgiu"
+              ]
+            },
+            {
+              "canonical": "Mandala",
+              "aliases": []
+            },
+            {
+              "canonical": "Marille",
+              "aliases": []
+            },
+            {
+              "canonical": "Mezzani",
+              "aliases": [
+                "Perciatelloni",
+                "Mezze Zite",
+                "Regine",
+                "Scaloppi",
+                "Napoletani",
+                "Hoernli (wide-spread in Switzerland",
+                "in at least 3 sizes)"
+              ]
+            },
+            {
+              "canonical": "Mezze Maniche",
+              "aliases": []
+            },
+            {
+              "canonical": "Mezze Penne",
+              "aliases": []
+            },
+            {
+              "canonical": "Mezzi Bombardoni",
+              "aliases": []
+            },
+            {
+              "canonical": "Nuvole",
+              "aliases": []
+            },
+            {
+              "canonical": "Paccheri",
+              "aliases": [
+                "Maniche di frate",
+                "maniche rigate",
+                "bombaroni",
+                "tufoli rigati. Moccolotti in Marche and Umbria."
+              ]
+            },
+            {
+              "canonical": "Passatelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Pasta al Ceppo",
+              "aliases": []
+            },
+            {
+              "canonical": "Penne",
+              "aliases": [
+                "Pennine",
+                "mezze pennette lisce",
+                "pennettine",
+                "pennuzze",
+                "penne regina",
+                "mostaccioli",
+                "penne a candela",
+                "penne di natale/natalini",
+                "penne di ziti/zitoni.",
+                "Penne Rigate",
+                "Penne Lisce"
+              ]
+            },
+            {
+              "canonical": "Penne Ricce",
+              "aliases": []
+            },
+            {
+              "canonical": "Picchiarelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Pipe Rigate",
+              "aliases": []
+            },
+            {
+              "canonical": "Pizzoccheri",
+              "aliases": [
+                "Fugascion",
+                "pizzocher di Tei"
+              ]
+            },
+            {
+              "canonical": "Quadrefiore",
+              "aliases": []
+            },
+            {
+              "canonical": "Radiatori",
+              "aliases": [
+                "Marziani"
+              ]
+            },
+            {
+              "canonical": "Riccioli",
+              "aliases": []
+            },
+            {
+              "canonical": "Ricciolini",
+              "aliases": []
+            },
+            {
+              "canonical": "Ricciutelle",
+              "aliases": []
+            },
+            {
+              "canonical": "Rigatoncini",
+              "aliases": []
+            },
+            {
+              "canonical": "Rigatoni",
+              "aliases": [
+                "Bombardoni",
+                "cannaroni rigati",
+                "cannerozzi rigati",
+                "rigatoni romani",
+                "trivelli",
+                "tuffolini rigati",
+                "Rigatoni Pasta"
+              ]
+            },
+            {
+              "canonical": "Rombi",
+              "aliases": []
+            },
+            {
+              "canonical": "Rotelle",
+              "aliases": [
+                "Biciclette",
+                "ruotine",
+                "ruote",
+                "rotelline",
+                "ruotelline",
+                "rotine",
+                "Wagon Wheels",
+                "Wagon Wheel Pasta"
+              ]
+            },
+            {
+              "canonical": "Rotini",
+              "aliases": [
+                "Rotini Noodles"
+              ]
+            },
+            {
+              "canonical": "Sagnette",
+              "aliases": []
+            },
+            {
+              "canonical": "Sagnarelli",
+              "aliases": []
+            },
+            {
+              "canonical": "Sedani",
+              "aliases": [
+                "Sedanini",
+                "diavoletti",
+                "diavolini",
+                "folletti",
+                "or zanne d'elefante if smooth."
+              ]
+            },
+            {
+              "canonical": "Spiralini",
+              "aliases": [
+                "Spiralini (Scharfalini)",
+                "Scharfalini"
+              ]
+            },
+            {
+              "canonical": "Strapponi",
+              "aliases": []
+            },
+            {
+              "canonical": "Strozzapreti",
+              "aliases": [
+                "Strangolarpreti",
+                "gnocchi di prete (Friuli)",
+                "frigulelli",
+                "piccicasanti",
+                "strozzafrati (Marche)",
+                "cecamariti (Lazio)",
+                "maccheroni alla molinara (Abruzzo)",
+                "strangulaprievete (Naples)",
+                "strangulaprieviti (Calabria)",
+                "affogaparini (Sicily)"
+              ]
+            },
+            {
+              "canonical": "Testaroli",
+              "aliases": []
+            },
+            {
+              "canonical": "Tortiglioni",
+              "aliases": [
+                "Elicoidali"
+              ]
+            },
+            {
+              "canonical": "Treccioni",
+              "aliases": []
+            },
+            {
+              "canonical": "Trenne",
+              "aliases": [
+                "Triangoli",
+                "penne triangolo"
+              ]
+            },
+            {
+              "canonical": "Trofie",
+              "aliases": [
+                "Rechelline",
+                "trofiette."
+              ]
+            },
+            {
+              "canonical": "Trottole",
+              "aliases": []
+            },
+            {
+              "canonical": "Tuffoli",
+              "aliases": []
+            },
+            {
+              "canonical": "Vesuvio",
+              "aliases": []
+            },
+            {
+              "canonical": "Cencioni",
+              "aliases": [
+                "Mischiglio (Basilicata)"
+              ]
+            },
+            {
+              "canonical": "Corzetti",
+              "aliases": [
+                "Curzetti (Genoa)",
+                "crosets (Piedmont)",
+                "crosetti (Emilia-Romagna)",
+                "croxetti",
+                "torsellini"
+              ]
+            },
+            {
+              "canonical": "Fainelle",
+              "aliases": []
+            },
+            {
+              "canonical": "Foglie d'Ulivo",
+              "aliases": []
+            },
+            {
+              "canonical": "Orecchiette",
+              "aliases": [
+                "strascinate",
+                "recchini (Rome)",
+                "recchietele (Campania",
+                "Molise and Basilicata)",
+                "orecchie di prete (Abruzzo and Basilicata)",
+                "cicatelli (Apulia)",
+                "recchie di prevete (Foggia)",
+                "cagghiubbi/fenescecchie (Bari)",
+                "chancierelle/pochiacche (small/big versions",
+                "Taranto)",
+                "stacchiodde (Lecce)",
+                "Orecchiete",
+                "Little Ears"
+              ]
+            },
+            {
+              "canonical": "Acini di Pepe",
+              "aliases": []
+            },
+            {
+              "canonical": "Alphabet Pasta",
+              "aliases": [
+                "Alfabeto",
+                "Alphabetti",
+                "Alphabet Noodles"
+              ]
+            },
+            {
+              "canonical": "Anchellini",
+              "aliases": []
+            },
+            {
+              "canonical": "Anellini",
+              "aliases": [
+                "Anelline"
+              ]
+            },
+            {
+              "canonical": "Armonie",
+              "aliases": []
+            },
+            {
+              "canonical": "Conchigliette",
+              "aliases": [
+                "Cocciolette"
+              ]
+            },
+            {
+              "canonical": "Coquillettes",
+              "aliases": []
+            },
+            {
+              "canonical": "Coralli",
+              "aliases": []
+            },
+            {
+              "canonical": "Corallini",
+              "aliases": []
+            },
+            {
+              "canonical": "Cuscussu",
+              "aliases": [
+                "Scucuzzu. Kusksu in Malta"
+              ]
+            },
+            {
+              "canonical": "Ditali",
+              "aliases": [
+                "Ditalini",
+                "tubetti",
+                "tubettini",
+                "gnocchetti di ziti",
+                "ditaletti",
+                "denti di vecchia",
+                "denti di cavallo",
+                "ganghi di vecchia",
+                "magghietti (Apulia and Sicily)"
+              ]
+            },
+            {
+              "canonical": "Egg Barley",
+              "aliases": []
+            },
+            {
+              "canonical": "Farfalline",
+              "aliases": []
+            },
+            {
+              "canonical": "Fideos",
+              "aliases": []
+            },
+            {
+              "canonical": "Filini",
+              "aliases": []
+            },
+            {
+              "canonical": "Fregula",
+              "aliases": [
+                "Fregola",
+                "freula",
+                "fregua"
+              ]
+            },
+            {
+              "canonical": "Funghini",
+              "aliases": []
+            },
+            {
+              "canonical": "Gianduietta",
+              "aliases": []
+            },
+            {
+              "canonical": "Grano",
+              "aliases": []
+            },
+            {
+              "canonical": "Gramigna",
+              "aliases": [
+                "Crestine",
+                "margherite lisce",
+                "fagioletti",
+                "zitellini",
+                "tubettini lunghi",
+                "gramignoni",
+                "spaccatelle"
+              ]
+            },
+            {
+              "canonical": "Grattini",
+              "aliases": []
+            },
+            {
+              "canonical": "Grattoni",
+              "aliases": []
+            },
+            {
+              "canonical": "Margheritine",
+              "aliases": []
+            },
+            {
+              "canonical": "Merletti",
+              "aliases": []
+            },
+            {
+              "canonical": "Midolline",
+              "aliases": []
+            },
+            {
+              "canonical": "Occhi di Passero",
+              "aliases": []
+            },
+            {
+              "canonical": "Occhi di Pernice",
+              "aliases": []
+            },
+            {
+              "canonical": "Orzo",
+              "aliases": [
+                "punte d'ago",
+                "armelline",
+                "semi d'orzo",
+                "semi d'avena",
+                "semi di riso",
+                "occhi di giudeo",
+                "armellette",
+                "puntalette",
+                "semi di cicoria",
+                "cicorietta",
+                "risetto",
+                "chicchi di riso",
+                "semini",
+                "avena",
+                "avena grande",
+                "cicorie",
+                "semi di melone",
+                "semi di mela",
+                "semoni",
+                "risone",
+                "risoni riso",
+                "Risoni"
+              ]
+            },
+            {
+              "canonical": "Pastina",
+              "aliases": []
+            },
+            {
+              "canonical": "Piombi",
+              "aliases": [
+                "Pearl pasta"
+              ]
+            },
+            {
+              "canonical": "Ptitim",
+              "aliases": [
+                "Israeli couscous",
+                "Jerusalem couscous",
+                "giant couscous",
+                "pearl couscous"
+              ]
+            },
+            {
+              "canonical": "Puntine",
+              "aliases": []
+            },
+            {
+              "canonical": "Quadrettini",
+              "aliases": [
+                "Quadrucci",
+                "quadratini",
+                "quadretti",
+                "lucciole",
+                "quadrellini",
+                "quadrotti",
+                "quaternei (Emilia-Romagna)",
+                "squadrucchetti (Umbria)",
+                "ciciarchiola/cicerchiole (depending on size",
+                "Lazio)."
+              ]
+            },
+            {
+              "canonical": "Sorprese",
+              "aliases": []
+            },
+            {
+              "canonical": "Stelle",
+              "aliases": [
+                "avermarie",
+                "astri",
+                "fiori di sambuco",
+                "lentine",
+                "stellettine",
+                "stellette",
+                "Stelline",
+                "Star Pasta"
+              ]
+            },
+            {
+              "canonical": "Stortini",
+              "aliases": []
+            },
+            {
+              "canonical": "Tripolini",
+              "aliases": [
+                "canestri",
+                "canestrini",
+                "farfallini",
+                "galani",
+                "nodini",
+                "stricchetti"
+              ]
+            },
+            {
+              "canonical": "Agnolini",
+              "aliases": [
+                "\"agnulìn\" or \"agnulì\""
+              ]
+            },
+            {
+              "canonical": "Agnolotti",
+              "aliases": [
+                "agnellotti",
+                "agnolòt",
+                "angelotti",
+                "langaroli",
+                "langheroli",
+                "piat d'angelòt"
+              ]
+            },
+            {
+              "canonical": "Caccavelle",
+              "aliases": [
+                "Pentole (Naples)"
+              ]
+            },
+            {
+              "canonical": "Cannelloni",
+              "aliases": [
+                "Cannaciotti",
+                "canneroncini",
+                "cannarone or cannerone (Naples)",
+                "cannarune (Apulia)",
+                "canneroni",
+                "cannoli or crusetti (Sicily)",
+                "manfriguli or manfrigoli (Valtellina)",
+                "manicotti (in the US)",
+                "gnocchettoni zitoni",
+                "tagliati di zitoni",
+                "cannelloni zitoni",
+                "spole",
+                "sigarette",
+                "schiaffoni",
+                "Manicotti"
+              ]
+            },
+            {
+              "canonical": "Cappelletti",
+              "aliases": [
+                "cappelli",
+                "cappelli del prete",
+                "or nicci in Tuscany."
+              ]
+            },
+            {
+              "canonical": "Caramelle",
+              "aliases": []
+            },
+            {
+              "canonical": "Casoncelli",
+              "aliases": [
+                "Casonsei",
+                "casonziei",
+                "ciaroncie"
+              ]
+            },
+            {
+              "canonical": "Casunziei",
+              "aliases": []
+            },
+            {
+              "canonical": "Conchiglioni",
+              "aliases": []
+            },
+            {
+              "canonical": "Culurgioni",
+              "aliases": [
+                "Culingionis",
+                "culurzones",
+                "kulurjones",
+                "angiolottus",
+                "spighitti"
+              ]
+            },
+            {
+              "canonical": "Fagottini",
+              "aliases": []
+            },
+            {
+              "canonical": "Lumache",
+              "aliases": [
+                "Lumachelle",
+                "lumachette",
+                "cirillini",
+                "chifferini",
+                "ciocchiolette",
+                "gomitini",
+                "gozziti",
+                "lumachoni",
+                "lumaconi",
+                "pipe",
+                "pipette",
+                "tofarelle"
+              ]
+            },
+            {
+              "canonical": "Mezzelune",
+              "aliases": []
+            },
+            {
+              "canonical": "Occhi di Lupo",
+              "aliases": []
+            },
+            {
+              "canonical": "Pansotti",
+              "aliases": [
+                "Ravioli di magro."
+              ]
+            },
+            {
+              "canonical": "Pavese Agnolotti",
+              "aliases": [
+                "agnulot",
+                "agnuloti"
+              ]
+            },
+            {
+              "canonical": "Ravioli",
+              "aliases": [
+                "Ravioli Pasta"
+              ]
+            },
+            {
+              "canonical": "Rotolo Ripieno",
+              "aliases": [
+                "Rotoli imbotito",
+                "strudel (Trentino-Alto Adige)",
+                "pasta al sacco (Marche)"
+              ]
+            },
+            {
+              "canonical": "Sacchettoni",
+              "aliases": [
+                "Sacchetti",
+                "sacchetini (depending on size)"
+              ]
+            },
+            {
+              "canonical": "Sorrentinos",
+              "aliases": []
+            },
+            {
+              "canonical": "Tortelli",
+              "aliases": [
+                "Cappellacci",
+                "turtello (Emilia-Romagna)",
+                "tordelli (Tuscany)",
+                "casonsei (Bergame and Brescia)"
+              ]
+            },
+            {
+              "canonical": "Tortellini",
+              "aliases": [
+                "Agnoli",
+                "presuner or prigioneri (Capri)",
+                "Tortelini"
+              ]
+            },
+            {
+              "canonical": "Tortelloni",
+              "aliases": []
+            },
+            {
+              "canonical": "Tufoli",
+              "aliases": [
+                "Maniche",
+                "Gigantoni",
+                "Occhi di elefante",
+                "Elefante",
+                "Canneroni grandi",
+                "Occhi di bove"
+              ]
+            },
+            {
+              "canonical": "Canederli",
+              "aliases": [
+                "Gnocchi di pane",
+                "canedeli",
+                "knödel"
+              ]
+            },
+            {
+              "canonical": "Donderet",
+              "aliases": [
+                "Dandolarini",
+                "strangolapreti piemontesi"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
